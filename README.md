@@ -9,3 +9,4 @@ App para comparar precios de supermercados en Argentina, con las ofertas de cada
 
 Para correr el robot a mano: pestaña **Actions** → **Robot de precios** → **Run workflow**.
 - `robot/sucursales.py` — robot que junta la ubicación de los súper de toda Argentina (OpenStreetMap), una vez por semana.
+- `data/promos.json` — promos bancarias con su vigencia; las vencidas se borran solas cada día.

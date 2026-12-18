@@ -18,6 +18,8 @@ jobs:
           python-version: "3.12"
       - name: Leer precios de los súper
         run: python robot/robot.py
+      - name: Borrar promos vencidas
+        run: python robot/limpiar_promos.py
       - name: Guardar los precios nuevos
         run: |
           git config user.name "robot-de-precios"
