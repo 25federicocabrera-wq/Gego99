@@ -5,7 +5,7 @@ nombre, marca, código de barras, foto, precio y ofertas en data/<super>.json.
 Corre solo todos los días a las 8:30 con GitHub Actions (.github/workflows/robot.yml).
 Para sumar un súper: agregarlo en SUPERS. Para sumar productos: agregar palabras en BUSQUEDAS.
 """
-import json, os, re, time, urllib.parse, urllib.request
+import json, os, re, time, urllib.error, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -98,9 +98,17 @@ AR = timezone(timedelta(hours=-3))
 
 
 def pedir(url):
-    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (MiChanguito robot de precios)", "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=40) as r:
-        return json.loads(r.read().decode("utf-8"))
+    """Pide una página; si el súper dice 'esperá' (429) o falla un momento, espera y reintenta."""
+    espera = [20, 60, 120, 240]
+    for intento in range(len(espera) + 1):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (MiChanguito robot de precios)", "Accept": "application/json"})
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or intento == len(espera):
+                raise
+            time.sleep(espera[intento])
 
 
 def guardar(productos, prod, rubro_defecto):
@@ -169,7 +177,7 @@ def leer_por_gondolas(base):
                     raise
                 break
             finally:
-                time.sleep(0.7)  # leer despacio, sin saturar la página del súper
+                time.sleep(1.5)  # leer despacio, sin saturar la página del súper
             for prod in lista or []:
                 guardar(productos, prod, rubro_de("/" + raiz + "/", "Almacén") or "Almacén")
             if not lista or len(lista) < POR_PAGINA:
