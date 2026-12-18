@@ -4,416 +4,317 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mi Changuito</title>
-<meta name="claude:search" content="Prototipo de app para comparar precios de supermercados con datos de ejemplo. Se arma un changuito, se eligen las billeteras y bancos que uno usa, y la app calcula dónde conviene comprar: todo en un lugar, repartido en dos o con el máximo ahorro, incluyendo descuentos, topes de reintegro y costo de traslado. También busca un producto suelto y compara su precio en cada comercio.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<meta name="claude:search" content="App fácil para comparar precios de supermercado, pensada también para personas mayores. En tres pasos con letras grandes se arma el changuito tocando fotos de productos, se eligen las tarjetas y billeteras que uno tiene, y la app responde en una frase a qué súper ir, con qué pagar, cuánto se gasta y cuánto se ahorra, con el detalle completo debajo.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--sl:light-dark(#5b6573,#9aa4b2);--ln:light-dark(#e3e6ea,#262c33);--pn:light-dark(#f4f5f7,#181d23);--y:#ffd84a;--yi:#101418;--ok:light-dark(#0f7a3d,#4fd189)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#f1f3f5);--sl:light-dark(#4a5361,#aeb6c2);--ln:light-dark(#dfe3e8,#2a3139);--pn:light-dark(#f3f4f6,#1a2027);--y:#ffd84a;--yi:#101418;--ok:light-dark(#0b7a3b,#5fd894);--okbg:light-dark(#e2f5e9,#12301f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
-h1,h2,h3{line-height:1.1;margin:0}
-button,input,select{font:inherit;color:inherit}
-button{cursor:pointer}
-:focus-visible{outline:3px solid var(--y);outline-offset:2px}
-.wrap{max-width:720px;margin:0 auto;padding:0 16px}
-.note{font-size:13px;color:var(--sl)}
-.money{font-variant-numeric:tabular-nums;white-space:nowrap}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.45 Manrope,system-ui,sans-serif;overflow-x:clip;padding-bottom:120px}
+h1,h2,h3,p{margin:0}
+button,select{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:4px solid var(--y);outline-offset:3px}
+.wrap{max-width:640px;margin:0 auto;padding:0 18px}
+.money{white-space:nowrap;font-variant-numeric:tabular-nums}
+.small{font-size:16px;color:var(--sl)}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-header{background:#101418;color:#fff;padding:18px 0 16px;border-bottom:4px solid var(--y)}
-header h1{font-size:28px;font-weight:800}
-header p{margin:4px 0 0;font-size:14px;opacity:.8}
+header{background:#101418;color:#fff;border-bottom:5px solid var(--y)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px;padding-top:14px;padding-bottom:14px}
+header h1{font-size:26px;font-weight:800}
+.steps{display:flex;gap:6px}
+.steps span{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:16px;font-weight:800;background:#2a3139;color:#aeb6c2}
+.steps span.on{background:var(--y);color:#101418}
+.steps span.done{background:#3a4450;color:#fff}
 </style>
-<header><div class="wrap">
-  <h1>Mi Changuito</h1>
-  <p>Dónde te conviene comprar, con tus tarjetas y billeteras.</p>
-</div></header>
-<div class="wrap"><p class="note">Versión 0.2 · Río Tercero · primera carga real: leches La Serenísima con los precios online de Vea, ChangoMás y Día para Córdoba, consultados el 18/12/2026 a las 13:30. En el local el precio puede variar.</p></div>
+<header><div class="wrap"><h1>Mi Changuito</h1><div class="steps" id="steps" aria-label="Pasos"></div></div></header>
 
 <style>
-.tab{display:none}.tab.on{display:block}
-.sec{margin:18px 0}
-.sec h2{font-size:20px;font-weight:800;margin-bottom:10px}
-.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-.adder{position:relative}
-.adder input,.field{width:100%;font-size:16px;padding:12px 14px;border:2px solid var(--ln);border-radius:12px;background:var(--bg)}
-.drop{position:absolute;left:0;right:0;top:100%;z-index:5;background:var(--bg);border:2px solid var(--ln);border-top:0;border-radius:0 0 12px 12px;max-height:300px;overflow:auto}
-.drop button{display:block;width:100%;text-align:start;background:none;border:0;border-bottom:1px solid var(--ln);padding:10px 14px;min-height:44px}
-.drop button:hover{background:var(--pn)}
-.items{list-style:none;margin:10px 0 0;padding:0}
-.items li{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--ln)}
-.items .nm{flex:1}
-.items .nm small{display:block;color:var(--sl);font-size:13px}
-.qty{display:flex;align-items:center;gap:4px}
-.qty button{width:40px;height:40px;border-radius:10px;border:2px solid var(--ln);background:var(--bg);font-weight:800;font-size:18px}
-.qty span{width:28px;text-align:center;font-weight:700}
-.chip{border:2px solid var(--ln);background:var(--bg);border-radius:999px;padding:8px 14px;min-height:44px;font-weight:600}
-.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.pimg{flex:none;display:block;object-fit:contain;background:#fff;border-radius:10px;border:1px solid var(--ln)}
-.dr{display:flex!important;gap:10px;align-items:center}
-.perks{margin-top:14px}
-.pk{background:var(--ink);color:var(--bg);border-radius:16px;padding:14px 16px}
-.pk b{font-size:16px}
-.pk p{margin:4px 0 0;font-size:14px}
-.pk ul{list-style:none;margin:8px 0 0;padding:0;font-size:14px}
-.pk li{padding:4px 0}
-.lnk{background:none;border:0;padding:0;color:var(--y);font-weight:800;text-decoration:underline;min-height:0}
-.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.cw{display:flex;flex-direction:column;gap:6px}
-.cc{aspect-ratio:1.586;width:100%;border-radius:14px;border:0;background:var(--c);color:#fff;padding:12px;text-align:start;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;opacity:.5;filter:grayscale(.5);box-shadow:0 2px 6px #0003}
-.cc.on{opacity:1;filter:none;outline:3px solid var(--y);outline-offset:3px}
-.cc-name{font-weight:800;font-size:15px;line-height:1.15;text-shadow:0 1px 2px #0006}
-.cc-chip{width:30px;height:22px;border-radius:5px;background:linear-gradient(135deg,#f1dc9a,#b8963a)}
-.cc-st{font-size:12px;font-weight:800;background:#0007;border-radius:999px;padding:3px 9px}
-.ct{display:flex;gap:6px}
-.mini{flex:1;border:2px solid var(--ln);background:var(--bg);border-radius:999px;padding:6px 4px;font-size:13px;font-weight:700;min-height:38px}
-.mini.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.mine{margin-top:12px}
-.mh{display:flex;justify-content:space-between;align-items:center;gap:8px}
-.minis{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.mc{background:var(--c);color:#fff;font-size:13px;font-weight:700;border-radius:8px;padding:5px 10px;text-shadow:0 1px 2px #0005}
-.why2{background:var(--pn);border-radius:16px;padding:14px 16px;margin:4px 0 8px}
-.why2 p{margin:6px 0 0;font-size:15px}
-.why2 .safe{font-weight:700}
-.grp{font-size:15px;font-weight:800;margin:18px 0 2px;color:var(--sl)}
-.mine{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-top:10px;font-size:14px}
-.lnk2{border:2px solid var(--ink);background:var(--bg);border-radius:999px;padding:6px 14px;min-height:40px;font-weight:700}
-.ent{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--ln);font-weight:700;flex-wrap:wrap}
-.ent small{display:block;font-weight:400;font-size:13px;color:var(--sl)}
-.empty{padding:20px;text-align:center;color:var(--sl);background:var(--pn);border-radius:12px}
-</style>
+.scr{display:none;padding-top:18px}.scr.on{display:block}
+.q{font-size:30px;font-weight:800;line-height:1.15;margin-bottom:6px}
+.help{font-size:18px;color:var(--sl);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.prod{border:3px solid var(--ln);border-radius:18px;background:var(--bg);padding:10px;display:flex;flex-direction:column;gap:8px;text-align:center}
+.prod.on{border-color:var(--ok);background:var(--okbg)}
+.prod img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:12px}
+.prod b{font-size:17px;line-height:1.2}
+.prod .from{font-size:16px;color:var(--sl)}
+.addb{min-height:56px;border:0;border-radius:14px;background:var(--ink);color:var(--bg);font-size:19px;font-weight:800}
+.qty{display:grid;grid-template-columns:56px 1fr 56px;align-items:center;gap:6px}
+.qty button{height:56px;border-radius:14px;border:3px solid var(--ink);background:var(--bg);font-size:28px;font-weight:800;line-height:1}
+.qty span{font-size:24px;font-weight:800}
 
-<style>
-.seg{display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));gap:6px;margin:12px 0}
-.sg{border:2px solid var(--ln);background:var(--bg);border-radius:12px;padding:8px 6px;text-align:center;min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px}
-.sg span{font-size:13px;font-weight:600;color:var(--sl)}
-.sg b{font-size:15px}
-.sg em{font-style:normal;font-size:11px;font-weight:800;color:var(--ok)}
-.sg.on{border-color:var(--ink);background:var(--ink);color:var(--bg)}.sg.on span{color:inherit}.sg.on em{color:var(--y)}
-.hero{background:var(--y);color:var(--yi);border-radius:18px;padding:18px}
-.kick{display:inline-block;margin:0 0 6px;background:var(--yi);color:var(--y);font-size:12px;font-weight:800;border-radius:6px;padding:2px 8px}
-.hero h3{font-size:24px;font-weight:800}
-.big{display:flex;flex-wrap:wrap;gap:10px 24px;margin-top:12px}
-.big small{display:block;font-size:13px;font-weight:700}
-.big strong{font-size:30px;font-weight:800;line-height:1.1;white-space:nowrap}
-.save strong{color:#0b5d2e}
-.vs{margin:8px 0 0;font-size:13px}
-.stop{border:2px solid var(--ln);border-radius:18px;padding:14px;margin-top:12px}
-.stop-h{display:flex;gap:10px;align-items:center}
-.num{flex:none;width:32px;height:32px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:800}
-.sn{flex:1}.sn h4{margin:0;font-size:18px}.sn small{color:var(--sl);font-size:13px}
-.payw{display:flex;gap:12px;align-items:center;border-radius:12px;padding:10px 12px;margin-top:12px}
-.payw small{display:block;font-size:13px}
-.payw.yes{background:light-dark(#e3f5ea,#123222)}
-.payw.no{background:var(--pn)}
-.pct{flex:none;background:var(--ok);color:#fff;font-weight:800;font-size:18px;border-radius:10px;padding:6px 10px}
-.lbl{margin:12px 0 4px;font-size:13px;font-weight:700;color:var(--sl)}
-.buy{list-style:none;margin:0;padding:0}
-.buy li{display:flex;align-items:center;gap:10px;padding:6px 0;font-size:14px}
-.bn{flex:1}
-.sub{display:flex;justify-content:space-between;gap:8px;border-top:2px solid var(--ln);margin-top:6px;padding-top:10px;font-weight:800}
-.go{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:4px 12px;border-radius:999px;background:var(--ink);color:var(--bg);font-size:13px;font-weight:700;text-decoration:none}
-.go::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--y);margin-inline-end:6px}
-.rr>span:last-child,.sub>span:last-child{white-space:nowrap}
-.best{border:3px solid var(--ink);border-radius:18px;padding:18px;margin-top:12px}
-.kick2{display:inline-block;margin:0 0 10px;background:var(--y);color:var(--yi);font-size:13px;font-weight:800;border-radius:6px;padding:3px 10px}
-.lab{margin:0;font-size:14px;color:var(--sl);font-weight:700}
-.tot2{font-size:42px;font-weight:800;line-height:1.05}
-.how{margin:8px 0 0;font-size:17px}
-.vs2{margin:10px 0 0;padding-top:10px;border-top:2px solid var(--ln);font-size:15px}
-.vs2 b{color:var(--ok)}
-.lnk3{background:none;border:0;padding:0;font-weight:800;text-decoration:underline;color:inherit;min-height:0}
-.sn small{display:block}
-.alts{margin-top:16px}
-.alts h4{margin:0 0 8px;font-size:16px}
-.alt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;width:100%;text-align:start;border:2px solid var(--ln);background:var(--bg);border-radius:12px;padding:12px 14px;margin-bottom:8px;min-height:52px}
-.alt b{font-size:17px}.alt small{grid-column:2;text-align:end;color:var(--sl);font-size:13px}
-.alt em{font-style:normal;font-size:12px;font-weight:800;background:var(--y);color:var(--yi);border-radius:6px;padding:1px 6px}
-.alt.on{border-color:var(--ink)}
-.alt.off{color:var(--sl)}.alt.off small{grid-column:1/-1;text-align:start}
-.rcpt{background:var(--pn);border-radius:18px;padding:14px 16px;margin-top:12px}
-.rcpt h4{margin:0 0 6px;font-size:15px}
-.rr{display:flex;justify-content:space-between;gap:8px;padding:4px 0;font-size:14px}
-.rr.g{color:var(--ok);font-weight:700}
-.rr.t{border-top:2px solid var(--ln);margin-top:4px;padding-top:8px;font-weight:800;font-size:17px}
+.note{font-size:15px;color:var(--sl);margin-top:16px}
 </style>
-
 <main class="wrap">
 
-<section id="t-cart" class="tab on">
-  <div class="perks" id="perks1"></div>
-  <div class="sec">
-    <h2>Tu changuito</h2>
-    <div class="adder">
-      <input id="add" type="search" placeholder="Agregar producto, marca o código de barras" autocomplete="off" aria-label="Agregar producto">
-      <div id="addDrop" class="drop" hidden></div>
-    </div>
-    <ul id="items" class="items"></ul>
-  </div>
-  <div class="sec">
-    <h2>¿Dónde te conviene?</h2>
-    <div class="row" style="margin-bottom:6px">
-      <label class="note" for="day">Día de compra</label>
-      <select id="day" class="chip"></select>
-    </div>
-    <p id="ctx" class="note" style="margin:0"></p>
-    <div id="res"></div>
-  </div>
+<section id="s-compra" class="scr">
+  <h2 class="q">¿Qué necesitás comprar?</h2>
+  <p class="help">Tocá la foto de lo que querés llevar.</p>
+  <div class="grid" id="prods"></div>
+  <p class="note">Por ahora hay leches La Serenísima con precios reales de Vea, ChangoMás y Día (consultados el 18/12/2026). Pronto se suman todos los productos del súper.</p>
 </section>
 
 <style>
-.pr{list-style:none;margin:0;padding:0}
-.pr li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:12px 0;border-bottom:1px solid var(--ln)}
-.pr .p{font-weight:800;text-align:end}
-.pr small{color:var(--sl);font-size:13px}
-.pr .pm{grid-column:1/-1;font-size:13px;color:var(--ok);font-weight:700}
-.pr li.top .p{background:var(--y);color:var(--yi);border-radius:6px;padding:0 6px}
-.card{background:var(--pn);border-radius:16px;padding:16px;margin-top:12px}
-.card h3{font-size:18px;font-weight:800}
-.add2{margin-top:10px;border:0;background:var(--ink);color:var(--bg);border-radius:12px;padding:12px 16px;font-weight:700;min-height:44px}
-
-.ph{display:flex;gap:12px;align-items:center}
-.from{margin:4px 0 0;font-weight:800}
-.badge{display:inline-block;background:var(--y);color:var(--yi);font-weight:800;border-radius:6px;padding:1px 7px;font-size:13px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:8px}
+.cw{display:flex;flex-direction:column;gap:6px}
+.cc{aspect-ratio:1.586;width:100%;border-radius:14px;border:0;background:var(--c);color:#fff;padding:12px;text-align:start;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;opacity:.45;filter:grayscale(.5);box-shadow:0 2px 6px #0003}
+.cc.on{opacity:1;filter:none;outline:4px solid var(--y);outline-offset:3px}
+.cc-name{font-weight:800;font-size:17px;line-height:1.15;text-shadow:0 1px 2px #0006}
+.cc-st{font-size:14px;font-weight:800;background:#0008;border-radius:999px;padding:4px 10px}
+.ct{display:flex;gap:6px}
+.mini{flex:1;border:3px solid var(--ln);background:var(--bg);border-radius:12px;min-height:48px;font-size:16px;font-weight:800}
+.mini.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grp{font-size:20px;font-weight:800;margin:22px 0 10px}
+.why{background:var(--pn);border-radius:16px;padding:14px 16px;font-size:17px;margin-bottom:6px}
+.why b{display:block;margin-bottom:4px}
+.jub{display:flex;align-items:center;gap:14px;width:100%;border:3px solid var(--ln);border-radius:16px;background:var(--bg);padding:14px 16px;text-align:start;font-size:19px;font-weight:800;min-height:64px}
+.jub .box{flex:none;width:34px;height:34px;border-radius:8px;border:3px solid var(--ink);display:grid;place-items:center;font-size:22px}
+.jub.on{border-color:var(--ok);background:var(--okbg)}
+.jub small{display:block;font-size:15px;font-weight:500;color:var(--sl)}
 </style>
-<section id="t-find" class="tab">
-  <div class="perks" id="perks2"></div>
-  <div class="sec">
-    <h2>Buscar un producto</h2>
-    <input id="q" class="field" type="search" placeholder="Ej: leche, protein, zero lactosa" autocomplete="off" aria-label="Buscar producto">
-    <div id="found"></div>
-  </div>
+<section id="s-pago" class="scr">
+  <h2 class="q">¿Con qué pagás?</h2>
+  <div class="why"><b>¿Para qué te lo preguntamos?</b>Para buscarte los descuentos de cada súper con tus tarjetas. 🔒 No te vamos a pedir números, códigos ni contraseñas: solo tocás cuáles tenés.</div>
+  <h3 class="grp">¿Sos jubilado o jubilada?</h3>
+  <button class="jub" id="jub"></button>
+  <div id="wallets"></div>
 </section>
 
 <style>
-.wl{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
-.wl label{display:flex;gap:10px;align-items:center;border:2px solid var(--ln);border-radius:12px;padding:10px 12px;min-height:48px;font-weight:600}
-.wl input{width:20px;height:20px;accent-color:var(--ink)}
-.wl label:has(input:checked){border-color:var(--ink)}
-.promos{list-style:none;padding:0;margin:0}
-.promos li{padding:10px 0;border-bottom:1px solid var(--ln);font-size:14px}
-.promos b{font-size:15px}
+.ans{border-radius:20px;background:var(--y);color:var(--yi);padding:20px}
+.ans .k{font-size:17px;font-weight:700}
+.ans .big{font-size:36px;font-weight:800;line-height:1.1;margin:2px 0 12px}
+.ans .pay{display:flex;align-items:center;gap:10px;background:#fff;border-radius:14px;padding:12px 14px;margin-bottom:12px}
+.ans .pay .mc{flex:none}
+.ans .pay b{font-size:20px}
+.ans .pay small{display:block;font-size:15px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nums div{background:#ffffff99;border-radius:14px;padding:10px 12px}
+.nums small{display:block;font-size:15px;font-weight:700}
+.nums strong{font-size:27px;font-weight:800}
+.nums .sv strong{color:#0b5d2e}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:60px;border-radius:16px;border:0;background:var(--ink);color:var(--bg);font-size:19px;font-weight:800;text-decoration:none;text-align:center;padding:8px}
+.ans .btn{background:#101418;color:#fff}
+.btn.alt{background:var(--bg);color:var(--ink);border:3px solid var(--ink)}
+.ans .btn.alt{background:#fff;color:#101418;border-color:#101418}
+.mc{background:var(--c);color:#fff;font-size:15px;font-weight:800;border-radius:8px;padding:6px 10px;text-shadow:0 1px 2px #0005}
+.tip{display:flex;gap:10px;align-items:flex-start;background:var(--okbg);border-radius:16px;padding:14px 16px;margin-top:14px;font-size:18px}
+.tip b{color:var(--ok)}
+.day{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:16px;font-size:17px}
+.day select{font-size:18px;min-height:52px;border-radius:12px;border:3px solid var(--ln);background:var(--bg);padding:0 12px;font-weight:700}
 </style>
-<section id="t-wallet" class="tab">
-  <div class="sec">
-    <h2>Mi billetera</h2>
-    <div class="why2">
-      <b>¿Para qué te preguntamos esto?</b>
-      <p>Solo para buscarte los descuentos. Cada súper tiene promos distintas según con qué pagues: por ejemplo, "25% los miércoles con Naranja X". Si sabemos qué tarjetas y billeteras usás, cuando armes tu changuito te mostramos en qué súper te conviene comprar y con cuál pagar para ahorrar más.</p>
-      <p class="safe">🔒 No guardamos ningún dato de tus tarjetas: nunca te vamos a pedir números, vencimientos, códigos ni contraseñas. Solo marcás cuáles tenés, y eso queda en tu celular.</p>
-    </div>
-    <p class="note">Tocá las que tenés:</p>
-    <div id="wallets"></div>
-  </div>
-  <div class="sec">
-    <h2>Promociones que te sirven</h2>
-    <ul id="promos" class="promos"></ul>
-  </div>
+<section id="s-res" class="scr">
+  <div id="res"></div>
 </section>
 
+<style>
+details{margin-top:18px;border:3px solid var(--ln);border-radius:18px}
+summary{list-style:none;cursor:pointer;min-height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 18px;font-size:20px;font-weight:800}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"＋";font-size:26px}
+details[open] summary::after{content:"－"}
+.det{padding:0 18px 18px}
+.det h4{font-size:19px;margin:16px 0 8px}
+.row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--ln);font-size:17px}
+.row.g{color:var(--ok);font-weight:800}
+.row.t{font-weight:800;font-size:20px;border-bottom:0}
+.it{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--ln);font-size:17px}
+.it img{flex:none;width:52px;height:52px;object-fit:contain;background:#fff;border-radius:8px}
+.it span{flex:1}
+.badge{display:inline-block;background:var(--y);color:var(--yi);font-weight:800;font-size:14px;border-radius:6px;padding:1px 7px}
+.opt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;width:100%;text-align:start;border:3px solid var(--ln);background:var(--bg);border-radius:14px;padding:12px 14px;margin-bottom:8px;font-size:17px}
+.opt.on{border-color:var(--ink)}
+.opt b{font-size:19px}
+.opt small{grid-column:1/-1;color:var(--sl);font-size:15px}
+.promo{padding:10px 0;border-bottom:1px solid var(--ln);font-size:17px}
+.promo small{display:block;color:var(--sl);font-size:15px}
+</style>
 </main>
 
 <style>
-nav{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:2px solid var(--ln);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom)}
-nav button{flex:1;max-width:240px;border:0;background:none;padding:14px 8px;min-height:60px;font-weight:700;color:var(--sl);border-top:4px solid transparent}
-nav button.on{color:var(--ink);border-top-color:var(--y)}
-nav b{display:block;font-size:12px;font-weight:600}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:3px solid var(--ln);padding:12px 18px calc(12px + env(safe-area-inset-bottom))}
+.bar .wrap{display:flex;gap:10px;padding:0}
+.bar .btn{flex:1;font-size:20px;min-height:64px}
+.bar .back{flex:0 0 auto;padding:0 18px}
+.bar .btn[disabled]{opacity:.4}
 </style>
-<nav>
-  <button data-t="cart" class="on">Changuito <b id="navCount"></b></button>
-  <button data-t="find">Buscar</button>
-  <button data-t="wallet">Mi billetera</button>
-</nav>
+<div class="bar"><div class="wrap"><button class="btn alt back" id="back">← Volver</button><button class="btn" id="next"></button></div></div>
 
 <script>
 {
-// ---------- DATOS REALES (precios online de cada cadena para Córdoba) ----------
+// ---------- DATOS REALES ----------
 const DAYS=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
-const ALL=[0,1,2,3,4,5,6];
-// kind: w = billetera virtual, b = banco (crédito y débito), n = solo tarjeta de crédito, t = tarjeta (red) con crédito y débito
-const ENT=[['visa','Visa','t'],['master','Mastercard','t'],['cabal','Cabal','t'],['amex','American Express','n'],['naranja','Tarjeta Naranja','n'],['cordobesa','Tarjeta Cordobesa','n'],['mp','Mercado Pago','w'],['modo','MODO','w'],['uala','Ualá','w'],['naranjax','Naranja X','w'],['personal','Personal Pay','w'],['nacion','Banco Nación','b'],['bancor','Bancor','b'],['galicia','Galicia','b'],['macro','Macro','b'],['santander','Santander','b'],['bbva','BBVA (ex Francés)','b']];
-const COLOR={visa:'#1a1f71',master:'#2b2b2b',cabal:'#0a4ea2',amex:'#2e77bc',naranja:'#ff6c0c',cordobesa:'#00796b',mp:'#00a6e8',modo:'#0f9d76',uala:'#ff4c5b',naranjax:'#fe5000',personal:'#6c2bd9',nacion:'#0f5ba7',bancor:'#13843f',galicia:'#f26b1d',macro:'#0d2d6c',santander:'#e30613',bbva:'#072146'};
-const hasEnt=id=>S.pay.some(m=>m.split('-')[0]===id);
+const ENT=[['mp','Mercado Pago','w'],['modo','MODO','w'],['naranjax','Naranja X','w'],['personal','Personal Pay','w'],['uala','Ualá','w'],
+ ['nacion','Banco Nación','b'],['bancor','Bancor','b'],['galicia','Galicia','b'],['macro','Macro','b'],['santander','Santander','b'],['bbva','BBVA (ex Francés)','b'],['supervielle','Supervielle','b'],['credicoop','Credicoop','b'],['columbia','Banco Columbia','b'],['bancodelsol','Banco del Sol','b'],
+ ['visa','Visa','t'],['master','Mastercard','t'],['cabal','Cabal','t'],['amex','American Express','n'],['naranja','Tarjeta Naranja','n'],['cordobesa','Tarjeta Cordobesa','n']];
+const COLOR={visa:'#1a1f71',master:'#2b2b2b',cabal:'#0a4ea2',amex:'#2e77bc',naranja:'#ff6c0c',cordobesa:'#00796b',mp:'#0098d4',modo:'#0f9d76',uala:'#ff4c5b',naranjax:'#fe5000',personal:'#6c2bd9',nacion:'#0f5ba7',bancor:'#13843f',galicia:'#e2601a',macro:'#0d2d6c',santander:'#e30613',bbva:'#072146',supervielle:'#c8102e',credicoop:'#00866b',columbia:'#1d3f8f',bancodelsol:'#e6a100'};
 const TYPES={c:'crédito',d:'débito'};
 const two=e=>e[2]==='b'||e[2]==='t';
 const methodsOf=e=>e[2]==='w'?[[e[0],'Billetera']]:e[2]==='n'?[[e[0]+'-c','Crédito']]:[[e[0]+'-c','Crédito'],[e[0]+'-d','Débito']];
-const UPDATED='18/12/2026 a las 13:30';
 const STORES=[
-  {id:'vea',name:'Vea',type:'Supermercado',src:'vea.com.ar',q:'Vea supermercado Río Tercero Córdoba'},
-  {id:'chango',name:'ChangoMás',type:'Hipermercado',src:'masonline.com.ar',q:'ChangoMás Río Tercero Córdoba'},
-  {id:'dia',name:'Día',type:'Supermercado',src:'diaonline.supermercadosdia.com.ar',q:'Supermercado Día Río Tercero Córdoba'}
+  {id:'vea',name:'Vea',q:'Vea supermercado Río Tercero Córdoba'},
+  {id:'chango',name:'ChangoMás',q:'ChangoMás Río Tercero Córdoba'},
+  {id:'dia',name:'Día',q:'Supermercado Día Río Tercero Córdoba'}
 ];
-// súper locales que todavía no publican precios online
-const PENDING=[{name:'Luconi',q:'Supermercado Luconi Río Tercero'},{name:'Caracol',q:'Supermercados Caracol Río Tercero'}];
-// promociones bancarias: se cargan solo cuando estén verificadas en la fuente oficial
-const PROMOS=[];
-const LL2=u=>({n:2,u,t:'Llevando 2: '+'$'+u.toLocaleString('es-AR')+' c/u'});
+const LL2=u=>({n:2,u,t:'Llevando 2, $'+u.toLocaleString('es-AR')+' c/u'});
 const X43=l=>({n:4,u:l*3/4,t:'4x3'});
-// l = precio de lista, p = precio con oferta directa, t = texto de la oferta, m = oferta por cantidad
 const P=[
-  {name:'Leche fresca clásica 3% sachet 1 L',img:'img/fresca_clasica.jpg',pr:{vea:{l:2190},dia:{l:2225,m:LL2(1899)}}},
-  {name:'Leche fresca liviana 1% sachet 1 L',img:'img/fresca_liviana.jpg',pr:{dia:{l:2225,m:LL2(1899)}}},
-  {name:'Leche fresca Protein sachet 1 L',img:'img/fresca_protein.jpg',pr:{vea:{l:2590},chango:{l:2479},dia:{l:2475,p:2225,t:'10% off'}}},
-  {name:'Leche fresca Zero Lactosa sachet 1 L',img:'img/fresca_zero.jpg',pr:{vea:{l:2590},chango:{l:2479},dia:{l:2475,p:2225,t:'10% off'}}},
-  {name:'Leche larga vida clásica 3% caja 1 L',img:'img/lv_clasica.jpg',pr:{vea:{l:2990,m:LL2(1969)},chango:{l:3039,p:2279.25,t:'25% off'},dia:{l:3030}}},
-  {name:'Leche larga vida liviana 1% caja 1 L',img:'img/lv_liviana.jpg',pr:{vea:{l:2990,m:LL2(1969)},dia:{l:3030}}},
-  {name:'Leche Protein larga vida botella 1 L',img:'img/uat_protein.jpg',pr:{vea:{l:3390,m:X43(3390)},dia:{l:3245,p:2430,t:'25% off'}}},
-  {name:'Leche Zero Lactosa larga vida botella 1 L',img:'img/uat_zero.jpg',pr:{vea:{l:3390,m:X43(3390)},dia:{l:3245,p:2430,t:'25% off'}}}
-].map((p,i)=>({...p,id:i,brand:'La Serenísima',cat:'Lácteos',ean:''}));
-const rec=(p,si)=>p.pr[STORES[si].id];
-const base=r=>r.p??r.l;
-const cost=(r,q)=>{const b=base(r);if(r.m&&q>=r.m.n){const g=Math.floor(q/r.m.n);return g*r.m.n*r.m.u+(q-g*r.m.n)*b}return q*b};
-const from=r=>r.m?Math.min(base(r),r.m.u):base(r);
-const offTxt=r=>r.t||r.m?.t||'';
-const maps=st=>`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(st.q)}`;
-const go=st=>`<a class="go" href="${maps(st)}" target="_blank" rel="noopener">Cómo llegar</a>`;
+  {name:'Leche fresca entera',sub:'Sachet, 1 litro',img:'img/fresca_clasica.jpg',pr:{vea:{l:2190},dia:{l:2225,m:LL2(1899)}}},
+  {name:'Leche fresca liviana',sub:'Sachet, 1 litro',img:'img/fresca_liviana.jpg',pr:{dia:{l:2225,m:LL2(1899)}}},
+  {name:'Leche fresca con proteínas',sub:'Sachet, 1 litro',img:'img/fresca_protein.jpg',pr:{vea:{l:2590},chango:{l:2479},dia:{l:2475,p:2225,t:'10% menos'}}},
+  {name:'Leche fresca sin lactosa',sub:'Sachet, 1 litro',img:'img/fresca_zero.jpg',pr:{vea:{l:2590},chango:{l:2479},dia:{l:2475,p:2225,t:'10% menos'}}},
+  {name:'Leche larga vida entera',sub:'Caja, 1 litro',img:'img/lv_clasica.jpg',pr:{vea:{l:2990,m:LL2(1969)},chango:{l:3039,p:2279.25,t:'25% menos'},dia:{l:3030}}},
+  {name:'Leche larga vida liviana',sub:'Caja, 1 litro',img:'img/lv_liviana.jpg',pr:{vea:{l:2990,m:LL2(1969)},dia:{l:3030}}},
+  {name:'Leche larga vida con proteínas',sub:'Botella, 1 litro',img:'img/uat_protein.jpg',pr:{vea:{l:3390,m:X43(3390)},dia:{l:3245,p:2430,t:'25% menos'}}},
+  {name:'Leche larga vida sin lactosa',sub:'Botella, 1 litro',img:'img/uat_zero.jpg',pr:{vea:{l:3390,m:X43(3390)},dia:{l:3245,p:2430,t:'25% menos'}}}
+].map((p,i)=>({...p,id:i,brand:'La Serenísima'}));
+// Promos bancarias reales de diciembre 2026 (w = tarjeta o billetera; null = cualquier medio). Se ocultan solas al vencer.
+const PROMOS=[
+  {s:'dia',w:'columbia',only:'c',pct:20,days:[1,5],cap:10000,capTxt:'$10.000 por compra',hasta:'2026-12-31'},
+  {s:'dia',w:'naranjax',pct:20,days:[2],cap:3000,capTxt:'$3.000 por semana',hasta:'2026-12-31',note:'Con Plan Turbo es 25% y con Plan Épico 30% (topes más altos).'},
+  {s:'dia',w:'bancodelsol',only:'d',pct:25,days:[2],cap:10000,capTxt:'$10.000 por mes',hasta:'2026-12-31'},
+  {s:'dia',w:'credicoop',pct:25,days:[3],cap:15000,capTxt:'$15.000 por semana',hasta:'2026-12-31',note:'Con tarjetas Cabal Credicoop desde la app o MODO.'},
+  {s:'dia',w:'mp',pct:10,days:[3],min:20000,capTxt:'sin tope',hasta:'2026-12-31',note:'Pagando con dinero en cuenta.'},
+  {s:'dia',w:'personal',pct:15,days:[4],min:20000,capTxt:'sin tope',hasta:'2026-12-31',note:'Con la Visa de Personal Pay (NFC o QR).'},
+  {s:'dia',w:'modo',pct:20,days:[5,6],cap:20000,min:35000,capTxt:'$20.000 por mes por banco',hasta:'2026-12-31',note:'Con débito o crédito de bancos adheridos.'},
+  {s:'dia',w:'nacion',pct:20,days:[5,6],cap:20000,min:35000,capTxt:'$20.000 por mes',hasta:'2026-12-31',note:'Pagando con MODO BNA+ y tarjeta Visa o Mastercard del Banco Nación.'},
+  {s:'vea',w:'supervielle',only:'d',pct:20,days:[2],cap:25000,capTxt:'$25.000',jub:true,hasta:'2026-12-31'},
+  {s:'chango',w:'supervielle',only:'d',pct:20,days:[2],cap:25000,capTxt:'$25.000',jub:true,hasta:'2026-12-31'},
+  {s:'vea',w:null,pct:10,days:[1,2,3,4],capTxt:'sin tope',jub:true,hasta:'2026-12-31',note:'Para jubilados y pensionados de ANSES. 20% en perfumería y limpieza.'}
+];
 
 // ---------- ESTADO ----------
-const KEY='mi-changuito-v2';
-let S={cart:{0:2,4:2,2:1,7:1},pay:['mp','modo','galicia-c'],day:null,mode:'auto',costKm:300,tab:'cart'};
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const KEY='mi-changuito-v3';
+let S={cart:{},pay:[],jub:false,step:'compra',day:null,opt:null,asked:false};
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}window.claude?.hot?.snapshot?.(()=>S)};
 const $=id=>document.getElementById(id);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ars=new Intl.NumberFormat('es-AR',{style:'currency',currency:'ARS',maximumFractionDigits:0});
 const $$=v=>'<span class="money">'+ars.format(Math.round(v))+'</span>';
-const norm=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const today=()=>new Date().getDay();
 const day=()=>S.day==null?today():S.day;
-const entName=id=>(ENT.find(e=>e[0]===id)||[,id])[1];
-const mName=m=>{const [id,t]=m.split('-'),e=ENT.find(x=>x[0]===id);return entName(id)+(t&&e&&two(e)?' '+TYPES[t]:'')};
-const pName=p=>entName(p.w)+(p.only&&two(ENT.find(e=>e[0]===p.w))?' '+TYPES[p.only]:'');
-const has=p=>S.pay.includes(p.w)||(p.only?S.pay.includes(p.w+'-'+p.only):S.pay.includes(p.w+'-c')||S.pay.includes(p.w+'-d'));
-const dayLabel=p=>p.days.length===7?'todos los días':'los '+p.days.map(d=>DAYS[d]).join(' y ');
+const iso=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const ent=id=>ENT.find(e=>e[0]===id);
+const hasEnt=id=>S.pay.some(m=>m.split('-')[0]===id);
+const pName=p=>p.w?ent(p.w)[1]+(p.only&&two(ent(p.w))?' '+TYPES[p.only]:''):'Cualquier medio de pago';
+const has=p=>!p.w||(p.only?S.pay.includes(p.w+'-'+p.only):hasEnt(p.w));
+const count=()=>Object.values(S.cart).reduce((a,b)=>a+b,0);
 
 // ---------- CÁLCULOS ----------
-const promosFor=sid=>PROMOS.filter(p=>p.s===sid&&has(p)&&p.days.includes(day()));
-const bestPromo=(sid,sub)=>{let b=null,d=0;for(const p of promosFor(sid)){const x=Math.min(sub*p.pct/100,p.cap);if(x>d){d=x;b=p}}return{p:b,d}};
-const topPromo=sid=>promosFor(sid).sort((a,b)=>b.pct-a.pct)[0]||null;
-const maxPct=sid=>topPromo(sid)?.pct||0;
-
-function plan(idx){
-  const groups={};
+const rec=(p,s)=>p.pr[s.id];
+const base=r=>r.p??r.l;
+const cost=(r,q)=>{const b=base(r);if(r.m&&q>=r.m.n){const g=Math.floor(q/r.m.n);return g*r.m.n*r.m.u+(q-g*r.m.n)*b}return q*b};
+const from=r=>r.m?Math.min(base(r),r.m.u):base(r);
+const offTxt=r=>r.t||r.m?.t||'';
+const live=p=>p.hasta>=iso()&&p.days.includes(day())&&(!p.jub||S.jub);
+const promosHoy=sid=>PROMOS.filter(p=>p.s===sid&&live(p)&&has(p));
+const disc=(p,sub)=>Math.min(sub*p.pct/100,p.cap??Infinity);
+const bestPromo=(sid,sub)=>{let b=null,d=0;for(const p of promosHoy(sid)){if(p.min&&sub<p.min)continue;const x=disc(p,sub);if(x>d){d=x;b=p}}return{p:b,d}};
+function plan(stores){
+  const groups=new Map();
   for(const [pid,q] of Object.entries(S.cart)){
-    const p=P[pid];let bi=-1,bv=Infinity;
-    for(const si of idx){const r=rec(p,si);if(!r)continue;const v=cost(r,q)*(1-maxPct(STORES[si].id)/100);if(v<bv){bv=v;bi=si}}
-    if(bi<0)return null;
-    const r=rec(p,bi);(groups[bi]=groups[bi]||[]).push({p,q,r,c:cost(r,q),l:r.l*q});
+    const p=P[pid];let bs=null,bv=Infinity;
+    for(const s of stores){const r=rec(p,s);if(!r)continue;const v=cost(r,q);if(v<bv){bv=v;bs=s}}
+    if(!bs)return null;
+    const r=rec(p,bs);if(!groups.has(bs))groups.set(bs,[]);groups.get(bs).push({p,q,r,c:cost(r,q),l:r.l*q});
   }
-  const parts=Object.entries(groups).map(([si,its])=>{
-    const st=STORES[si],sub=its.reduce((a,x)=>a+x.c,0),bp=bestPromo(st.id,sub);
-    return{st,its,sub,promo:bp.p,disc:bp.d,trv:0,osave:its.reduce((a,x)=>a+x.l-x.c,0)};
-  });
-  if(parts.length<idx.length)return null;
-  const total=parts.reduce((a,x)=>a+x.sub-x.disc,0);
-  return{parts,total,key:parts.map(x=>x.st.id).sort().join('+')};
+  if(groups.size<stores.length)return null;
+  const parts=[...groups].map(([st,its])=>{const sub=its.reduce((a,x)=>a+x.c,0),bp=bestPromo(st.id,sub);return{st,its,sub,lista:its.reduce((a,x)=>a+x.l,0),promo:bp.p,disc:bp.d}});
+  return{parts,total:parts.reduce((a,x)=>a+x.sub-x.disc,0),key:parts.map(x=>x.st.id).join('+')};
 }
-function options(){
-  const n=STORES.length,all=[];
-  for(let m=1;m<1<<n;m++){const idx=[];for(let i=0;i<n;i++)if(m>>i&1)idx.push(i);const o=plan(idx);if(o)all.push(o)}
-  all.sort((a,b)=>a.total-b.total||a.parts.length-b.parts.length);
-  return{all};
+function allPlans(){
+  const out=[];const n=STORES.length;
+  for(let m=1;m<1<<n;m++){const o=plan(STORES.filter((s,i)=>m>>i&1));if(o)out.push(o)}
+  return out.sort((a,b)=>a.total-b.total);
 }
-
-// ---------- FOTOS (fotos oficiales tomadas de las tiendas online) ----------
-const img=(p,sz)=>`<img class="pimg" src="${esc(p.img)}" width="${sz}" height="${sz}" alt="${esc(p.name)}" loading="lazy">`;
+// recomendación: un solo súper, salvo que repartir ahorre bastante
+function recommend(all){
+  const singles=all.filter(o=>o.parts.length===1),best=all[0];
+  if(!singles.length)return best;
+  const s=singles[0];
+  return (s.total-best.total)<Math.max(2000,s.total*0.08)?s:best;
+}
 
 // ---------- PANTALLAS ----------
-function renderPerks(){
-  const ps=PROMOS.filter(p=>has(p)&&p.days.includes(today())).sort((a,b)=>b.pct-a.pct);
-  const html=!PROMOS.length?`<div class="pk"><b>Promos con tarjeta: las estamos verificando</b><p>Todavía no cargamos descuentos bancarios para no mostrarte nada que no sea seguro. Los precios y ofertas del súper sí son reales.</p></div>`:!S.pay.length?`<div class="pk"><b>¿Con qué pagás?</b><p>Elegí tus tarjetas y billeteras en <button class="lnk" data-t="wallet">Mi billetera</button> y te avisamos dónde tenés descuento.</p></div>`
-   :ps.length?`<div class="pk"><b>Hoy ${DAYS[today()]} tenés ${ps.length} ${ps.length>1?'beneficios':'beneficio'} con tus tarjetas</b><ul>${ps.map(p=>`<li><span class="badge">−${p.pct}%</span> ${esc(STORES.find(s=>s.id===p.s).name)} con ${esc(pName(p))} · tope ${ars.format(p.cap)}</li>`).join('')}</ul></div>`
-   :`<div class="pk"><b>Hoy no tenés beneficios con tus tarjetas</b><p>Mirá todas tus promos de la semana en <button class="lnk" data-t="wallet">Mi billetera</button>.</p></div>`;
-  const ents=ENT.filter(e=>hasEnt(e[0]));
-  const mine=`<div class="mine"><div class="mh"><b>Tus tarjetas y billeteras</b><button class="lnk2" data-t="wallet">${ents.length?'Editar':'Elegir'}</button></div><div class="minis">${ents.length?ents.map(e=>`<span class="mc" style="--c:${COLOR[e[0]]}">${esc(e[1])}</span>`).join(''):'<span class="note">Todavía no elegiste ninguna.</span>'}</div></div>`;
-  $('perks1').innerHTML=html+mine;$('perks2').innerHTML=html;
+const img=(p,cls='')=>`<img class="${cls}" src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`;
+function renderSteps(){
+  const order=['compra','pago','res'],k=order.indexOf(S.step);
+  $('steps').innerHTML=order.map((x,i)=>`<span class="${i===k?'on':i<k?'done':''}">${i+1}</span>`).join('');
 }
-function renderCart(){
-  renderPerks();
-  const ids=Object.keys(S.cart);
-  const n=ids.reduce((a,k)=>a+S.cart[k],0);
-  $('navCount').textContent=n?n+' productos':'';
-  $('items').innerHTML=ids.length?ids.map(pid=>{const p=P[pid];return`<li>${img(p,48)}<div class="nm">${esc(p.name)}<small>${esc(p.brand)}</small></div><div class="qty"><button data-q="${p.id}" data-d="-1" aria-label="Quitar uno">−</button><span>${S.cart[pid]}</span><button data-q="${p.id}" data-d="1" aria-label="Agregar uno">+</button></div></li>`}).join(''):'<li class="empty">Tu changuito está vacío. Buscá un producto arriba para empezar.</li>';
-  renderRes();
+function renderCompra(){
+  $('prods').innerHTML=P.map(p=>{const q=S.cart[p.id]||0,min=Math.min(...Object.values(p.pr).map(from));
+    return`<div class="prod${q?' on':''}">${img(p)}<b>${esc(p.name)}</b><span class="from">${esc(p.sub)} · desde ${$$(min)}</span>${q?`<div class="qty"><button data-q="${p.id}" data-d="-1" aria-label="Uno menos">−</button><span>${q}</span><button data-q="${p.id}" data-d="1" aria-label="Uno más">+</button></div>`:`<button class="addb" data-q="${p.id}" data-d="1">Agregar</button>`}</div>`}).join('');
 }
+function renderPago(){
+  $('jub').className='jub'+(S.jub?' on':'');
+  $('jub').innerHTML=`<span class="box">${S.jub?'✓':''}</span><span>Sí, soy jubilado/a<small>Hay descuentos especiales para jubilados.</small></span>`;
+  const card=e=>{const on=hasEnt(e[0]);return`<div class="cw"><button class="cc${on?' on':''}" data-card="${e[0]}" style="--c:${COLOR[e[0]]}" aria-pressed="${on}"><span class="cc-name">${esc(e[1])}</span><span class="cc-st">${on?'✓ La tengo':'Tocá si la tenés'}</span></button>${on&&two(e)?`<div class="ct">${methodsOf(e).map(([m,l])=>`<button class="mini${S.pay.includes(m)?' on':''}" data-pay="${m}">${S.pay.includes(m)?'✓ ':''}${l}</button>`).join('')}</div>`:''}</div>`};
+  $('wallets').innerHTML=[['Billeteras del celular',e=>e[2]==='w'],['Bancos',e=>e[2]==='b'],['Tarjetas',e=>e[2]==='t'||e[2]==='n']].map(([t,f])=>`<h3 class="grp">${t}</h3><div class="cards">${ENT.filter(f).map(card).join('')}</div>`).join('');
+}
+let lastSay='';
 function renderRes(){
-  const sel=$('day');
-  sel.innerHTML=DAYS.map((d,i)=>`<option value="${i}"${i===day()?' selected':''}>${i===today()?'Hoy, '+d:d[0].toUpperCase()+d.slice(1)}</option>`).join('');
-  $('ctx').textContent=`Precios online de Vea, ChangoMás y Día del ${UPDATED}, con las ofertas del súper aplicadas.`;
-  if(!Object.keys(S.cart).length){$('res').innerHTML='';return}
-  const {all}=options();
-  if(!all.length){$('res').innerHTML='<p class="empty">Ningún súper tiene todos estos productos.</p>';return}
-  const best=all[0];
-  const o=all.find(x=>x.key===S.opt)||best,isBest=o===best;
-  const names=o.parts.map(x=>'<b>'+esc(x.st.name)+'</b>');
-  const singles=STORES.map((s,si)=>({s,o:all.find(x=>x.key===s.id),miss:Object.keys(S.cart).filter(pid=>!rec(P[pid],si)).length})).sort((a,b)=>(a.o?a.o.total:1e12)-(b.o?b.o.total:1e12));
-  const cheapSingle=singles.find(x=>x.o&&x.o!==o);
-  const cmp=cheapSingle?`<p class="vs2">${o.total<cheapSingle.o.total?`Te ahorrás <b>${$$(cheapSingle.o.total-o.total)}</b> comparado con comprar todo en ${esc(cheapSingle.s.name)} (${$$(cheapSingle.o.total)}).`:`Comprar todo en ${esc(cheapSingle.s.name)} cuesta lo mismo o menos.`}</p>`:'';
-  const head=`<div class="best"><p class="kick2">${isBest?'Tu opción más barata hoy':'Opción que elegiste'}</p><p class="lab">Total a pagar</p><div class="tot2">${$$(o.total)}</div><p class="how">${o.parts.length===1?'Comprás todo en '+names[0]+'.':'Comprás en '+o.parts.length+' súper: '+names.join(' y ')+'.'}</p>${isBest?cmp:`<p class="vs2">La opción más barata cuesta <b>${$$(o.total-best.total)}</b> menos. <button class="lnk3" data-opt="${esc(best.key)}">Ver la más barata</button></p>`}</div>`;
-  const stops=o.parts.map((x,i)=>`<div class="stop"><div class="stop-h"><span class="num">${i+1}</span><div class="sn"><small>${o.parts.length>1?'Paso '+(i+1)+': andá a':'Andá a'}</small><h4>${esc(x.st.name)}</h4></div>${go(x.st)}</div>`+
-    (PROMOS.length?(x.promo?`<div class="payw yes"><span class="pct">−${x.promo.pct}%</span><div><b>Pagá con ${esc(pName(x.promo))}</b><small>Te descuentan ${ars.format(Math.round(x.disc))} · tope ${ars.format(x.promo.cap)}</small></div></div>`:`<div class="payw no"><div><b>Pagá con lo que quieras</b><small>Hoy no tenés promo acá con tus tarjetas</small></div></div>`):'')+
-    `<p class="lbl">Comprá acá</p><ul class="buy">${x.its.map(i=>`<li>${img(i.p,44)}<span class="bn">${i.q} × ${esc(i.p.name)}${i.c<i.l?`<br><span class="badge">${esc(offTxt(i.r))}</span>`:''}</span>${$$(i.c)}</li>`).join('')}</ul><div class="sub"><span>Pagás en ${esc(x.st.name)}</span>${$$(x.sub-x.disc)}</div></div>`).join('');
-  const rows=[...(best.parts.length>1?[{k:best.key,t:'Repartido: '+best.parts.map(x=>x.st.name).join(' + '),tot:best.total}]:[]),...singles.map(x=>x.o?{k:x.o.key,t:'Todo en '+x.s.name,tot:x.o.total}:{t:'Todo en '+x.s.name,miss:x.miss})];
-  const alt=`<div class="alts"><h4>Compará con otras formas de comprar</h4>${rows.map(r=>r.miss?`<div class="alt off"><span>${esc(r.t)}</span><small>No tiene ${r.miss} de tus productos</small></div>`:`<button class="alt${r.k===o.key?' on':''}" data-opt="${esc(r.k)}"><span>${esc(r.t)}${r.k===best.key?' <em>más barato</em>':''}</span><b>${$$(r.tot)}</b>${r.k!==best.key?`<small>+${ars.format(Math.round(r.tot-best.total))}</small>`:''}</button>`).join('')}</div>`;
-  $('res').innerHTML=head+stops+alt;
+  const all=allPlans();
+  if(!all.length){$('res').innerHTML='<p class="q">Ningún súper tiene todos estos productos juntos.</p>';return}
+  const rec0=recommend(all);
+  const o=all.find(x=>x.key===S.opt)||rec0,isRec=o===rec0;
+  const worst=Object.entries(S.cart).reduce((a,[pid,q])=>a+Math.max(...Object.values(P[pid].pr).map(r=>r.l))*q,0);
+  const names=o.parts.map(x=>x.st.name);
+  const where=o.parts.length===1?names[0]:names.join(' y ');
+  const promos=o.parts.filter(x=>x.promo);
+  const payHtml=promos.length?promos.map(x=>`<div class="pay"><span class="mc" style="--c:${x.promo.w?COLOR[x.promo.w]:'#555'}">${esc(x.promo.w?ent(x.promo.w)[1]:'Jubilados')}</span><div><b>Pagá con ${esc(pName(x.promo))}${o.parts.length>1?' en '+esc(x.st.name):''}</b><small>Te descuentan ${x.promo.pct}%: ${$$(x.disc)} menos</small></div></div>`).join('')
+    :`<div class="pay"><div><b>Pagá con lo que quieras</b><small>Hoy no hay descuento con tus tarjetas en ${esc(where)}.</small></div></div>`;
+  // aviso de "casi": promo con mínimo que no se alcanza
+  const tips=[];
+  for(const x of o.parts)for(const p of promosHoy(x.st.id))if(p.min&&x.sub<p.min&&(!x.promo||p.pct>x.promo.pct))tips.push(`Si sumás <b>${$$(p.min-x.sub)}</b> más en ${esc(x.st.name)}, pagando con ${esc(pName(p))} te descuentan ${p.pct}%.`);
+  if(isRec&&all[0]!==o&&all[0].total<o.total)tips.push(`Si además vas a ${esc(all[0].parts.filter(x=>!o.parts.some(y=>y.st===x.st)).map(x=>x.st.name).join(' y ')||'otro súper')}, ahorrás ${$$(o.total-all[0].total)} más. No te lo recomendamos porque es poca diferencia por ir a dos lugares.`);
+  lastSay=`Te conviene ir a ${where}. ${promos.length?promos.map(x=>'Pagá con '+pName(x.promo)+(o.parts.length>1?' en '+x.st.name:'')+', te descuentan el '+x.promo.pct+' por ciento.').join(' '):'Hoy no hay descuento con tus tarjetas.'} Vas a gastar ${Math.round(o.total)} pesos y ahorrás ${Math.round(worst-o.total)} pesos.`;
+  const head=`<div class="ans"><p class="k">${isRec?'Te conviene ir a':'Opción elegida'}</p><p class="big">${esc(where)}</p>${payHtml}<div class="nums"><div><small>Vas a gastar</small><strong>${$$(o.total)}</strong></div><div class="sv"><small>Ahorrás</small><strong>${$$(worst-o.total)}</strong></div></div><div class="acts">${o.parts.length===1?`<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(o.parts[0].st.q)}" target="_blank" rel="noopener">📍 Cómo llegar</a>`:`<a class="btn" href="#det" id="seeDet">🛒 Qué llevar de cada uno</a>`}<button class="btn alt" id="say">🔊 Escuchar</button></div></div>`;
+  const tipHtml=tips.map(t=>`<div class="tip"><span>💡</span><span>${t}</span></div>`).join('');
+  const dayHtml=`<div class="day"><label for="day">¿Qué día vas a ir?</label><select id="day">${DAYS.map((d,i)=>`<option value="${i}"${i===day()?' selected':''}>${i===today()?'Hoy ('+d+')':d[0].toUpperCase()+d.slice(1)}</option>`).join('')}</select></div>`;
+  const stores=o.parts.map(x=>`<h4>${o.parts.length>1?'En '+esc(x.st.name)+' comprá:':'Lo que comprás en '+esc(x.st.name)+':'}</h4>${x.its.map(i=>`<div class="it">${img(i.p)}<span>${i.q} × ${esc(i.p.name)} <small class="small">(${esc(i.p.sub)})</small>${i.c<i.l?`<br><span class="badge">${esc(offTxt(i.r))}</span>`:''}</span>${$$(i.c)}</div>`).join('')}<a class="btn alt" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x.st.q)}" target="_blank" rel="noopener">📍 Cómo llegar a ${esc(x.st.name)}</a>`).join('');
+  const sum=f=>o.parts.reduce((a,x)=>a+f(x),0),ofe=sum(x=>x.lista-x.sub),tj=sum(x=>x.disc);
+  const cuentas=`<h4>Cómo sacamos la cuenta</h4><div class="row"><span>Precio normal de todo</span>${$$(worst)}</div>${worst-sum(x=>x.lista)>0?`<div class="row g"><span>Por elegir el súper más barato</span><span>−${$$(worst-sum(x=>x.lista))}</span></div>`:''}${ofe?`<div class="row g"><span>Ofertas del súper</span><span>−${$$(ofe)}</span></div>`:''}${tj?`<div class="row g"><span>Descuento con tu tarjeta</span><span>−${$$(tj)}</span></div>`:''}<div class="row t"><span>Pagás</span>${$$(o.total)}</div>`;
+  const opts=`<h4>Otras formas de comprar</h4>${all.slice(0,5).map(x=>`<button class="opt${x===o?' on':''}" data-opt="${esc(x.key)}"><span>${x.parts.length===1?'Todo en '+esc(x.parts[0].st.name):'Repartido: '+x.parts.map(y=>esc(y.st.name)).join(' + ')}${x===rec0?' ✓':''}</span><b>${$$(x.total)}</b><small>${x===all[0]?'La más barata':'+'+ars.format(Math.round(x.total-all[0].total))+' que la más barata'}${x.parts.some(y=>y.promo)?' · con descuento de tarjeta':''}</small></button>`).join('')}`;
+  const ps=STORES.map(s=>({s,l:PROMOS.filter(p=>p.s===s.id&&live(p))})).filter(x=>x.l.length);
+  const promList=`<h4>Descuentos del ${DAYS[day()]} en estos súper</h4>${ps.length?ps.map(x=>x.l.map(p=>`<div class="promo"><b>${esc(x.s.name)}: ${p.pct}% con ${esc(pName(p))}</b>${has(p)?' <span class="badge">La tenés</span>':''}<small>Tope ${esc(p.capTxt)}${p.min?' · compra mínima '+ars.format(p.min):''}${p.jub?' · solo jubilados':''}${p.note?' · '+esc(p.note):''}</small></div>`).join('')).join(''):'<p class="small">Ese día no hay descuentos cargados en estos súper.</p>'}<p class="small" style="margin-top:10px">Precios online de cada cadena para Córdoba del 18/12/2026; en el local pueden variar. Descuentos de los calendarios de diciembre 2026: confirmá en la caja.</p>`;
+  $('res').innerHTML=head+tipHtml+dayHtml+`<details id="det"${S.open?' open':''}><summary>Ver el detalle</summary><div class="det">${stores}${cuentas}${opts}${promList}</div></details>`;
 }
-function renderFind(){
-  const q=norm($('q').value.trim());
-  if(!q){$('found').innerHTML='<p class="note">Escribí un producto, una marca o los números del código de barras.</p>';return}
-  const hits=P.filter(p=>norm(p.name+' '+p.brand+' '+p.cat).includes(q)||p.ean.includes(q)).slice(0,6);
-  if(!hits.length){$('found').innerHTML='<p class="empty">Por ahora cargamos solo leches La Serenísima. Probá con leche, protein, zero lactosa o larga vida.</p>';return}
-  $('found').innerHTML=hits.map(p=>{
-    const rows=STORES.map((s,si)=>{const r=rec(p,si);if(!r)return null;const tp=topPromo(s.id),pc=tp?.pct||0;return{s,r,tp,pc,eff:base(r)*(1-pc/100),fr:from(r)*(1-pc/100)}}).filter(Boolean).sort((a,b)=>a.fr-b.fr);
-    return`<div class="card"><div class="ph">${img(p,88)}<div><h3>${esc(p.name)}</h3><p class="note" style="margin:2px 0 0">${esc(p.brand)}</p><p class="from">Desde ${$$(rows[0].fr)} en ${esc(rows[0].s.name)}</p></div></div><ul class="pr">${rows.map((r,i)=>`<li class="${i?'':'top'}"><span>${esc(r.s.name)}<br>${go(r.s)}</span><span class="p">${$$(r.eff)}</span>${r.r.p||r.r.m||r.tp?`<span class="pm">${offTxt(r.r)?`<span class="badge">${esc(offTxt(r.r))}</span> `:''}${r.tp?`<span class="badge">−${r.pc}% con tu ${esc(pName(r.tp))}</span> `:''}${r.r.p?'Precio de lista '+ars.format(r.r.l):''}</span>`:''}</li>`).join('')}</ul><p class="note">${PENDING.map(x=>esc(x.name)).join(' y ')}: todavía no publican precios online.</p><button class="add2" data-add="${p.id}">Agregar al changuito</button></div>`;
-  }).join('');
+const LABEL={compra:n=>n?`Listo (${n}) → Seguir`:'Elegí al menos un producto',pago:()=>'Ver dónde me conviene →',res:()=>'Cambiar mi changuito'};
+function render(){
+  renderSteps();
+  document.querySelectorAll('.scr').forEach(e=>e.classList.toggle('on',e.id==='s-'+S.step));
+  if(S.step==='compra')renderCompra();if(S.step==='pago')renderPago();if(S.step==='res')renderRes();
+  $('next').textContent=LABEL[S.step](count());$('next').disabled=S.step==='compra'&&!count();
+  $('back').hidden=S.step==='compra';
 }
-function renderWallet(){
-  const card=e=>{const on=hasEnt(e[0]);return`<div class="cw"><button class="cc${on?' on':''}" data-card="${e[0]}" style="--c:${COLOR[e[0]]}" aria-pressed="${on}"><span class="cc-name">${esc(e[1])}</span><span class="cc-chip"></span><span class="cc-st">${on?'✓ La tengo':'Tocá si la tenés'}</span></button>${on&&two(e)?`<div class="ct">${methodsOf(e).map(([m,l])=>`<button class="mini${S.pay.includes(m)?' on':''}" data-pay="${m}" aria-pressed="${S.pay.includes(m)}">${S.pay.includes(m)?'✓ ':''}${l}</button>`).join('')}</div>`:''}</div>`};
-  $('wallets').innerHTML=[['Billeteras virtuales',e=>e[2]==='w'],['Bancos',e=>e[2]==='b'],['Tarjetas',e=>e[2]==='t'||e[2]==='n']].map(([t,f])=>`<h3 class="grp">${t}</h3><div class="cards">${ENT.filter(f).map(card).join('')}</div>`).join('');
-  if($('modes'))$('modes').innerHTML=[['auto','En auto'],['pie','Caminando']].map(([m,n])=>`<button class="chip${S.mode===m?' on':''}" data-m="${m}">${n}</button>`).join('');
-  if($('costKm'))$('costKm').value=S.costKm;
-  const ps=PROMOS.filter(has);
-  $('promos').innerHTML=ps.length?ps.map(p=>`<li><b>${esc(pName(p))}</b> en ${esc(STORES.find(s=>s.id===p.s).name)}: ${p.pct}% ${dayLabel(p)} · tope ${ars.format(p.cap)}</li>`).join(''):(PROMOS.length?'<li class="empty">Marcá al menos una tarjeta o billetera para ver promociones.</li>':'<li class="empty">Estamos verificando las promos bancarias de Vea, ChangoMás y Día en sus páginas oficiales. Apenas estén confirmadas, aparecen acá.</li>');
-}
-function render(){renderCart();renderFind();renderWallet();showTab(S.tab)}
-function showTab(t){S.tab=t;document.querySelectorAll('.tab').forEach(e=>e.classList.toggle('on',e.id==='t-'+t));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('on',b.dataset.t===t))}
-function changed(){save();window.claude?.hot?.snapshot?.(()=>S);renderCart();renderWallet()}
+function go(step){S.step=step;save();render();scrollTo(0,0)}
 
 // ---------- EVENTOS ----------
-document.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(b){showTab(b.dataset.t);save();scrollTo(0,0)}});
-$('items').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;const id=b.dataset.q,q=(S.cart[id]||0)+ +b.dataset.d;if(q>0)S.cart[id]=q;else delete S.cart[id];changed()});
-$('add').addEventListener('input',()=>{
-  const q=norm($('add').value.trim()),d=$('addDrop');
-  if(!q){d.hidden=true;return}
-  const hits=P.filter(p=>norm(p.name+' '+p.brand).includes(q)||p.ean.includes(q)).slice(0,8);
-  d.innerHTML=hits.length?hits.map(p=>`<button data-add="${p.id}" class="dr">${img(p,40)}<span>${esc(p.name)} <span class="note">${esc(p.brand)}</span></span></button>`).join(''):'<button disabled>Sin resultados</button>';
-  d.hidden=false;
-});
 document.addEventListener('click',e=>{
-  const op=e.target.closest('[data-opt]');if(op){S.opt=op.dataset.opt;save();renderRes();return}
-  const b=e.target.closest('[data-add]');
-  if(b){const id=b.dataset.add;S.cart[id]=(S.cart[id]||0)+1;$('add').value='';$('addDrop').hidden=true;b.classList.contains('add2')&&(b.textContent='Agregado ✓');changed();return}
-  if(!e.target.closest('.adder'))$('addDrop').hidden=true;
+  const q=e.target.closest('[data-q]');if(q){const id=q.dataset.q,n=(S.cart[id]||0)+ +q.dataset.d;if(n>0)S.cart[id]=n;else delete S.cart[id];save();render();return}
+  const c=e.target.closest('[data-card]');if(c){const en=ent(c.dataset.card);S.pay=hasEnt(en[0])?S.pay.filter(m=>m.split('-')[0]!==en[0]):[...S.pay,...methodsOf(en).map(x=>x[0])];save();renderPago();return}
+  const m=e.target.closest('[data-pay]');if(m){const k=m.dataset.pay;S.pay=S.pay.includes(k)?S.pay.filter(x=>x!==k):[...S.pay,k];save();renderPago();return}
+  const o=e.target.closest('[data-opt]');if(o){S.opt=o.dataset.opt;save();renderRes();scrollTo(0,0);return}
+  if(e.target.closest('#jub')){S.jub=!S.jub;save();renderPago();return}
+  if(e.target.closest('#seeDet')){e.preventDefault();S.open=true;$('det').open=true;$('det').scrollIntoView({behavior:'smooth'});return}
+  if(e.target.closest('#say')){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(lastSay);u.lang='es-AR';u.rate=.9;speechSynthesis.speak(u)}catch(err){}return}
 });
-$('day').addEventListener('change',e=>{const v=+e.target.value;S.day=v===today()?null:v;changed()});
-$('q').addEventListener('input',renderFind);
-$('wallets').addEventListener('click',e=>{const c=e.target.closest('[data-card]');if(c){const en=ENT.find(x=>x[0]===c.dataset.card);S.pay=hasEnt(en[0])?S.pay.filter(m=>m.split('-')[0]!==en[0]):[...S.pay,...methodsOf(en).map(x=>x[0])];changed();return}const b=e.target.closest('[data-pay]');if(!b)return;const m=b.dataset.pay;S.pay=S.pay.includes(m)?S.pay.filter(x=>x!==m):[...S.pay,m];changed()});
-$('modes')?.addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b){S.mode=b.dataset.m;changed()}});
-$('costKm')?.addEventListener('input',e=>{S.costKm=Math.max(0,+e.target.value||0);save();renderCart()});
+document.addEventListener('change',e=>{if(e.target.id==='day'){const v=+e.target.value;S.day=v===today()?null:v;S.opt=null;save();renderRes()}});
+document.addEventListener('toggle',e=>{if(e.target.id==='det'){S.open=e.target.open;save()}},true);
+$('next').addEventListener('click',()=>{if(S.step==='compra')go(S.asked?'res':'pago');else if(S.step==='pago'){S.asked=true;S.opt=null;go('res')}else go('compra')});
+$('back').addEventListener('click',()=>go(S.step==='res'?(S.asked?'pago':'compra'):'compra'));
 
 // ---------- INICIO ----------
 function start(d){
-  let saved=null;
-  if(d&&d.cart)saved=d;else{try{saved=JSON.parse(localStorage.getItem(KEY))}catch(e){}}
-  if(saved&&typeof saved==='object'){
-    if(saved.wallets&&!saved.pay){saved.pay=saved.wallets.map(w=>w==='naranja'?'naranjax':(ENT.find(e=>e[0]===w)?.[2]==='b'?w+'-c':w));delete saved.wallets}
-    S={...S,...saved};
-  }
-  window.claude?.hot?.snapshot?.(()=>S);
+  let saved=d&&d.cart?d:null;
+  if(!saved){try{saved=JSON.parse(localStorage.getItem(KEY))}catch(e){}}
+  if(saved&&typeof saved==='object')S={...S,...saved};
   render();
 }
 const H=window.claude?.hot;
