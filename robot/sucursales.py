@@ -29,7 +29,7 @@ def limpio(t):
 def cadena_de(nombre):
     n = f" {limpio(nombre)} "
     for palabra, clave in CADENAS:
-        if f" {palabra} " in n or n.strip().startswith(palabra):
+        if f" {palabra} " in n:
             return clave
     return None
 
