@@ -3,6 +3,9 @@ name: Probar páginas nuevas
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   probar:
     runs-on: ubuntu-latest

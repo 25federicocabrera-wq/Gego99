@@ -1,5 +1,8 @@
 name: Probar base oficial SEPA
 on: workflow_dispatch
+permissions:
+  contents: read
+
 jobs:
   probar:
     runs-on: ubuntu-latest
