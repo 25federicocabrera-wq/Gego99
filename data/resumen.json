@@ -1,95 +1,11 @@
 {
- "actualizado": "18/12/2026 17:10",
+ "actualizado": "18/12/2026 17:27",
  "supers": {
   "vea": {
    "super": "Vea",
-   "productos": 4580,
-   "actualizado": "18/12/2026 17:00",
+   "productos": 4583,
+   "actualizado": "18/12/2026 17:15",
    "estado": "ok"
-  },
-  "dia": {
-   "super": "Día",
-   "productos": 3479,
-   "actualizado": "18/12/2026 17:00",
-   "estado": "ok"
-  },
-  "changomas": {
-   "super": "ChangoMás",
-   "productos": 5346,
-   "actualizado": "18/12/2026 17:00",
-   "estado": "ok"
-  },
-  "jumbo": {
-   "super": "Jumbo",
-   "productos": 5880,
-   "actualizado": "18/12/2026 17:00",
-   "estado": "ok"
-  },
-  "disco": {
-   "super": "Disco",
-   "productos": 5494,
-   "actualizado": "18/12/2026 17:00",
-   "estado": "ok"
-  },
-  "carrefour": {
-   "super": "Carrefour",
-   "productos": 6884,
-   "actualizado": "18/12/2026 17:00",
-   "estado": "ok"
-  },
-  "libertad": {
-   "super": "Libertad",
-   "productos": 0,
-   "actualizado": null,
-   "estado": "error: HTTP Error 403: Forbidden"
-  },
-  "cordiez": {
-   "super": "Cordiez",
-   "productos": 3462,
-   "actualizado": "18/12/2026 17:00",
-   "estado": "ok"
-  },
-  "toledo": {
-   "super": "Toledo",
-   "productos": 2491,
-   "actualizado": "18/12/2026 17:00",
-   "estado": "ok"
-  },
-  "atomo": {
-   "super": "Átomo",
-   "productos": 0,
-   "actualizado": null,
-   "estado": "error: Expecting value: line 1 column 1 (char 0)"
-  },
-  "dino": {
-   "super": "Super Mami / Dino",
-   "productos": 0,
-   "actualizado": null,
-   "estado": "error: HTTP Error 403: Time-out Error"
-  },
-  "josimar": {
-   "super": "Josimar",
-   "productos": 3580,
-   "actualizado": "18/12/2026 17:00",
-   "estado": "ok"
-  },
-  "elnene": {
-   "super": "El Nene",
-   "productos": 3098,
-   "actualizado": "18/12/2026 17:00",
-   "estado": "ok"
-  },
-  "lacoope": {
-   "super": "La Coope",
-   "productos": 0,
-   "actualizado": null,
-   "estado": "error: Expecting value: line 1 column 1 (char 0)"
-  },
-  "anonima": {
-   "super": "La Anónima",
-   "productos": 0,
-   "actualizado": null,
-   "estado": "error: HTTP Error 403: Forbidden"
   }
  }
 }
