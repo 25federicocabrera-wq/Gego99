@@ -103,7 +103,77 @@ def pedir(url):
         return json.loads(r.read().decode("utf-8"))
 
 
-def leer_super(base):
+def guardar(productos, prod, rubro_defecto):
+    if not prod.get("items"):
+        return
+    item = prod["items"][0]
+    ean = (item.get("ean") or "").strip()
+    oferta = (item.get("sellers") or [{}])[0].get("commertialOffer", {})
+    precio = oferta.get("Price") or 0
+    if not ean or not precio or not oferta.get("IsAvailable", True) or ean in productos:
+        return
+    rubro = rubro_de((prod.get("categories") or [""])[0], rubro_defecto)
+    if rubro is None:
+        return
+    textos = [t.get("Name", "") for t in oferta.get("Teasers", []) + oferta.get("PromotionTeasers", [])]
+    textos += [n for n in prod.get("productClusters", {}).values() if OFERTA.search(n)]
+    fotos = item.get("images") or []
+    productos[ean] = {
+        "nombre": prod.get("productName", "").strip(),
+        "marca": prod.get("brand", "").strip(),
+        "rubro": rubro,
+        "categoria": (prod.get("categories") or [""])[0],
+        "foto": fotos[0]["imageUrl"] if fotos else "",
+        "precio": precio,
+        "unidad": "kg" if (item.get("measurementUnit") or "").lower() in ("kg", "kgs", "kilo") else "unidad",
+        "precio_lista": max(oferta.get("PriceWithoutDiscount") or precio, precio),
+        "ofertas": sorted(set(t.strip() for t in textos if t.strip()))[:4],
+        "link": prod.get("link", ""),
+    }
+
+
+def hojas(base):
+    """Todas las categorías finales (góndolas) del súper, salvo las que no son de supermercado."""
+    arbol = pedir(f"{base}/api/catalog_system/pub/category/tree/3")
+    salida = []
+
+    def bajar(nodo, ruta, raiz):
+        ruta = ruta + [str(nodo["id"])]
+        hijos = nodo.get("children") or []
+        if not hijos:
+            salida.append(("/" + "/".join(ruta) + "/", raiz))
+        for h in hijos:
+            bajar(h, ruta, raiz)
+
+    for r in arbol:
+        if any(f in r.get("name", "").lower() for f in FUERA):
+            continue
+        bajar(r, [], r.get("name", ""))
+    return salida
+
+
+def leer_por_gondolas(base):
+    productos, fallas = {}, 0
+    for ruta, raiz in hojas(base):
+        for desde in range(0, 2500, POR_PAGINA):
+            url = f"{base}/api/catalog_system/pub/products/search?fq=C:{ruta}&_from={desde}&_to={desde + POR_PAGINA - 1}"
+            try:
+                lista = pedir(url)
+            except Exception:
+                fallas += 1
+                if fallas > 40:
+                    raise
+                break
+            finally:
+                time.sleep(0.7)  # leer despacio, sin saturar la página del súper
+            for prod in lista or []:
+                guardar(productos, prod, rubro_de("/" + raiz + "/", "Almacén") or "Almacén")
+            if not lista or len(lista) < POR_PAGINA:
+                break
+    return productos
+
+
+def leer_por_palabras(base):
     productos, fallas = {}, 0
     for rubro, palabras in BUSQUEDAS.items():
         for termino in palabras:
@@ -117,39 +187,23 @@ def leer_super(base):
                         raise
                     break
                 finally:
-                    time.sleep(1)  # leer despacio, sin saturar la página del súper
-                if not lista:
-                    break
-                for prod in lista:
-                    if not prod.get("items"):
-                        continue
-                    item = prod["items"][0]
-                    ean = (item.get("ean") or "").strip()
-                    oferta = (item.get("sellers") or [{}])[0].get("commertialOffer", {})
-                    precio = oferta.get("Price") or 0
-                    if not ean or not precio or not oferta.get("IsAvailable", True) or ean in productos:
-                        continue
-                    textos = [t.get("Name", "") for t in oferta.get("Teasers", []) + oferta.get("PromotionTeasers", [])]
-                    textos += [n for n in prod.get("productClusters", {}).values() if OFERTA.search(n)]
-                    rubro_final = rubro_de((prod.get("categories") or [""])[0], rubro)
-                    if rubro_final is None:
-                        continue
-                    fotos = item.get("images") or []
-                    productos[ean] = {
-                        "nombre": prod.get("productName", "").strip(),
-                        "marca": prod.get("brand", "").strip(),
-                        "rubro": rubro_final,
-                        "categoria": (prod.get("categories") or [""])[0],
-                        "foto": fotos[0]["imageUrl"] if fotos else "",
-                        "precio": precio,
-                        "unidad": "kg" if (item.get("measurementUnit") or "").lower() in ("kg", "kgs", "kilo") else "unidad",
-                        "precio_lista": max(oferta.get("PriceWithoutDiscount") or precio, precio),
-                        "ofertas": sorted(set(t.strip() for t in textos if t.strip()))[:4],
-                        "link": prod.get("link", ""),
-                    }
-                if len(lista) < POR_PAGINA:
+                    time.sleep(1)
+                for prod in lista or []:
+                    guardar(productos, prod, rubro)
+                if not lista or len(lista) < POR_PAGINA:
                     break
     return productos
+
+
+def leer_super(base):
+    """Recorre todas las góndolas del súper; si su página no lo permite, busca por palabras."""
+    try:
+        productos = leer_por_gondolas(base)
+        if len(productos) > 500:
+            return productos
+    except Exception:
+        pass
+    return leer_por_palabras(base)
 
 
 def procesar(clave):

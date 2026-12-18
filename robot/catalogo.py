@@ -7,7 +7,7 @@ from PIL import Image
 
 RAIZ = Path(__file__).resolve().parent.parent
 SUPERS = {"vea": "Vea", "changomas": "ChangoMás", "dia": "Día", "carrefour": "Carrefour", "cordiez": "Cordiez"}
-LADO, COLS, POR_HOJA = 96, 10, 100
+LADO, COLS, POR_HOJA = 176, 5, 25
 
 
 def foto(url):
@@ -48,13 +48,13 @@ def main():
         h, i = divmod(pos, POR_HOJA)
         if i == 0:
             if hoja:
-                hoja.save(carpeta / f"hoja{h - 1}.jpg", quality=68)
+                hoja.save(carpeta / f"hoja{h - 1}.jpg", quality=74)
             hoja = Image.new("RGB", (LADO * COLS, LADO * (POR_HOJA // COLS)), "white")
         hoja.paste(im, ((i % COLS) * LADO, (i // COLS) * LADO))
         x["s"] = [h, i]
         pos += 1
     if hoja:
-        hoja.save(carpeta / f"hoja{(pos - 1) // POR_HOJA}.jpg", quality=68)
+        hoja.save(carpeta / f"hoja{(pos - 1) // POR_HOJA}.jpg", quality=74)
     salida = {"actualizado": act, "supers": SUPERS, "lado": LADO, "cols": COLS,
               "productos": [dict(e=ean, **{k: v for k, v in x.items() if k != "f"}) for ean, x in prods]}
     (RAIZ / "app" / "catalogo.json").write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")), "utf-8")
