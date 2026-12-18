@@ -2,7 +2,7 @@ name: Robot de precios
 
 on:
   schedule:
-    - cron: "0 7 * * *"   # todos los días a las 4:00 de Argentina
+    - cron: "30 11 * * *"  # todos los días a las 8:30 de Argentina, después de que los súper actualizan
   workflow_dispatch:       # botón para correrlo a mano
 
 permissions:
@@ -22,5 +22,5 @@ jobs:
         run: |
           git config user.name "robot-de-precios"
           git config user.email "robot@users.noreply.github.com"
-          git add data/precios.json
+          git add -A data
           git diff --cached --quiet || (git commit -m "Precios actualizados $(date -u +%F)" && git push)
