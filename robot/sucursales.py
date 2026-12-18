@@ -8,9 +8,14 @@ import json, time, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-CONSULTA = """[out:json][timeout:600];
-area["ISO3166-1"="AR"][admin_level=2]->.ar;
-(nwr["shop"~"^(supermarket|wholesale)$"](area.ar););
+PROVINCIAS = {"A": "Salta", "B": "Buenos Aires", "C": "CABA", "D": "San Luis", "E": "Entre Ríos", "F": "La Rioja",
+              "G": "Santiago del Estero", "H": "Chaco", "J": "San Juan", "K": "Catamarca", "L": "La Pampa",
+              "M": "Mendoza", "N": "Misiones", "P": "Formosa", "Q": "Neuquén", "R": "Río Negro", "S": "Santa Fe",
+              "T": "Tucumán", "U": "Chubut", "V": "Tierra del Fuego", "W": "Corrientes", "X": "Córdoba",
+              "Y": "Jujuy", "Z": "Santa Cruz"}
+CONSULTA = """[out:json][timeout:300];
+area["ISO3166-2"="AR-{cod}"]->.p;
+(nwr["shop"~"^(supermarket|wholesale)$"](area.p););
 out center tags;"""
 # palabra que aparece en el nombre o marca -> clave del súper en el robot de precios
 CADENAS = [("changomas", "changomas"), ("chango mas", "changomas"), ("carrefour", "carrefour"), ("jumbo", "jumbo"),
@@ -34,44 +39,54 @@ def cadena_de(nombre):
     return None
 
 
-def main():
-    datos = urllib.parse.urlencode({"data": CONSULTA}).encode()
+def consultar(cod):
+    datos = urllib.parse.urlencode({"data": CONSULTA.replace("{cod}", cod)}).encode()
     servidores = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
                   "https://overpass.private.coffee/api/interpreter"]
-    elementos = None
     for intento in range(6):  # si un servidor está saturado, se prueba otro después de esperar
         url = servidores[intento % len(servidores)]
         try:
             req = urllib.request.Request(url, data=datos, headers={"User-Agent": "MiChanguito/0.1 (robot de sucursales)"})
-            with urllib.request.urlopen(req, timeout=900) as r:
-                elementos = json.loads(r.read().decode("utf-8"))["elements"]
-            break
+            with urllib.request.urlopen(req, timeout=400) as r:
+                return json.loads(r.read().decode("utf-8"))["elements"]
         except Exception as e:
-            print(f"{url}: {e}. Reintento en 60 segundos.")
-            time.sleep(60)
-    if elementos is None:
-        raise SystemExit("Ningún servidor respondió; se mantiene el archivo anterior.")
+            print(f"  {url}: {e}. Reintento en 30 segundos.")
+            time.sleep(30)
+    return None
+
+
+def main():
+    anterior = json.loads(SALIDA.read_text("utf-8"))["sucursales"] if SALIDA.exists() else []
     sucursales = []
-    for e in elementos:
-        t = e.get("tags", {})
-        lat = e.get("lat") or e.get("center", {}).get("lat")
-        lon = e.get("lon") or e.get("center", {}).get("lon")
-        nombre = t.get("brand") or t.get("name") or ""
-        if not lat or not nombre:
+    for cod, prov in PROVINCIAS.items():
+        elementos = consultar(cod)
+        if elementos is None:  # si una provincia falla, quedan sus datos de la vez anterior
+            viejas = [s for s in anterior if s.get("provincia") == prov]
+            sucursales += viejas
+            print(f"{prov}: sin respuesta, se mantienen {len(viejas)} súper anteriores")
             continue
-        calle = " ".join(x for x in [t.get("addr:street", ""), t.get("addr:housenumber", "")] if x)
-        sucursales.append({
-            "nombre": t.get("name") or nombre,
-            "cadena": cadena_de(nombre) or cadena_de(t.get("name", "")),
-            "tipo": "mayorista" if t.get("shop") == "wholesale" else "supermercado",
-            "lat": round(lat, 6), "lon": round(lon, 6),
-            "direccion": calle, "ciudad": t.get("addr:city", ""),
-        })
+        n = 0
+        for e in elementos:
+            t = e.get("tags", {})
+            lat = e.get("lat") or e.get("center", {}).get("lat")
+            lon = e.get("lon") or e.get("center", {}).get("lon")
+            nombre = t.get("brand") or t.get("name") or ""
+            if not lat or not nombre:
+                continue
+            calle = " ".join(x for x in [t.get("addr:street", ""), t.get("addr:housenumber", "")] if x)
+            sucursales.append({"nombre": t.get("name") or nombre,
+                               "cadena": cadena_de(nombre) or cadena_de(t.get("name", "")),
+                               "tipo": "mayorista" if t.get("shop") == "wholesale" else "supermercado",
+                               "lat": round(lat, 6), "lon": round(lon, 6), "direccion": calle,
+                               "ciudad": t.get("addr:city", ""), "provincia": prov})
+            n += 1
+        print(f"{prov}: {n} súper")
+        time.sleep(10)  # pausa entre provincias para no saturar el servidor
     ahora = datetime.now(timezone(timedelta(hours=-3))).strftime("%d/%m/%Y %H:%M")
     SALIDA.write_text(json.dumps({"actualizado": ahora, "fuente": "OpenStreetMap (ODbL)", "sucursales": sucursales},
                                  ensure_ascii=False, separators=(",", ":")), "utf-8")
     con = sum(1 for s in sucursales if s["cadena"])
-    print(f"{len(sucursales)} súper en todo el país ({con} de cadenas conocidas)")
+    print(f"Total: {len(sucursales)} súper en todo el país ({con} de cadenas conocidas)")
 
 
 if __name__ == "__main__":
