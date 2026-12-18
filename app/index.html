@@ -40,7 +40,7 @@ header h1{font-size:26px;font-weight:800}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .prod{border:3px solid var(--ln);border-radius:18px;background:var(--bg);padding:10px;display:flex;flex-direction:column;gap:8px;text-align:center}
 .prod.on{border-color:var(--ok);background:var(--okbg)}
-.prod img{width:100%;aspect-ratio:1;object-fit:contain;background:#fff;border-radius:12px}
+
 .prod b{font-size:17px;line-height:1.2}
 .prod .from{font-size:16px;color:var(--sl)}
 .addb{min-height:56px;border:0;border-radius:14px;background:var(--ink);color:var(--bg);font-size:19px;font-weight:800}
@@ -49,14 +49,26 @@ header h1{font-size:26px;font-weight:800}
 .qty span{font-size:24px;font-weight:800}
 
 .note{font-size:15px;color:var(--sl);margin-top:16px}
+.srch{display:flex;align-items:center;gap:10px;border:3px solid var(--ink);border-radius:16px;padding:0 14px;min-height:64px;margin:10px 0 12px;font-size:24px}
+.srch input{flex:1;border:0;background:none;font:inherit;font-size:20px;color:inherit;min-height:58px;outline:none}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
+.chip{flex:none;border:3px solid var(--ln);background:var(--bg);border-radius:999px;padding:8px 14px;min-height:52px;font-size:17px;font-weight:700}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pic{display:block;width:100%;aspect-ratio:1;border-radius:12px;background-color:#fff;background-size:1000% 1000%;background-repeat:no-repeat}
+.pic.ico{display:grid;place-items:center;font-size:56px;background:var(--pn)}
+.it .pic{flex:none;width:52px;height:52px;aspect-ratio:auto}
+.it .pic.ico{font-size:26px}
 </style>
 <main class="wrap">
 
 <section id="s-compra" class="scr">
   <h2 class="q">¿Qué necesitás comprar?</h2>
-  <p class="help">Tocá la foto de lo que querés llevar.</p>
+  <div class="srch"><span aria-hidden="true">🔍</span><input id="q" type="search" placeholder="Buscar: yerba, fideos, leche…" autocomplete="off" aria-label="Buscar producto"></div>
+  <div class="chips" id="rubros"></div>
+  <div id="mine"></div>
+  <h3 class="grp" id="ttl"></h3>
   <div class="grid" id="prods"></div>
-  <p class="note">Por ahora hay leches La Serenísima con precios reales de Vea, ChangoMás y Día (consultados el 18/12/2026). Pronto se suman todos los productos del súper.</p>
+  <p class="note">Precios reales de las tiendas online de Vea, ChangoMás, Día, Carrefour y Cordiez, actualizados todos los días por nuestro robot. Son los precios que cada cadena publica para Córdoba; en el local pueden variar.</p>
 </section>
 
 <style>
@@ -123,9 +135,10 @@ details[open] summary::after{content:"－"}
 .det h4{font-size:19px;margin:16px 0 8px}
 .row{display:flex;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid var(--ln);font-size:17px}
 .row.g{color:var(--ok);font-weight:800}
+.row>span:last-child{white-space:nowrap}
 .row.t{font-weight:800;font-size:20px;border-bottom:0}
 .it{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--ln);font-size:17px}
-.it img{flex:none;width:52px;height:52px;object-fit:contain;background:#fff;border-radius:8px}
+
 .it span{flex:1}
 .badge{display:inline-block;background:var(--y);color:var(--yi);font-weight:800;font-size:14px;border-radius:6px;padding:1px 7px}
 .opt{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;width:100%;text-align:start;border:3px solid var(--ln);background:var(--bg);border-radius:14px;padding:12px 14px;margin-bottom:8px;font-size:17px}
@@ -151,29 +164,23 @@ details[open] summary::after{content:"－"}
 // ---------- DATOS REALES ----------
 const DAYS=['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
 const ENT=[['mp','Mercado Pago','w'],['modo','MODO','w'],['naranjax','Naranja X','w'],['personal','Personal Pay','w'],['uala','Ualá','w'],
- ['nacion','Banco Nación','b'],['bancor','Bancor','b'],['galicia','Galicia','b'],['macro','Macro','b'],['santander','Santander','b'],['bbva','BBVA (ex Francés)','b'],['supervielle','Supervielle','b'],['credicoop','Credicoop','b'],['columbia','Banco Columbia','b'],['bancodelsol','Banco del Sol','b'],
+ ['nacion','Banco Nación','b'],['bancor','Bancor','b'],['galicia','Galicia','b'],['macro','Macro','b'],['santander','Santander','b'],['bbva','BBVA (ex Francés)','b'],['supervielle','Supervielle','b'],['credicoop','Credicoop','b'],['columbia','Banco Columbia','b'],['bancodelsol','Banco del Sol','b'],['patagonia','Banco Patagonia','b'],['carrefourbanco','Carrefour Banco','w'],
  ['visa','Visa','t'],['master','Mastercard','t'],['cabal','Cabal','t'],['amex','American Express','n'],['naranja','Tarjeta Naranja','n'],['cordobesa','Tarjeta Cordobesa','n']];
-const COLOR={visa:'#1a1f71',master:'#2b2b2b',cabal:'#0a4ea2',amex:'#2e77bc',naranja:'#ff6c0c',cordobesa:'#00796b',mp:'#0098d4',modo:'#0f9d76',uala:'#ff4c5b',naranjax:'#fe5000',personal:'#6c2bd9',nacion:'#0f5ba7',bancor:'#13843f',galicia:'#e2601a',macro:'#0d2d6c',santander:'#e30613',bbva:'#072146',supervielle:'#c8102e',credicoop:'#00866b',columbia:'#1d3f8f',bancodelsol:'#e6a100'};
+const COLOR={visa:'#1a1f71',master:'#2b2b2b',cabal:'#0a4ea2',amex:'#2e77bc',naranja:'#ff6c0c',cordobesa:'#00796b',mp:'#0098d4',modo:'#0f9d76',uala:'#ff4c5b',naranjax:'#fe5000',personal:'#6c2bd9',nacion:'#0f5ba7',bancor:'#13843f',galicia:'#e2601a',macro:'#0d2d6c',santander:'#e30613',bbva:'#072146',supervielle:'#c8102e',credicoop:'#00866b',columbia:'#1d3f8f',bancodelsol:'#e6a100',patagonia:'#003a70',carrefourbanco:'#1e4fa1'};
 const TYPES={c:'crédito',d:'débito'};
 const two=e=>e[2]==='b'||e[2]==='t';
 const methodsOf=e=>e[2]==='w'?[[e[0],'Billetera']]:e[2]==='n'?[[e[0]+'-c','Crédito']]:[[e[0]+'-c','Crédito'],[e[0]+'-d','Débito']];
 const STORES=[
   {id:'vea',name:'Vea',q:'Vea supermercado Río Tercero Córdoba'},
-  {id:'chango',name:'ChangoMás',q:'ChangoMás Río Tercero Córdoba'},
-  {id:'dia',name:'Día',q:'Supermercado Día Río Tercero Córdoba'}
+  {id:'changomas',name:'ChangoMás',q:'ChangoMás Río Tercero Córdoba'},
+  {id:'dia',name:'Día',q:'Supermercado Día Río Tercero Córdoba'},
+  {id:'carrefour',name:'Carrefour',q:'Carrefour Río Tercero Córdoba'},
+  {id:'cordiez',name:'Cordiez',q:'Cordiez supermercado Córdoba'}
 ];
-const LL2=u=>({n:2,u,t:'Llevando 2, $'+u.toLocaleString('es-AR')+' c/u'});
-const X43=l=>({n:4,u:l*3/4,t:'4x3'});
-const P=[
-  {name:'Leche fresca entera',sub:'Sachet, 1 litro',img:'img/fresca_clasica.jpg',pr:{vea:{l:2190},dia:{l:2225,m:LL2(1899)}}},
-  {name:'Leche fresca liviana',sub:'Sachet, 1 litro',img:'img/fresca_liviana.jpg',pr:{dia:{l:2225,m:LL2(1899)}}},
-  {name:'Leche fresca con proteínas',sub:'Sachet, 1 litro',img:'img/fresca_protein.jpg',pr:{vea:{l:2590},chango:{l:2479},dia:{l:2475,p:2225,t:'10% menos'}}},
-  {name:'Leche fresca sin lactosa',sub:'Sachet, 1 litro',img:'img/fresca_zero.jpg',pr:{vea:{l:2590},chango:{l:2479},dia:{l:2475,p:2225,t:'10% menos'}}},
-  {name:'Leche larga vida entera',sub:'Caja, 1 litro',img:'img/lv_clasica.jpg',pr:{vea:{l:2990,m:LL2(1969)},chango:{l:3039,p:2279.25,t:'25% menos'},dia:{l:3030}}},
-  {name:'Leche larga vida liviana',sub:'Caja, 1 litro',img:'img/lv_liviana.jpg',pr:{vea:{l:2990,m:LL2(1969)},dia:{l:3030}}},
-  {name:'Leche larga vida con proteínas',sub:'Botella, 1 litro',img:'img/uat_protein.jpg',pr:{vea:{l:3390,m:X43(3390)},dia:{l:3245,p:2430,t:'25% menos'}}},
-  {name:'Leche larga vida sin lactosa',sub:'Botella, 1 litro',img:'img/uat_zero.jpg',pr:{vea:{l:3390,m:X43(3390)},dia:{l:3245,p:2430,t:'25% menos'}}}
-].map((p,i)=>({...p,id:i,brand:'La Serenísima'}));
+// catálogo real que arma el robot cada día (app/catalogo.json + fotos/hojaN.jpg)
+let CAT=new Map(),LIST=[],SIDE=96,COLS=10,UPD={};
+const ICON={'Verdulería':'🥬','Carnicería':'🥩','Fiambrería':'🧀','Pescadería':'🐟','Panadería':'🥖','Congelados':'🧊','Lácteos':'🥛','Almacén':'🥫','Bebidas':'🥤','Limpieza':'🧴','Perfumería':'🧼','Mascotas':'🐾'};
+const RUBROS=Object.keys(ICON);
 // Promos bancarias reales de diciembre 2026 (w = tarjeta o billetera; null = cualquier medio). Se ocultan solas al vencer.
 const PROMOS=[
   {s:'dia',w:'columbia',only:'c',pct:20,days:[1,5],cap:10000,capTxt:'$10.000 por compra',hasta:'2026-12-31'},
@@ -184,13 +191,19 @@ const PROMOS=[
   {s:'dia',w:'personal',pct:15,days:[4],min:20000,capTxt:'sin tope',hasta:'2026-12-31',note:'Con la Visa de Personal Pay (NFC o QR).'},
   {s:'dia',w:'modo',pct:20,days:[5,6],cap:20000,min:35000,capTxt:'$20.000 por mes por banco',hasta:'2026-12-31',note:'Con débito o crédito de bancos adheridos.'},
   {s:'dia',w:'nacion',pct:20,days:[5,6],cap:20000,min:35000,capTxt:'$20.000 por mes',hasta:'2026-12-31',note:'Pagando con MODO BNA+ y tarjeta Visa o Mastercard del Banco Nación.'},
+  {s:'carrefour',w:'carrefourbanco',pct:20,days:[2],capTxt:'sin tope',hasta:'2026-12-31',note:'Con la tarjeta de crédito Carrefour. Se aplica en la caja. No incluye carnicería, huevos ni electro.'},
+  {s:'carrefour',w:'patagonia',pct:15,days:[3],cap:10000,capTxt:'$10.000 por mes',hasta:'2026-12-31',note:'Débito o crédito. Con plan sueldo puede ser 20% o 30%.'},
+  {s:'carrefour',w:'mp',pct:15,days:[4],capTxt:'sin tope',hasta:'2026-12-31'},
+  {s:'carrefour',w:'carrefourbanco',pct:15,days:[5],capTxt:'sin tope',hasta:'2026-12-31',note:'Con la Cuenta Digital Carrefour.'},
+  {s:'carrefour',w:'carrefourbanco',pct:10,days:[0,6],capTxt:'sin tope',hasta:'2026-12-31',note:'Con la Cuenta Digital Carrefour.'},
+  {s:'carrefour',w:null,pct:10,days:[1,2,3],cap:10000,capTxt:'$10.000',jub:true,hasta:'2026-12-31',note:'Jubilados y mayores de 60 con credencial Mi Carrefour. No incluye carnicería, huevos ni electro.'},
   {s:'vea',w:'supervielle',only:'d',pct:20,days:[2],cap:25000,capTxt:'$25.000',jub:true,hasta:'2026-12-31'},
-  {s:'chango',w:'supervielle',only:'d',pct:20,days:[2],cap:25000,capTxt:'$25.000',jub:true,hasta:'2026-12-31'},
+  {s:'changomas',w:'supervielle',only:'d',pct:20,days:[2],cap:25000,capTxt:'$25.000',jub:true,hasta:'2026-12-31'},
   {s:'vea',w:null,pct:10,days:[1,2,3,4],capTxt:'sin tope',jub:true,hasta:'2026-12-31',note:'Para jubilados y pensionados de ANSES. 20% en perfumería y limpieza.'}
 ];
 
 // ---------- ESTADO ----------
-const KEY='mi-changuito-v3';
+const KEY='mi-changuito-v4';
 let S={cart:{},pay:[],jub:false,step:'compra',day:null,opt:null,asked:false};
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}window.claude?.hot?.snapshot?.(()=>S)};
 const $=id=>document.getElementById(id);
@@ -204,10 +217,10 @@ const ent=id=>ENT.find(e=>e[0]===id);
 const hasEnt=id=>S.pay.some(m=>m.split('-')[0]===id);
 const pName=p=>p.w?ent(p.w)[1]+(p.only&&two(ent(p.w))?' '+TYPES[p.only]:''):'Cualquier medio de pago';
 const has=p=>!p.w||(p.only?S.pay.includes(p.w+'-'+p.only):hasEnt(p.w));
-const count=()=>Object.values(S.cart).reduce((a,b)=>a+b,0);
+const count=()=>Object.keys(S.cart).length;
 
 // ---------- CÁLCULOS ----------
-const rec=(p,s)=>p.pr[s.id];
+const rec=(p,s)=>{const a=p.p[s.id];if(!a)return null;const l=Math.max(a[0],a[1]);return a[0]<l?{l,p:a[0],t:Math.round((1-a[0]/l)*100)+'% menos'}:{l}};
 const base=r=>r.p??r.l;
 const cost=(r,q)=>{const b=base(r);if(r.m&&q>=r.m.n){const g=Math.floor(q/r.m.n);return g*r.m.n*r.m.u+(q-g*r.m.n)*b}return q*b};
 const from=r=>r.m?Math.min(base(r),r.m.u):base(r);
@@ -219,7 +232,7 @@ const bestPromo=(sid,sub)=>{let b=null,d=0;for(const p of promosHoy(sid)){if(p.m
 function plan(stores){
   const groups=new Map();
   for(const [pid,q] of Object.entries(S.cart)){
-    const p=P[pid];let bs=null,bv=Infinity;
+    const p=CAT.get(pid);if(!p)continue;let bs=null,bv=Infinity;
     for(const s of stores){const r=rec(p,s);if(!r)continue;const v=cost(r,q);if(v<bv){bv=v;bs=s}}
     if(!bs)return null;
     const r=rec(p,bs);if(!groups.has(bs))groups.set(bs,[]);groups.get(bs).push({p,q,r,c:cost(r,q),l:r.l*q});
@@ -242,14 +255,26 @@ function recommend(all){
 }
 
 // ---------- PANTALLAS ----------
-const img=(p,cls='')=>`<img class="${cls}" src="${esc(p.img)}" alt="${esc(p.name)}" loading="lazy">`;
+const img=(p,cls='')=>p.s?`<span class="pic ${cls}" role="img" aria-label="${esc(p.n)}" style="background-image:url(fotos/hoja${p.s[0]}.jpg);background-position:${(p.s[1]%COLS)/(COLS-1)*100}% ${Math.floor(p.s[1]/COLS)/(COLS-1)*100}%"></span>`:`<span class="pic ico ${cls}" role="img" aria-label="${esc(p.n)}">${ICON[p.r]||'🛒'}</span>`;
+const unit=p=>p.u==='kg'?'kg':'';
 function renderSteps(){
   const order=['compra','pago','res'],k=order.indexOf(S.step);
   $('steps').innerHTML=order.map((x,i)=>`<span class="${i===k?'on':i<k?'done':''}">${i+1}</span>`).join('');
 }
+function card(p){const q=S.cart[p.e]||0,ps=STORES.filter(s=>p.p[s.id]),min=Math.min(...ps.map(s=>p.p[s.id][0]));
+  return`<div class="prod${q?' on':''}">${img(p)}<b>${esc(p.n)}</b><span class="from">${p.u==='kg'?'por kilo · ':''}desde ${$$(min)} · en ${ps.length===1?'solo '+esc(ps[0].name):ps.length+' súper'}</span>${q?`<div class="qty"><button data-q="${esc(p.e)}" data-d="-1" aria-label="Uno menos">−</button><span>${q}${unit(p)?' kg':''}</span><button data-q="${esc(p.e)}" data-d="1" aria-label="Uno más">+</button></div>`:`<button class="addb" data-q="${esc(p.e)}" data-d="1">Agregar</button>`}</div>`}
+const norm=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function renderCompra(){
-  $('prods').innerHTML=P.map(p=>{const q=S.cart[p.id]||0,min=Math.min(...Object.values(p.pr).map(from));
-    return`<div class="prod${q?' on':''}">${img(p)}<b>${esc(p.name)}</b><span class="from">${esc(p.sub)} · desde ${$$(min)}</span>${q?`<div class="qty"><button data-q="${p.id}" data-d="-1" aria-label="Uno menos">−</button><span>${q}</span><button data-q="${p.id}" data-d="1" aria-label="Uno más">+</button></div>`:`<button class="addb" data-q="${p.id}" data-d="1">Agregar</button>`}</div>`}).join('');
+  if(!LIST.length){$('prods').innerHTML='<p class="help">Cargando productos…</p>';return}
+  const q=norm(($('q').value||'').trim()),words=q.split(/\s+/).filter(Boolean);
+  $('rubros').innerHTML=RUBROS.map(r=>`<button class="chip${S.rubro===r&&!q?' on':''}" data-rubro="${r}">${ICON[r]} ${r}</button>`).join('');
+  let list=[],title='';
+  const mine=LIST.filter(p=>S.cart[p.e]);
+  if(words.length){list=LIST.filter(p=>words.every(w=>p.k.includes(w))).slice(0,40);title=list.length?`Encontramos ${list.length===40?'muchos':list.length} productos`:'No encontramos ese producto. Probá con otra palabra.'}
+  else if(S.rubro){list=LIST.filter(p=>p.r===S.rubro).slice(0,40);title=ICON[S.rubro]+' '+S.rubro}
+  $('ttl').textContent=title;
+  $('prods').innerHTML=list.map(card).join('');
+  $('mine').innerHTML=mine.length&&!words.length&&!S.rubro?`<h3 class="grp">🛒 Tu changuito (${mine.length})</h3><div class="grid">${mine.map(card).join('')}</div>`:(!words.length&&!S.rubro?'<p class="help">Escribí arriba lo que buscás (por ejemplo: <b>yerba</b>, <b>fideos</b>, <b>leche</b>) o tocá un rubro.</p>':'');
 }
 function renderPago(){
   $('jub').className='jub'+(S.jub?' on':'');
@@ -263,7 +288,7 @@ function renderRes(){
   if(!all.length){$('res').innerHTML='<p class="q">Ningún súper tiene todos estos productos juntos.</p>';return}
   const rec0=recommend(all);
   const o=all.find(x=>x.key===S.opt)||rec0,isRec=o===rec0;
-  const worst=Object.entries(S.cart).reduce((a,[pid,q])=>a+Math.max(...Object.values(P[pid].pr).map(r=>r.l))*q,0);
+  const worst=Object.entries(S.cart).reduce((a,[pid,q])=>{const p=CAT.get(pid);return p?a+Math.max(...STORES.map(s=>rec(p,s)?.l||0))*q:a},0);
   const names=o.parts.map(x=>x.st.name);
   const where=o.parts.length===1?names[0]:names.join(' y ');
   const promos=o.parts.filter(x=>x.promo);
@@ -272,17 +297,17 @@ function renderRes(){
   // aviso de "casi": promo con mínimo que no se alcanza
   const tips=[];
   for(const x of o.parts)for(const p of promosHoy(x.st.id))if(p.min&&x.sub<p.min&&(!x.promo||p.pct>x.promo.pct))tips.push(`Si sumás <b>${$$(p.min-x.sub)}</b> más en ${esc(x.st.name)}, pagando con ${esc(pName(p))} te descuentan ${p.pct}%.`);
-  if(isRec&&all[0]!==o&&all[0].total<o.total)tips.push(`Si además vas a ${esc(all[0].parts.filter(x=>!o.parts.some(y=>y.st===x.st)).map(x=>x.st.name).join(' y ')||'otro súper')}, ahorrás ${$$(o.total-all[0].total)} más. No te lo recomendamos porque es poca diferencia por ir a dos lugares.`);
+  if(isRec&&all[0]!==o&&all[0].total<o.total)tips.push(`Si además vas a ${esc(all[0].parts.filter(x=>!o.parts.some(y=>y.st===x.st)).map(x=>x.st.name).join(' y ')||'otro súper')}, ahorrás ${$$(o.total-all[0].total)} más. No te lo recomendamos porque es poca diferencia para ir a varios lugares.`);
   lastSay=`Te conviene ir a ${where}. ${promos.length?promos.map(x=>'Pagá con '+pName(x.promo)+(o.parts.length>1?' en '+x.st.name:'')+', te descuentan el '+x.promo.pct+' por ciento.').join(' '):'Hoy no hay descuento con tus tarjetas.'} Vas a gastar ${Math.round(o.total)} pesos y ahorrás ${Math.round(worst-o.total)} pesos.`;
   const head=`<div class="ans"><p class="k">${isRec?'Te conviene ir a':'Opción elegida'}</p><p class="big">${esc(where)}</p>${payHtml}<div class="nums"><div><small>Vas a gastar</small><strong>${$$(o.total)}</strong></div><div class="sv"><small>Ahorrás</small><strong>${$$(worst-o.total)}</strong></div></div><div class="acts">${o.parts.length===1?`<a class="btn" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(o.parts[0].st.q)}" target="_blank" rel="noopener">📍 Cómo llegar</a>`:`<a class="btn" href="#det" id="seeDet">🛒 Qué llevar de cada uno</a>`}<button class="btn alt" id="say">🔊 Escuchar</button></div></div>`;
   const tipHtml=tips.map(t=>`<div class="tip"><span>💡</span><span>${t}</span></div>`).join('');
   const dayHtml=`<div class="day"><label for="day">¿Qué día vas a ir?</label><select id="day">${DAYS.map((d,i)=>`<option value="${i}"${i===day()?' selected':''}>${i===today()?'Hoy ('+d+')':d[0].toUpperCase()+d.slice(1)}</option>`).join('')}</select></div>`;
-  const stores=o.parts.map(x=>`<h4>${o.parts.length>1?'En '+esc(x.st.name)+' comprá:':'Lo que comprás en '+esc(x.st.name)+':'}</h4>${x.its.map(i=>`<div class="it">${img(i.p)}<span>${i.q} × ${esc(i.p.name)} <small class="small">(${esc(i.p.sub)})</small>${i.c<i.l?`<br><span class="badge">${esc(offTxt(i.r))}</span>`:''}</span>${$$(i.c)}</div>`).join('')}<a class="btn alt" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x.st.q)}" target="_blank" rel="noopener">📍 Cómo llegar a ${esc(x.st.name)}</a>`).join('');
+  const stores=o.parts.map(x=>`<h4>${o.parts.length>1?'En '+esc(x.st.name)+' comprá:':'Lo que comprás en '+esc(x.st.name)+':'}</h4>${x.its.map(i=>`<div class="it">${img(i.p)}<span>${i.q}${unit(i.p)?' kg':''} × ${esc(i.p.n)}${i.c<i.l?`<br><span class="badge">${esc(offTxt(i.r))}</span>`:''}</span>${$$(i.c)}</div>`).join('')}<a class="btn alt" style="margin-top:10px" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(x.st.q)}" target="_blank" rel="noopener">📍 Cómo llegar a ${esc(x.st.name)}</a>`).join('');
   const sum=f=>o.parts.reduce((a,x)=>a+f(x),0),ofe=sum(x=>x.lista-x.sub),tj=sum(x=>x.disc);
   const cuentas=`<h4>Cómo sacamos la cuenta</h4><div class="row"><span>Precio normal de todo</span>${$$(worst)}</div>${worst-sum(x=>x.lista)>0?`<div class="row g"><span>Por elegir el súper más barato</span><span>−${$$(worst-sum(x=>x.lista))}</span></div>`:''}${ofe?`<div class="row g"><span>Ofertas del súper</span><span>−${$$(ofe)}</span></div>`:''}${tj?`<div class="row g"><span>Descuento con tu tarjeta</span><span>−${$$(tj)}</span></div>`:''}<div class="row t"><span>Pagás</span>${$$(o.total)}</div>`;
   const opts=`<h4>Otras formas de comprar</h4>${all.slice(0,5).map(x=>`<button class="opt${x===o?' on':''}" data-opt="${esc(x.key)}"><span>${x.parts.length===1?'Todo en '+esc(x.parts[0].st.name):'Repartido: '+x.parts.map(y=>esc(y.st.name)).join(' + ')}${x===rec0?' ✓':''}</span><b>${$$(x.total)}</b><small>${x===all[0]?'La más barata':'+'+ars.format(Math.round(x.total-all[0].total))+' que la más barata'}${x.parts.some(y=>y.promo)?' · con descuento de tarjeta':''}</small></button>`).join('')}`;
   const ps=STORES.map(s=>({s,l:PROMOS.filter(p=>p.s===s.id&&live(p))})).filter(x=>x.l.length);
-  const promList=`<h4>Descuentos del ${DAYS[day()]} en estos súper</h4>${ps.length?ps.map(x=>x.l.map(p=>`<div class="promo"><b>${esc(x.s.name)}: ${p.pct}% con ${esc(pName(p))}</b>${has(p)?' <span class="badge">La tenés</span>':''}<small>Tope ${esc(p.capTxt)}${p.min?' · compra mínima '+ars.format(p.min):''}${p.jub?' · solo jubilados':''}${p.note?' · '+esc(p.note):''}</small></div>`).join('')).join(''):'<p class="small">Ese día no hay descuentos cargados en estos súper.</p>'}<p class="small" style="margin-top:10px">Precios online de cada cadena para Córdoba del 18/12/2026; en el local pueden variar. Descuentos de los calendarios de diciembre 2026: confirmá en la caja.</p>`;
+  const promList=`<h4>Descuentos del ${DAYS[day()]} en estos súper</h4>${ps.length?ps.map(x=>x.l.map(p=>`<div class="promo"><b>${esc(x.s.name)}: ${p.pct}% con ${esc(pName(p))}</b>${has(p)?' <span class="badge">La tenés</span>':''}<small>Tope ${esc(p.capTxt)}${p.min?' · compra mínima '+ars.format(p.min):''}${p.jub?' · solo jubilados':''}${p.note?' · '+esc(p.note):''}</small></div>`).join('')).join(''):'<p class="small">Ese día no hay descuentos cargados en estos súper.</p>'}<p class="small" style="margin-top:10px">Precios de las tiendas online de cada cadena (${esc(Object.entries(UPD).map(([k,v])=>(STORES.find(s=>s.id===k)||{name:k}).name+' '+v).join(', '))}); en el local pueden variar. Descuentos de los calendarios de diciembre 2026: confirmá en la caja.</p>`;
   $('res').innerHTML=head+tipHtml+dayHtml+`<details id="det"${S.open?' open':''}><summary>Ver el detalle</summary><div class="det">${stores}${cuentas}${opts}${promList}</div></details>`;
 }
 const LABEL={compra:n=>n?`Listo (${n}) → Seguir`:'Elegí al menos un producto',pago:()=>'Ver dónde me conviene →',res:()=>'Cambiar mi changuito'};
@@ -300,11 +325,13 @@ document.addEventListener('click',e=>{
   const q=e.target.closest('[data-q]');if(q){const id=q.dataset.q,n=(S.cart[id]||0)+ +q.dataset.d;if(n>0)S.cart[id]=n;else delete S.cart[id];save();render();return}
   const c=e.target.closest('[data-card]');if(c){const en=ent(c.dataset.card);S.pay=hasEnt(en[0])?S.pay.filter(m=>m.split('-')[0]!==en[0]):[...S.pay,...methodsOf(en).map(x=>x[0])];save();renderPago();return}
   const m=e.target.closest('[data-pay]');if(m){const k=m.dataset.pay;S.pay=S.pay.includes(k)?S.pay.filter(x=>x!==k):[...S.pay,k];save();renderPago();return}
+  const rb=e.target.closest('[data-rubro]');if(rb){S.rubro=S.rubro===rb.dataset.rubro?null:rb.dataset.rubro;$('q').value='';save();renderCompra();return}
   const o=e.target.closest('[data-opt]');if(o){S.opt=o.dataset.opt;save();renderRes();scrollTo(0,0);return}
   if(e.target.closest('#jub')){S.jub=!S.jub;save();renderPago();return}
   if(e.target.closest('#seeDet')){e.preventDefault();S.open=true;$('det').open=true;$('det').scrollIntoView({behavior:'smooth'});return}
   if(e.target.closest('#say')){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(lastSay);u.lang='es-AR';u.rate=.9;speechSynthesis.speak(u)}catch(err){}return}
 });
+$('q').addEventListener('input',()=>renderCompra());
 document.addEventListener('change',e=>{if(e.target.id==='day'){const v=+e.target.value;S.day=v===today()?null:v;S.opt=null;save();renderRes()}});
 document.addEventListener('toggle',e=>{if(e.target.id==='det'){S.open=e.target.open;save()}},true);
 $('next').addEventListener('click',()=>{if(S.step==='compra')go(S.asked?'res':'pago');else if(S.step==='pago'){S.asked=true;S.opt=null;go('res')}else go('compra')});
@@ -316,6 +343,7 @@ function start(d){
   if(!saved){try{saved=JSON.parse(localStorage.getItem(KEY))}catch(e){}}
   if(saved&&typeof saved==='object')S={...S,...saved};
   render();
+  fetch('catalogo.json').then(r=>r.json()).then(d=>{SIDE=d.lado;COLS=d.cols;UPD=d.actualizado;LIST=d.productos.map(p=>({...p,k:norm(p.n+' '+p.b+' '+p.r)}));CAT=new Map(LIST.map(p=>[p.e,p]));render()}).catch(()=>{$('prods').innerHTML='<p class="help">No se pudieron cargar los productos. Probá de nuevo más tarde.</p>'});
 }
 const H=window.claude?.hot;
 H?.ready?H.ready(start):start(H?.data??null);
