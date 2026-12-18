@@ -1,7 +1,7 @@
 {
  "super": "Josimar",
  "fuente": "https://www.josimar.com.ar",
- "actualizado": "18/12/2026 14:50",
+ "actualizado": "18/12/2026 17:00",
  "productos": {
   "2304257000000": {
    "nombre": "Papa Blanca 1 kg.",
@@ -1036,18 +1036,6 @@
    "precio_lista": 4200.0,
    "ofertas": [],
    "link": "https://www.josimar.com.ar/pan-de-papas-para-hamburguesas-artesano-nueva-formula-bimbo-240-gr/p"
-  },
-  "2138793000000": {
-   "nombre": "Cebolla de Verdeo paquete",
-   "marca": "Frutas y Verduras",
-   "rubro": "Verdulería",
-   "categoria": "/Frutas y Verduras/Verduras/Lechuga, Acelga, Rucula y otros/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/170362/Cebolla-de-Verdeo-paquete-1-14848.jpg?v=638579397641130000",
-   "precio": 1200.0,
-   "unidad": "unidad",
-   "precio_lista": 1200.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/cebolla-de-verdeo-paquete/p"
   },
   "2304558000000": {
    "nombre": "Cebolla Morada 500 gr.",
@@ -2968,18 +2956,6 @@
    "precio_lista": 4389.0,
    "ofertas": [],
    "link": "https://www.josimar.com.ar/mini-alfajor-shot-114-gr/p"
-  },
-  "7791672000247": {
-   "nombre": "Alfajor Triple Night Fantoche 85 gr",
-   "marca": "Fantoche",
-   "rubro": "Almacén",
-   "categoria": "/Almacen/Galletitas y Golosinas/Golosinas/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/173827/000000000000008962-1.png?v=639144670392630000",
-   "precio": 1190.0,
-   "unidad": "unidad",
-   "precio_lista": 1190.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/alfajor-triple-night-fantoche-85-gr/p"
   },
   "37622300742578": {
    "nombre": "Alfajor Chocolate Terrabusi 300 gr 6U",
@@ -5081,18 +5057,6 @@
    "precio_lista": 1450.0,
    "ofertas": [],
    "link": "https://www.josimar.com.ar/cepita-naranja-200cc-2/p"
-  },
-  "7798085681841": {
-   "nombre": "Jugo de Naranja Citric 1.5 lt.",
-   "marca": "Citric",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Jugos Listos/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/161249/Jugo-de-Naranja-Citric-1-5-lt-1-5786.jpg?v=637425331339930000",
-   "precio": 7990.0,
-   "unidad": "unidad",
-   "precio_lista": 9045.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/jugo-de-naranja-citric-tetra-1-5-lt/p"
   },
   "7791813423157": {
    "nombre": "Gaseosa de Naranja Mirinda  2.25 lt",
@@ -7398,21 +7362,6 @@
    "ofertas": [],
    "link": "https://www.josimar.com.ar/pasa-de-uva-sultanina-morocha-fruty-san-200gr/p"
   },
-  "7792430904562": {
-   "nombre": "Pasas de Uva con Chocolate 4 Costuras Bariloche 80 gr",
-   "marca": "Bariloche*",
-   "rubro": "Almacén",
-   "categoria": "/Almacen/Panificados/Budines y Otros/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/165168/Pasas-con-Chocolate-Bariloche-80-gr-1-1187.jpg?v=637684293719300000",
-   "precio": 4889.0,
-   "unidad": "unidad",
-   "precio_lista": 4889.0,
-   "ofertas": [
-    "PAN DULCE, TURRONES Y BUDINES: 80% OFF EN LA 2DA",
-    "porcentaje--80--2--1---BARILOCHE 4 COST 80GR 2DO AL 80OFF:80off-llevando2.png"
-   ],
-   "link": "https://www.josimar.com.ar/pasas-con-chocolate-bariloche-80-gr/p"
-  },
   "7790314004353": {
    "nombre": "zumuva bco 1lt",
    "marca": "Zumuva",
@@ -8273,18 +8222,6 @@
    "ofertas": [],
    "link": "https://www.josimar.com.ar/yogur-bebible-con-probioticos-frutilla-go-yogurisimo-190-gr/p"
   },
-  "77991386": {
-   "nombre": "Pastillas Frutilla con Crema Tic Tac 16 gr",
-   "marca": "Tic Tac",
-   "rubro": "Almacén",
-   "categoria": "/Almacen/Galletitas y Golosinas/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/175844/Pastillas-Frutilla-con-Crema-Tic-Tac-16-gr-1-18355.png?v=639305481715730000",
-   "precio": 1100.0,
-   "unidad": "unidad",
-   "precio_lista": 1100.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/pastillas-frutilla-con-crema-tic-tac-16-gr/p"
-  },
   "7791337008236": {
    "nombre": "Yogur Descremado Batido Frutilla Gran Compra 120 gr",
    "marca": "Gran Compra",
@@ -8382,18 +8319,6 @@
    "precio_lista": 1590.0,
    "ofertas": [],
    "link": "https://www.josimar.com.ar/yogur-descremado-con-trozos-frutilla-ilolay-150-gr/p"
-  },
-  "7791337010833": {
-   "nombre": "Yogur Bebible Griego Frutilla Yogurisimo sachet 900 gr",
-   "marca": "Yogurisimo",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Yogures/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/174047/7791337008229-1.webp?v=639157544851670000",
-   "precio": 6100.0,
-   "unidad": "unidad",
-   "precio_lista": 6100.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/yogur-bebible-con-probioticos-frutilla-yogurisimo-sachet-900-gr/p"
   },
   "7791337010338": {
    "nombre": "Yogur Descremado Firme Nutricion Activa Clasico Frutilla La Serenisima",
@@ -8542,20 +8467,6 @@
    "precio_lista": 1410.0,
    "ofertas": [],
    "link": "https://www.josimar.com.ar/arcor-cereal-mix-frutilla-light-1un-28gr-2/p"
-  },
-  "7791337010499": {
-   "nombre": "Yogur Deslactosado Nutricion Activa Frutilla La Serenisima 900 gr sachet",
-   "marca": "La Serenisima",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Yogures/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/173913/7791337010499.webp?v=639153228711200000",
-   "precio": 5350.0,
-   "unidad": "unidad",
-   "precio_lista": 5350.0,
-   "ofertas": [
-    "porcentaje--100--2--1---LS YOG NUT ACT DES FRUT-VAIN 900GR COMBINA 2X1:2X1.png"
-   ],
-   "link": "https://www.josimar.com.ar/yogur-deslactosado-nutricion-activa-frutilla-la-serenisima-900-gr-sachet/p"
   },
   "7790742665027": {
    "nombre": "Bebida con Leche y Frutilla La Serenisima sachet 900 ml",
@@ -10969,18 +10880,6 @@
    "ofertas": [],
    "link": "https://www.josimar.com.ar/rib-rub-sazonador-para-cerdo-buffalo-15-gr/p"
   },
-  "2335753000000": {
-   "nombre": "Chorizo de Cerdo Bombon Campo Austral Pouch 800 gr",
-   "marca": "Campo Austral",
-   "rubro": "Carnicería",
-   "categoria": "/Carnicería/Embutidos/Chorizo y Salchicha/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/166297/Chorizo-de-Cerdo-Bombon-Campo-Austral-Pouch-1-kg-1-12123.jpg?v=637916925638700000",
-   "precio": 13750.0,
-   "unidad": "kg",
-   "precio_lista": 13750.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/chorizo-de-cerdo-bombon-campo-austral-pouch-1-kg/p"
-  },
   "2329830000000": {
    "nombre": "Bondiola Calchaqui 150 gr.",
    "marca": "Cagnoli",
@@ -12028,18 +11927,6 @@
    "precio_lista": 2690.0,
    "ofertas": [],
    "link": "https://www.josimar.com.ar/salame-milan-feteado-bocatti-70gr/p"
-  },
-  "7798013100567": {
-   "nombre": "Salame Milan Feteado Cagnoli 150 gr",
-   "marca": "Cagnoli",
-   "rubro": "Fiambrería",
-   "categoria": "/Fiambrería/Fiambres Feteados/Salame Milan y Cantimpalo/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/175660/Salame-Milan-Feteado-Cagnoli-150-gr-1-9059.png?v=639256989679830000",
-   "precio": 5790.0,
-   "unidad": "unidad",
-   "precio_lista": 5790.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/cagnoli-salame-milan-150gr/p"
   },
   "7791564012525": {
    "nombre": "Queso Fundido Salame Adler 100 gr",
@@ -14811,18 +14698,6 @@
    "ofertas": [],
    "link": "https://www.josimar.com.ar/postre-helado-con-rocklets-bon-o-bon-520-gr/p"
   },
-  "7796020011722": {
-   "nombre": "Palito Helado Turbo Ice cream 6 un 240gr",
-   "marca": "Ice Cream",
-   "rubro": "Congelados",
-   "categoria": "/Congelados/Helados y Postres/Multipack/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/166883/Palito-Helado-Turbo-Ice-cream-6-un-240gr-1-13059.jpg?v=638053221643730000",
-   "precio": 6290.0,
-   "unidad": "unidad",
-   "precio_lista": 6290.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/palito-helado-turbo-ice-cream-6-un-240gr/p"
-  },
   "7790580142124": {
    "nombre": "Postre Helado con Dulce de Leche Block 500 gr",
    "marca": "Pro",
@@ -16231,18 +16106,6 @@
    "ofertas": [],
    "link": "https://www.josimar.com.ar/quitamanchas-pink-en-polvo-vanish-doy-pack-450gr/p"
   },
-  "7791290796157": {
-   "nombre": "Lavavajilla en Polvo para Maquina Sun botella 1 kg",
-   "marca": "Non Pareil",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Limpieza de Cocina/Lavavajillas/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/155519/sun-progress-polvo-p-maq-lavav-1kg-1-115.jpg?v=637370734939000000",
-   "precio": 14999.0,
-   "unidad": "unidad",
-   "precio_lista": 14999.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/sun-progress-polvo-p-maq-lavav-1kg/p"
-  },
   "7702626214832": {
    "nombre": "Quitamanchas en Polvo White Vanish Doy Pack 450 gr",
    "marca": "Vanish",
@@ -16676,20 +16539,6 @@
    "precio_lista": 3350.0,
    "ofertas": [],
    "link": "https://www.josimar.com.ar/yogur-natural-sin-azucar-tregar-280-gr/p"
-  },
-  "7793913013597": {
-   "nombre": "Yogur Descremado Bebible Frutilla Tregar 900 cc",
-   "marca": "Tregar",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Yogures/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/158505/Yogur-Descremado-Bebible-Frutilla-Tregar-900-gr-1-6364.jpg?v=637412443399370000",
-   "precio": 2176.0,
-   "unidad": "unidad",
-   "precio_lista": 2720.0,
-   "ofertas": [
-    "TREGAR YOGUR 20% OFF 15-12 a 31-12"
-   ],
-   "link": "https://www.josimar.com.ar/tregar-yogur-beb-des-frutilla-900g-sache-2/p"
   },
   "7791337009660": {
    "nombre": "Yogur Descremado Natural Protein Ser 175 gr",
@@ -17832,18 +17681,6 @@
    "precio_lista": 9700.0,
    "ofertas": [],
    "link": "https://www.josimar.com.ar/queso-clasico-casancrem-500-gr/p"
-  },
-  "2332996000000": {
-   "nombre": "Queso Cremos Barraza 500 gr",
-   "marca": "Barraza",
-   "rubro": "Fiambrería",
-   "categoria": "/Quesos/Quesos Blandos/Cremoso y Cuartirolo/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/166479/Queso-Cremos-Barraza-500-gr-1-8684.jpg?v=637947057640630000",
-   "precio": 10900.0,
-   "unidad": "kg",
-   "precio_lista": 10900.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/finlandia-queso-brie-nat-kg/p"
   },
   "7791337061507": {
    "nombre": "Queso Balance Casancrem 500 gr",
@@ -26389,18 +26226,6 @@
    "ofertas": [],
    "link": "https://www.josimar.com.ar/variedad-nueva-600gr-2/p"
   },
-  "7622202839962": {
-   "nombre": "Galletitas Surtidas Variedad Terrabusi 390 gr",
-   "marca": "Variedad",
-   "rubro": "Almacén",
-   "categoria": "/Almacen/Galletitas y Golosinas/Galletitas Dulces/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/167236/Galletita-Paraguas-Variedad-Terrabusi-410-gr-1-3784.jpg?v=638234985674870000",
-   "precio": 3565.0,
-   "unidad": "unidad",
-   "precio_lista": 3565.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/variedad-paraguas-400gr-2/p"
-  },
   "7791787101020": {
    "nombre": "Galletitas Pepas Glasy Trio 300 gr",
    "marca": "Trio",
@@ -27984,18 +27809,6 @@
    "ofertas": [],
    "link": "https://www.josimar.com.ar/aceitunas-verdes-descarozadas-morixe-200-gr/p"
   },
-  "7790199606062": {
-   "nombre": "Aceitunas Negras Enteras Morixe 300 gr",
-   "marca": "Morixe",
-   "rubro": "Almacén",
-   "categoria": "/Almacen/Aderezos y Encurtidos/Aceitunas/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/175815/Aceitunas-Negras-Enteras-Morixe-300-gr-1-18308.png?v=639305373676770000",
-   "precio": 2990.0,
-   "unidad": "unidad",
-   "precio_lista": 2990.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/aceitunas-negras-enteras-morixe-300-gr/p"
-  },
   "7791675304007": {
    "nombre": "Aceitunas Verdes Rellenas Castell Doypack 180 gr",
    "marca": "Castell",
@@ -28103,30 +27916,6 @@
    "precio_lista": 15990.0,
    "ofertas": [],
    "link": "https://www.josimar.com.ar/mayonesa-de-ave-kg/p"
-  },
-  "7791866001197": {
-   "nombre": "Mayonesa Natura 125cc",
-   "marca": "Natura",
-   "rubro": "Almacén",
-   "categoria": "/Almacen/Aderezos y Encurtidos/Mayonesa/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/168408/Mayonesa-Natura-125cc-1-14326.jpg?v=638496993657600000",
-   "precio": 799.0,
-   "unidad": "unidad",
-   "precio_lista": 799.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/mayonesa-natura-125cc/p"
-  },
-  "7790130003615": {
-   "nombre": "Mayonesa Original Livian 250 cc",
-   "marca": "Livian",
-   "rubro": "Almacén",
-   "categoria": "/Almacen/Aderezos y Encurtidos/Mayonesa/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/171821/Mayonesa-Original-Livian-250-cc-1-16298.jpg?v=638887197723470000",
-   "precio": 1610.0,
-   "unidad": "unidad",
-   "precio_lista": 1610.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/mayonesa-original-livian-250-cc/p"
   },
   "7794000006058": {
    "nombre": "Mayonesa sin Tacc Hellmanns 950 gr",
@@ -31252,18 +31041,6 @@
    "precio_lista": 4349.0,
    "ofertas": [],
    "link": "https://www.josimar.com.ar/alcaparras-en-vinagre-siete-lagos-100-gr/p"
-  },
-  "7794770101762": {
-   "nombre": "Pepinitos en Vinagre Yovinessa doypack 180 gr",
-   "marca": "Yovinessa",
-   "rubro": "Almacén",
-   "categoria": "/Almacen/Aderezos y Encurtidos/Encurtidos/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/170970/Pepinitos-en-Vinagre-Yovinessa-doypack-180-gr-1-15629.jpg?v=638665149728630000",
-   "precio": 4345.0,
-   "unidad": "unidad",
-   "precio_lista": 4345.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/pepinitos-en-vinagre-yovinessa-doypack-180-gr/p"
   },
   "2304180000002": {
    "nombre": "Lengua a la Vinagreta o Provenzal Kg",
@@ -38196,20 +37973,6 @@
    "ofertas": [],
    "link": "https://www.josimar.com.ar/jabon-baja-espuma-para-lavarropas-doy-pack-ala-3lt/p"
   },
-  "7791274000881": {
-   "nombre": "Jabon Liquido para Manos Antibacterial Algabo Doy Pack 300 cc",
-   "marca": "Algabo",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Jabones/Jabones Antisépticos/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/156243/Jabon-Liquido-Para-Manos-Algabo-Antibacterial-Doy-Pack-300Ml-1-1575.jpg?v=637387267604530000",
-   "precio": 2999.0,
-   "unidad": "unidad",
-   "precio_lista": 2999.0,
-   "ofertas": [
-    "¡Todo perfumería con 15% OFF abonando con Visa Credito!"
-   ],
-   "link": "https://www.josimar.com.ar/jabon-liquido-para-manos-algabo-antibacterial-doy-pack-300ml/p"
-  },
   "7791293046136": {
    "nombre": "Jabon Liquido para Manos Nutricion Profunda Dove 220 ml repuesto",
    "marca": "Dove",
@@ -40185,18 +39948,6 @@
    "precio_lista": 1799.0,
    "ofertas": [],
    "link": "https://www.josimar.com.ar/esponja-abrasiva-mortimer-un/p"
-  },
-  "7794440000098": {
-   "nombre": "Esponja Siempre Limpia Virulana",
-   "marca": "Virulana",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas y Guantes/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/160400/Esponja-Siempre-Limpia-Virulana-1-5311.jpg?v=637420144334930000",
-   "precio": 1299.0,
-   "unidad": "unidad",
-   "precio_lista": 1299.0,
-   "ofertas": [],
-   "link": "https://www.josimar.com.ar/esponja-siempre-limpia-virulana/p"
   },
   "7793350000280": {
    "nombre": "Esponja de Brillo Wassington 1U",
@@ -43969,20 +43720,6 @@
     "¡Todo perfumería con 15% OFF abonando con Visa Credito!"
    ],
    "link": "https://www.josimar.com.ar/panales-flexi-comfort-recien-nacido-huggies-34u/p"
-  },
-  "7500435228657": {
-   "nombre": "Pañales Hipoalargenicos XXG Babysan Pampers 8 pads",
-   "marca": "Pampers",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Pañales/Bebes/",
-   "foto": "https://arjosimarprod.vteximg.com.br/arquivos/ids/170020/Pa-ales-Hipoalargenicos-XXG-Babysan-Pampers-8-pads-1-13944.jpg?v=638563845690600000",
-   "precio": 5499.0,
-   "unidad": "unidad",
-   "precio_lista": 5499.0,
-   "ofertas": [
-    "¡Todo perfumería con 15% OFF abonando con Visa Credito!"
-   ],
-   "link": "https://www.josimar.com.ar/panales-hipoalargenicos-xxg-babysan-pampers-8-pads/p"
   },
   "7500435228640": {
    "nombre": "Pañales Hipoalargenicos XG Babysan Pampers 8 pads",

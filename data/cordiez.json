@@ -1,7 +1,7 @@
 {
  "super": "Cordiez",
  "fuente": "https://www.cordiez.com.ar",
- "actualizado": "18/12/2026 14:50",
+ "actualizado": "18/12/2026 17:00",
  "productos": {
   "24018500000": {
    "nombre": "Papa Cepillada X Kg",
@@ -1011,6 +1011,18 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/tomate-larga-vida-x-kg/p"
   },
+  "7798050159177": {
+   "nombre": "Tomate Triturado Cialpil 970 Gr",
+   "marca": "CIALPIL",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Tomate en conservas/Tomates en Conserva/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/160833/Tomate-Triturado-Cialpil-970-Gr-1-3717.jpg?v=637450403475300000",
+   "precio": 1899.0,
+   "unidad": "unidad",
+   "precio_lista": 1899.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/tomate-triturado-cialpil-970-gr/p"
+  },
   "7798138554603": {
    "nombre": "Pure De Tomate Molto 520 Gr",
    "marca": "MOLTO",
@@ -1046,18 +1058,6 @@
    "precio_lista": 2249.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/tomate-triturado-dulcor-960-gr/p"
-  },
-  "7798050159177": {
-   "nombre": "Tomate Triturado Cialpil 970 Gr",
-   "marca": "CIALPIL",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Tomate en conservas/Tomates en Conserva/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/160833/Tomate-Triturado-Cialpil-970-Gr-1-3717.jpg?v=637450403475300000",
-   "precio": 1899.0,
-   "unidad": "unidad",
-   "precio_lista": 1899.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/tomate-triturado-cialpil-970-gr/p"
   },
   "7798433540042": {
    "nombre": "Tomate Triturado De La Familia 970 Cc",
@@ -1155,18 +1155,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/pure-de-tomate-de-la-familia-520-gr/p"
   },
-  "7794000006164": {
-   "nombre": "Ketchup Con Tomate Hellmans 500 Gr",
-   "marca": "HELLMANNS",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aderezos/Aderezos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180181/Ketchup-Con-Tomate-Hellmans-500-Gr-1-14836.jpg?v=638340285692000000",
-   "precio": 4899.0,
-   "unidad": "unidad",
-   "precio_lista": 4899.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/ketchup-con-tomate-hellmans-500-gr-2/p"
-  },
   "7794000006188": {
    "nombre": "Ketchup Con Tomate Hellmans 250 Gr",
    "marca": "HELLMANNS",
@@ -1178,6 +1166,18 @@
    "precio_lista": 2090.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/ketchup-con-tomate-hellmans-250-gr-2/p"
+  },
+  "7794000006164": {
+   "nombre": "Ketchup Con Tomate Hellmans 500 Gr",
+   "marca": "HELLMANNS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aderezos/Aderezos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180181/Ketchup-Con-Tomate-Hellmans-500-Gr-1-14836.jpg?v=638340285692000000",
+   "precio": 4899.0,
+   "unidad": "unidad",
+   "precio_lista": 4899.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/ketchup-con-tomate-hellmans-500-gr-2/p"
   },
   "7790580146115": {
    "nombre": "Pure De Tomate Tetra Brik Arcor 520 Gr",
@@ -2606,7 +2606,7 @@
    "marca": "GRANJA DEL SOL",
    "rubro": "Congelados",
    "categoria": "/Congelados/CONGELADOS VEGETALES/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180908/ESPINACA-G-DEL-SOL-1-16190.jpg?v=638375817661470000",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189851/6b2589751c06b4b8cde62c13.jpg?v=639332190153800000",
    "precio": 5499.0,
    "unidad": "unidad",
    "precio_lista": 5499.0,
@@ -2882,7 +2882,7 @@
    "marca": "GRANJA DEL SOL",
    "rubro": "Congelados",
    "categoria": "/Congelados/CONGELADOS VEGETALES/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/168722/Choclo-Desgranado-Granja-De-Sol-300-gr-1-10451.jpg?v=637804713885570000",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189850/6b2589751c06b4b8cde62c12.jpg?v=639332190098070000",
    "precio": 3799.0,
    "unidad": "unidad",
    "precio_lista": 3799.0,
@@ -3237,6 +3237,18 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/jugo-en-polvo-naranja-banana-rinde-dos-13-gr/p"
   },
+  "24007800000": {
+   "nombre": "Manzana Roja X Kg",
+   "marca": "SIN MARCA",
+   "rubro": "Verdulería",
+   "categoria": "/Frutas y Verduras/Frutas/Frutas/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/155538/MANZANA-DELICIOSA-BTO19-1-5625.jpg?v=637432147490500000",
+   "precio": 4299.0,
+   "unidad": "kg",
+   "precio_lista": 4299.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/manzana-roja-x-kg/p"
+  },
   "1240083000002": {
    "nombre": "Manzana Verde X Kg",
    "marca": "SIN MARCA",
@@ -3249,17 +3261,17 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/manzana-verde-x-kg/p"
   },
-  "24007800000": {
-   "nombre": "Manzana Roja X Kg",
-   "marca": "SIN MARCA",
-   "rubro": "Verdulería",
-   "categoria": "/Frutas y Verduras/Frutas/Frutas/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/155538/MANZANA-DELICIOSA-BTO19-1-5625.jpg?v=637432147490500000",
-   "precio": 4299.0,
-   "unidad": "kg",
-   "precio_lista": 4299.0,
+  "7790895647017": {
+   "nombre": "Jugo De Manzana Cepita 1 Lt",
+   "marca": "CEPITA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Jugos listos p beber/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/162433/Jugo-de-Manzana-Cepita-1-Lt-1-4948.jpg?v=637484957914330000",
+   "precio": 2690.0,
+   "unidad": "unidad",
+   "precio_lista": 2690.0,
    "ofertas": [],
-   "link": "https://www.cordiez.com.ar/manzana-roja-x-kg/p"
+   "link": "https://www.cordiez.com.ar/jugo-de-manzana-cepita-1-lt/p"
   },
   "7790139003258": {
    "nombre": "Vinagre De Manzana Casalta 500 Cc",
@@ -3297,18 +3309,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/gaseosa-manzana-fanta-2500-cc/p"
   },
-  "7790895647017": {
-   "nombre": "Jugo De Manzana Cepita 1 Lt",
-   "marca": "CEPITA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Jugos listos p beber/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/162433/Jugo-de-Manzana-Cepita-1-Lt-1-4948.jpg?v=637484957914330000",
-   "precio": 2690.0,
-   "unidad": "unidad",
-   "precio_lista": 2690.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/jugo-de-manzana-cepita-1-lt/p"
-  },
   "7790895643743": {
    "nombre": "Jugo De Manzana Ades 200 Cc",
    "marca": "ADES",
@@ -3344,6 +3344,30 @@
    "precio_lista": 1529.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/pure-de-manzana-zummy-110-gr/p"
+  },
+  "7791819000581": {
+   "nombre": "Shampoo De Manzana Primer Precio 950 Cc",
+   "marca": "PRIMER PRECIO",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189524/6b214607f653bcb6b5c09109.jpg?v=639329395961500000",
+   "precio": 2849.0,
+   "unidad": "unidad",
+   "precio_lista": 2849.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/shampoo-de-manzana-primer-precio-950-cc/p"
+  },
+  "7790895640452": {
+   "nombre": "Agua Saborizada Manzana Aquarius 500 Cc",
+   "marca": "AQUARIUS",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Agua Saborizada/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/176637/Agua-Saborizada-Manzana-Aquarius-500-Cc-1-14363.jpg?v=638056137676530000",
+   "precio": 1799.0,
+   "unidad": "unidad",
+   "precio_lista": 1799.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/agua-saborizada-manzana-aquarius-500-cc/p"
   },
   "7791819001458": {
    "nombre": "Acondicionador Manzana Primer Precio 950 Cc",
@@ -3382,30 +3406,6 @@
    "precio_lista": 1899.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/bebida-isotonica-manzana-gatorade-500-cc/p"
-  },
-  "7791819000581": {
-   "nombre": "Shampoo De Manzana Primer Precio 950 Cc",
-   "marca": "PRIMER PRECIO",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189524/6b214607f653bcb6b5c09109.jpg?v=639329395961500000",
-   "precio": 2849.0,
-   "unidad": "unidad",
-   "precio_lista": 2849.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/shampoo-de-manzana-primer-precio-950-cc/p"
-  },
-  "7790895640452": {
-   "nombre": "Agua Saborizada Manzana Aquarius 500 Cc",
-   "marca": "AQUARIUS",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Agua Saborizada/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/176637/Agua-Saborizada-Manzana-Aquarius-500-Cc-1-14363.jpg?v=638056137676530000",
-   "precio": 1799.0,
-   "unidad": "unidad",
-   "precio_lista": 1799.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/agua-saborizada-manzana-aquarius-500-cc/p"
   },
   "7798062543919": {
    "nombre": "Agua Saborizada Manzana Brio 15 Lt",
@@ -3587,6 +3587,30 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/jugo-en-polvo-manzana-verao-7-gr/p"
   },
+  "7791913000128": {
+   "nombre": "Agua Saborizada Manzana Sin Gas Livra 1.5 Lt",
+   "marca": "LIVRA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Agua Saborizada/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/156934/AGUA-LIVRA-MANZANA-1-540.jpg?v=637432171734500000",
+   "precio": 1499.0,
+   "unidad": "unidad",
+   "precio_lista": 1499.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/agua-saborizada-manzana-sin-gas-livra-1-5-lt/p"
+  },
+  "7622201703080": {
+   "nombre": "Jugo En Polvo Manzana Deliciosa Clight 7 Gr",
+   "marca": "CLIGHT",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Jugos en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189005/Jugo-En-Polvo-Manzana-Deliciosa-Clight-7-Gr-1-14971.jpg?v=639150825702670000",
+   "precio": 609.0,
+   "unidad": "unidad",
+   "precio_lista": 609.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/jugo-en-polvo-manzana-deliciosa-clight-7-gr/p"
+  },
   "7790895643835": {
    "nombre": "Jugo Listo Manzana Multi Ades 1 L T",
    "marca": "ADES",
@@ -3658,30 +3682,6 @@
    "precio_lista": 3549.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/agua-saborizada-manzana-sin-gas-aquarius-1-5-lt/p"
-  },
-  "7791913000128": {
-   "nombre": "Agua Saborizada Manzana Sin Gas Livra 1.5 Lt",
-   "marca": "LIVRA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Agua Saborizada/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/156934/AGUA-LIVRA-MANZANA-1-540.jpg?v=637432171734500000",
-   "precio": 1499.0,
-   "unidad": "unidad",
-   "precio_lista": 1499.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/agua-saborizada-manzana-sin-gas-livra-1-5-lt/p"
-  },
-  "7622201703080": {
-   "nombre": "Jugo En Polvo Manzana Deliciosa Clight 7 Gr",
-   "marca": "CLIGHT",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Jugos en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189005/Jugo-En-Polvo-Manzana-Deliciosa-Clight-7-Gr-1-14971.jpg?v=639150825702670000",
-   "precio": 609.0,
-   "unidad": "unidad",
-   "precio_lista": 609.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/jugo-en-polvo-manzana-deliciosa-clight-7-gr/p"
   },
   "7793759000010": {
    "nombre": "Agua Saborizada Manzana Sin Gas Rumipal 1.5 Lt",
@@ -3814,6 +3814,78 @@
    "precio_lista": 2849.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/gaseosa-naranja-crush-3000-cc/p"
+  },
+  "7790895646560": {
+   "nombre": "Jugo De Naranja Cepita 1 Lt",
+   "marca": "CEPITA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Jugos listos p beber/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/162428/Jugo-de-Naranja-Cepita-1-Lt-1-4949.jpg?v=637484885950530000",
+   "precio": 2690.0,
+   "unidad": "unidad",
+   "precio_lista": 2690.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/jugo-de-naranja-cepita-1-lt/p"
+  },
+  "7798290580052": {
+   "nombre": "Jugo De Naranja Tutti 200 Cc",
+   "marca": "TUTTI",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Jugos listos p beber/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188814/Jugo-De-Naranja-Tutti-200-Cc-1-4748.jpg?v=639075441708230000",
+   "precio": 559.0,
+   "unidad": "unidad",
+   "precio_lista": 559.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/jugo-de-naranja-tutti-200-cc/p"
+  },
+  "7795933703243": {
+   "nombre": "Champagne Naranja Fresita 750 Cc",
+   "marca": "FRESITA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Espumantes y Sidras/Champagne Vino Espu/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188657/Champagne-Naranja-Fresita-750-Cc-1-23703.jpg?v=639051465837130000",
+   "precio": 9889.0,
+   "unidad": "unidad",
+   "precio_lista": 9889.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/champagne-naranja-fresita-750-cc/p"
+  },
+  "7790895641794": {
+   "nombre": "Jugo De Naranja Cepita 330 Cc",
+   "marca": "CEPITA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Jugos listos p beber/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183684/JUGO-CEPITA-NARANJA-BOT-1-19938.jpg?v=638497641766170000",
+   "precio": 1499.0,
+   "unidad": "unidad",
+   "precio_lista": 1499.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/jugo-de-naranja-cepita-330-cc/p"
+  },
+  "7791150019112": {
+   "nombre": "Budin Naranja Stainhauser 250 Gr",
+   "marca": "STEINHAUSER",
+   "rubro": "Verdulería",
+   "categoria": "/Navidad/Pan dulce y budines/Pan dulce y budines/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/159319/BUDIN-STEINHAUSER-NARANJA-1-2911.jpg?v=637436575039900000",
+   "precio": 4019.0,
+   "unidad": "unidad",
+   "precio_lista": 4019.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/budin-naranja-stainhauser-250-gr/p"
+  },
+  "7791071000046": {
+   "nombre": "Mermelada De Naranja Raulito  750 Gr",
+   "marca": "RAULITO",
+   "rubro": "Almacén",
+   "categoria": "/Desayuno y Merienda/Dulces y Jaleas/Mermeladas en potes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/160242/Mermelada-Raulito-Naranja-750-Grs-1-1052.jpg?v=637450400701800000",
+   "precio": 3669.0,
+   "unidad": "unidad",
+   "precio_lista": 3669.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/mermelada-de-naranja-raulito-750-gr/p"
   },
   "7792222002827": {
    "nombre": "Pastillas Naranja Drf 23 Gr",
@@ -3962,78 +4034,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/gaseosa-naranja-fanta-500-cc/p"
   },
-  "7790895646560": {
-   "nombre": "Jugo De Naranja Cepita 1 Lt",
-   "marca": "CEPITA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Jugos listos p beber/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/162428/Jugo-de-Naranja-Cepita-1-Lt-1-4949.jpg?v=637484885950530000",
-   "precio": 2690.0,
-   "unidad": "unidad",
-   "precio_lista": 2690.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/jugo-de-naranja-cepita-1-lt/p"
-  },
-  "7798290580052": {
-   "nombre": "Jugo De Naranja Tutti 200 Cc",
-   "marca": "TUTTI",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Jugos listos p beber/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188814/Jugo-De-Naranja-Tutti-200-Cc-1-4748.jpg?v=639075441708230000",
-   "precio": 559.0,
-   "unidad": "unidad",
-   "precio_lista": 559.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/jugo-de-naranja-tutti-200-cc/p"
-  },
-  "7795933703243": {
-   "nombre": "Champagne Naranja Fresita 750 Cc",
-   "marca": "FRESITA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Espumantes y Sidras/Champagne Vino Espu/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188657/Champagne-Naranja-Fresita-750-Cc-1-23703.jpg?v=639051465837130000",
-   "precio": 9889.0,
-   "unidad": "unidad",
-   "precio_lista": 9889.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/champagne-naranja-fresita-750-cc/p"
-  },
-  "7790895641794": {
-   "nombre": "Jugo De Naranja Cepita 330 Cc",
-   "marca": "CEPITA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Jugos listos p beber/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183684/JUGO-CEPITA-NARANJA-BOT-1-19938.jpg?v=638497641766170000",
-   "precio": 1499.0,
-   "unidad": "unidad",
-   "precio_lista": 1499.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/jugo-de-naranja-cepita-330-cc/p"
-  },
-  "7791150019112": {
-   "nombre": "Budin Naranja Stainhauser 250 Gr",
-   "marca": "STEINHAUSER",
-   "rubro": "Verdulería",
-   "categoria": "/Navidad/Pan dulce y budines/Pan dulce y budines/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/159319/BUDIN-STEINHAUSER-NARANJA-1-2911.jpg?v=637436575039900000",
-   "precio": 4019.0,
-   "unidad": "unidad",
-   "precio_lista": 4019.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/budin-naranja-stainhauser-250-gr/p"
-  },
-  "7791071000046": {
-   "nombre": "Mermelada De Naranja Raulito  750 Gr",
-   "marca": "RAULITO",
-   "rubro": "Almacén",
-   "categoria": "/Desayuno y Merienda/Dulces y Jaleas/Mermeladas en potes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/160242/Mermelada-Raulito-Naranja-750-Grs-1-1052.jpg?v=637450400701800000",
-   "precio": 3669.0,
-   "unidad": "unidad",
-   "precio_lista": 3669.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/mermelada-de-naranja-raulito-750-gr/p"
-  },
   "7791813420156": {
    "nombre": "Gaseosa Naranja Mirinda 500 Cc",
    "marca": "MIRINDA",
@@ -4154,66 +4154,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/jugo-listo-naranja-cepita-200-cc/p"
   },
-  "7791913000951": {
-   "nombre": "Jugo Listo Naranja Saldan 1.5 Lt",
-   "marca": "SALDAN",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Jugos para diluir/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185724/Jugo-Listo-Naranja-Saldan-1-5-Lt-1-39.jpg?v=638654889676900000",
-   "precio": 1999.0,
-   "unidad": "unidad",
-   "precio_lista": 1999.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/jugo-listo-naranja-saldan-1-5-lt/p"
-  },
-  "7790895003325": {
-   "nombre": "Agua Saborizada Naranja Aquarius 2.25 Lt",
-   "marca": "AQUARIUS",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Agua Saborizada/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157820/AGUA-AQUARIUS-NARANJA-1-3017.jpg?v=637432184469600000",
-   "precio": 4599.0,
-   "unidad": "unidad",
-   "precio_lista": 4599.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/agua-saborizada-naranja-aquarius-2-25-lt/p"
-  },
-  "7790070432988": {
-   "nombre": "Bizcochuelo Exquisita Naranja x 540 Grs",
-   "marca": "EXQUISITA",
-   "rubro": "Verdulería",
-   "categoria": "/Repostería/Reposteros/Bizcochuelos y tartas/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181884/BIZCOCHUELO-EXQUISITA-NARANJA-1-19549.jpg?v=638440617669670000",
-   "precio": 4229.0,
-   "unidad": "unidad",
-   "precio_lista": 4229.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/bizcochuelo-exquisita-naranja/p"
-  },
-  "7798085681452": {
-   "nombre": "Jugo Naranja Tetra Citric 500 Cc",
-   "marca": "CITRIC",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Jugos listos p beber/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/169397/Jugo-Naranja-Tetra-Citric-500-Cc-1-10782.jpg?v=637825990055100000",
-   "precio": 3899.0,
-   "unidad": "unidad",
-   "precio_lista": 3899.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/jugo-naranja-tetra-citric-500-cc/p"
-  },
-  "7790895641213": {
-   "nombre": "Agua Saborizada Naranja  Aquarius 500 Cc",
-   "marca": "AQUARIUS",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Agua Saborizada/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/168569/Agua-Saborizada-Naranja-Aquarius-500-Cc-1-10254.jpg?v=637795965822000000",
-   "precio": 1799.0,
-   "unidad": "unidad",
-   "precio_lista": 1799.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/agua-saborizada-naranja-aquarius-500-cc/p"
-  },
   "7622201735340": {
    "nombre": "Jugo En Polvo Naranja Dulce Sobre Tang",
    "marca": "TANG",
@@ -4285,6 +4225,66 @@
    "precio_lista": 825.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/jugo-de-soja-naranja-ades-200-cc/p"
+  },
+  "7791913000951": {
+   "nombre": "Jugo Listo Naranja Saldan 1.5 Lt",
+   "marca": "SALDAN",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Jugos para diluir/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185724/Jugo-Listo-Naranja-Saldan-1-5-Lt-1-39.jpg?v=638654889676900000",
+   "precio": 1999.0,
+   "unidad": "unidad",
+   "precio_lista": 1999.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/jugo-listo-naranja-saldan-1-5-lt/p"
+  },
+  "7790895003325": {
+   "nombre": "Agua Saborizada Naranja Aquarius 2.25 Lt",
+   "marca": "AQUARIUS",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Agua Saborizada/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157820/AGUA-AQUARIUS-NARANJA-1-3017.jpg?v=637432184469600000",
+   "precio": 4599.0,
+   "unidad": "unidad",
+   "precio_lista": 4599.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/agua-saborizada-naranja-aquarius-2-25-lt/p"
+  },
+  "7790070432988": {
+   "nombre": "Bizcochuelo Exquisita Naranja x 540 Grs",
+   "marca": "EXQUISITA",
+   "rubro": "Verdulería",
+   "categoria": "/Repostería/Reposteros/Bizcochuelos y tartas/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181884/BIZCOCHUELO-EXQUISITA-NARANJA-1-19549.jpg?v=638440617669670000",
+   "precio": 4229.0,
+   "unidad": "unidad",
+   "precio_lista": 4229.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/bizcochuelo-exquisita-naranja/p"
+  },
+  "7798085681452": {
+   "nombre": "Jugo Naranja Tetra Citric 500 Cc",
+   "marca": "CITRIC",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Jugos listos p beber/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/169397/Jugo-Naranja-Tetra-Citric-500-Cc-1-10782.jpg?v=637825990055100000",
+   "precio": 3899.0,
+   "unidad": "unidad",
+   "precio_lista": 3899.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/jugo-naranja-tetra-citric-500-cc/p"
+  },
+  "7790895641213": {
+   "nombre": "Agua Saborizada Naranja  Aquarius 500 Cc",
+   "marca": "AQUARIUS",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Agua Saborizada/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/168569/Agua-Saborizada-Naranja-Aquarius-500-Cc-1-10254.jpg?v=637795965822000000",
+   "precio": 1799.0,
+   "unidad": "unidad",
+   "precio_lista": 1799.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/agua-saborizada-naranja-aquarius-500-cc/p"
   },
   "7791913000531": {
    "nombre": "Agua Saborizada Naranja Livra 1.5 Lt",
@@ -4754,18 +4754,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/mandarina-especial-x-kg/p"
   },
-  "7622201733865": {
-   "nombre": "Jugo En Polvo Mandarina Sobre Tang 15 Gr",
-   "marca": "TANG",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Jugos en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/186476/Jugo-En-Polvo-Mandarina-Sobre-Tang-15-Gr-1-22078.jpg?v=638839569666830000",
-   "precio": 369.0,
-   "unidad": "unidad",
-   "precio_lista": 369.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/jugo-en-polvo-mandarina-sobre-tang-15-gr/p"
-  },
   "7622201704148": {
    "nombre": "Jugo En Polvo Mandarina Clight 8 Gr",
    "marca": "CLIGHT",
@@ -4777,6 +4765,18 @@
    "precio_lista": 609.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/jugo-en-polvo-mandarina-clight-8-gr/p"
+  },
+  "7622201733865": {
+   "nombre": "Jugo En Polvo Mandarina Sobre Tang 15 Gr",
+   "marca": "TANG",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Jugos en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/186476/Jugo-En-Polvo-Mandarina-Sobre-Tang-15-Gr-1-22078.jpg?v=638839569666830000",
+   "precio": 369.0,
+   "unidad": "unidad",
+   "precio_lista": 369.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/jugo-en-polvo-mandarina-sobre-tang-15-gr/p"
   },
   "240069": {
    "nombre": "Limon Especial X Kg",
@@ -8180,7 +8180,7 @@
    "marca": "SAN ANTONIO",
    "rubro": "Carnicería",
    "categoria": "/Carnes/Chacinados y Embutidos/Carne en embutidos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/172631/Salchicha-Copetin-Envasado-San-Antonio-1-Kg-1-13030.jpg?v=637932369734500000",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189697/6b2576f184e95b2e775a40bb.jpg?v=639332142607170000",
    "precio": 24479.0,
    "unidad": "kg",
    "precio_lista": 24479.0,
@@ -8976,7 +8976,7 @@
    "marca": "NOVARA",
    "rubro": "Carnicería",
    "categoria": "/Carnes/Carnes Vacunas/Carnes vacunas especiales/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/174951/BIFE-DE-CHORIZO-ESPECIAL-NOVARA-1-13447.jpg?v=637995441663130000",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189699/6b2576f184e95b2e775a40bc.jpg?v=639332142794900000",
    "precio": 36999.0,
    "unidad": "kg",
    "precio_lista": 36999.0,
@@ -9151,30 +9151,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/palitos-de-pollo-swift-260-gr/p"
   },
-  "7790580149963": {
-   "nombre": "Ramen Sabor Pollo Arcor 70 Gr",
-   "marca": "ARCOR",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Arroz/Arroces Especiales/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/186819/Ramen-Sabor-Pollo-Arcor-70-Gr-1-22853.jpg?v=638997789716930000",
-   "precio": 1339.0,
-   "unidad": "unidad",
-   "precio_lista": 1339.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/ramen-sabor-pollo-arcor-70-gr/p"
-  },
-  "7798357290177": {
-   "nombre": "Tarta De Pollo Don Carmelo 1 Un",
-   "marca": "DON CARMELO",
-   "rubro": "Congelados",
-   "categoria": "/Congelados/CONGELADOS COMIDAS/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188868/Tarta-De-Pollo-Don-Caramelo-1-Un-1-24218.jpg?v=639076305753870000",
-   "precio": 10989.0,
-   "unidad": "unidad",
-   "precio_lista": 10989.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/tarta-de-pollo-don-carmelo-1-un/p"
-  },
   "7791664000644": {
    "nombre": "Ravioles Pollo La Italiana 500 Gr",
    "marca": "LA ITALIANA",
@@ -9198,6 +9174,30 @@
    "precio_lista": 9329.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/tarta-de-pollo-lo-de-jacinto-350-gr/p"
+  },
+  "7790580149963": {
+   "nombre": "Ramen Sabor Pollo Arcor 70 Gr",
+   "marca": "ARCOR",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Arroz/Arroces Especiales/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/186819/Ramen-Sabor-Pollo-Arcor-70-Gr-1-22853.jpg?v=638997789716930000",
+   "precio": 1339.0,
+   "unidad": "unidad",
+   "precio_lista": 1339.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/ramen-sabor-pollo-arcor-70-gr/p"
+  },
+  "7798357290177": {
+   "nombre": "Tarta De Pollo Don Carmelo 1 Un",
+   "marca": "DON CARMELO",
+   "rubro": "Congelados",
+   "categoria": "/Congelados/CONGELADOS COMIDAS/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188868/Tarta-De-Pollo-Don-Caramelo-1-Un-1-24218.jpg?v=639076305753870000",
+   "precio": 10989.0,
+   "unidad": "unidad",
+   "precio_lista": 10989.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/tarta-de-pollo-don-carmelo-1-un/p"
   },
   "7790360982445": {
    "nombre": "Bocaditos Pollo Swift Kids 400 Gr",
@@ -9275,18 +9275,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/nuggets-de-pollo-congelados-paladini-380-gr/p"
   },
-  "7798185410143": {
-   "nombre": "Arrollado Pollo Feteado Nuevo Munich 100 Gr",
-   "marca": "NUEVO MUNICH",
-   "rubro": "Fiambrería",
-   "categoria": "/Fiambres y Quesos/Fiambres/Fiambres feteados/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/184911/Arrollado-Pollo-Feteado-Nuevo-Munich-100-Gr-1-20862.jpg?v=638575401639370000",
-   "precio": 3725.0,
-   "unidad": "unidad",
-   "precio_lista": 3725.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/arrollado-pollo-feteado-nuevo-munich-100-gr/p"
-  },
   "210702": {
    "nombre": "Medallones De Pollo Jamon Y Queso X Kg",
    "marca": "SIN MARCA",
@@ -9310,6 +9298,18 @@
    "precio_lista": 1579.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/caldo-en-sobre-mix-de-pollo-knorr-4-un/p"
+  },
+  "7798185410143": {
+   "nombre": "Arrollado Pollo Feteado Nuevo Munich 100 Gr",
+   "marca": "NUEVO MUNICH",
+   "rubro": "Fiambrería",
+   "categoria": "/Fiambres y Quesos/Fiambres/Fiambres feteados/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/184911/Arrollado-Pollo-Feteado-Nuevo-Munich-100-Gr-1-20862.jpg?v=638575401639370000",
+   "precio": 3725.0,
+   "unidad": "unidad",
+   "precio_lista": 3725.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/arrollado-pollo-feteado-nuevo-munich-100-gr/p"
   },
   "21071400000": {
    "nombre": "Bocaditos De Pollo Jamon Y Queso X Kg",
@@ -9467,6 +9467,18 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/ravioles-verdura-y-pollo-lo-de-jacinto-600-gr/p"
   },
+  "7791416066096": {
+   "nombre": "Alimento Para Gatos Pollo y Leche Raza 1 Kg",
+   "marca": "RAZA",
+   "rubro": "Mascotas",
+   "categoria": "/Mascotas/Alimento para Gatos/Alimento para gatos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/175749/Alimento-Para-Gatos-Pollo-y-Leche-Raza-1-Kg-1-14207.jpg?v=638023089685070000",
+   "precio": 3979.0,
+   "unidad": "unidad",
+   "precio_lista": 3979.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/alimento-para-gatos-pollo-y-leche-raza-1-kg/p"
+  },
   "8445290585042": {
    "nombre": "Alimento Para Gatos Carne Y Pollo Gati 3 Kg",
    "marca": "GATI",
@@ -9490,18 +9502,6 @@
    "precio_lista": 1629.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/alimento-para-perros-en-sobre-pollo-adulto-pedigree-100-gr/p"
-  },
-  "7791416066096": {
-   "nombre": "Alimento Para Gatos Pollo y Leche Raza 1 Kg",
-   "marca": "RAZA",
-   "rubro": "Mascotas",
-   "categoria": "/Mascotas/Alimento para Gatos/Alimento para gatos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/175749/Alimento-Para-Gatos-Pollo-y-Leche-Raza-1-Kg-1-14207.jpg?v=638023089685070000",
-   "precio": 3979.0,
-   "unidad": "unidad",
-   "precio_lista": 3979.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/alimento-para-gatos-pollo-y-leche-raza-1-kg/p"
   },
   "7794000005853": {
    "nombre": "Sopa Pollo con Fideos Dedalitos Integrales Knorr 80 Gr",
@@ -10048,7 +10048,7 @@
    "marca": "CABANAS DEL SUR",
    "rubro": "Carnicería",
    "categoria": "/Carnes/Cerdo/Carne porcina/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/171059/Patita-De-Cerdo-Caba-as-Del-Sur-1Kg-1-10296.jpg?v=637886577825030000",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189696/6b2576f184e95b2e775a40bd.jpg?v=639332142606370000",
    "precio": 2789.0,
    "unidad": "kg",
    "precio_lista": 2789.0,
@@ -10680,18 +10680,6 @@
    "precio_lista": 45809.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/salchicha-hungara-nuevo-munich-x-kg/p"
-  },
-  "23053700000": {
-   "nombre": "Salchicha Tipo Viena Nuevo Munich X Kg",
-   "marca": "NUEVO MUNICH",
-   "rubro": "Fiambrería",
-   "categoria": "/Fiambres y Quesos/Fiambres/Fiambres en pieza/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/174217/Salchicha-Tipo-Viena-Nuevo-Munich-X-Kg-1-10884.jpg?v=637974813659400000",
-   "precio": 35229.0,
-   "unidad": "kg",
-   "precio_lista": 35229.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/salchicha-tipo-viena-nuevo-munich-x-kg/p"
   },
   "7790360026002": {
    "nombre": "Salchichas La Blanca 6 Un",
@@ -12180,18 +12168,6 @@
    "precio_lista": 3549.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/pan-frances-1-un-3/p"
-  },
-  "1220593000006": {
-   "nombre": "Pan Frances X Kg",
-   "marca": "SIN MARCA",
-   "rubro": "Panadería",
-   "categoria": "/Panadería/Panadería/Panificados Cordiez elaborados/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188897/Pan-Frances-X-Kg-1-22883.jpg?v=639076521713630000",
-   "precio": 4629.0,
-   "unidad": "kg",
-   "precio_lista": 4629.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/pan-frances-x-kg-3/p"
   },
   "1220101000009": {
    "nombre": "Pan De Salvado 1 Un",
@@ -14401,6 +14377,18 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/dulce-de-leche-ser-pote/p"
   },
+  "7798060850095": {
+   "nombre": "Crema De Leche Tonadita 200 Cc",
+   "marca": "TONADITA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Cremas/Cremas de leche/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/159483/CREMA-DE-LECHE-TONADITA-1-4757.jpg?v=637436576662900000",
+   "precio": 1999.0,
+   "unidad": "unidad",
+   "precio_lista": 1999.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/crema-de-leche-tonadita-200-cc-2/p"
+  },
   "7790897000124": {
    "nombre": "Crema De Leche Windy 200 Gr",
    "marca": "WINDY",
@@ -14485,18 +14473,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/crema-de-leche-manfrey-350-cc/p"
   },
-  "7798060850095": {
-   "nombre": "Crema De Leche Tonadita 200 Cc",
-   "marca": "TONADITA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Cremas/Cremas de leche/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/159483/CREMA-DE-LECHE-TONADITA-1-4757.jpg?v=637436576662900000",
-   "precio": 1999.0,
-   "unidad": "unidad",
-   "precio_lista": 1999.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/crema-de-leche-tonadita-200-cc-2/p"
-  },
   "7798060850101": {
    "nombre": "Crema De Leche Tonadita 350 Cc",
    "marca": "TONADITA",
@@ -14521,6 +14497,114 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/dulce-de-leche-tonadita-400-gr-2/p"
   },
+  "7794820903520": {
+   "nombre": "Leche Entera Fransafe Uat 1 Lt",
+   "marca": "FRANSAFE",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches larga vida/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/186637/Leche-Entera-Fransafe-Uat-1-Lt-1-22947.jpg?v=638957937674800000",
+   "precio": 1599.0,
+   "unidad": "unidad",
+   "precio_lista": 1599.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-entera-fransafe-uat-1-lt/p"
+  },
+  "7791337008403": {
+   "nombre": "Leche Chocolatada La Serenisima 1000 Cc",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches larga vida/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/182593/Leche-Chocolatada-La-Serenisima-1000-Cc-1-18472.jpg?v=638457789734670000",
+   "precio": 3959.0,
+   "unidad": "unidad",
+   "precio_lista": 3959.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-chocolatada-la-serenisima-1000-cc/p"
+  },
+  "7794820903100": {
+   "nombre": "Leche Entera Milkaut Flexicap 1 Lt",
+   "marca": "MILKAUT",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches larga vida/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181097/Leche-Entera-Milkaut-Flexicap-1-Lt-1-16575.jpg?v=638393961662530000",
+   "precio": 1979.0,
+   "unidad": "unidad",
+   "precio_lista": 1979.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-entera-milkaut-flexicap-1-lt/p"
+  },
+  "7790070417916": {
+   "nombre": "Postre Dulce De Leche Exquisita 80 Gr",
+   "marca": "EXQUISITA",
+   "rubro": "Lácteos",
+   "categoria": "/Repostería/Postres Flanes y Gelatinas/Postres/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/175258/Postre-Dulce-De-Leche-Exquisita-80-Gr-1-13618.jpg?v=638006889778830000",
+   "precio": 1389.0,
+   "unidad": "unidad",
+   "precio_lista": 1389.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/postre-dulce-de-leche-exquisita-80-gr/p"
+  },
+  "7791058010754": {
+   "nombre": "Dulce De Leche Granja De Oro 400 Gr",
+   "marca": "GRANJA DE ORO",
+   "rubro": "Almacén",
+   "categoria": "/Desayuno y Merienda/Dulces y Jaleas/Dulces de leche/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/184508/Dulce-De-Leche-Granja-De-Oro-400-Gr-1-2401.jpg?v=638525073648600000",
+   "precio": 2279.0,
+   "unidad": "unidad",
+   "precio_lista": 2279.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/dulce-de-leche-granja-de-oro-400-gr/p"
+  },
+  "7790742011701": {
+   "nombre": "Crema De Leche La Serenisima 200 Cc",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Cremas/Cremas de leche/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185195/Crema-de-Leche-La-Seren-sima-200-Cc-1-6544.jpg?v=638605533687400000",
+   "precio": 3719.0,
+   "unidad": "unidad",
+   "precio_lista": 3719.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/crema-de-leche-la-serenisima-200-cc-2/p"
+  },
+  "8445290900654": {
+   "nombre": "Leche Condensada Organica Nestle 395 Gr",
+   "marca": "NESTLE",
+   "rubro": "Lácteos",
+   "categoria": "/Repostería/Reposteros/Cubretortas/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183116/Leche-Condensada-Organica-Nestle-395-Gr-1-18536.jpg?v=638482845663870000",
+   "precio": 4279.0,
+   "unidad": "unidad",
+   "precio_lista": 4279.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-condensada-organica-nestle-395-gr/p"
+  },
+  "7792410008006": {
+   "nombre": "Licor Dulce De Leche Cusenier 700 Cc",
+   "marca": "SIN MARCA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Bebidas Blancas y Licores/Licores/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/182179/Licor-Dulce-De-Leche-Cusenier-700-Cc-1-16789.jpg?v=638446557730830000",
+   "precio": 10499.0,
+   "unidad": "unidad",
+   "precio_lista": 10499.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/licor-dulce-de-leche-cusenier-700-cc/p"
+  },
+  "7790380022107": {
+   "nombre": "Chocolate Dulce De Leche Toke 60 Gr",
+   "marca": "GEORGALOS",
+   "rubro": "Lácteos",
+   "categoria": "/Kiosco/Chocolates/Chocolates/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/164268/CHOCOLATE-GEORGALOS-TOKE-DULCE-DE-LECHE-1-6974.jpg?v=637594758127300000",
+   "precio": 1179.0,
+   "unidad": "unidad",
+   "precio_lista": 1179.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/chocolate-dulce-de-leche-toke-60-gr/p"
+  },
   "7790897102255": {
    "nombre": "Dulce De Leche Familiar Windy 375 Gr",
    "marca": "WINDY",
@@ -14539,9 +14623,9 @@
    "rubro": "Lácteos",
    "categoria": "/Lácteos/Cremas/Cremas de leche/",
    "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/182996/Crema-De-Leche-Pasteurizada-Manfrey-200-Cc-1-2855.jpg?v=638482089677270000",
-   "precio": 2790.0,
+   "precio": 2390.0,
    "unidad": "unidad",
-   "precio_lista": 2790.0,
+   "precio_lista": 2390.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/crema-de-leche-pasteurizada-manfrey-200-cc/p"
   },
@@ -14748,114 +14832,6 @@
    "precio_lista": 23389.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/bocaditos-de-dulce-de-leche-tronador-x-kg/p"
-  },
-  "7794820903520": {
-   "nombre": "Leche Entera Fransafe Uat 1 Lt",
-   "marca": "FRANSAFE",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/186637/Leche-Entera-Fransafe-Uat-1-Lt-1-22947.jpg?v=638957937674800000",
-   "precio": 1599.0,
-   "unidad": "unidad",
-   "precio_lista": 1599.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-entera-fransafe-uat-1-lt/p"
-  },
-  "7791337008403": {
-   "nombre": "Leche Chocolatada La Serenisima 1000 Cc",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/182593/Leche-Chocolatada-La-Serenisima-1000-Cc-1-18472.jpg?v=638457789734670000",
-   "precio": 3959.0,
-   "unidad": "unidad",
-   "precio_lista": 3959.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-chocolatada-la-serenisima-1000-cc/p"
-  },
-  "7794820903100": {
-   "nombre": "Leche Entera Milkaut Flexicap 1 Lt",
-   "marca": "MILKAUT",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181097/Leche-Entera-Milkaut-Flexicap-1-Lt-1-16575.jpg?v=638393961662530000",
-   "precio": 1979.0,
-   "unidad": "unidad",
-   "precio_lista": 1979.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-entera-milkaut-flexicap-1-lt/p"
-  },
-  "7790070417916": {
-   "nombre": "Postre Dulce De Leche Exquisita 80 Gr",
-   "marca": "EXQUISITA",
-   "rubro": "Lácteos",
-   "categoria": "/Repostería/Postres Flanes y Gelatinas/Postres/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/175258/Postre-Dulce-De-Leche-Exquisita-80-Gr-1-13618.jpg?v=638006889778830000",
-   "precio": 1389.0,
-   "unidad": "unidad",
-   "precio_lista": 1389.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/postre-dulce-de-leche-exquisita-80-gr/p"
-  },
-  "7791058010754": {
-   "nombre": "Dulce De Leche Granja De Oro 400 Gr",
-   "marca": "GRANJA DE ORO",
-   "rubro": "Almacén",
-   "categoria": "/Desayuno y Merienda/Dulces y Jaleas/Dulces de leche/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/184508/Dulce-De-Leche-Granja-De-Oro-400-Gr-1-2401.jpg?v=638525073648600000",
-   "precio": 2279.0,
-   "unidad": "unidad",
-   "precio_lista": 2279.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/dulce-de-leche-granja-de-oro-400-gr/p"
-  },
-  "7790742011701": {
-   "nombre": "Crema De Leche La Serenisima 200 Cc",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Cremas/Cremas de leche/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185195/Crema-de-Leche-La-Seren-sima-200-Cc-1-6544.jpg?v=638605533687400000",
-   "precio": 3719.0,
-   "unidad": "unidad",
-   "precio_lista": 3719.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/crema-de-leche-la-serenisima-200-cc-2/p"
-  },
-  "8445290900654": {
-   "nombre": "Leche Condensada Organica Nestle 395 Gr",
-   "marca": "NESTLE",
-   "rubro": "Lácteos",
-   "categoria": "/Repostería/Reposteros/Cubretortas/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183116/Leche-Condensada-Organica-Nestle-395-Gr-1-18536.jpg?v=638482845663870000",
-   "precio": 4279.0,
-   "unidad": "unidad",
-   "precio_lista": 4279.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-condensada-organica-nestle-395-gr/p"
-  },
-  "7792410008006": {
-   "nombre": "Licor Dulce De Leche Cusenier 700 Cc",
-   "marca": "SIN MARCA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Bebidas Blancas y Licores/Licores/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/182179/Licor-Dulce-De-Leche-Cusenier-700-Cc-1-16789.jpg?v=638446557730830000",
-   "precio": 10499.0,
-   "unidad": "unidad",
-   "precio_lista": 10499.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/licor-dulce-de-leche-cusenier-700-cc/p"
-  },
-  "7790380022107": {
-   "nombre": "Chocolate Dulce De Leche Toke 60 Gr",
-   "marca": "GEORGALOS",
-   "rubro": "Lácteos",
-   "categoria": "/Kiosco/Chocolates/Chocolates/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/164268/CHOCOLATE-GEORGALOS-TOKE-DULCE-DE-LECHE-1-6974.jpg?v=637594758127300000",
-   "precio": 1179.0,
-   "unidad": "unidad",
-   "precio_lista": 1179.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/chocolate-dulce-de-leche-toke-60-gr/p"
   },
   "7798338290110": {
    "nombre": "Leche Descremada Uat Apostoles 1 Lt",
@@ -15241,6 +15217,258 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/leche-entera-fortificada-en-polvo-la-serenisima-400-gr/p"
   },
+  "7790742333605": {
+   "nombre": "Leche Uat Parcialmente Descremada Zero Lactosa La Serenisima 1 Lt",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches larga vida/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/156583/LECHE-LSERENPDESZLACUAT-1-3215.jpg?v=637432165593930000",
+   "precio": 2599.0,
+   "unidad": "unidad",
+   "precio_lista": 2599.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-uat-parcialmente-descremada-zero-lactosa-la-serenisima-1-lt/p"
+  },
+  "7790742448200": {
+   "nombre": "Leche Descremada 2 Sachet La Serenisima 1 Lt",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en Sachet/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183682/LECHE-L-SEREN-DESC-2-SACHET-1-19933.jpg?v=638497641760170000",
+   "precio": 1845.0,
+   "unidad": "unidad",
+   "precio_lista": 1845.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-descremada-2-sachet-la-serenisima-1-lt/p"
+  },
+  "8445290702302": {
+   "nombre": "Leche En Polvo Doy Pack La Lechera 400 Gr",
+   "marca": "LA LECHERA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/179792/LECHE-LA-LECHERA-EPOLVO-D-P-1-15974.jpg?v=638321277697470000",
+   "precio": 6729.0,
+   "unidad": "unidad",
+   "precio_lista": 6729.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-en-polvo-doy-pack-la-lechera-400-gr/p"
+  },
+  "7798095171363": {
+   "nombre": "Leche En Polvo En Estuche Entera Purisima 800 Gr",
+   "marca": "PURISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188224/Leche-En-Polvo-En-Estuche-Entera-Purisima-800-Gr-1-22718.jpg?v=639047145834200000",
+   "precio": 12389.0,
+   "unidad": "unidad",
+   "precio_lista": 12389.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-en-polvo-en-estuche-entera-purisima-800-gr/p"
+  },
+  "7791337007253": {
+   "nombre": "Leche Cindor Mid Chocolate Uat x 1 Lt",
+   "marca": "CINDOR",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches larga vida/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/182551/LECHE-CINDOR-MID-CHOCOLATE-UAT-1-15490.jpg?v=638455305679230000",
+   "precio": 6159.0,
+   "unidad": "unidad",
+   "precio_lista": 6159.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-cindor-mid-chocolate-uat/p"
+  },
+  "7795323775256": {
+   "nombre": "Leche Infantil Etapa 2 Brick Uat Vital 200 Cc",
+   "marca": "VITAL",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches larga vida/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180718/LECHE-VITAL-INFANTIL-2-BRICK-UAT-1-16034.jpg?v=638367069775770000",
+   "precio": 2509.0,
+   "unidad": "unidad",
+   "precio_lista": 2509.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-infantil-etapa-2-brick-uat-vital-200-cc/p"
+  },
+  "7790787054039": {
+   "nombre": "Leche Chocolatada Deslactosada Ilolay Kids 200 Cc",
+   "marca": "ILOLAY",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches larga vida/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189057/Leche-Chocolatada-Deslactosada-Ilolay-Kids-200-Cc-1-24628.jpg?v=639190353664500000",
+   "precio": 1569.0,
+   "unidad": "unidad",
+   "precio_lista": 1569.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-chocolatada-deslactosada-ilolay-kids-200-cc/p"
+  },
+  "7798095171561": {
+   "nombre": "Leche En Polvo Descremada En Sobres 150 Gr",
+   "marca": "PURISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187521/Leche-En-Polvo-Descremada-En-Sobres-150-Gr-1-22661.jpg?v=639039909740400000",
+   "precio": 5339.0,
+   "unidad": "unidad",
+   "precio_lista": 5339.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-en-polvo-descremada-en-sobres-150-gr/p"
+  },
+  "7790742436405": {
+   "nombre": "Leche En Polvo Descremada La Serenisima 400 Gr",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185016/Leche-En-Polvo-Descremada-La-Serenisima-400-Gr-1-6650.jpg?v=638594301676470000",
+   "precio": 8829.0,
+   "unidad": "unidad",
+   "precio_lista": 8829.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-en-polvo-descremada-la-serenisima-400-gr/p"
+  },
+  "7795323002420": {
+   "nombre": "Leche En Polvo Infantil En Lata Premium 1 Nutrilon 800 Gr",
+   "marca": "NUTRILON",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/159461/LECHE-NUTRILON-PROFET1-EP-1-4688.jpg?v=637436576530470000",
+   "precio": 68399.0,
+   "unidad": "unidad",
+   "precio_lista": 68399.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-en-polvo-infantil-en-lata-premium-1-nutrilon-800-gr/p"
+  },
+  "8445291388598": {
+   "nombre": "Leche En Polvo La Lechera 200 Gr",
+   "marca": "LA LECHERA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188441/Leche-En-Polvo-La-Lechera-200-Gr-1-22447.jpg?v=639050385884400000",
+   "precio": 3979.0,
+   "unidad": "unidad",
+   "precio_lista": 3979.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-en-polvo-la-lechera-200-gr/p"
+  },
+  "8445290391872": {
+   "nombre": "Leche En Polvo Fortigrow Prebioticos Doypack Nido 370 Gr",
+   "marca": "NIDO",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183659/Leche-En-Polvo-Fortigrow-Prebioticos-Doypack-Nido-370-Gr-1-19822.jpg?v=638497641703430000",
+   "precio": 9259.0,
+   "unidad": "unidad",
+   "precio_lista": 9259.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-en-polvo-fortigrow-prebioticos-doypack-nido-370-gr/p"
+  },
+  "8445291216563": {
+   "nombre": "Leche Nido En Polvo Fortiprote 4 x 800 Grs",
+   "marca": "NIDO",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183655/LECHE-NIDO-EN-POLVO-FORTIPROTE-4-1-19818.jpg?v=638497641693600000",
+   "precio": 13860.0,
+   "unidad": "unidad",
+   "precio_lista": 13860.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-nido-en-polvo-fortiprote-4/p"
+  },
+  "7795323775508": {
+   "nombre": "Leche Crecer Plus Etapa 2 Uat x 200 Cc",
+   "marca": "CRECER",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches larga vida/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180709/LECHE-CRECER-PLUS-ETAPA-2-UAT-1-16043.jpg?v=638367069743770000",
+   "precio": 2329.0,
+   "unidad": "unidad",
+   "precio_lista": 2329.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-crecer-plus-etapa-2-uat/p"
+  },
+  "7795323775386": {
+   "nombre": "Leche Nutrilon Pouch Etapa 1 x 1200 Grs",
+   "marca": "NUTRILON",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180713/LECHE-NUTRILON-POUCH-ET-1-1-16039.jpg?v=638367069760300000",
+   "precio": 83199.0,
+   "unidad": "unidad",
+   "precio_lista": 83199.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-nutrilon-pouch-et-1/p"
+  },
+  "7795323775249": {
+   "nombre": "Leche Infantil Brick Uat Etapa 1 Vital 200 Cc",
+   "marca": "VITAL",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches larga vida/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180719/LECHE-VITAL-INFANTIL-1-BRICK-UAT-1-16033.jpg?v=638367069779200000",
+   "precio": 2649.0,
+   "unidad": "unidad",
+   "precio_lista": 2649.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-infantil-brick-uat-etapa-1-vital-200-cc/p"
+  },
+  "7795323775225": {
+   "nombre": "Leche Vital Infantil Pouch Etapa 2 x 1000 Grs",
+   "marca": "VITAL",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180721/LECHE-VITAL-INF-POUCH-ET-2-1-16031.jpg?v=638367069785470000",
+   "precio": 47009.0,
+   "unidad": "unidad",
+   "precio_lista": 47009.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-vital-inf-pouch-et-2/p"
+  },
+  "7795323775218": {
+   "nombre": "Leche Vital Infantil Pouch Etapa 1 x 1000 Grs",
+   "marca": "VITAL",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180722/LECHE-VITAL-INF-POUCH-ET-1-1-16030.jpg?v=638367069788730000",
+   "precio": 56369.0,
+   "unidad": "unidad",
+   "precio_lista": 56369.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-vital-inf-pouch-et-1/p"
+  },
+  "7798141010240": {
+   "nombre": "Leche De Cabra Entera Larga Vida La Primera 1000 Cc",
+   "marca": "LA PRIMERA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches larga vida/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/179057/Leche-De-Cabra-Entera-Larga-Vida-La-Primera-1000-Cc-1-15498.jpg?v=638273757713100000",
+   "precio": 6919.0,
+   "unidad": "unidad",
+   "precio_lista": 6919.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-de-cabra-entera-larga-vida-la-primera-1000-cc/p"
+  },
+  "7795323002437": {
+   "nombre": "Leche En Polvo Infantil En Lata Profutura 2 Nutrilon 800 Gr",
+   "marca": "NUTRILON",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/159462/LECHE-NUTRILON-PROFET2-EP-1-4687.jpg?v=637436576533200000",
+   "precio": 64639.0,
+   "unidad": "unidad",
+   "precio_lista": 64639.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-en-polvo-infantil-en-lata-profutura-2-nutrilon-800-gr/p"
+  },
+  "7791058790434": {
+   "nombre": "Leche En Polvo Instantanea Descremada Manfrey 400 Gr",
+   "marca": "MANFREY",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leche en polvo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157963/LECHE-MANFREY-DESCREPOLVO-PC-1-2537.jpg?v=637432186562030000",
+   "precio": 6379.0,
+   "unidad": "unidad",
+   "precio_lista": 6379.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-en-polvo-instantanea-descremada-manfrey-400-gr/p"
+  },
   "7798338290479": {
    "nombre": "Leche Entera Apostoles Uat x 1 Lt",
    "marca": "APOSTOLES",
@@ -15253,102 +15481,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/leche-entera-apostoles-uat-x-1-lt/p"
   },
-  "7798433540141": {
-   "nombre": "Leche Entera De La Familia Uat x 1 Lt",
-   "marca": "DE LA FAMILIA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189016/Leche-Entera-De-La-Familia-Uat-x-1-Lt-1-24890.jpg?v=639161841670530000",
-   "precio": 1599.0,
-   "unidad": "unidad",
-   "precio_lista": 1599.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-entera-de-la-familia-uat-x-1-lt/p"
-  },
-  "7790742363107": {
-   "nombre": "Leche Descremada UAT La Serenisima 1 Lt",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185007/Leche-La-Seren-Desc-UAT-x-1-Lt-1-17230.jpg?v=638594193709500000",
-   "precio": 2199.0,
-   "unidad": "unidad",
-   "precio_lista": 2199.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-descremada-uat-la-serenisima-1-lt/p"
-  },
-  "7798338291940": {
-   "nombre": "Leche Deslactosada 0 Con Vitamina A Y D Las Tres Ninas 1 Lt",
-   "marca": "LAS TRES NINAS",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189509/6b09bb252dea88d07e4a6414.jpg?v=639313967148470000",
-   "precio": 1999.0,
-   "unidad": "unidad",
-   "precio_lista": 1999.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-deslactosada-0-con-vitamina-a-y-d-las-tres-ninas-1-lt/p"
-  },
-  "7798338291469": {
-   "nombre": "Leche Entera 2 UAT Las Tres Ninas 1 Lt",
-   "marca": "LAS TRES NINAS",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/186544/LECHE-L3N-ENTERA-AL-2-UAT-1-22476.jpg?v=638864733649200000",
-   "precio": 1890.0,
-   "unidad": "unidad",
-   "precio_lista": 1890.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-entera-2-uat-las-tres-ninas-1-lt/p"
-  },
-  "7790787002535": {
-   "nombre": "Leche Parcialmente Descremada Vita Ilolay 1 Lt",
-   "marca": "ILOLAY",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187595/Leche-Parcialmente-Descremada-Vita-Ilolay-1-Lt-1-132.jpg?v=639040989714430000",
-   "precio": 1889.0,
-   "unidad": "unidad",
-   "precio_lista": 1889.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-parcialmente-descremada-vita-ilolay-1-lt/p"
-  },
-  "7790742358608": {
-   "nombre": "Leche Descremada Protein La Serenisima 1 Lt",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/163362/Leche-Descremada-Protein-La-Seren-sima-1-Lt-1-6566.jpg?v=637544358135470000",
-   "precio": 2599.0,
-   "unidad": "unidad",
-   "precio_lista": 2599.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-descremada-protein-la-serenisima-1-lt/p"
-  },
-  "7798338290271": {
-   "nombre": "Leche Deslactosada Las Tres Ninas 1 Lt",
-   "marca": "LAS TRES NINAS",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188979/Leche-Deslactosada-Las-Tres-Ninas-1-Lt-1-24416.jpg?v=639143049694570000",
-   "precio": 2399.0,
-   "unidad": "unidad",
-   "precio_lista": 2399.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-deslactosada-las-tres-ninas-1-lt/p"
-  },
-  "8445290649744": {
-   "nombre": "Leche Nidina 1 Bebe x 800 Grs",
-   "marca": "NIDINA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189129/Leche-Nidina-1-Bebe-x-800-Grs-1-18626.jpg?v=639223185723770000",
-   "precio": 24879.0,
-   "unidad": "unidad",
-   "precio_lista": 24879.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-nidina-1-bebe/p"
-  },
   "8445290999559": {
    "nombre": "Leche En Polvo Fortigrow Nido 750 Gr",
    "marca": "NIDO",
@@ -15360,30 +15492,6 @@
    "precio_lista": 17099.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/leche-en-polvo-fortigrow-nido-750-gr/p"
-  },
-  "7798095170823": {
-   "nombre": "Leche Entera En Polvo Pouch Purisima 400 Gr",
-   "marca": "PURISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/160873/Leche-Entera-En-Polvo-Purisima-400-Gr-1-769.jpg?v=637450404769300000",
-   "precio": 6529.0,
-   "unidad": "unidad",
-   "precio_lista": 6529.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-entera-en-polvo-pouch-purisima-400-gr/p"
-  },
-  "8445290180186": {
-   "nombre": "Leche 1 RTD Nidina x 200 Cc",
-   "marca": "NIDINA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189135/Leche-1-RTD-Nidina-x-200-Cc-1-22856.jpg?v=639223185748400000",
-   "precio": 1449.0,
-   "unidad": "unidad",
-   "precio_lista": 1449.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-1-rtd-nidina-x-200-cc/p"
   },
   "7798095172384": {
    "nombre": "Leche En Polvo Descremada Pouch 800 Gr",
@@ -15409,126 +15517,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/leche-en-polvo-descremada-pouch-400-gr/p"
   },
-  "7790742348302": {
-   "nombre": "Leche Entera Con Calcio La Serenisima 1 Lt",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en Sachet/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185198/Leche-La-Serenisima-Con-Calcio-Entera-x-1-Lt-1-19935.jpg?v=638605533699270000",
-   "precio": 2055.0,
-   "unidad": "unidad",
-   "precio_lista": 2055.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-entera-con-calcio-la-serenisima-1-lt/p"
-  },
-  "8445291020047": {
-   "nombre": "Leche En Polvo Extra Calcio Svelty 370 Gr",
-   "marca": "SVELTY",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183362/Leche-En-Polvo-Extra-Calcio-Svelty-370-Gr-1-18975.jpg?v=638494833708870000",
-   "precio": 8859.0,
-   "unidad": "unidad",
-   "precio_lista": 8859.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-en-polvo-extra-calcio-svelty-370-gr/p"
-  },
-  "7795323775393": {
-   "nombre": "Leche Nutrilon Pouch. Etapa 2 x 1200 Grs",
-   "marca": "NUTRILON",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180712/LECHE-NUTRILON-POUCH-ET-2-1-16040.jpg?v=638367069755770000",
-   "precio": 77579.0,
-   "unidad": "unidad",
-   "precio_lista": 77579.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-nutrilon-pouch-et-2/p"
-  },
-  "7795323775348": {
-   "nombre": "Leche Nutrilon Profutura Etapa 3 Uat x 200 Cc",
-   "marca": "NUTRILON",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180714/LECHE-NUTRILON-PROF-ET-3-UAT-1-16038.jpg?v=638367069763400000",
-   "precio": 3109.0,
-   "unidad": "unidad",
-   "precio_lista": 3109.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-nutrilon-prof-et-3-uat/p"
-  },
-  "7795323775331": {
-   "nombre": "Leche Nutrilon Profutura Etapa 2 Uat x 200 Cc",
-   "marca": "NUTRILON",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180715/LECHE-NUTRILON-PROF-ET-2-UAT-1-16037.jpg?v=638367069767470000",
-   "precio": 3209.0,
-   "unidad": "unidad",
-   "precio_lista": 3209.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-nutrilon-prof-et-2-uat/p"
-  },
-  "7795323775324": {
-   "nombre": "Leche Etapa 1 Uat Nutrilon 200 Cc",
-   "marca": "NUTRILON",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180716/LECHE-NUTRILON-PROF-ET-1-UAT-1-16036.jpg?v=638367069770300000",
-   "precio": 3639.0,
-   "unidad": "unidad",
-   "precio_lista": 3639.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-etapa-1-uat-nutrilon-200-cc/p"
-  },
-  "7795323775263": {
-   "nombre": "Leche Infantil Etapa 3 Brick Uat Vital 200 Cc",
-   "marca": "VITAL",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180717/LECHE-VITAL-INFANTIL-3-BRICK-UAT-1-16035.jpg?v=638367069772800000",
-   "precio": 2359.0,
-   "unidad": "unidad",
-   "precio_lista": 2359.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-infantil-etapa-3-brick-uat-vital-200-cc/p"
-  },
-  "7795323775232": {
-   "nombre": "Leche Infantil Pouch Etapa 3 Vital 1 Kg",
-   "marca": "VITAL",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180720/LECHE-VITAL-INF-POUCH-ET-3-1-16032.jpg?v=638367069782030000",
-   "precio": 44789.0,
-   "unidad": "unidad",
-   "precio_lista": 44789.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-infantil-pouch-etapa-3-vital-1-kg/p"
-  },
-  "7798095171561": {
-   "nombre": "Leche En Polvo Descremada En Sobres 150 Gr",
-   "marca": "PURISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187521/Leche-En-Polvo-Descremada-En-Sobres-150-Gr-1-22661.jpg?v=639039909740400000",
-   "precio": 5339.0,
-   "unidad": "unidad",
-   "precio_lista": 5339.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-en-polvo-descremada-en-sobres-150-gr/p"
-  },
-  "8445291388598": {
-   "nombre": "Leche En Polvo La Lechera 200 Gr",
-   "marca": "LA LECHERA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188441/Leche-En-Polvo-La-Lechera-200-Gr-1-22447.jpg?v=639050385884400000",
-   "precio": 3979.0,
-   "unidad": "unidad",
-   "precio_lista": 3979.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-en-polvo-la-lechera-200-gr/p"
-  },
   "7790742436207": {
    "nombre": "Leche En Polvo La Serenisima 200 Gr",
    "marca": "LA SERENISIMA",
@@ -15541,65 +15529,17 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/leche-en-polvo-la-serenisima-200-gr/p"
   },
-  "7798095171363": {
-   "nombre": "Leche En Polvo En Estuche Entera Purisima 800 Gr",
-   "marca": "PURISIMA",
+  "8445291020047": {
+   "nombre": "Leche En Polvo Extra Calcio Svelty 370 Gr",
+   "marca": "SVELTY",
    "rubro": "Lácteos",
    "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188224/Leche-En-Polvo-En-Estuche-Entera-Purisima-800-Gr-1-22718.jpg?v=639047145834200000",
-   "precio": 12389.0,
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183362/Leche-En-Polvo-Extra-Calcio-Svelty-370-Gr-1-18975.jpg?v=638494833708870000",
+   "precio": 8859.0,
    "unidad": "unidad",
-   "precio_lista": 12389.0,
+   "precio_lista": 8859.0,
    "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-en-polvo-en-estuche-entera-purisima-800-gr/p"
-  },
-  "7790742436405": {
-   "nombre": "Leche En Polvo Descremada La Serenisima 400 Gr",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185016/Leche-En-Polvo-Descremada-La-Serenisima-400-Gr-1-6650.jpg?v=638594301676470000",
-   "precio": 8829.0,
-   "unidad": "unidad",
-   "precio_lista": 8829.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-en-polvo-descremada-la-serenisima-400-gr/p"
-  },
-  "7791058790434": {
-   "nombre": "Leche En Polvo Instantanea Descremada Manfrey 400 Gr",
-   "marca": "MANFREY",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157963/LECHE-MANFREY-DESCREPOLVO-PC-1-2537.jpg?v=637432186562030000",
-   "precio": 6379.0,
-   "unidad": "unidad",
-   "precio_lista": 6379.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-en-polvo-instantanea-descremada-manfrey-400-gr/p"
-  },
-  "8445290702302": {
-   "nombre": "Leche En Polvo Doy Pack La Lechera 400 Gr",
-   "marca": "LA LECHERA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/179792/LECHE-LA-LECHERA-EPOLVO-D-P-1-15974.jpg?v=638321277697470000",
-   "precio": 6729.0,
-   "unidad": "unidad",
-   "precio_lista": 6729.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-en-polvo-doy-pack-la-lechera-400-gr/p"
-  },
-  "8445290391872": {
-   "nombre": "Leche En Polvo Fortigrow Prebioticos Doypack Nido 370 Gr",
-   "marca": "NIDO",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183659/Leche-En-Polvo-Fortigrow-Prebioticos-Doypack-Nido-370-Gr-1-19822.jpg?v=638497641703430000",
-   "precio": 9259.0,
-   "unidad": "unidad",
-   "precio_lista": 9259.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-en-polvo-fortigrow-prebioticos-doypack-nido-370-gr/p"
+   "link": "https://www.cordiez.com.ar/leche-en-polvo-extra-calcio-svelty-370-gr/p"
   },
   "7791058010839": {
    "nombre": "Leche En Polvo Entera Con Vitamina Manfrey 400 Gr",
@@ -15625,30 +15565,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/leche-en-polvo-instantanea-entera-la-paulina-800-gr/p"
   },
-  "7795323002420": {
-   "nombre": "Leche En Polvo Infantil En Lata Premium 1 Nutrilon 800 Gr",
-   "marca": "NUTRILON",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/159461/LECHE-NUTRILON-PROFET1-EP-1-4688.jpg?v=637436576530470000",
-   "precio": 68399.0,
-   "unidad": "unidad",
-   "precio_lista": 68399.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-en-polvo-infantil-en-lata-premium-1-nutrilon-800-gr/p"
-  },
-  "7795323002437": {
-   "nombre": "Leche En Polvo Infantil En Lata Profutura 2 Nutrilon 800 Gr",
-   "marca": "NUTRILON",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/159462/LECHE-NUTRILON-PROFET2-EP-1-4687.jpg?v=637436576533200000",
-   "precio": 64639.0,
-   "unidad": "unidad",
-   "precio_lista": 64639.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-en-polvo-infantil-en-lata-profutura-2-nutrilon-800-gr/p"
-  },
   "7795323774846": {
    "nombre": "Leche En Polvo Infantil En Lata Vital 2 Nutriplus 800 Gr",
    "marca": "VITAL",
@@ -15661,17 +15577,17 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/leche-en-polvo-infantil-en-lata-vital-2-nutriplus-800-gr/p"
   },
-  "8445291216563": {
-   "nombre": "Leche Nido En Polvo Fortiprote 4 x 800 Grs",
-   "marca": "NIDO",
+  "7798095170823": {
+   "nombre": "Leche Entera En Polvo Pouch Purisima 400 Gr",
+   "marca": "PURISIMA",
    "rubro": "Lácteos",
    "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183655/LECHE-NIDO-EN-POLVO-FORTIPROTE-4-1-19818.jpg?v=638497641693600000",
-   "precio": 13860.0,
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/160873/Leche-Entera-En-Polvo-Purisima-400-Gr-1-769.jpg?v=637450404769300000",
+   "precio": 6529.0,
    "unidad": "unidad",
-   "precio_lista": 13860.0,
+   "precio_lista": 6529.0,
    "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-nido-en-polvo-fortiprote-4/p"
+   "link": "https://www.cordiez.com.ar/leche-entera-en-polvo-pouch-purisima-400-gr/p"
   },
   "7798141010219": {
    "nombre": "Leche De Cabra Entera Libre De Gluten En Polvo 250 Gr",
@@ -15685,41 +15601,17 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/leche-de-cabra-entera-libre-de-gluten-en-polvo-250-gr/p"
   },
-  "7795323775386": {
-   "nombre": "Leche Nutrilon Pouch Etapa 1 x 1200 Grs",
+  "7795323775393": {
+   "nombre": "Leche Nutrilon Pouch. Etapa 2 x 1200 Grs",
    "marca": "NUTRILON",
    "rubro": "Lácteos",
    "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180713/LECHE-NUTRILON-POUCH-ET-1-1-16039.jpg?v=638367069760300000",
-   "precio": 83199.0,
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180712/LECHE-NUTRILON-POUCH-ET-2-1-16040.jpg?v=638367069755770000",
+   "precio": 77579.0,
    "unidad": "unidad",
-   "precio_lista": 83199.0,
+   "precio_lista": 77579.0,
    "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-nutrilon-pouch-et-1/p"
-  },
-  "7795323775225": {
-   "nombre": "Leche Vital Infantil Pouch Etapa 2 x 1000 Grs",
-   "marca": "VITAL",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180721/LECHE-VITAL-INF-POUCH-ET-2-1-16031.jpg?v=638367069785470000",
-   "precio": 47009.0,
-   "unidad": "unidad",
-   "precio_lista": 47009.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-vital-inf-pouch-et-2/p"
-  },
-  "7795323775218": {
-   "nombre": "Leche Vital Infantil Pouch Etapa 1 x 1000 Grs",
-   "marca": "VITAL",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en polvo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180722/LECHE-VITAL-INF-POUCH-ET-1-1-16030.jpg?v=638367069788730000",
-   "precio": 56369.0,
-   "unidad": "unidad",
-   "precio_lista": 56369.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-vital-inf-pouch-et-1/p"
+   "link": "https://www.cordiez.com.ar/leche-nutrilon-pouch-et-2/p"
   },
   "7790580131876": {
    "nombre": "Cacao En Polvo Arcoa 180 Gr",
@@ -16551,6 +16443,30 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/caramelos-confitados-yogur-flynn-paff-50-gr/p"
   },
+  "7791337010192": {
+   "nombre": "Yogur Entero Firme Vainilla La Serenisima 190 Gr",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Yogures/Yogures x1Lt 500cc/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187755/Yogur-Entero-Firme-Vainilla-La-Serenisima-190-Gr-1-24141.jpg?v=639044337705200000",
+   "precio": 1989.0,
+   "unidad": "unidad",
+   "precio_lista": 1989.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/yogur-entero-firme-vainilla-la-serenisima-190-gr/p"
+  },
+  "7790787960569": {
+   "nombre": "Yogur Descremado Vainilla Sachet Ilolay x 900 Cc",
+   "marca": "ILOLAY",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Yogures/Yogures x1Lt 500cc/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187535/Yogur-Descremado-Vainilla-Sachet-Ilolay-x-900-Cc-1-19996.jpg?v=639040017761300000",
+   "precio": 2669.0,
+   "unidad": "unidad",
+   "precio_lista": 2669.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/yogur-descremado-vainilla-sachet-ilolay-x-900-cc/p"
+  },
   "7791337939813": {
    "nombre": "Yogur Bebible Sabor Vainilla Ser Pro 190 Gr",
    "marca": "SER",
@@ -16610,30 +16526,6 @@
    "precio_lista": 2149.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/yogur-con-cereales-pote-ilolay-x-165-gr/p"
-  },
-  "7791337010192": {
-   "nombre": "Yogur Entero Firme Vainilla La Serenisima 190 Gr",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Yogures/Yogures x1Lt 500cc/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187755/Yogur-Entero-Firme-Vainilla-La-Serenisima-190-Gr-1-24141.jpg?v=639044337705200000",
-   "precio": 1989.0,
-   "unidad": "unidad",
-   "precio_lista": 1989.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/yogur-entero-firme-vainilla-la-serenisima-190-gr/p"
-  },
-  "7790787960569": {
-   "nombre": "Yogur Descremado Vainilla Sachet Ilolay x 900 Cc",
-   "marca": "ILOLAY",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Yogures/Yogures x1Lt 500cc/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187535/Yogur-Descremado-Vainilla-Sachet-Ilolay-x-900-Cc-1-19996.jpg?v=639040017761300000",
-   "precio": 2669.0,
-   "unidad": "unidad",
-   "precio_lista": 2669.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/yogur-descremado-vainilla-sachet-ilolay-x-900-cc/p"
   },
   "7791058790755": {
    "nombre": "Yogur Bebible Frutos Del Bosque Manfrey 900 Gr",
@@ -17031,18 +16923,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/manteca-calidad-extra-primer-precio-100-gr/p"
   },
-  "1220587000005": {
-   "nombre": "Bollito Blanco Con Manteca Pastelino 1 Un",
-   "marca": "SIN MARCA",
-   "rubro": "Panadería",
-   "categoria": "/Panadería/Panadería/Panificados Cordiez elaborados/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/174811/Bollito-Blanco-Con-Manteca-Pastelino-1-Un-1-5872.jpg?v=637992957667070000",
-   "precio": 269.0,
-   "unidad": "unidad",
-   "precio_lista": 269.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/bollito-blanco-con-manteca-pastelino-1-un/p"
-  },
   "7794820903292": {
    "nombre": "Manteca Milkaut con Vitamina D x 100 Grs.",
    "marca": "MILKAUT",
@@ -17054,6 +16934,18 @@
    "precio_lista": 2499.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/manteca-milkaut-cvitamina-d-2/p"
+  },
+  "1220587000005": {
+   "nombre": "Bollito Blanco Con Manteca Pastelino 1 Un",
+   "marca": "SIN MARCA",
+   "rubro": "Panadería",
+   "categoria": "/Panadería/Panadería/Panificados Cordiez elaborados/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/174811/Bollito-Blanco-Con-Manteca-Pastelino-1-Un-1-5872.jpg?v=637992957667070000",
+   "precio": 269.0,
+   "unidad": "unidad",
+   "precio_lista": 269.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/bollito-blanco-con-manteca-pastelino-1-un/p"
   },
   "7792180131959": {
    "nombre": "Aceite Rocio Vegetal Manteca Con Harina Canuelas 150 Gr",
@@ -17487,6 +17379,30 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/queso-provolone-cespporcionado-esq/p"
   },
+  "23049700000": {
+   "nombre": "Queso Mozzarella Sarborlac X Kg",
+   "marca": "LAS TRES ESTRELLAS",
+   "rubro": "Fiambrería",
+   "categoria": "/Fiambres y Quesos/Quesos/Quesos en hormas/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185375/Queso-Mozzarella-Sarborlac-X-Kg-Queso-Mozzarella-Sarborlac-x-Kg-1-5819.jpg?v=638616657657130000",
+   "precio": 13789.0,
+   "unidad": "kg",
+   "precio_lista": 13789.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/queso-mozzarella-las-tres-estrellas-x-kg/p"
+  },
+  "7791058000632": {
+   "nombre": "Queso Jamon Manfrey 180 Gr",
+   "marca": "MANFREY",
+   "rubro": "Fiambrería",
+   "categoria": "/Fiambres y Quesos/Untables/Quesos untables/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183072/Queso-Jamon-Manfrey-180-Gr-1-4651.jpg?v=638482737640030000",
+   "precio": 2879.0,
+   "unidad": "unidad",
+   "precio_lista": 2879.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/queso-jamon-manfrey-180-gr/p"
+  },
   "7794520869027": {
    "nombre": "Bastoncitos De Queso Krachitos 60 Gr",
    "marca": "KRACHITOS",
@@ -17534,30 +17450,6 @@
    "precio_lista": 9329.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/queso-blue-cheesse-fruit-de-lait/p"
-  },
-  "23049700000": {
-   "nombre": "Queso Mozzarella Sarborlac X Kg",
-   "marca": "LAS TRES ESTRELLAS",
-   "rubro": "Fiambrería",
-   "categoria": "/Fiambres y Quesos/Quesos/Quesos en hormas/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185375/Queso-Mozzarella-Sarborlac-X-Kg-Queso-Mozzarella-Sarborlac-x-Kg-1-5819.jpg?v=638616657657130000",
-   "precio": 13789.0,
-   "unidad": "kg",
-   "precio_lista": 13789.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/queso-mozzarella-las-tres-estrellas-x-kg/p"
-  },
-  "7791058000632": {
-   "nombre": "Queso Jamon Manfrey 180 Gr",
-   "marca": "MANFREY",
-   "rubro": "Fiambrería",
-   "categoria": "/Fiambres y Quesos/Untables/Quesos untables/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183072/Queso-Jamon-Manfrey-180-Gr-1-4651.jpg?v=638482737640030000",
-   "precio": 2879.0,
-   "unidad": "unidad",
-   "precio_lista": 2879.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/queso-jamon-manfrey-180-gr/p"
   },
   "7791337061422": {
    "nombre": "Queso Clasico La Serenisima 290 Gr",
@@ -18087,6 +17979,30 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/queso-light-la-serenisima-290-gr/p"
   },
+  "7794990878581": {
+   "nombre": "Dulce De Leche Familiar La Paulina 400 Gr",
+   "marca": "LA PAULINA",
+   "rubro": "Almacén",
+   "categoria": "/Desayuno y Merienda/Dulces y Jaleas/Dulces de leche/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189476/6afb606d87b7b045299c7781.jpg?v=639304559783530000",
+   "precio": 3989.0,
+   "unidad": "unidad",
+   "precio_lista": 3989.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/dulce-de-leche-familiar-la-paulina-400-gr/p"
+  },
+  "7790742625106": {
+   "nombre": "Dulce De Leche Colonial La Serenisima 250 Gr",
+   "marca": "LA SERENISIMA",
+   "rubro": "Almacén",
+   "categoria": "/Desayuno y Merienda/Dulces y Jaleas/Dulces de leche/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185038/Dulce-De-Leche-Colonial-La-Serenisima-250-Gr-1-6654.jpg?v=638597001665200000",
+   "precio": 3459.0,
+   "unidad": "unidad",
+   "precio_lista": 3459.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/dulce-de-leche-colonial-la-serenisima-250-gr/p"
+  },
   "7798058690863": {
    "nombre": "Dulce De Leche Familiar Los Quebrachitos 400 Gr",
    "marca": "LOS QUEBRACHITOS",
@@ -18134,30 +18050,6 @@
    "precio_lista": 2125.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/dulce-de-leche-clasico-primer-precio-400-gr/p"
-  },
-  "7794990878581": {
-   "nombre": "Dulce De Leche Familiar La Paulina 400 Gr",
-   "marca": "LA PAULINA",
-   "rubro": "Almacén",
-   "categoria": "/Desayuno y Merienda/Dulces y Jaleas/Dulces de leche/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189476/6afb606d87b7b045299c7781.jpg?v=639304559783530000",
-   "precio": 3989.0,
-   "unidad": "unidad",
-   "precio_lista": 3989.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/dulce-de-leche-familiar-la-paulina-400-gr/p"
-  },
-  "7790742625106": {
-   "nombre": "Dulce De Leche Colonial La Serenisima 250 Gr",
-   "marca": "LA SERENISIMA",
-   "rubro": "Almacén",
-   "categoria": "/Desayuno y Merienda/Dulces y Jaleas/Dulces de leche/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185038/Dulce-De-Leche-Colonial-La-Serenisima-250-Gr-1-6654.jpg?v=638597001665200000",
-   "precio": 3459.0,
-   "unidad": "unidad",
-   "precio_lista": 3459.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/dulce-de-leche-colonial-la-serenisima-250-gr/p"
   },
   "7794990866977": {
    "nombre": "Dulce De Leche Repostero La Paulina 400 Gr",
@@ -18555,29 +18447,41 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/crema-de-leche-para-cocinar-la-paulina-200-gr/p"
   },
-  "7790742448200": {
-   "nombre": "Leche Descremada 2 Sachet La Serenisima 1 Lt",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leche en Sachet/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183682/LECHE-L-SEREN-DESC-2-SACHET-1-19933.jpg?v=638497641760170000",
-   "precio": 1845.0,
-   "unidad": "unidad",
-   "precio_lista": 1845.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-descremada-2-sachet-la-serenisima-1-lt/p"
-  },
-  "7790742333605": {
-   "nombre": "Leche Uat Parcialmente Descremada Zero Lactosa La Serenisima 1 Lt",
+  "7790742363107": {
+   "nombre": "Leche Descremada UAT La Serenisima 1 Lt",
    "marca": "LA SERENISIMA",
    "rubro": "Lácteos",
    "categoria": "/Lácteos/Leches/Leches larga vida/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/156583/LECHE-LSERENPDESZLACUAT-1-3215.jpg?v=637432165593930000",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185007/Leche-La-Seren-Desc-UAT-x-1-Lt-1-17230.jpg?v=638594193709500000",
+   "precio": 2199.0,
+   "unidad": "unidad",
+   "precio_lista": 2199.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-descremada-uat-la-serenisima-1-lt/p"
+  },
+  "7790742358608": {
+   "nombre": "Leche Descremada Protein La Serenisima 1 Lt",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches larga vida/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/163362/Leche-Descremada-Protein-La-Seren-sima-1-Lt-1-6566.jpg?v=637544358135470000",
    "precio": 2599.0,
    "unidad": "unidad",
    "precio_lista": 2599.0,
    "ofertas": [],
-   "link": "https://www.cordiez.com.ar/leche-uat-parcialmente-descremada-zero-lactosa-la-serenisima-1-lt/p"
+   "link": "https://www.cordiez.com.ar/leche-descremada-protein-la-serenisima-1-lt/p"
+  },
+  "7790787002535": {
+   "nombre": "Leche Parcialmente Descremada Vita Ilolay 1 Lt",
+   "marca": "ILOLAY",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches larga vida/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187595/Leche-Parcialmente-Descremada-Vita-Ilolay-1-Lt-1-132.jpg?v=639040989714430000",
+   "precio": 1889.0,
+   "unidad": "unidad",
+   "precio_lista": 1889.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/leche-parcialmente-descremada-vita-ilolay-1-lt/p"
   },
   "7790742335609": {
    "nombre": "Leche Parcialmente Descremada 1% Uat La Serenisima 1 Lt",
@@ -22386,42 +22290,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/snack-de-arroz-cheddar-don-marcos-80-gr/p"
   },
-  "7791120098109": {
-   "nombre": "Tostada De Arroz Integral Molinos Ala 150 Gr",
-   "marca": "MOLINOS ALA",
-   "rubro": "Almacén",
-   "categoria": "/Sin gluten y diet/Productos sin gluten/Productos para celíacos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180838/Tostada-De-Arroz-Integral-Molinos-Ala-150-Gr-1-16143.jpg?v=638373117664470000",
-   "precio": 1999.0,
-   "unidad": "unidad",
-   "precio_lista": 1999.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/tostada-de-arroz-integral-molinos-ala-150-gr/p"
-  },
-  "7790503198689": {
-   "nombre": "Galletas De Arroz Sin Sal Dos Hermanos 100 Gr",
-   "marca": "DOS HERMANOS",
-   "rubro": "Almacén",
-   "categoria": "/Sin gluten y diet/Productos sin gluten/Productos para celíacos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/163311/Galletas-de-Arroz-sin-Sal-Dos-Hermanos-100-Gr-1-6471.jpg?v=637541009638300000",
-   "precio": 1929.0,
-   "unidad": "unidad",
-   "precio_lista": 1929.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/galletas-de-arroz-sin-sal-dos-hermanos-100-gr/p"
-  },
-  "7797330100649": {
-   "nombre": "Discos De Arroz Con Sal Grandiet 100 Gr",
-   "marca": "GRANDIET",
-   "rubro": "Almacén",
-   "categoria": "/Sin gluten y diet/Productos sin gluten/Productos para celíacos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/174604/Galletas-de-Arroz-con-Sal-Grandiet-100-Gr-1-13768.jpg?v=637986045647870000",
-   "precio": 1569.0,
-   "unidad": "unidad",
-   "precio_lista": 1569.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/discos-de-arroz-con-sal-grandiet-100-gr/p"
-  },
   "7790503198696": {
    "nombre": "Galletas De Arroz Con Sal Dos Hermanos 100 Gr",
    "marca": "DOS HERMANOS",
@@ -22457,6 +22325,42 @@
    "precio_lista": 1209.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/tostadita-de-arroz-cubierta-de-chocolate-dos-hermanos-60-gr/p"
+  },
+  "7791120098109": {
+   "nombre": "Tostada De Arroz Integral Molinos Ala 150 Gr",
+   "marca": "MOLINOS ALA",
+   "rubro": "Almacén",
+   "categoria": "/Sin gluten y diet/Productos sin gluten/Productos para celíacos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180838/Tostada-De-Arroz-Integral-Molinos-Ala-150-Gr-1-16143.jpg?v=638373117664470000",
+   "precio": 1999.0,
+   "unidad": "unidad",
+   "precio_lista": 1999.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/tostada-de-arroz-integral-molinos-ala-150-gr/p"
+  },
+  "7790503198689": {
+   "nombre": "Galletas De Arroz Sin Sal Dos Hermanos 100 Gr",
+   "marca": "DOS HERMANOS",
+   "rubro": "Almacén",
+   "categoria": "/Sin gluten y diet/Productos sin gluten/Productos para celíacos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/163311/Galletas-de-Arroz-sin-Sal-Dos-Hermanos-100-Gr-1-6471.jpg?v=637541009638300000",
+   "precio": 1929.0,
+   "unidad": "unidad",
+   "precio_lista": 1929.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/galletas-de-arroz-sin-sal-dos-hermanos-100-gr/p"
+  },
+  "7797330100649": {
+   "nombre": "Discos De Arroz Con Sal Grandiet 100 Gr",
+   "marca": "GRANDIET",
+   "rubro": "Almacén",
+   "categoria": "/Sin gluten y diet/Productos sin gluten/Productos para celíacos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/174604/Galletas-de-Arroz-con-Sal-Grandiet-100-Gr-1-13768.jpg?v=637986045647870000",
+   "precio": 1569.0,
+   "unidad": "unidad",
+   "precio_lista": 1569.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/discos-de-arroz-con-sal-grandiet-100-gr/p"
   },
   "7790847000266": {
    "nombre": "Snack De Arroz Jamon Ahumado Don Marcos 80 Gr",
@@ -22818,66 +22722,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/fideos-dedalitos-matarazzo-500-gr/p"
   },
-  "7798136181160": {
-   "nombre": "Fideos Codo Donaci 500 Gr",
-   "marca": "DONACI",
-   "rubro": "Panadería",
-   "categoria": "/Pastas/Pastas secas/Fideos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189074/Fideos-Codo-Donaci-500-Gr-1-25194.jpg?v=639202665677630000",
-   "precio": 769.0,
-   "unidad": "unidad",
-   "precio_lista": 769.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/fideos-codo-donaci-500-gr/p"
-  },
-  "7798136181153": {
-   "nombre": "Fideos Tirabuzon Donaci 500 Gr",
-   "marca": "DONACI",
-   "rubro": "Panadería",
-   "categoria": "/Pastas/Pastas secas/Fideos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157308/FIDEOS-DONACI-TIRABUZON-1-2826.jpg?v=637432177203570000",
-   "precio": 769.0,
-   "unidad": "unidad",
-   "precio_lista": 769.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/fideos-tirabuzon-donaci-500-gr/p"
-  },
-  "7798138552364": {
-   "nombre": "Fideos Tirabuzones Molto 500 Gr",
-   "marca": "MOLTO",
-   "rubro": "Panadería",
-   "categoria": "/Pastas/Pastas secas/Fideos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185281/Fideos-Tirabuzones-Molto-500-Gr-1-3121.jpg?v=638609097689870000",
-   "precio": 1119.0,
-   "unidad": "unidad",
-   "precio_lista": 1119.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/fideos-tirabuzones-molto-500-gr/p"
-  },
-  "7798136181146": {
-   "nombre": "Fideos Rigatti Donaci 500 Gr",
-   "marca": "DONACI",
-   "rubro": "Panadería",
-   "categoria": "/Pastas/Pastas secas/Fideos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189073/Fideos-Rigatti-Donaci-500-Gr-1-25193.jpg?v=639202665654630000",
-   "precio": 769.0,
-   "unidad": "unidad",
-   "precio_lista": 769.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/fideos-rigatti-donaci-500-gr/p"
-  },
-  "7798138552357": {
-   "nombre": "Fideos Tallarines Molto 500 Gr",
-   "marca": "MOLTO",
-   "rubro": "Panadería",
-   "categoria": "/Pastas/Pastas secas/Fideos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185279/Fideos-Tallarines-Molto-500-Gr-1-3122.jpg?v=638609097683200000",
-   "precio": 1119.0,
-   "unidad": "unidad",
-   "precio_lista": 1119.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/fideos-tallarines-molto-500-gr/p"
-  },
   "7797470199237": {
    "nombre": "Fideos Tirabuzon Marolio 500 Gr",
    "marca": "MAROLIO",
@@ -22979,6 +22823,66 @@
     "Hasta 30% off - Lucchetti"
    ],
    "link": "https://www.cordiez.com.ar/fideos-estrellas-lucchetti-500-gr/p"
+  },
+  "7798136181160": {
+   "nombre": "Fideos Codo Donaci 500 Gr",
+   "marca": "DONACI",
+   "rubro": "Panadería",
+   "categoria": "/Pastas/Pastas secas/Fideos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189074/Fideos-Codo-Donaci-500-Gr-1-25194.jpg?v=639202665677630000",
+   "precio": 769.0,
+   "unidad": "unidad",
+   "precio_lista": 769.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/fideos-codo-donaci-500-gr/p"
+  },
+  "7798136181153": {
+   "nombre": "Fideos Tirabuzon Donaci 500 Gr",
+   "marca": "DONACI",
+   "rubro": "Panadería",
+   "categoria": "/Pastas/Pastas secas/Fideos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157308/FIDEOS-DONACI-TIRABUZON-1-2826.jpg?v=637432177203570000",
+   "precio": 769.0,
+   "unidad": "unidad",
+   "precio_lista": 769.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/fideos-tirabuzon-donaci-500-gr/p"
+  },
+  "7798138552364": {
+   "nombre": "Fideos Tirabuzones Molto 500 Gr",
+   "marca": "MOLTO",
+   "rubro": "Panadería",
+   "categoria": "/Pastas/Pastas secas/Fideos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185281/Fideos-Tirabuzones-Molto-500-Gr-1-3121.jpg?v=638609097689870000",
+   "precio": 1119.0,
+   "unidad": "unidad",
+   "precio_lista": 1119.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/fideos-tirabuzones-molto-500-gr/p"
+  },
+  "7798136181146": {
+   "nombre": "Fideos Rigatti Donaci 500 Gr",
+   "marca": "DONACI",
+   "rubro": "Panadería",
+   "categoria": "/Pastas/Pastas secas/Fideos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189073/Fideos-Rigatti-Donaci-500-Gr-1-25193.jpg?v=639202665654630000",
+   "precio": 769.0,
+   "unidad": "unidad",
+   "precio_lista": 769.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/fideos-rigatti-donaci-500-gr/p"
+  },
+  "7798138552357": {
+   "nombre": "Fideos Tallarines Molto 500 Gr",
+   "marca": "MOLTO",
+   "rubro": "Panadería",
+   "categoria": "/Pastas/Pastas secas/Fideos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185279/Fideos-Tallarines-Molto-500-Gr-1-3122.jpg?v=638609097683200000",
+   "precio": 1119.0,
+   "unidad": "unidad",
+   "precio_lista": 1119.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/fideos-tallarines-molto-500-gr/p"
   },
   "7790070336477": {
    "nombre": "Fideos Terrabusi Tallarin x 500 Grs",
@@ -23848,18 +23752,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/harina-de-maiz-egran-1-kg/p"
   },
-  "7790220000043": {
-   "nombre": "Harina De Trigo Graciela 1 Kg",
-   "marca": "GRACIELA REAL",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas de trigo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/184859/Harina-De-Trigo-Graciela-1-Kg-1-44.jpg?v=638572701631270000",
-   "precio": 1019.0,
-   "unidad": "unidad",
-   "precio_lista": 1019.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/harina-de-trigo-graciela-1-kg/p"
-  },
   "7790070562180": {
    "nombre": "Harina Leudante Blancaflor 1 Kg",
    "marca": "BLANCAFLOR",
@@ -23883,6 +23775,18 @@
    "precio_lista": 2219.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/harina-de-maiz-prestopronta-730-gr/p"
+  },
+  "7790220000043": {
+   "nombre": "Harina De Trigo Graciela 1 Kg",
+   "marca": "GRACIELA REAL",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas de trigo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/184859/Harina-De-Trigo-Graciela-1-Kg-1-44.jpg?v=638572701631270000",
+   "precio": 1019.0,
+   "unidad": "unidad",
+   "precio_lista": 1019.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/harina-de-trigo-graciela-1-kg/p"
   },
   "7798198900198": {
    "nombre": "Harina 000 Primer Precio 1 Kg",
@@ -23955,6 +23859,18 @@
    "precio_lista": 2529.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/harina-integral-leudante-pureza-1-kg/p"
+  },
+  "7798014110145": {
+   "nombre": "Harina De Maiz La Nonna 500 Gr",
+   "marca": "LA NONNA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas de maiz/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/160803/Harina-de-Maiz-La-Nonna-500-Gr-1-937.jpg?v=637450403405070000",
+   "precio": 699.0,
+   "unidad": "unidad",
+   "precio_lista": 699.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/harina-de-maiz-la-nonna-500-gr-2/p"
   },
   "7790199000013": {
    "nombre": "Harina De Trigo 000 Morixe 1 Kg",
@@ -24040,18 +23956,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/harina-leudante-pureza-x-1-kg/p"
   },
-  "7798014110145": {
-   "nombre": "Harina De Maiz La Nonna 500 Gr",
-   "marca": "LA NONNA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas de maiz/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/160803/Harina-de-Maiz-La-Nonna-500-Gr-1-937.jpg?v=637450403405070000",
-   "precio": 699.0,
-   "unidad": "unidad",
-   "precio_lista": 699.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/harina-de-maiz-la-nonna-500-gr-2/p"
-  },
   "7798198900211": {
    "nombre": "Harina De Trigo Leudante Primer Precio 1 Kg",
    "marca": "PRIMER PRECIO",
@@ -24063,18 +23967,6 @@
    "precio_lista": 1199.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/harina-de-trigo-leudante-primer-precio-1-kg/p"
-  },
-  "7792180004567": {
-   "nombre": "Harina Con Levadura Pizza Pureza 1 Kg",
-   "marca": "PUREZA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas leudantes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/158380/HARINA-PUREZA-CLEVESPPIZZA-1-1625.jpg?v=637432191247370000",
-   "precio": 1599.0,
-   "unidad": "unidad",
-   "precio_lista": 1599.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/harina-con-levadura-pizza-pureza-1-kg/p"
   },
   "7791476022001": {
    "nombre": "Harina De Maiz 1 Minuto Egran 500 Gr",
@@ -24112,6 +24004,18 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/harina-0000-con-zinc-favorita-1000-gr/p"
   },
+  "7792180004567": {
+   "nombre": "Harina Con Levadura Pizza Pureza 1 Kg",
+   "marca": "PUREZA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas leudantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/158380/HARINA-PUREZA-CLEVESPPIZZA-1-1625.jpg?v=637432191247370000",
+   "precio": 1599.0,
+   "unidad": "unidad",
+   "precio_lista": 1599.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/harina-con-levadura-pizza-pureza-1-kg/p"
+  },
   "7792180004871": {
    "nombre": "Harina De Trigo 0000 Ultra Refinada Pureza 1 Kg",
    "marca": "PUREZA",
@@ -24123,30 +24027,6 @@
    "precio_lista": 1459.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/harina-de-trigo-0000-ultra-refinada-pureza-1-kg/p"
-  },
-  "7792180137258": {
-   "nombre": "Harina Integral Con Levadura Pizza Pureza 1 Kg",
-   "marca": "PUREZA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas leudantes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/170014/Harina-Integral-con-Levadura-Pizza-Pureza-1-Kg-1-9663.jpg?v=637842621673400000",
-   "precio": 2549.0,
-   "unidad": "unidad",
-   "precio_lista": 2549.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/harina-integral-con-levadura-pizza-pureza-1-kg/p"
-  },
-  "7790199603368": {
-   "nombre": "Harina De Maiz Blanco Para Arepas Morixe 1 Kg",
-   "marca": "MORIXE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Feculas y semolas/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/164262/Harina-de-Ma-z-Blanco-para-Arepas-Morixe-1-Kg-1-6713.jpg?v=637594758095730000",
-   "precio": 3119.0,
-   "unidad": "unidad",
-   "precio_lista": 3119.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/harina-de-maiz-blanco-para-arepas-morixe-1-kg/p"
   },
   "7792180139320": {
    "nombre": "Harina 000 Ur VitD Canuelas 1 Kg",
@@ -24171,6 +24051,30 @@
    "precio_lista": 8509.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/harina-de-mani-proteica-desgrasada-pb-slim-250-gr/p"
+  },
+  "7792180137258": {
+   "nombre": "Harina Integral Con Levadura Pizza Pureza 1 Kg",
+   "marca": "PUREZA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas leudantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/170014/Harina-Integral-con-Levadura-Pizza-Pureza-1-Kg-1-9663.jpg?v=637842621673400000",
+   "precio": 2549.0,
+   "unidad": "unidad",
+   "precio_lista": 2549.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/harina-integral-con-levadura-pizza-pureza-1-kg/p"
+  },
+  "7790199603368": {
+   "nombre": "Harina De Maiz Blanco Para Arepas Morixe 1 Kg",
+   "marca": "MORIXE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Feculas y semolas/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/164262/Harina-de-Ma-z-Blanco-para-Arepas-Morixe-1-Kg-1-6713.jpg?v=637594758095730000",
+   "precio": 3119.0,
+   "unidad": "unidad",
+   "precio_lista": 3119.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/harina-de-maiz-blanco-para-arepas-morixe-1-kg/p"
   },
   "7792180141941": {
    "nombre": "Harina Para Pizzas Con Masa Madre Pureza 1 Kg",
@@ -27000,9 +26904,9 @@
    "rubro": "Almacén",
    "categoria": "/Almacén/Aderezos/Aderezos/",
    "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/185666/Ketchup-Natura-250-Gr-1-1568.jpg?v=638654673686770000",
-   "precio": 1410.0,
+   "precio": 1680.0,
    "unidad": "unidad",
-   "precio_lista": 1410.0,
+   "precio_lista": 1680.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/ketchup-natura-250-gr/p"
   },
@@ -27980,9 +27884,9 @@
    "rubro": "Almacén",
    "categoria": "/Almacén/Condimentos/Especias y Condimentos/",
    "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/169789/Pimienta-Negra-Molida-Sin-Tacc-Alicante-25-Gr-1-11039.jpg?v=637841649962830000",
-   "precio": 1296.0,
+   "precio": 1631.2,
    "unidad": "unidad",
-   "precio_lista": 1620.0,
+   "precio_lista": 2039.0,
    "ofertas": [
     "20% Off"
    ],
@@ -32059,44 +31963,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/gaseosa-rafting-pomelo-rosado/p"
   },
-  "7790895000997": {
-   "nombre": "Gaseosa Coca Cola 2.250 Lt",
-   "marca": "COCA COLA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Gaseosas/Gaseosas/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/179252/Gaseosa-Coca-Cola-2-25-Lt-Gaseosa-Coca-Cola-2-5-Lt-1-10287.jpg?v=638295249674300000",
-   "precio": 5199.0,
-   "unidad": "unidad",
-   "precio_lista": 5199.0,
-   "ofertas": [
-    "50% Off en 2da un !!"
-   ],
-   "link": "https://www.cordiez.com.ar/gaseosa-coca-cola-2-250-lt/p"
-  },
-  "7790895643026": {
-   "nombre": "Gaseosa Pomelo Crush 3000 Cc",
-   "marca": "CRUSH",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Gaseosas/Gaseosas/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/168572/Gaseosa-Crush-Pomelo-Pet-3000-Cc-1-10260.jpg?v=637795965830500000",
-   "precio": 2849.0,
-   "unidad": "unidad",
-   "precio_lista": 2849.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/gaseosa-pomelo-crush-3000-cc/p"
-  },
-  "7790895006715": {
-   "nombre": "Gaseosa Tonica Schweppes 1.5 Lt",
-   "marca": "SCHWEPPES",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Gaseosas/Gaseosas/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157824/GASEOSA-SCHWEPPES-TON-1-664.jpg?v=637432184511200000",
-   "precio": 4349.0,
-   "unidad": "unidad",
-   "precio_lista": 4349.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/gaseosa-tonica-schweppes-1-5-lt/p"
-  },
   "7791913000791": {
    "nombre": "Gaseosa Doble Cola 3 Lt",
    "marca": "DOBLE COLA",
@@ -32168,6 +32034,44 @@
    "precio_lista": 4349.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/gaseosa-citrus-schweppes-1-5-lt/p"
+  },
+  "7790895000997": {
+   "nombre": "Gaseosa Coca Cola 2.250 Lt",
+   "marca": "COCA COLA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Gaseosas/Gaseosas/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/179252/Gaseosa-Coca-Cola-2-25-Lt-Gaseosa-Coca-Cola-2-5-Lt-1-10287.jpg?v=638295249674300000",
+   "precio": 5199.0,
+   "unidad": "unidad",
+   "precio_lista": 5199.0,
+   "ofertas": [
+    "50% Off en 2da un !!"
+   ],
+   "link": "https://www.cordiez.com.ar/gaseosa-coca-cola-2-250-lt/p"
+  },
+  "7790895643026": {
+   "nombre": "Gaseosa Pomelo Crush 3000 Cc",
+   "marca": "CRUSH",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Gaseosas/Gaseosas/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/168572/Gaseosa-Crush-Pomelo-Pet-3000-Cc-1-10260.jpg?v=637795965830500000",
+   "precio": 2849.0,
+   "unidad": "unidad",
+   "precio_lista": 2849.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/gaseosa-pomelo-crush-3000-cc/p"
+  },
+  "7790895006715": {
+   "nombre": "Gaseosa Tonica Schweppes 1.5 Lt",
+   "marca": "SCHWEPPES",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Gaseosas/Gaseosas/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157824/GASEOSA-SCHWEPPES-TON-1-664.jpg?v=637432184511200000",
+   "precio": 4349.0,
+   "unidad": "unidad",
+   "precio_lista": 4349.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/gaseosa-tonica-schweppes-1-5-lt/p"
   },
   "7790895006418": {
    "nombre": "Gaseosa Coca Cola  3 Lt",
@@ -32361,18 +32265,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/gaseosa-coca-cola-vidrio-237-cc/p"
   },
-  "7791813434412": {
-   "nombre": "Gaseosa Seven Up Free 1500 Cc",
-   "marca": "SEVEN UP",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Gaseosas/Gaseosas/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187823/Gaseosa-Seven-Up-Free-1500-Cc-1-21992.jpg?v=639044445845630000",
-   "precio": 2478.0,
-   "unidad": "unidad",
-   "precio_lista": 2478.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/gaseosa-seven-up-free-1500-cc/p"
-  },
   "7791813000433": {
    "nombre": "Gaseosa Lata Peps Twist 354 Cc",
    "marca": "PEPSI",
@@ -32433,6 +32325,18 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/gaseosa-sprite-lata/p"
   },
+  "7791813888406": {
+   "nombre": "Gaseosa Pepsi 70 Kcal x 500 Cc",
+   "marca": "PEPSI",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Gaseosas/Gaseosas/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/184645/Gaseosa-Pepsi-70-Kcal-x-500-Cc-1-20835.jpg?v=638538033655900000",
+   "precio": 1799.0,
+   "unidad": "unidad",
+   "precio_lista": 1799.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/gaseosa-pepsi-70kcal-3/p"
+  },
   "7791813888475": {
    "nombre": "Gaseosa Pepsi 70 Kcal x 3 Lt",
    "marca": "PEPSI",
@@ -32456,18 +32360,6 @@
    "precio_lista": 1599.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/gaseosa-coca-cola-zero-vidrio-237-cc/p"
-  },
-  "7791813888406": {
-   "nombre": "Gaseosa Pepsi 70 Kcal x 500 Cc",
-   "marca": "PEPSI",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Gaseosas/Gaseosas/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/184645/Gaseosa-Pepsi-70-Kcal-x-500-Cc-1-20835.jpg?v=638538033655900000",
-   "precio": 1799.0,
-   "unidad": "unidad",
-   "precio_lista": 1799.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/gaseosa-pepsi-70kcal-3/p"
   },
   "7791813421382": {
    "nombre": "Gaseosa Pomelo Paso De Los Toros 1500 Cc",
@@ -34527,17 +34419,245 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/vino-malbec-escorihuela-gascon-750-cc/p"
   },
-  "7790577002165": {
-   "nombre": "Vino Tinto Malbec Trumpeter 750 Cc",
-   "marca": "TRUMPETER",
+  "7790070760630": {
+   "nombre": "Vino Tardia Rosado Benjamin  750 Cc",
+   "marca": "BENJAMIN NIETO",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Bebidas Blancas y Licores/Bebida mixta c alcohol/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/186485/Vino-Tardia-Rosado-Benjamin-750-Cc-1-22139.jpg?v=638839569696200000",
+   "precio": 6039.0,
+   "unidad": "unidad",
+   "precio_lista": 6039.0,
+   "ofertas": [
+    "Lleva 3 Paga 2"
+   ],
+   "link": "https://www.cordiez.com.ar/vino-tardia-rosado-benjamin-750-cc/p"
+  },
+  "7790070760562": {
+   "nombre": "Vino Cabernet Suavignon Benjamin 750 Cc",
+   "marca": "BENJAMIN NIETO",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/160111/VINO-TRUMPETER-MALBEC-1-1870.jpg?v=637450400320370000",
-   "precio": 11009.0,
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181472/VINO-BENJAMIN-N-CABERNET-SAUV-1-16197.jpg?v=638404221704630000",
+   "precio": 6029.0,
    "unidad": "unidad",
-   "precio_lista": 11009.0,
+   "precio_lista": 6029.0,
+   "ofertas": [
+    "Lleva 3 Paga 2"
+   ],
+   "link": "https://www.cordiez.com.ar/vino-cabernet-suavignon-benjamin-750-cc/p"
+  },
+  "7791843020746": {
+   "nombre": "Vino Malbec Conejo Verde 750 Cc",
+   "marca": "CONEJO",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180740/Vino-Malbec-Conejo-Verde-750-Cc-1-15967.jpg?v=638367177679700000",
+   "precio": 5839.0,
+   "unidad": "unidad",
+   "precio_lista": 5839.0,
    "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-tinto-malbec-trumpeter-750-cc/p"
+   "link": "https://www.cordiez.com.ar/vino-malbec-conejo-verde-750-cc/p"
+  },
+  "7798126080954": {
+   "nombre": "Vino Pinot Noir Padrillos 750 Cc",
+   "marca": "NUMINA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187792/Vino-Pinot-Noir-Padrillos-750-Cc-1-24087.jpg?v=639044337921400000",
+   "precio": 14859.0,
+   "unidad": "unidad",
+   "precio_lista": 14859.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-pinot-noir-padrillos-750-cc/p"
+  },
+  "7790984006008": {
+   "nombre": "Vino Blanco Tetra Mandamas 1000 cc",
+   "marca": "MANDAMAS",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos comunes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187119/Vino-Blanco-Tetra-Mandamas-1000-cc-1-22613.jpg?v=639035697843500000",
+   "precio": 1240.0,
+   "unidad": "unidad",
+   "precio_lista": 1240.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-blanco-tetra-mandamas-1000-cc/p"
+  },
+  "7791203003389": {
+   "nombre": "Vino Rose La Linda 750 Cc",
+   "marca": "LA LINDA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Bebidas Blancas y Licores/Bebida mixta c alcohol/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188771/Vino-Rose-La-Linda-750-Cc-1-22180.jpg?v=639064425755600000",
+   "precio": 11279.0,
+   "unidad": "unidad",
+   "precio_lista": 11279.0,
+   "ofertas": [
+    "Lleva 3 Paga 2"
+   ],
+   "link": "https://www.cordiez.com.ar/vino-rose-la-linda-750-cc/p"
+  },
+  "7798353194752": {
+   "nombre": "Vino Pispi Blend De Tintas 750 Cc",
+   "marca": "PISPI",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181926/VINO-PISPI-1-19584.jpg?v=638441481675200000",
+   "precio": 12249.0,
+   "unidad": "unidad",
+   "precio_lista": 12249.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-pispi-blend-de-tintas-750-cc/p"
+  },
+  "7792319972712": {
+   "nombre": "Vino Malbec Sexy Fish 750 Cc",
+   "marca": "SEXY FISH",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181784/Vino-Malbec-Sexy-Fish-750-Cc-1-19309.jpg?v=638410269649330000",
+   "precio": 5079.0,
+   "unidad": "unidad",
+   "precio_lista": 5079.0,
+   "ofertas": [
+    "Lleva 3 Paga 2"
+   ],
+   "link": "https://www.cordiez.com.ar/vino-malbec-sexy-fish-750-cc-2/p"
+  },
+  "7790093993176": {
+   "nombre": "Vino Roble Malbec Cafayate 750 Cc",
+   "marca": "CAFAYATE",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181930/Vino-Roble-Malbec-Cafayate-750-Cc-1-18762.jpg?v=638441481687930000",
+   "precio": 8729.0,
+   "unidad": "unidad",
+   "precio_lista": 8729.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-roble-malbec-cafayate-750-cc/p"
+  },
+  "7791843023495": {
+   "nombre": "Vino Cabernet Sauvignon Chacabuco 750 Cc",
+   "marca": "CHACABUCO",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181895/Vino-Cabernet-Sauvignon-Chacabuco-750-Cc-1-18638.jpg?v=638440617705500000",
+   "precio": 4099.0,
+   "unidad": "unidad",
+   "precio_lista": 4099.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-cabernet-sauvignon-chacabuco-750-cc/p"
+  },
+  "7792319971111": {
+   "nombre": "Vino Cabernet Sauvignon Select 750 Cc",
+   "marca": "SELECT",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/179693/Vino-Cabernet-Sauvignon-Select-750-Cc-1-17882.jpg?v=638316093730030000",
+   "precio": 6519.0,
+   "unidad": "unidad",
+   "precio_lista": 6519.0,
+   "ofertas": [
+    "Lleva 3 Paga 2"
+   ],
+   "link": "https://www.cordiez.com.ar/vino-cabernet-sauvignon-select-750-cc/p"
+  },
+  "7792319003904": {
+   "nombre": "Vino Blend Lote Negro 750 Cc",
+   "marca": "LOTE NEGRO",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/179647/Vino-Blend-Lote-Negro-750-Cc-1-17870.jpg?v=638315337774630000",
+   "precio": 27769.0,
+   "unidad": "unidad",
+   "precio_lista": 27769.0,
+   "ofertas": [
+    "Lleva 3 Paga 2"
+   ],
+   "link": "https://www.cordiez.com.ar/vino-blend-lote-negro-750-cc/p"
+  },
+  "7798078230643": {
+   "nombre": "Vino Malbec Septima Obra 750 Cc",
+   "marca": "SEPTIMA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/173939/Vino-Septima-Obra-Estuche-Malbec-750-Cc-1-12557.jpg?v=637968873798400000",
+   "precio": 17009.0,
+   "unidad": "unidad",
+   "precio_lista": 17009.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-malbec-septima-obra-750-cc/p"
+  },
+  "7790577003711": {
+   "nombre": "Vino Cabernet Sauvignon Rutini 750 Cc",
+   "marca": "RUTINI",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/172145/Vino-Rutini-Cabernet-Sauv-X-750-Cc-1-12334.jpg?v=637914334221100000",
+   "precio": 30499.0,
+   "unidad": "unidad",
+   "precio_lista": 30499.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-cabernet-sauvignon-rutini-750-cc/p"
+  },
+  "7794450088581": {
+   "nombre": "Vino Malbec Saint Felicien 750 Cc",
+   "marca": "SAINT FELICIEN",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/174456/Vino-Malbec-Saint-Felicien-750-Cc-1-11849.jpg?v=637977513700700000",
+   "precio": 17709.0,
+   "unidad": "unidad",
+   "precio_lista": 17709.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-malbec-saint-felicien-750-cc/p"
+  },
+  "7791203000029": {
+   "nombre": "Vino Chardonay Luigi Bosca 750 Cc",
+   "marca": "LUIGI BOSCA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Bebidas Blancas y Licores/Bebida mixta c alcohol/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/175451/Vino-Reserva-Chardonay-Luigi-Bosca-750-Cc-1-11760.jpg?v=638016393889600000",
+   "precio": 18719.0,
+   "unidad": "unidad",
+   "precio_lista": 18719.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-chardonay-luigi-bosca-750-cc/p"
+  },
+  "7790240042108": {
+   "nombre": "Vino Malbec Alma Mora 750 Cc",
+   "marca": "ALMA MORA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157601/VINO-ALMA-MORA-MALBEC-1-2023.jpg?v=637432181497330000",
+   "precio": 6849.0,
+   "unidad": "unidad",
+   "precio_lista": 6849.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-malbec-alma-mora-750-cc/p"
+  },
+  "7790189021011": {
+   "nombre": "Vino Cabernet Sauvignon Elementos 750 Cc",
+   "marca": "ELEMENTOS",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157571/VINO-ELEMENTOS-CABERNET-SAUV-1-1297.jpg?v=637432181136300000",
+   "precio": 5969.0,
+   "unidad": "unidad",
+   "precio_lista": 5969.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-cabernet-sauvignon-elementos-750-cc/p"
+  },
+  "7790240041460": {
+   "nombre": "Vino Malbec Fond De Cave 750 Cc",
+   "marca": "FOND DE CAVE",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157599/VINO-FOND-DE-CAVE-MALBEC-1-589.jpg?v=637432181472300000",
+   "precio": 8669.0,
+   "unidad": "unidad",
+   "precio_lista": 8669.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-malbec-fond-de-cave-750-cc/p"
   },
   "7790314080166": {
    "nombre": "Vino Cabernet Estancia Mendoza 750 Cc",
@@ -34785,246 +34905,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/vino-extra-dulce-novecento-750-cc/p"
   },
-  "7790070760630": {
-   "nombre": "Vino Tardia Rosado Benjamin  750 Cc",
-   "marca": "BENJAMIN NIETO",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Bebidas Blancas y Licores/Bebida mixta c alcohol/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/186485/Vino-Tardia-Rosado-Benjamin-750-Cc-1-22139.jpg?v=638839569696200000",
-   "precio": 6039.0,
-   "unidad": "unidad",
-   "precio_lista": 6039.0,
-   "ofertas": [
-    "Lleva 3 Paga 2"
-   ],
-   "link": "https://www.cordiez.com.ar/vino-tardia-rosado-benjamin-750-cc/p"
-  },
-  "7790070760562": {
-   "nombre": "Vino Cabernet Suavignon Benjamin 750 Cc",
-   "marca": "BENJAMIN NIETO",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181472/VINO-BENJAMIN-N-CABERNET-SAUV-1-16197.jpg?v=638404221704630000",
-   "precio": 6029.0,
-   "unidad": "unidad",
-   "precio_lista": 6029.0,
-   "ofertas": [
-    "Lleva 3 Paga 2"
-   ],
-   "link": "https://www.cordiez.com.ar/vino-cabernet-suavignon-benjamin-750-cc/p"
-  },
-  "7791843020746": {
-   "nombre": "Vino Malbec Conejo Verde 750 Cc",
-   "marca": "CONEJO",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180740/Vino-Malbec-Conejo-Verde-750-Cc-1-15967.jpg?v=638367177679700000",
-   "precio": 5839.0,
-   "unidad": "unidad",
-   "precio_lista": 5839.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-malbec-conejo-verde-750-cc/p"
-  },
-  "7798126080954": {
-   "nombre": "Vino Pinot Noir Padrillos 750 Cc",
-   "marca": "NUMINA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187792/Vino-Pinot-Noir-Padrillos-750-Cc-1-24087.jpg?v=639044337921400000",
-   "precio": 14859.0,
-   "unidad": "unidad",
-   "precio_lista": 14859.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-pinot-noir-padrillos-750-cc/p"
-  },
-  "7790984006008": {
-   "nombre": "Vino Blanco Tetra Mandamas 1000 cc",
-   "marca": "MANDAMAS",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos comunes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187119/Vino-Blanco-Tetra-Mandamas-1000-cc-1-22613.jpg?v=639035697843500000",
-   "precio": 1240.0,
-   "unidad": "unidad",
-   "precio_lista": 1240.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-blanco-tetra-mandamas-1000-cc/p"
-  },
-  "7791203003389": {
-   "nombre": "Vino Rose La Linda 750 Cc",
-   "marca": "LA LINDA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Bebidas Blancas y Licores/Bebida mixta c alcohol/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188771/Vino-Rose-La-Linda-750-Cc-1-22180.jpg?v=639064425755600000",
-   "precio": 11279.0,
-   "unidad": "unidad",
-   "precio_lista": 11279.0,
-   "ofertas": [
-    "Lleva 3 Paga 2"
-   ],
-   "link": "https://www.cordiez.com.ar/vino-rose-la-linda-750-cc/p"
-  },
-  "7798353194752": {
-   "nombre": "Vino Pispi Blend De Tintas 750 Cc",
-   "marca": "PISPI",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181926/VINO-PISPI-1-19584.jpg?v=638441481675200000",
-   "precio": 12249.0,
-   "unidad": "unidad",
-   "precio_lista": 12249.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-pispi-blend-de-tintas-750-cc/p"
-  },
-  "7792319972712": {
-   "nombre": "Vino Malbec Sexy Fish 750 Cc",
-   "marca": "SEXY FISH",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181784/Vino-Malbec-Sexy-Fish-750-Cc-1-19309.jpg?v=638410269649330000",
-   "precio": 5079.0,
-   "unidad": "unidad",
-   "precio_lista": 5079.0,
-   "ofertas": [
-    "Lleva 3 Paga 2"
-   ],
-   "link": "https://www.cordiez.com.ar/vino-malbec-sexy-fish-750-cc-2/p"
-  },
-  "7790093993176": {
-   "nombre": "Vino Roble Malbec Cafayate 750 Cc",
-   "marca": "CAFAYATE",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181930/Vino-Roble-Malbec-Cafayate-750-Cc-1-18762.jpg?v=638441481687930000",
-   "precio": 8729.0,
-   "unidad": "unidad",
-   "precio_lista": 8729.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-roble-malbec-cafayate-750-cc/p"
-  },
-  "7791843023495": {
-   "nombre": "Vino Cabernet Sauvignon Chacabuco 750 Cc",
-   "marca": "CHACABUCO",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181895/Vino-Cabernet-Sauvignon-Chacabuco-750-Cc-1-18638.jpg?v=638440617705500000",
-   "precio": 4099.0,
-   "unidad": "unidad",
-   "precio_lista": 4099.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-cabernet-sauvignon-chacabuco-750-cc/p"
-  },
-  "7792319971111": {
-   "nombre": "Vino Cabernet Sauvignon Select 750 Cc",
-   "marca": "SELECT",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/179693/Vino-Cabernet-Sauvignon-Select-750-Cc-1-17882.jpg?v=638316093730030000",
-   "precio": 6519.0,
-   "unidad": "unidad",
-   "precio_lista": 6519.0,
-   "ofertas": [
-    "Lleva 3 Paga 2"
-   ],
-   "link": "https://www.cordiez.com.ar/vino-cabernet-sauvignon-select-750-cc/p"
-  },
-  "7792319003904": {
-   "nombre": "Vino Blend Lote Negro 750 Cc",
-   "marca": "LOTE NEGRO",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/179647/Vino-Blend-Lote-Negro-750-Cc-1-17870.jpg?v=638315337774630000",
-   "precio": 27769.0,
-   "unidad": "unidad",
-   "precio_lista": 27769.0,
-   "ofertas": [
-    "Lleva 3 Paga 2"
-   ],
-   "link": "https://www.cordiez.com.ar/vino-blend-lote-negro-750-cc/p"
-  },
-  "7798078230643": {
-   "nombre": "Vino Malbec Septima Obra 750 Cc",
-   "marca": "SEPTIMA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/173939/Vino-Septima-Obra-Estuche-Malbec-750-Cc-1-12557.jpg?v=637968873798400000",
-   "precio": 17009.0,
-   "unidad": "unidad",
-   "precio_lista": 17009.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-malbec-septima-obra-750-cc/p"
-  },
-  "7790577003711": {
-   "nombre": "Vino Cabernet Sauvignon Rutini 750 Cc",
-   "marca": "RUTINI",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/172145/Vino-Rutini-Cabernet-Sauv-X-750-Cc-1-12334.jpg?v=637914334221100000",
-   "precio": 30499.0,
-   "unidad": "unidad",
-   "precio_lista": 30499.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-cabernet-sauvignon-rutini-750-cc/p"
-  },
-  "7794450088581": {
-   "nombre": "Vino Malbec Saint Felicien 750 Cc",
-   "marca": "SAINT FELICIEN",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/174456/Vino-Malbec-Saint-Felicien-750-Cc-1-11849.jpg?v=637977513700700000",
-   "precio": 17709.0,
-   "unidad": "unidad",
-   "precio_lista": 17709.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-malbec-saint-felicien-750-cc/p"
-  },
-  "7791203000029": {
-   "nombre": "Vino Chardonay Luigi Bosca 750 Cc",
-   "marca": "LUIGI BOSCA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Bebidas Blancas y Licores/Bebida mixta c alcohol/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/175451/Vino-Reserva-Chardonay-Luigi-Bosca-750-Cc-1-11760.jpg?v=638016393889600000",
-   "precio": 18719.0,
-   "unidad": "unidad",
-   "precio_lista": 18719.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-chardonay-luigi-bosca-750-cc/p"
-  },
-  "7790240042108": {
-   "nombre": "Vino Malbec Alma Mora 750 Cc",
-   "marca": "ALMA MORA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157601/VINO-ALMA-MORA-MALBEC-1-2023.jpg?v=637432181497330000",
-   "precio": 6849.0,
-   "unidad": "unidad",
-   "precio_lista": 6849.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-malbec-alma-mora-750-cc/p"
-  },
-  "7790189021011": {
-   "nombre": "Vino Cabernet Sauvignon Elementos 750 Cc",
-   "marca": "ELEMENTOS",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157571/VINO-ELEMENTOS-CABERNET-SAUV-1-1297.jpg?v=637432181136300000",
-   "precio": 5969.0,
-   "unidad": "unidad",
-   "precio_lista": 5969.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-cabernet-sauvignon-elementos-750-cc/p"
-  },
-  "7790240041460": {
-   "nombre": "Vino Malbec Fond De Cave 750 Cc",
-   "marca": "FOND DE CAVE",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos finos/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/157599/VINO-FOND-DE-CAVE-MALBEC-1-589.jpg?v=637432181472300000",
-   "precio": 8669.0,
-   "unidad": "unidad",
-   "precio_lista": 8669.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/vino-malbec-fond-de-cave-750-cc/p"
-  },
   "7790314079108": {
    "nombre": "Vino Malbec Pato Criollo 750 Cc",
    "marca": "PATO CRIOLLO",
@@ -35170,6 +35050,18 @@
    "precio_lista": 4829.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/vino-callia-tardio/p"
+  },
+  "7790070760920": {
+   "nombre": "Vino Malbec Don Nicanor 750 Cc",
+   "marca": "DON NICANOR",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos finos/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/181477/VINO-DON-NICANOR-MALBEC-1-15809.jpg?v=638404221725330000",
+   "precio": 20009.0,
+   "unidad": "unidad",
+   "precio_lista": 20009.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/vino-malbec-don-nicanor-750-cc/p"
   },
   "7790290001179": {
    "nombre": "Fernet Branca 450 Cc",
@@ -36919,18 +36811,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/suavizante-para-ropa-cuidado-esencial-comfort-450-cc/p"
   },
-  "7793699050625": {
-   "nombre": "Suavizante Para La Ropa Sedile Montana Doy Pack Sedile 900 Cc",
-   "marca": "SEDILE",
-   "rubro": "Limpieza",
-   "categoria": "/Cuidado de la ropa/Jabon en Polvo Liquido y en barra/Acondicionador para Ropa/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/186585/Suavizante-Para-La-Ropa-Sedile-Montana-Doy-Pack-Sedile-900-Cc-1-22861.jpg?v=638899401663000000",
-   "precio": 1879.0,
-   "unidad": "unidad",
-   "precio_lista": 1879.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/suavizante-para-la-ropa-sedile-montana-doy-pack-sedile-900-cc/p"
-  },
   "7793699050632": {
    "nombre": "Suavizante Para La Ropa Sedile Bosque Doy Pack Sedile 900 Cc",
    "marca": "SEDILE",
@@ -36942,6 +36822,18 @@
    "precio_lista": 1879.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/suavizante-para-la-ropa-sedile-bosque-doy-pack-sedile-900-cc/p"
+  },
+  "7793699050625": {
+   "nombre": "Suavizante Para La Ropa Sedile Montana Doy Pack Sedile 900 Cc",
+   "marca": "SEDILE",
+   "rubro": "Limpieza",
+   "categoria": "/Cuidado de la ropa/Jabon en Polvo Liquido y en barra/Acondicionador para Ropa/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/186585/Suavizante-Para-La-Ropa-Sedile-Montana-Doy-Pack-Sedile-900-Cc-1-22861.jpg?v=638899401663000000",
+   "precio": 1879.0,
+   "unidad": "unidad",
+   "precio_lista": 1879.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/suavizante-para-la-ropa-sedile-montana-doy-pack-sedile-900-cc/p"
   },
   "7792655000070": {
    "nombre": "Esponja De Bano Orlep 1 Un",
@@ -37159,90 +37051,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/shampoo-baobab-pantene-200-cc/p"
   },
-  "7791293047102": {
-   "nombre": "Shampoo Reconstruccion Completa Dove 400 Cc",
-   "marca": "DOVE",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/178863/Shampoo-Reconstruccion-Completa-Dove-400-Cc-1-15987.jpg?v=638254641659970000",
-   "precio": 7929.0,
-   "unidad": "unidad",
-   "precio_lista": 7929.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/shampoo-reconstruccion-completa-dove-400-cc/p"
-  },
-  "7790740000233": {
-   "nombre": "Shampoo Brillo Corazon Plusbelle 1 Lt",
-   "marca": "PLUSBELLE",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/171090/Shampoo-Brillo-Corazon-Plusbelle-1-Lt-1-11529.jpg?v=637886577905200000",
-   "precio": 5049.0,
-   "unidad": "unidad",
-   "precio_lista": 5049.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/shampoo-brillo-corazon-plusbelle-1-lt/p"
-  },
-  "7790010003162": {
-   "nombre": "Shampoo Baby Original Johnsons 200 Cc",
-   "marca": "JOHNSONS",
-   "rubro": "Perfumería",
-   "categoria": "/Bebés y Niños/Cuidado del bebe/Productos para bebés/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183384/Shampoo-Baby-Original-Johnsons-200-Cc-1-18922.jpg?v=638494833760170000",
-   "precio": 7749.0,
-   "unidad": "unidad",
-   "precio_lista": 7749.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/shampoo-baby-original-johnsons-200-cc-2/p"
-  },
-  "7501056344092": {
-   "nombre": "Shampoo Caida Control Clear 400 Cc",
-   "marca": "CLEAR",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/161333/Shampoo-Ca-da-Control-Clear-400-Cc-1-2118.jpg?v=637463322200430000",
-   "precio": 10669.0,
-   "unidad": "unidad",
-   "precio_lista": 10669.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/shampoo-caida-control-clear-400-cc/p"
-  },
-  "7791293045740": {
-   "nombre": "Shampoo Crema Balance Sedal 340 Cc",
-   "marca": "SEDAL",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/178216/SHAMPOO-SEDAL-CR-BALANCE-HIDRAT-1-14761.jpg?v=638169213736330000",
-   "precio": 4980.0,
-   "unidad": "unidad",
-   "precio_lista": 4980.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/shampoo-crema-balance-sedal-340-cc/p"
-  },
-  "7791293049823": {
-   "nombre": "Shampoo Brillo Lamelar Tresemme 250 Cc",
-   "marca": "TRESEMME",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187430/Shampoo-Brillo-Lamelar-Tresemme-250-Cc-1-23275.jpg?v=639039153759630000",
-   "precio": 6629.0,
-   "unidad": "unidad",
-   "precio_lista": 6629.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/shampoo-brillo-lamelar-tresemme-250-cc/p"
-  },
-  "7509552903461": {
-   "nombre": "Shampoo Color Vive Elvive 400 Cc",
-   "marca": "ELVIVE",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187001/Shampoo-Color-Vive-Elvive-400-Cc-1-17990.jpg?v=639034833794100000",
-   "precio": 10949.0,
-   "unidad": "unidad",
-   "precio_lista": 10949.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/shampoo-color-vive-elvive-400-cc/p"
-  },
   "7790740000264": {
    "nombre": "Shampoo Nutricion Corazon Plusbelle 1 Lt",
    "marca": "PLUSBELLE",
@@ -37386,6 +37194,90 @@
    "precio_lista": 3239.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/shampoo-rizos-definidos-sedal-190-ml/p"
+  },
+  "7791293047102": {
+   "nombre": "Shampoo Reconstruccion Completa Dove 400 Cc",
+   "marca": "DOVE",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/178863/Shampoo-Reconstruccion-Completa-Dove-400-Cc-1-15987.jpg?v=638254641659970000",
+   "precio": 7929.0,
+   "unidad": "unidad",
+   "precio_lista": 7929.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/shampoo-reconstruccion-completa-dove-400-cc/p"
+  },
+  "7790740000233": {
+   "nombre": "Shampoo Brillo Corazon Plusbelle 1 Lt",
+   "marca": "PLUSBELLE",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/171090/Shampoo-Brillo-Corazon-Plusbelle-1-Lt-1-11529.jpg?v=637886577905200000",
+   "precio": 5049.0,
+   "unidad": "unidad",
+   "precio_lista": 5049.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/shampoo-brillo-corazon-plusbelle-1-lt/p"
+  },
+  "7790010003162": {
+   "nombre": "Shampoo Baby Original Johnsons 200 Cc",
+   "marca": "JOHNSONS",
+   "rubro": "Perfumería",
+   "categoria": "/Bebés y Niños/Cuidado del bebe/Productos para bebés/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/183384/Shampoo-Baby-Original-Johnsons-200-Cc-1-18922.jpg?v=638494833760170000",
+   "precio": 7749.0,
+   "unidad": "unidad",
+   "precio_lista": 7749.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/shampoo-baby-original-johnsons-200-cc-2/p"
+  },
+  "7501056344092": {
+   "nombre": "Shampoo Caida Control Clear 400 Cc",
+   "marca": "CLEAR",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/161333/Shampoo-Ca-da-Control-Clear-400-Cc-1-2118.jpg?v=637463322200430000",
+   "precio": 10669.0,
+   "unidad": "unidad",
+   "precio_lista": 10669.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/shampoo-caida-control-clear-400-cc/p"
+  },
+  "7791293045740": {
+   "nombre": "Shampoo Crema Balance Sedal 340 Cc",
+   "marca": "SEDAL",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/178216/SHAMPOO-SEDAL-CR-BALANCE-HIDRAT-1-14761.jpg?v=638169213736330000",
+   "precio": 4980.0,
+   "unidad": "unidad",
+   "precio_lista": 4980.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/shampoo-crema-balance-sedal-340-cc/p"
+  },
+  "7791293049823": {
+   "nombre": "Shampoo Brillo Lamelar Tresemme 250 Cc",
+   "marca": "TRESEMME",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187430/Shampoo-Brillo-Lamelar-Tresemme-250-Cc-1-23275.jpg?v=639039153759630000",
+   "precio": 6629.0,
+   "unidad": "unidad",
+   "precio_lista": 6629.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/shampoo-brillo-lamelar-tresemme-250-cc/p"
+  },
+  "7509552903461": {
+   "nombre": "Shampoo Color Vive Elvive 400 Cc",
+   "marca": "ELVIVE",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187001/Shampoo-Color-Vive-Elvive-400-Cc-1-17990.jpg?v=639034833794100000",
+   "precio": 10949.0,
+   "unidad": "unidad",
+   "precio_lista": 10949.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/shampoo-color-vive-elvive-400-cc/p"
   },
   "7791293050256": {
    "nombre": "Shampoo Detox Capilar Tresemme 500 cc",
@@ -38119,17 +38011,17 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/shampoo-3-en-1-head-and-shoulders-375-cc/p"
   },
-  "7791293045801": {
-   "nombre": "Shampoo Sedal Crema Balance Hidratante x 650 Cc",
-   "marca": "SEDAL",
+  "7790740001803": {
+   "nombre": "Shampoo Esencia Nutricion + Coco Plusbelle x 700 Cc",
+   "marca": "PLUSBELLE",
    "rubro": "Perfumería",
    "categoria": "/Cuidado Personal/Shampoo y Enjuague/Shampoo/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/178763/SHAMPOO-SEDAL-CR-BALANCE-HIDRAT-1-14767.jpg?v=638246109672000000",
-   "precio": 8399.0,
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187436/Shampoo-Esencia-Nutricion-Coco-Plusbelle-x-700-Cc-1-22438.jpg?v=639039153785870000",
+   "precio": 4799.0,
    "unidad": "unidad",
-   "precio_lista": 8399.0,
+   "precio_lista": 4799.0,
    "ofertas": [],
-   "link": "https://www.cordiez.com.ar/shampoo-sedal-cr-balance-hidrat-4/p"
+   "link": "https://www.cordiez.com.ar/shampoo-esencia-nutricion-coco-plusbelle-x-700-cc/p"
   },
   "7791293051468": {
    "nombre": "Acondicionador Luminous UV Sedal 340cc",
@@ -40223,54 +40115,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/desodorante-musk-axe-x-150-cc/p"
   },
-  "7791293049632": {
-   "nombre": "Desodorante Cotton Dry Rexona 250 Gr",
-   "marca": "REXONA",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187567/Desodorante-Cotton-Dry-Rexona-250-Gr-1-23269.jpg?v=639040125822130000",
-   "precio": 5389.0,
-   "unidad": "unidad",
-   "precio_lista": 5389.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/desodorante-cotton-dry-rexona-250-gr/p"
-  },
-  "7791293050614": {
-   "nombre": "Desodorante Marine Axe x 230 Cc",
-   "marca": "AXE",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188264/Desodorante-Marine-Axe-147-Gr-1-18693.jpg?v=639047793823770000",
-   "precio": 5539.0,
-   "unidad": "unidad",
-   "precio_lista": 5539.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/desodorante-marine-axe-147-gr/p"
-  },
-  "75076825": {
-   "nombre": "Desodorante En Crema Rexona 58 Gr",
-   "marca": "REXONA",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189511/6b1032086601618c03b9a51a.jpg?v=639318203582970000",
-   "precio": 11859.0,
-   "unidad": "unidad",
-   "precio_lista": 11859.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/desodorante-en-crema-rexona-58-gr/p"
-  },
-  "7500435129947": {
-   "nombre": "Desodorante Cleargel Coolwave Gillette 45 Gr",
-   "marca": "GILLETTE",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187564/Desodorante-Cleargel-Coolwave-Gillette-45-Gr-1-23277.jpg?v=639040125808870000",
-   "precio": 10939.0,
-   "unidad": "unidad",
-   "precio_lista": 10939.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/desodorante-cleargel-coolwave-gillette-45-gr/p"
-  },
   "7506306241176": {
    "nombre": "Desodorante Antitranspirante Invisible Dove 150 Gr",
    "marca": "DOVE",
@@ -40318,6 +40162,54 @@
    "precio_lista": 10809.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/desodorante-stick-old-spice-50-gr/p"
+  },
+  "7791293049632": {
+   "nombre": "Desodorante Cotton Dry Rexona 250 Gr",
+   "marca": "REXONA",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187567/Desodorante-Cotton-Dry-Rexona-250-Gr-1-23269.jpg?v=639040125822130000",
+   "precio": 5389.0,
+   "unidad": "unidad",
+   "precio_lista": 5389.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/desodorante-cotton-dry-rexona-250-gr/p"
+  },
+  "7791293050614": {
+   "nombre": "Desodorante Marine Axe x 230 Cc",
+   "marca": "AXE",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188264/Desodorante-Marine-Axe-147-Gr-1-18693.jpg?v=639047793823770000",
+   "precio": 5539.0,
+   "unidad": "unidad",
+   "precio_lista": 5539.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/desodorante-marine-axe-147-gr/p"
+  },
+  "75076825": {
+   "nombre": "Desodorante En Crema Rexona 58 Gr",
+   "marca": "REXONA",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/189511/6b1032086601618c03b9a51a.jpg?v=639318203582970000",
+   "precio": 11859.0,
+   "unidad": "unidad",
+   "precio_lista": 11859.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/desodorante-en-crema-rexona-58-gr/p"
+  },
+  "7500435129947": {
+   "nombre": "Desodorante Cleargel Coolwave Gillette 45 Gr",
+   "marca": "GILLETTE",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187564/Desodorante-Cleargel-Coolwave-Gillette-45-Gr-1-23277.jpg?v=639040125808870000",
+   "precio": 10939.0,
+   "unidad": "unidad",
+   "precio_lista": 10939.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/desodorante-cleargel-coolwave-gillette-45-gr/p"
   },
   "7506306241183": {
    "nombre": "Desodorante Aerosol Original Dove 150 Cc",
@@ -40523,66 +40415,6 @@
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/desodorante-cotton-gel-clear-secret-45-gr/p"
   },
-  "77987983": {
-   "nombre": "Desodorante En Crema Odorono Rexona 60 Gr",
-   "marca": "REXONA",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188760/Desodorante-En-Crema-Odorono-Rexona-60-Gr-1-15764.jpg?v=639064317705800000",
-   "precio": 2199.0,
-   "unidad": "unidad",
-   "precio_lista": 2199.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/desodorante-en-crema-odorono-rexona-60-gr/p"
-  },
-  "7791293022635": {
-   "nombre": "Desodorante Men Antitranspirante Invisible Rexona 87 Gr",
-   "marca": "REXONA",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/156804/DESODREXONA-MEN-ATINV-1-1836.jpg?v=637432169431800000",
-   "precio": 3999.0,
-   "unidad": "unidad",
-   "precio_lista": 3999.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/desodorante-men-antitranspirante-invisible-rexona-87-gr/p"
-  },
-  "7501001163983": {
-   "nombre": "Desodorante Stick Fresh Old Spice 50 Gr",
-   "marca": "OLD SPICE",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188261/Desodorante-Stick-Fresh-Old-Spice-50-Gr-1-15947.jpg?v=639047793808800000",
-   "precio": 10809.0,
-   "unidad": "unidad",
-   "precio_lista": 10809.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/desodorante-stick-fresh-old-spice-50-gr/p"
-  },
-  "7506306256934": {
-   "nombre": "Desodorante Bs Masrhmallow Smoke Axe 96 Gr",
-   "marca": "AXE",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188991/Desodorante-Bs-Masrhmallow-Smoke-Axe-96-Gr-1-24456.jpg?v=639144777682230000",
-   "precio": 5009.0,
-   "unidad": "unidad",
-   "precio_lista": 5009.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/desodorante-bs-masrhmallow-smoke-axe-96-gr/p"
-  },
-  "7790740500672": {
-   "nombre": "Desodorante Antitranspirante Cuidado Original Plusbelle 150 Cc",
-   "marca": "PLUSBELLE",
-   "rubro": "Perfumería",
-   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
-   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/170590/Desodorante-Antitranspirante-Cuidado-Original-Plusbelle-150-Cc-1-11533.jpg?v=637862277872470000",
-   "precio": 3909.0,
-   "unidad": "unidad",
-   "precio_lista": 3909.0,
-   "ofertas": [],
-   "link": "https://www.cordiez.com.ar/desodorante-antitranspirante-cuidado-original-plusbelle-150-cc/p"
-  },
   "7791293049618": {
    "nombre": "Desodorante Antitranspirante Clinical Women Dove 67 Gr",
    "marca": "DOVE",
@@ -40714,6 +40546,66 @@
    "precio_lista": 5669.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/desodorante-femenino-protection-care-nivea-150-cc/p"
+  },
+  "77987983": {
+   "nombre": "Desodorante En Crema Odorono Rexona 60 Gr",
+   "marca": "REXONA",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188760/Desodorante-En-Crema-Odorono-Rexona-60-Gr-1-15764.jpg?v=639064317705800000",
+   "precio": 2199.0,
+   "unidad": "unidad",
+   "precio_lista": 2199.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/desodorante-en-crema-odorono-rexona-60-gr/p"
+  },
+  "7791293022635": {
+   "nombre": "Desodorante Men Antitranspirante Invisible Rexona 87 Gr",
+   "marca": "REXONA",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/156804/DESODREXONA-MEN-ATINV-1-1836.jpg?v=637432169431800000",
+   "precio": 3999.0,
+   "unidad": "unidad",
+   "precio_lista": 3999.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/desodorante-men-antitranspirante-invisible-rexona-87-gr/p"
+  },
+  "7501001163983": {
+   "nombre": "Desodorante Stick Fresh Old Spice 50 Gr",
+   "marca": "OLD SPICE",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188261/Desodorante-Stick-Fresh-Old-Spice-50-Gr-1-15947.jpg?v=639047793808800000",
+   "precio": 10809.0,
+   "unidad": "unidad",
+   "precio_lista": 10809.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/desodorante-stick-fresh-old-spice-50-gr/p"
+  },
+  "7506306256934": {
+   "nombre": "Desodorante Bs Masrhmallow Smoke Axe 96 Gr",
+   "marca": "AXE",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/188991/Desodorante-Bs-Masrhmallow-Smoke-Axe-96-Gr-1-24456.jpg?v=639144777682230000",
+   "precio": 5009.0,
+   "unidad": "unidad",
+   "precio_lista": 5009.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/desodorante-bs-masrhmallow-smoke-axe-96-gr/p"
+  },
+  "7790740500672": {
+   "nombre": "Desodorante Antitranspirante Cuidado Original Plusbelle 150 Cc",
+   "marca": "PLUSBELLE",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/170590/Desodorante-Antitranspirante-Cuidado-Original-Plusbelle-150-Cc-1-11533.jpg?v=637862277872470000",
+   "precio": 3909.0,
+   "unidad": "unidad",
+   "precio_lista": 3909.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/desodorante-antitranspirante-cuidado-original-plusbelle-150-cc/p"
   },
   "7791293032443": {
    "nombre": "Desodorante Antitranspirante Active Emotion Rexona 89 Gr",
@@ -40978,6 +40870,30 @@
    "precio_lista": 8569.0,
    "ofertas": [],
    "link": "https://www.cordiez.com.ar/desodorante-en-barra-aqua-citrus-axe-58-gr/p"
+  },
+  "7891150081239": {
+   "nombre": "Desodorante Aerosol Women AP Original Dove 145 Gr",
+   "marca": "DOVE",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/187571/Desodorante-Aerosol-Women-AP-Original-Dove-145-Gr-1-22588.jpg?v=639040125839000000",
+   "precio": 7099.0,
+   "unidad": "unidad",
+   "precio_lista": 7099.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/desodorante-aerosol-women-ap-original-dove-145-gr/p"
+  },
+  "7791293049595": {
+   "nombre": "Desodorante En Aerosol Men V8 Rexona 148 Gr",
+   "marca": "REXONA",
+   "rubro": "Perfumería",
+   "categoria": "/Cuidado Personal/Desodorantes/Desodorantes/",
+   "foto": "https://arcordiezb2c.vteximg.com.br/arquivos/ids/180055/Antitranspirante-En-Aerosol-Men-V8-Rexona-148-Gr-1-18243.jpg?v=638325381666230000",
+   "precio": 5389.0,
+   "unidad": "unidad",
+   "precio_lista": 5389.0,
+   "ofertas": [],
+   "link": "https://www.cordiez.com.ar/desodorante-en-aerosol-men-v8-rexona-148-gr/p"
   },
   "7791293049557": {
    "nombre": "Desodorante En Aerosol Women Nutritive Rexona 89 Gr",

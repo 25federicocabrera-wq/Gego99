@@ -1,40 +1,40 @@
 {
- "actualizado": "18/12/2026 15:00",
+ "actualizado": "18/12/2026 17:10",
  "supers": {
   "vea": {
    "super": "Vea",
-   "productos": 4608,
-   "actualizado": "18/12/2026 14:50",
+   "productos": 4580,
+   "actualizado": "18/12/2026 17:00",
    "estado": "ok"
   },
   "dia": {
    "super": "Día",
-   "productos": 3446,
-   "actualizado": "18/12/2026 14:50",
+   "productos": 3479,
+   "actualizado": "18/12/2026 17:00",
    "estado": "ok"
   },
   "changomas": {
    "super": "ChangoMás",
-   "productos": 5323,
-   "actualizado": "18/12/2026 14:50",
+   "productos": 5346,
+   "actualizado": "18/12/2026 17:00",
    "estado": "ok"
   },
   "jumbo": {
    "super": "Jumbo",
-   "productos": 5895,
-   "actualizado": "18/12/2026 14:50",
+   "productos": 5880,
+   "actualizado": "18/12/2026 17:00",
    "estado": "ok"
   },
   "disco": {
    "super": "Disco",
-   "productos": 5538,
-   "actualizado": "18/12/2026 14:50",
+   "productos": 5494,
+   "actualizado": "18/12/2026 17:00",
    "estado": "ok"
   },
   "carrefour": {
    "super": "Carrefour",
-   "productos": 6883,
-   "actualizado": "18/12/2026 14:50",
+   "productos": 6884,
+   "actualizado": "18/12/2026 17:00",
    "estado": "ok"
   },
   "libertad": {
@@ -45,14 +45,14 @@
   },
   "cordiez": {
    "super": "Cordiez",
-   "productos": 3469,
-   "actualizado": "18/12/2026 14:50",
+   "productos": 3462,
+   "actualizado": "18/12/2026 17:00",
    "estado": "ok"
   },
   "toledo": {
    "super": "Toledo",
    "productos": 2491,
-   "actualizado": "18/12/2026 14:50",
+   "actualizado": "18/12/2026 17:00",
    "estado": "ok"
   },
   "atomo": {
@@ -69,14 +69,14 @@
   },
   "josimar": {
    "super": "Josimar",
-   "productos": 3601,
-   "actualizado": "18/12/2026 14:50",
+   "productos": 3580,
+   "actualizado": "18/12/2026 17:00",
    "estado": "ok"
   },
   "elnene": {
    "super": "El Nene",
-   "productos": 3099,
-   "actualizado": "18/12/2026 14:50",
+   "productos": 3098,
+   "actualizado": "18/12/2026 17:00",
    "estado": "ok"
   },
   "lacoope": {

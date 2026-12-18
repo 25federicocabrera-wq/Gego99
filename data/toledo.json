@@ -1,7 +1,7 @@
 {
  "super": "Toledo",
  "fuente": "https://www.toledodigital.com.ar",
- "actualizado": "18/12/2026 14:50",
+ "actualizado": "18/12/2026 17:00",
  "productos": {
   "7790670053385": {
    "nombre": "PAPA FRITAS",
@@ -747,6 +747,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/pure-de-tomate-35591/p"
   },
+  "7793360000157": {
+   "nombre": "Puré de Tomate Salsati 520g",
+   "marca": "SALSATI",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Conservas de Tomate/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/167457/29873.png?v=638796826029430000",
+   "precio": 1469.0,
+   "unidad": "unidad",
+   "precio_lista": 1469.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/pure-de-tomate-salsati-520g-29873/p"
+  },
   "7794840030725": {
    "nombre": "Puré de Tomate Toledo 520g",
    "marca": "TOLEDO",
@@ -771,18 +783,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/pure-de-tomate-arcor-530g-20356/p"
   },
-  "7793360000157": {
-   "nombre": "Puré de Tomate Salsati 520g",
-   "marca": "SALSATI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Conservas de Tomate/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/167457/29873.png?v=638796826029430000",
-   "precio": 1469.0,
-   "unidad": "unidad",
-   "precio_lista": 1469.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/pure-de-tomate-salsati-520g-29873/p"
-  },
   "7794840030541": {
    "nombre": "Tomate Triturado Toledo 780g",
    "marca": "TOLEDO",
@@ -794,18 +794,6 @@
    "precio_lista": 3149.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/tomate-triturado-toledo-780g-26375/p"
-  },
-  "7790580138868": {
-   "nombre": "Puré de Tomate La Campagnola 520g",
-   "marca": "LA CAMPAGNOLA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Conservas de Tomate/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166093/29764.jpg?v=638796815825630000",
-   "precio": 1310.0,
-   "unidad": "unidad",
-   "precio_lista": 1310.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/pure-de-tomate-la-campagnola-520g-29764/p"
   },
   "7791885410338": {
    "nombre": "Tomate Perita Cumana x380Gr.",
@@ -830,6 +818,18 @@
    "precio_lista": 1565.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/extracto-doble-tomate-gentleman-150cc-69319/p"
+  },
+  "7790580138868": {
+   "nombre": "Puré de Tomate La Campagnola 520g",
+   "marca": "LA CAMPAGNOLA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Conservas de Tomate/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166093/29764.jpg?v=638796815825630000",
+   "precio": 1310.0,
+   "unidad": "unidad",
+   "precio_lista": 1310.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/pure-de-tomate-la-campagnola-520g-29764/p"
   },
   "7798079670059": {
    "nombre": "Tomate Triturado Don Francisco 950g",
@@ -1263,18 +1263,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/ajo-deshidratado-en-polvo-los-rios-x-100g-8681/p"
   },
-  "7790040117143": {
-   "nombre": "Alfajor Negro Tofi x 6u",
-   "marca": "TOFI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/167848/1833.jpg?v=638796828788070000",
-   "precio": 5800.0,
-   "unidad": "unidad",
-   "precio_lista": 5800.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/alfajor-negro-tofi-x-6u-1833/p"
-  },
   "7790040613706": {
    "nombre": "ALFAJOR LECHE",
    "marca": "BON O BON",
@@ -1286,6 +1274,18 @@
    "precio_lista": 1200.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/alfajor-leche-33209/p"
+  },
+  "7790040117143": {
+   "nombre": "Alfajor Negro Tofi x 6u",
+   "marca": "TOFI",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/167848/1833.jpg?v=638796828788070000",
+   "precio": 5800.0,
+   "unidad": "unidad",
+   "precio_lista": 5800.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/alfajor-negro-tofi-x-6u-1833/p"
   },
   "7791568005585": {
    "nombre": "ALFAJOR SIMPLE NEGRO",
@@ -1311,30 +1311,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/alfajor-tita-36g-56860/p"
   },
-  "7790070103192": {
-   "nombre": "ALFAJOR SUPER DDL EST",
-   "marca": "CHOCOARROZ",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/188196/34713.png?v=639086644903730000",
-   "precio": 1949.0,
-   "unidad": "unidad",
-   "precio_lista": 1949.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/alfajor-super-ddl-est-34713/p"
-  },
-  "7622300759506": {
-   "nombre": "Alfajor Milka Mousse 42g",
-   "marca": "MILKA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/174299/52628.jpg?v=638796875972400000",
-   "precio": 2000.0,
-   "unidad": "unidad",
-   "precio_lista": 2000.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/alfajor-milka-mousse-42g-52628/p"
-  },
   "77915481": {
    "nombre": "Alfajor Triple Pepito Terrabusi",
    "marca": "PEPITOS",
@@ -1358,6 +1334,30 @@
    "precio_lista": 2299.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/alfajor-triple-shot-60g-27063/p"
+  },
+  "7790070103192": {
+   "nombre": "ALFAJOR SUPER DDL EST",
+   "marca": "CHOCOARROZ",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/188196/34713.png?v=639086644903730000",
+   "precio": 1949.0,
+   "unidad": "unidad",
+   "precio_lista": 1949.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/alfajor-super-ddl-est-34713/p"
+  },
+  "7622300759506": {
+   "nombre": "Alfajor Milka Mousse 42g",
+   "marca": "MILKA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/174299/52628.jpg?v=638796875972400000",
+   "precio": 2000.0,
+   "unidad": "unidad",
+   "precio_lista": 2000.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/alfajor-milka-mousse-42g-52628/p"
   },
   "77903785": {
    "nombre": "Alfajor Milka Triple Mousse 55g",
@@ -1407,18 +1407,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/alfajor-aguila-minitorta-clasico-69g-19945/p"
   },
-  "7798094220956": {
-   "nombre": "Alfajor Triple Dulce De Leche Baño Negro",
-   "marca": "GENIO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/161927/24848.jpg?v=638796784116130000",
-   "precio": 690.0,
-   "unidad": "unidad",
-   "precio_lista": 690.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/-alfajor-triple-dulce-de-leche-baño-negro-24848/p"
-  },
   "7790040133570": {
    "nombre": "Alfajor Aguila Minitorta Blanco 69g",
    "marca": "AGUILA",
@@ -1455,6 +1443,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/alfajor-terrabusi-chocolate-clasico-50g-52629/p"
   },
+  "7798094220956": {
+   "nombre": "Alfajor Triple Dulce De Leche Baño Negro",
+   "marca": "GENIO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/161927/24848.jpg?v=638796784116130000",
+   "precio": 690.0,
+   "unidad": "unidad",
+   "precio_lista": 690.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/-alfajor-triple-dulce-de-leche-baño-negro-24848/p"
+  },
   "7622300457303": {
    "nombre": "Alfajor Milka Triple Mousse Blanco 55g",
    "marca": "MILKA",
@@ -1466,18 +1466,6 @@
    "precio_lista": 2199.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/alfajor-milka-triple-mousse-blanco-55g-14815/p"
-  },
-  "7790040143654": {
-   "nombre": "Alfajor Cofler Block Relleno Mouse y Maní 40g",
-   "marca": "COFLER BLOCK",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/160120/28789.jpg?v=638796770837200000",
-   "precio": 1200.0,
-   "unidad": "unidad",
-   "precio_lista": 1200.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/alfajor-cofler-block-relleno-mouse-y-mani-40g-28789/p"
   },
   "77903792": {
    "nombre": "Alfajor Terrabusi Triple Con Dulce De Leche 70g",
@@ -1502,6 +1490,18 @@
    "precio_lista": 700.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/-alfajor-triple-dulce-de-leche-bañado-blanco-60gr-24849/p"
+  },
+  "7790040143654": {
+   "nombre": "Alfajor Cofler Block Relleno Mouse y Maní 40g",
+   "marca": "COFLER BLOCK",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/160120/28789.jpg?v=638796770837200000",
+   "precio": 1200.0,
+   "unidad": "unidad",
+   "precio_lista": 1200.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/alfajor-cofler-block-relleno-mouse-y-mani-40g-28789/p"
   },
   "7790670053132": {
    "nombre": "RELL TARTA ACELGA",
@@ -1995,6 +1995,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/aceto-balsamico-casalta-de-manzana-400ml-59098/p"
   },
+  "7798054013666": {
+   "nombre": "Sidra Fiestita Sin Alcohol Manzana 1L",
+   "marca": "FIESTITA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Sidras- Fizz/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/158736/89264.jpg?v=638796760927300000",
+   "precio": 3800.0,
+   "unidad": "unidad",
+   "precio_lista": 3800.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/sidra-fiestita-sin-alcohol-manzana-1l-89264/p"
+  },
   "7791274197000": {
    "nombre": "Acondicionador Manzana Y Magnolia Doy Pack",
    "marca": "ALGABO",
@@ -2019,18 +2031,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/shampoo-manzana-y-magnolia-doy-pack-5833/p"
   },
-  "7798054013666": {
-   "nombre": "Sidra Fiestita Sin Alcohol Manzana 1L",
-   "marca": "FIESTITA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Sidras- Fizz/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/158736/89264.jpg?v=638796760927300000",
-   "precio": 3800.0,
-   "unidad": "unidad",
-   "precio_lista": 3800.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/sidra-fiestita-sin-alcohol-manzana-1l-89264/p"
-  },
   "7790580144012": {
    "nombre": "Jugo en Polvo Arcor Sabor Manzana",
    "marca": "ARCOR",
@@ -2043,18 +2043,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/jugo-en-polvo-arcor-sabor-manzana-15235/p"
   },
-  "7622201703080": {
-   "nombre": "Jugo en Polvo Clight Sabor Manzana Deliciosa",
-   "marca": "CLIGHT",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/En polvo/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181656/14975.jpg?v=638796941265200000",
-   "precio": 650.0,
-   "unidad": "unidad",
-   "precio_lista": 650.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/jugo-en-polvo-clight-sabor-manzana-deliciosa-14975/p"
-  },
   "7790580129972": {
    "nombre": "Jugo en Polvo BC Sabor Manzana Roja",
    "marca": "BC",
@@ -2066,6 +2054,18 @@
    "precio_lista": 350.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/jugo-en-polvo-bc-sabor-manzana-roja-16646/p"
+  },
+  "7622201703080": {
+   "nombre": "Jugo en Polvo Clight Sabor Manzana Deliciosa",
+   "marca": "CLIGHT",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/En polvo/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181656/14975.jpg?v=638796941265200000",
+   "precio": 650.0,
+   "unidad": "unidad",
+   "precio_lista": 650.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/jugo-en-polvo-clight-sabor-manzana-deliciosa-14975/p"
   },
   "7500435147569": {
    "nombre": "Acondicionador Head & Shoulders Manzana Fresh 300ml",
@@ -2091,18 +2091,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/jugo-en-polvo-tang-manzana-vitamina-c-d-14993/p"
   },
-  "7798365050053": {
-   "nombre": "AGUA SABORIZADA MANZANA",
-   "marca": "PUREZA D SIERRA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Saborizadas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/186245/33972.jpg?v=638990697076870000",
-   "precio": 1329.0,
-   "unidad": "unidad",
-   "precio_lista": 1329.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/agua-saborizada-manzana-33972/p"
-  },
   "7792170042005": {
    "nombre": "Gatorade Manzana 500ml",
    "marca": "GATORADE",
@@ -2114,6 +2102,18 @@
    "precio_lista": 2800.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/gatorade-manzana-500ml-32795/p"
+  },
+  "7798365050053": {
+   "nombre": "AGUA SABORIZADA MANZANA",
+   "marca": "PUREZA D SIERRA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Saborizadas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/186245/33972.jpg?v=638990697076870000",
+   "precio": 1329.0,
+   "unidad": "unidad",
+   "precio_lista": 1329.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/agua-saborizada-manzana-33972/p"
   },
   "7792170052271": {
    "nombre": "Gatorade Manzana 750ml",
@@ -2235,18 +2235,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/jugo-bc-sabor-manzana-1l-39043/p"
   },
-  "7798259430138": {
-   "nombre": "Jugo Pura Frutta Manzana Roja 1L",
-   "marca": "PURA FRUTTA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Listos/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187621/34482.jpg?v=639038335169330000",
-   "precio": 5139.0,
-   "unidad": "unidad",
-   "precio_lista": 5139.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/jugo-pura-frutta-manzana-roja-1l-34482/p"
-  },
   "7798259439605": {
    "nombre": "Jugo Pura Frutta Manzana Roja 250ml",
    "marca": "PURA FRUTTA",
@@ -2282,6 +2270,18 @@
    "precio_lista": 2690.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/agua-saborizada-levite-sabor-manzana-1-5l-36767/p"
+  },
+  "7798259430138": {
+   "nombre": "Jugo Pura Frutta Manzana Roja 1L",
+   "marca": "PURA FRUTTA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Listos/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187621/34482.jpg?v=639038335169330000",
+   "precio": 5139.0,
+   "unidad": "unidad",
+   "precio_lista": 5139.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/jugo-pura-frutta-manzana-roja-1l-34482/p"
   },
   "7798262020043": {
    "nombre": "Puré Zummy de Manzana y Durazno 90g",
@@ -15457,6 +15457,20 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/lomito-de-atun-cumana-en-aceite-170g-38756/p"
   },
+  "7798332217014": {
+   "nombre": "Aceite Aromatizante Jazmín y Bambú Para Hornillos Organic Spa 12ml",
+   "marca": "ORGANIC",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Cocina/Velas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179777/32006.jpg?v=638796922921870000",
+   "precio": 3742.5,
+   "unidad": "unidad",
+   "precio_lista": 4990.0,
+   "ofertas": [
+    "Oferta Porcentual 25%"
+   ],
+   "link": "https://www.toledodigital.com.ar/aceite-aromatizante-jazmin-y-bambu-para-hornillos-organic-spa-12ml-32006/p"
+  },
   "7790748266457": {
    "nombre": "Atún Puglisi Sin Sal en Aceite 170g",
    "marca": "PUGLISI",
@@ -15480,20 +15494,6 @@
    "precio_lista": 1575.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/atun--primer-precio-desmenuzado-en-aceite-170g-82330/p"
-  },
-  "7798332217014": {
-   "nombre": "Aceite Aromatizante Jazmín y Bambú Para Hornillos Organic Spa 12ml",
-   "marca": "ORGANIC",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Cocina/Velas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179777/32006.jpg?v=638796922921870000",
-   "precio": 3742.5,
-   "unidad": "unidad",
-   "precio_lista": 4990.0,
-   "ofertas": [
-    "Oferta Porcentual 25%"
-   ],
-   "link": "https://www.toledodigital.com.ar/aceite-aromatizante-jazmin-y-bambu-para-hornillos-organic-spa-12ml-32006/p"
   },
   "7790580131357": {
    "nombre": "Lomo de Atún La Campagnola en Aceite 170g",
