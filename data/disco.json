@@ -1,7 +1,7 @@
 {
  "super": "Disco",
  "fuente": "https://www.disco.com.ar",
- "actualizado": "18/12/2026 14:35",
+ "actualizado": "18/12/2026 14:50",
  "productos": {
   "7790895068096": {
    "nombre": "Coca-cola Zero 2,5 Lt",
@@ -958,23 +958,6 @@
    ],
    "link": "https://www.disco.com.ar/papas-fritas-sabor-trufa-x-125-gr-brets/p"
   },
-  "7794520869140": {
-   "nombre": "Papas Crema Y Cebolla 90 Grs Krachitos",
-   "marca": "KRACH-ITOS",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Snacks/Snacks/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/865786/Papas-Krach-itos-Cremacebolla-90g-1-1036988.jpg?v=638815593948800000",
-   "precio": 4100.0,
-   "unidad": "unidad",
-   "precio_lista": 4100.0,
-   "ofertas": [
-    "2x1 en Snacks",
-    "Hasta 2do al 70% en Cervezas y Snacks",
-    "Hasta 2do al 80% en Cervezas y Snacks",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/papas-crema-y-cebolla-90-grs-krachitos/p"
-  },
   "72600007130": {
    "nombre": "Papas Fritas Herr´s Jalapeño 142gr",
    "marca": "HERR?S",
@@ -1771,18 +1754,6 @@
    "ofertas": [],
    "link": "https://www.disco.com.ar/salsa-de-tomate-con-cebolla-organica-pampa-gourmet-330gr/p"
   },
-  "7798109289473": {
-   "nombre": "Cebolla en Escamas 120 Grs Hierbas y Especias 1854",
-   "marca": "HIERBAS & ESPECIAS 1854",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Sal, Pimienta y Especias/Especias/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/817276/Cebolla-En-Escamas-1854-120-Gr-1-879228.jpg?v=638478636700800000",
-   "precio": 3550.0,
-   "unidad": "unidad",
-   "precio_lista": 3550.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/cebolla-en-escamas-1854-120-gr/p"
-  },
   "3800205877936": {
    "nombre": "Tostaditas Crema Y Cebolla X 140 Gr Maretti",
    "marca": "MARETTI",
@@ -1798,6 +1769,18 @@
     "Hasta 3x2 en Almacén y Bebidas"
    ],
    "link": "https://www.disco.com.ar/tostaditas-crema-y-cebolla-x-140-gr-maretti/p"
+  },
+  "7798109289473": {
+   "nombre": "Cebolla en Escamas 120 Grs Hierbas y Especias 1854",
+   "marca": "HIERBAS & ESPECIAS 1854",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Sal, Pimienta y Especias/Especias/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/817276/Cebolla-En-Escamas-1854-120-Gr-1-879228.jpg?v=638478636700800000",
+   "precio": 3550.0,
+   "unidad": "unidad",
+   "precio_lista": 3550.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/cebolla-en-escamas-1854-120-gr/p"
   },
   "7791479005155": {
    "nombre": "Curry Cebolla Y Leche De Coco Recetas De Entonces 160 Gr",
@@ -5877,6 +5860,40 @@
    ],
    "link": "https://www.disco.com.ar/choclo-x-unidad/p"
   },
+  "7793360132414": {
+   "nombre": "Choclo La Campagnola Amarillo Entero 300gr",
+   "marca": "LA CAMPAGNOLA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Conservas de Verduras y Legumbres/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/764428/Choclo-Entero-Arcor-La-Campagnola-300g-1-942643.jpg?v=638088969957400000",
+   "precio": 2950.0,
+   "unidad": "unidad",
+   "precio_lista": 2950.0,
+   "ofertas": [
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén",
+    "Hasta 35% en Conservas"
+   ],
+   "link": "https://www.disco.com.ar/choclo-la-campagnola-amarillo-entero-300gr/p"
+  },
+  "7790060007967": {
+   "nombre": "Choclo Granja Del Sol 300 Gr",
+   "marca": "GRANJA DEL SOL",
+   "rubro": "Congelados",
+   "categoria": "/Congelados/Vegetales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923545/7790060007967.jpg?v=639219641535100000",
+   "precio": 4250.0,
+   "unidad": "unidad",
+   "precio_lista": 4250.0,
+   "ofertas": [
+    "35% en Marcas Prime",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 35% en Frescos y Congelados",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
+   ],
+   "link": "https://www.disco.com.ar/choclo-granja-del-sol-300-gr/p"
+  },
   "7790580132422": {
    "nombre": "Choclo Amarillo Entero 300 Grs Arcor",
    "marca": "ARCOR",
@@ -5926,40 +5943,6 @@
    ],
    "link": "https://www.disco.com.ar/choclo-500-grs-cuisine-co/p"
   },
-  "7793360132414": {
-   "nombre": "Choclo La Campagnola Amarillo Entero 300gr",
-   "marca": "LA CAMPAGNOLA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Conservas de Verduras y Legumbres/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/764428/Choclo-Entero-Arcor-La-Campagnola-300g-1-942643.jpg?v=638088969957400000",
-   "precio": 2950.0,
-   "unidad": "unidad",
-   "precio_lista": 2950.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén",
-    "Hasta 35% en Conservas"
-   ],
-   "link": "https://www.disco.com.ar/choclo-la-campagnola-amarillo-entero-300gr/p"
-  },
-  "7790060007967": {
-   "nombre": "Choclo Granja Del Sol 300 Gr",
-   "marca": "GRANJA DEL SOL",
-   "rubro": "Congelados",
-   "categoria": "/Congelados/Vegetales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923545/7790060007967.jpg?v=639219641535100000",
-   "precio": 4250.0,
-   "unidad": "unidad",
-   "precio_lista": 4250.0,
-   "ofertas": [
-    "35% en Marcas Prime",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 35% en Frescos y Congelados",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
-   ],
-   "link": "https://www.disco.com.ar/choclo-granja-del-sol-300-gr/p"
-  },
   "8445292346924": {
    "nombre": "Sopa Crema Choclo X 68 Grs Maggi",
    "marca": "MAGGI",
@@ -5971,18 +5954,6 @@
    "precio_lista": 2550.0,
    "ofertas": [],
    "link": "https://www.disco.com.ar/sopa-crema-choclo-x-68-grs-maggi/p"
-  },
-  "7790150440131": {
-   "nombre": "Sopa Crema Sabor Choclo 69 Grs Alicante",
-   "marca": "ALICANTE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Caldos, Sopas, Puré y Bolsas para Horno/Sopas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895177/Sopa-Crema-Choclo-Alicante-69-Gr-1-887146.jpg?v=639033970125070000",
-   "precio": 2300.0,
-   "unidad": "unidad",
-   "precio_lista": 2300.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/sopa-crema-choclo-alicante-69-gr/p"
   },
   "7794000006928": {
    "nombre": "Sopa Quick Choclo Perejil Knorr 63 Gr",
@@ -6011,6 +5982,18 @@
    "ofertas": [],
    "link": "https://www.disco.com.ar/sopa-light-sin-tacc-de-choclo-50-gr-frams/p"
   },
+  "7790150440131": {
+   "nombre": "Sopa Crema Sabor Choclo 69 Grs Alicante",
+   "marca": "ALICANTE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Caldos, Sopas, Puré y Bolsas para Horno/Sopas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895177/Sopa-Crema-Choclo-Alicante-69-Gr-1-887146.jpg?v=639033970125070000",
+   "precio": 2300.0,
+   "unidad": "unidad",
+   "precio_lista": 2300.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/sopa-crema-choclo-alicante-69-gr/p"
+  },
   "7790670053125": {
    "nombre": "Mix Tartas Choclo X 500 Grs Green Life",
    "marca": "GREEN LIFE",
@@ -6026,6 +6009,20 @@
     "Hasta 4x3 en Frescos y Congelados"
    ],
    "link": "https://www.disco.com.ar/mix-tartas-choclo-x-500-grs-green-life/p"
+  },
+  "7794000008687": {
+   "nombre": "Sopa Knorr Choclo Con Puerro Y Cúrcuma 70 Gr",
+   "marca": "KNORR",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Caldos, Sopas, Puré y Bolsas para Horno/Sopas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/815449/Sopa-Knorr-Choclo-Con-Puerro-Y-C-rcuma-70-Gr-1-1010340.jpg?v=638464598408800000",
+   "precio": 3100.0,
+   "unidad": "unidad",
+   "precio_lista": 3100.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/sopa-knorr-choclo-con-puerro-y-curcuma-70-gr/p"
   },
   "7792052065627": {
    "nombre": "Jardinera Arvejas y Choclo 300 Grs Cuisine & Co",
@@ -6061,20 +6058,6 @@
    ],
    "link": "https://www.disco.com.ar/relleno-de-tarta-de-calabaza-y-choclo-550grs-granja-del-sol/p"
   },
-  "7794000008687": {
-   "nombre": "Sopa Knorr Choclo Con Puerro Y Cúrcuma 70 Gr",
-   "marca": "KNORR",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Caldos, Sopas, Puré y Bolsas para Horno/Sopas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/815449/Sopa-Knorr-Choclo-Con-Puerro-Y-C-rcuma-70-Gr-1-1010340.jpg?v=638464598408800000",
-   "precio": 3100.0,
-   "unidad": "unidad",
-   "precio_lista": 3100.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/sopa-knorr-choclo-con-puerro-y-curcuma-70-gr/p"
-  },
   "7790670052708": {
    "nombre": "Medallon Green Life Calabaza Y Choclo X 4 380 Gr",
    "marca": "GREEN LIFE",
@@ -6104,18 +6087,6 @@
    ],
    "link": "https://www.disco.com.ar/pochoclos-vainilla-hanks-98-gr/p"
   },
-  "7798346130156": {
-   "nombre": "Pochoclo Vainilla Nutriveg",
-   "marca": "NUTRIVEG",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Snacks/Pochoclos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/800537/Pochoclo-Nutriveg-Vainilla-1-1000064.jpg?v=638355731101070000",
-   "precio": 2200.0,
-   "unidad": "unidad",
-   "precio_lista": 2200.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/pochoclo-vainilla-nutriveg/p"
-  },
   "763571706299": {
    "nombre": "Pochoclos Cheddar Hanks 44 Gr",
    "marca": "SIN MARCA.",
@@ -6131,19 +6102,17 @@
    ],
    "link": "https://www.disco.com.ar/pochoclos-cheddar-hanks-44-gr/p"
   },
-  "763571706640": {
-   "nombre": "Pochoclos Chocolate Hanks 104 Gr",
-   "marca": "SIN MARCA.",
+  "7798346130156": {
+   "nombre": "Pochoclo Vainilla Nutriveg",
+   "marca": "NUTRIVEG",
    "rubro": "Almacén",
    "categoria": "/Almacén/Snacks/Pochoclos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/830654/Pochoclos-Chocolate-Hanks-104-Gr-1-971956.jpg?v=638587497779800000",
-   "precio": 3800.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/800537/Pochoclo-Nutriveg-Vainilla-1-1000064.jpg?v=638355731101070000",
+   "precio": 2200.0,
    "unidad": "unidad",
-   "precio_lista": 3800.0,
-   "ofertas": [
-    "2x1 en Snacks"
-   ],
-   "link": "https://www.disco.com.ar/pochoclos-chocolate-hanks-104-gr/p"
+   "precio_lista": 2200.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/pochoclo-vainilla-nutriveg/p"
   },
   "7790070431363": {
    "nombre": "Pochoclos Sabor Caramelo 50 Grs G Pop",
@@ -6192,51 +6161,19 @@
    ],
    "link": "https://www.disco.com.ar/pochoclo-rakan-caramel-x-50-gr/p"
   },
-  "7798355100065": {
-   "nombre": "Pochoclo Orgánico Salty Bamboo 30gr",
-   "marca": "BAMBOO",
+  "763571706640": {
+   "nombre": "Pochoclos Chocolate Hanks 104 Gr",
+   "marca": "SIN MARCA.",
    "rubro": "Almacén",
    "categoria": "/Almacén/Snacks/Pochoclos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/840869/Pochoclo-Org-nico-Salty-Bamboo-30g-1-939014.jpg?v=638652946701230000",
-   "precio": 1850.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/830654/Pochoclos-Chocolate-Hanks-104-Gr-1-971956.jpg?v=638587497779800000",
+   "precio": 3800.0,
    "unidad": "unidad",
-   "precio_lista": 1850.0,
+   "precio_lista": 3800.0,
    "ofertas": [
-    "2x1 en Snacks",
-    "Hasta 25% en Comestibles Seleccionado"
+    "2x1 en Snacks"
    ],
-   "link": "https://www.disco.com.ar/pochoclo-organico-salty-bamboo-30gr/p"
-  },
-  "7798355100010": {
-   "nombre": "Pochoclo Orgánico Sweet Bamboo 80gr",
-   "marca": "BAMBOO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Snacks/Pochoclos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/840866/Pochoclo-Org-nico-Sweet-Bamboo-80g-1-939011.jpg?v=638652946692070000",
-   "precio": 4300.0,
-   "unidad": "unidad",
-   "precio_lista": 4300.0,
-   "ofertas": [
-    "2x1 en Snacks",
-    "Hasta 25% en Comestibles Seleccionado",
-    "Hasta 2do al 80% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/pochoclo-organico-sweet-bamboo-80gr/p"
-  },
-  "7798355100058": {
-   "nombre": "Pochoclo Orgánico Sweet Bamboo 40gr",
-   "marca": "BAMBOO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Snacks/Pochoclos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/840867/Pochoclo-Org-nico-Sweet-Bamboo-40g-1-939012.jpg?v=638652946695170000",
-   "precio": 1850.0,
-   "unidad": "unidad",
-   "precio_lista": 1850.0,
-   "ofertas": [
-    "2x1 en Snacks",
-    "Hasta 25% en Comestibles Seleccionado"
-   ],
-   "link": "https://www.disco.com.ar/pochoclo-organico-sweet-bamboo-40gr/p"
+   "link": "https://www.disco.com.ar/pochoclos-chocolate-hanks-104-gr/p"
   },
   "7798031470666": {
    "nombre": "Pochoclos Sabor Dulce 261 Grs x 3 Un Marlom's",
@@ -6280,6 +6217,95 @@
     "2x1 en Snacks"
    ],
    "link": "https://www.disco.com.ar/pochoclo-sal-marina-x-50-gr-rakan/p"
+  },
+  "7798355100058": {
+   "nombre": "Pochoclo Orgánico Sweet Bamboo 40gr",
+   "marca": "BAMBOO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Snacks/Pochoclos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/840867/Pochoclo-Org-nico-Sweet-Bamboo-40g-1-939012.jpg?v=638652946695170000",
+   "precio": 1850.0,
+   "unidad": "unidad",
+   "precio_lista": 1850.0,
+   "ofertas": [
+    "2x1 en Snacks",
+    "Hasta 25% en Comestibles Seleccionado"
+   ],
+   "link": "https://www.disco.com.ar/pochoclo-organico-sweet-bamboo-40gr/p"
+  },
+  "7798355100065": {
+   "nombre": "Pochoclo Orgánico Salty Bamboo 30gr",
+   "marca": "BAMBOO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Snacks/Pochoclos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/840869/Pochoclo-Org-nico-Salty-Bamboo-30g-1-939014.jpg?v=638652946701230000",
+   "precio": 1850.0,
+   "unidad": "unidad",
+   "precio_lista": 1850.0,
+   "ofertas": [
+    "2x1 en Snacks",
+    "Hasta 25% en Comestibles Seleccionado"
+   ],
+   "link": "https://www.disco.com.ar/pochoclo-organico-salty-bamboo-30gr/p"
+  },
+  "7798355100010": {
+   "nombre": "Pochoclo Orgánico Sweet Bamboo 80gr",
+   "marca": "BAMBOO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Snacks/Pochoclos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/840866/Pochoclo-Org-nico-Sweet-Bamboo-80g-1-939011.jpg?v=638652946692070000",
+   "precio": 4300.0,
+   "unidad": "unidad",
+   "precio_lista": 4300.0,
+   "ofertas": [
+    "2x1 en Snacks",
+    "Hasta 25% en Comestibles Seleccionado",
+    "Hasta 2do al 80% en Almacén"
+   ],
+   "link": "https://www.disco.com.ar/pochoclo-organico-sweet-bamboo-80gr/p"
+  },
+  "7798355100034": {
+   "nombre": "Pochoclo Orgánico Sweet & Salty Bamboo 80gr",
+   "marca": "BAMBOO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Snacks/Pochoclos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/840868/Pochoclo-Sweet-salty-Bamboo-80-Gr-1-939013.jpg?v=638652946698270000",
+   "precio": 4300.0,
+   "unidad": "unidad",
+   "precio_lista": 4300.0,
+   "ofertas": [
+    "2x1 en Snacks",
+    "Hasta 25% en Comestibles Seleccionado",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 3x2 en Almacén y Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/pochoclo-organico-sweet-salty-bamboo-80gr/p"
+  },
+  "7798383820010": {
+   "nombre": "Pochoclos Sabor Caramelo 150 Grs Rakan",
+   "marca": "RAKAN",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Snacks/Pochoclos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/808371/Pochoclo-Rakan-Caramel-X-150g-1-1002882.jpg?v=638422476203730000",
+   "precio": 5000.0,
+   "unidad": "unidad",
+   "precio_lista": 5000.0,
+   "ofertas": [
+    "2x1 en Snacks"
+   ],
+   "link": "https://www.disco.com.ar/pochoclo-caramel-x-150-gr-rakan/p"
+  },
+  "763571706664": {
+   "nombre": "Pochoclos Cookies And Cream Hanks 112 Gr",
+   "marca": "SIN MARCA.",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Snacks/Pochoclos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/830655/Pochoclos-Cookies-And-Cream-Hanks-112-Gr-1-971962.jpg?v=638587497782500000",
+   "precio": 3800.0,
+   "unidad": "unidad",
+   "precio_lista": 3800.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/pochoclos-cookies-and-cream-hanks-112-gr/p"
   },
   "7798378750063": {
    "nombre": "Pochoclo Orgánico Sweet & Salty Bamboo 40gr",
@@ -6327,49 +6353,6 @@
    ],
    "link": "https://www.disco.com.ar/popcorn-dulce-87-gr-marlom-s/p"
   },
-  "7798355100034": {
-   "nombre": "Pochoclo Orgánico Sweet & Salty Bamboo 80gr",
-   "marca": "BAMBOO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Snacks/Pochoclos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/840868/Pochoclo-Sweet-salty-Bamboo-80-Gr-1-939013.jpg?v=638652946698270000",
-   "precio": 4300.0,
-   "unidad": "unidad",
-   "precio_lista": 4300.0,
-   "ofertas": [
-    "2x1 en Snacks",
-    "Hasta 25% en Comestibles Seleccionado",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 3x2 en Almacén y Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/pochoclo-organico-sweet-salty-bamboo-80gr/p"
-  },
-  "7798383820010": {
-   "nombre": "Pochoclos Sabor Caramelo 150 Grs Rakan",
-   "marca": "RAKAN",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Snacks/Pochoclos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/808371/Pochoclo-Rakan-Caramel-X-150g-1-1002882.jpg?v=638422476203730000",
-   "precio": 5000.0,
-   "unidad": "unidad",
-   "precio_lista": 5000.0,
-   "ofertas": [
-    "2x1 en Snacks"
-   ],
-   "link": "https://www.disco.com.ar/pochoclo-caramel-x-150-gr-rakan/p"
-  },
-  "763571706664": {
-   "nombre": "Pochoclos Cookies And Cream Hanks 112 Gr",
-   "marca": "SIN MARCA.",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Snacks/Pochoclos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/830655/Pochoclos-Cookies-And-Cream-Hanks-112-Gr-1-971962.jpg?v=638587497782500000",
-   "precio": 3800.0,
-   "unidad": "unidad",
-   "precio_lista": 3800.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/pochoclos-cookies-and-cream-hanks-112-gr/p"
-  },
   "7798031470680": {
    "nombre": "Pochoclos Sabor Manteca Suave 267 Grs x 3 Un Marlom's",
    "marca": "MARLOM´S",
@@ -6384,6 +6367,18 @@
    ],
    "link": "https://www.disco.com.ar/popcorn-manteca-suave-267-gr-marlom-s/p"
   },
+  "7798346130019": {
+   "nombre": "Barra de Cereal Sabor Frutos Secos y Pochoclos 28 Grs Nutriveg",
+   "marca": "NUTRIVEG",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Cereales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/800541/Barra-Nutriveg-Fit-1-1000068.jpg?v=638355731114130000",
+   "precio": 1400.0,
+   "unidad": "unidad",
+   "precio_lista": 1400.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/barra-fit-28-gr-nutriveg/p"
+  },
   "7798031470642": {
    "nombre": "Pochoclos para Microondas Sabor Manteca Suave 89 Grs Marlom's",
    "marca": "MARLOM´S",
@@ -6397,18 +6392,6 @@
     "2x1 en Snacks"
    ],
    "link": "https://www.disco.com.ar/popcorn-manteca-suave-89-gr-marlom-s/p"
-  },
-  "7798346130019": {
-   "nombre": "Barra de Cereal Sabor Frutos Secos y Pochoclos 28 Grs Nutriveg",
-   "marca": "NUTRIVEG",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Cereales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/800541/Barra-Nutriveg-Fit-1-1000068.jpg?v=638355731114130000",
-   "precio": 1400.0,
-   "unidad": "unidad",
-   "precio_lista": 1400.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/barra-fit-28-gr-nutriveg/p"
   },
   "2599276000008": {
    "nombre": "Pepino Por Kg",
@@ -7478,21 +7461,6 @@
    ],
    "link": "https://www.disco.com.ar/manzana-roja-por-kg-2/p"
   },
-  "2514875000006": {
-   "nombre": "Manzana Pink Lady Por Kg",
-   "marca": "VERDULERIA PROPIA",
-   "rubro": "Verdulería",
-   "categoria": "/Frutas y Verduras/Frutas/Frutas Sueltas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923869/23110102013.jpg?v=639221474060500000",
-   "precio": 3499.0,
-   "unidad": "kg",
-   "precio_lista": 3499.0,
-   "ofertas": [
-    "35% en Marca Propia",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.disco.com.ar/manzana-pink-lady-por-kg/p"
-  },
   "2595020000003": {
    "nombre": "Manzana Red Delicius Por Kg",
    "marca": "VERDULERIA PROPIA",
@@ -7507,82 +7475,20 @@
    ],
    "link": "https://www.disco.com.ar/manzana-red-delicius-por-kg-2/p"
   },
-  "7790130000089": {
-   "nombre": "Vinagre De Manzana Menoyo 1 L",
-   "marca": "MENOYO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/657918/Vinagre-De-Manzana-Menoyo-1-L-1-237443.jpg?v=637637193147870000",
-   "precio": 4700.0,
-   "unidad": "unidad",
-   "precio_lista": 4700.0,
-   "ofertas": [
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/vinagre-de-manzana-menoyo-1-l/p"
-  },
-  "2570125000004": {
-   "nombre": "Manzana Gran Smith X Kg",
+  "2514875000006": {
+   "nombre": "Manzana Pink Lady Por Kg",
    "marca": "VERDULERIA PROPIA",
    "rubro": "Verdulería",
    "categoria": "/Frutas y Verduras/Frutas/Frutas Sueltas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/472810/Manzana-Gran-Smith-Elegida-Por-Kg-1-10920.jpg?v=636695562318370000",
-   "precio": 6299.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923869/23110102013.jpg?v=639221474060500000",
+   "precio": 3499.0,
    "unidad": "kg",
-   "precio_lista": 6299.0,
+   "precio_lista": 3499.0,
    "ofertas": [
     "35% en Marca Propia",
     "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
    ],
-   "link": "https://www.disco.com.ar/manzana-gran-smith-x-kg-2/p"
-  },
-  "7798262020180": {
-   "nombre": "Puré de Manzana 110 Grs Zummy",
-   "marca": "ZUMMY",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Conservas de Frutas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/779038/Pure-De-Manzana-Zummy-Disney-X110g-1-957025.jpg?v=638186494211400000",
-   "precio": 1750.0,
-   "unidad": "unidad",
-   "precio_lista": 1750.0,
-   "ofertas": [
-    "Hasta 35% en Conservas",
-    "Hasta 35% en Conservas de Pescado, Frutas y Legumbres",
-    "Hasta 35% en Conservas de Pescado, Frutas, Verduras y Legumbres"
-   ],
-   "link": "https://www.disco.com.ar/pure-de-manzana-disney-zummy-110-gr-2/p"
-  },
-  "7790139101183": {
-   "nombre": "Vinagre de Manzana 500 Ml Favinco",
-   "marca": "FAVINCO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/865999/Vinagre-De-Manzana-Favinco-500ml-1-1037055.jpg?v=638816457774770000",
-   "precio": 2700.0,
-   "unidad": "unidad",
-   "precio_lista": 2700.0,
-   "ofertas": [
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más"
-   ],
-   "link": "https://www.disco.com.ar/vinagre-de-manzana-x-500-ml-favinco/p"
-  },
-  "7798131250458": {
-   "nombre": "Lavavajilla Heroe Ultra Manzana 300",
-   "marca": "HEROE",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Limpieza de Cocina/Detergentes/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/900512/14210194006.jpg?v=639080567422970000",
-   "precio": 2250.0,
-   "unidad": "unidad",
-   "precio_lista": 2250.0,
-   "ofertas": [
-    "25% en Limpieza",
-    "25% en Perfumería y Limpieza",
-    "Hasta 40% en Limpieza",
-    "Hasta 40% en Limpieza del Hogar"
-   ],
-   "link": "https://www.disco.com.ar/lavavajilla-heroe-ultra-manzana-300-2/p"
+   "link": "https://www.disco.com.ar/manzana-pink-lady-por-kg/p"
   },
   "7799155000708": {
    "nombre": "Saborizada Levite Cero Manzana 1.5lt",
@@ -7681,63 +7587,123 @@
    ],
    "link": "https://www.disco.com.ar/vinagre-de-manzana-960ml-maxima-mp/p"
   },
-  "7790895647024": {
-   "nombre": "Cepita Del Valle Manzana 200 Ml",
-   "marca": "CEPITA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Listos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/921749/7790895000720.jpg?v=639196283286270000",
-   "precio": 1450.0,
-   "unidad": "unidad",
-   "precio_lista": 1450.0,
+  "2570125000004": {
+   "nombre": "Manzana Gran Smith X Kg",
+   "marca": "VERDULERIA PROPIA",
+   "rubro": "Verdulería",
+   "categoria": "/Frutas y Verduras/Frutas/Frutas Sueltas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/472810/Manzana-Gran-Smith-Elegida-Por-Kg-1-10920.jpg?v=636695562318370000",
+   "precio": 6299.0,
+   "unidad": "kg",
+   "precio_lista": 6299.0,
    "ofertas": [
-    "Hasta 2do al 50% en Bebidas Sin Alcohol",
-    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas",
+    "35% en Marca Propia",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.disco.com.ar/manzana-gran-smith-x-kg-2/p"
+  },
+  "7798262020180": {
+   "nombre": "Puré de Manzana 110 Grs Zummy",
+   "marca": "ZUMMY",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Conservas de Frutas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/779038/Pure-De-Manzana-Zummy-Disney-X110g-1-957025.jpg?v=638186494211400000",
+   "precio": 1750.0,
+   "unidad": "unidad",
+   "precio_lista": 1750.0,
+   "ofertas": [
+    "Hasta 35% en Conservas",
+    "Hasta 35% en Conservas de Pescado, Frutas y Legumbres",
+    "Hasta 35% en Conservas de Pescado, Frutas, Verduras y Legumbres"
+   ],
+   "link": "https://www.disco.com.ar/pure-de-manzana-disney-zummy-110-gr-2/p"
+  },
+  "7790139101183": {
+   "nombre": "Vinagre de Manzana 500 Ml Favinco",
+   "marca": "FAVINCO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/865999/Vinagre-De-Manzana-Favinco-500ml-1-1037055.jpg?v=638816457774770000",
+   "precio": 2700.0,
+   "unidad": "unidad",
+   "precio_lista": 2700.0,
+   "ofertas": [
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más"
+   ],
+   "link": "https://www.disco.com.ar/vinagre-de-manzana-x-500-ml-favinco/p"
+  },
+  "7798131250458": {
+   "nombre": "Lavavajilla Heroe Ultra Manzana 300",
+   "marca": "HEROE",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Limpieza de Cocina/Detergentes/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/900512/14210194006.jpg?v=639080567422970000",
+   "precio": 2250.0,
+   "unidad": "unidad",
+   "precio_lista": 2250.0,
+   "ofertas": [
+    "25% en Limpieza",
+    "25% en Perfumería y Limpieza",
+    "Hasta 40% en Limpieza",
+    "Hasta 40% en Limpieza del Hogar"
+   ],
+   "link": "https://www.disco.com.ar/lavavajilla-heroe-ultra-manzana-300-2/p"
+  },
+  "7790130000089": {
+   "nombre": "Vinagre De Manzana Menoyo 1 L",
+   "marca": "MENOYO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/657918/Vinagre-De-Manzana-Menoyo-1-L-1-237443.jpg?v=637637193147870000",
+   "precio": 4700.0,
+   "unidad": "unidad",
+   "precio_lista": 4700.0,
+   "ofertas": [
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/vinagre-de-manzana-menoyo-1-l/p"
+  },
+  "7622201705992": {
+   "nombre": "Jugo En Polvo Tang Manzana 15gr",
+   "marca": "TANG",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/En Polvo/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/806220/Jugo-En-Polvo-Tang-Sabor-Manzana-15g-1-941125.jpg?v=638400009864130000",
+   "precio": 599.0,
+   "unidad": "unidad",
+   "precio_lista": 599.0,
+   "ofertas": [
+    "35% en Marcas Prime",
     "Hasta 3x2 en Bebidas",
-    "Hasta 50% de descuento en la segunda unidad"
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
    ],
-   "link": "https://www.disco.com.ar/cepita-del-valle-manzana-200-ml/p"
+   "link": "https://www.disco.com.ar/jugo-en-polvo-tang-manzana-15gr-2/p"
   },
-  "7791250001857": {
-   "nombre": "Vodka Sabor Manzana 700 Ml Smirnoff",
-   "marca": "SMIRNOFF",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Bebidas Blancas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/791054/Vodka-Smirnoff-Green-Apple-700cc-1-10306.jpg?v=638283369834670000",
-   "precio": 14750.0,
-   "unidad": "unidad",
-   "precio_lista": 14750.0,
-   "ofertas": [
-    "40% en Licores y Destilados",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 35% en Destilados y Licores",
-    "Hasta 35% en Licores y Destilados"
-   ],
-   "link": "https://www.disco.com.ar/vodka-smirnoff-green-apple-700-ml/p"
-  },
-  "7798290580090": {
-   "nombre": "Jugo Sabor Manzana 1 Lts Tutti",
-   "marca": "TUTTI",
+  "7790154008290": {
+   "nombre": "Jugo Del Valle Manzana 1 L",
+   "marca": "DEL VALLE",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Jugos/Listos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895150/Jugo-Listo-Tutti-Manzana-1lt-1-36985.jpg?v=639033970012230000",
-   "precio": 2200.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/797115/Jugo-Del-Valle-Manzana-1lt-1-869546.jpg?v=638327434523470000",
+   "precio": 2850.0,
    "unidad": "unidad",
-   "precio_lista": 2200.0,
+   "precio_lista": 2850.0,
    "ofertas": [],
-   "link": "https://www.disco.com.ar/jugo-listo-tutti-manzana-1lt/p"
+   "link": "https://www.disco.com.ar/jugo-del-valle-manzana-1-l/p"
   },
-  "7790580154264": {
-   "nombre": "Jugo Listo De Manzana 200 Cc Bc",
-   "marca": "LA CAMPAGNOLA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Listos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/584773/Jugo-Bc-Manzana-200-Ml-1-23000.jpg?v=637249362200800000",
-   "precio": 850.0,
+  "77952455": {
+   "nombre": "Pastillas 2 Manzana 28gr Mentho Plus",
+   "marca": "MENTHO PLUS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Caramelos y Chicles/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/924570/Pastillas-2-Manzana-28gr-Mentho-Plus-2-1062722.jpg?v=639229223450600000",
+   "precio": 1300.0,
    "unidad": "unidad",
-   "precio_lista": 850.0,
+   "precio_lista": 1300.0,
    "ofertas": [],
-   "link": "https://www.disco.com.ar/jugo-listo-de-manzana-200-cc-bc/p"
+   "link": "https://www.disco.com.ar/pastillas-2-manzana-28gr-mentho-plus/p"
   },
   "7798054013666": {
    "nombre": "Sidra Manzana X 1000 Cc Fiestita",
@@ -7812,122 +7778,63 @@
    "ofertas": [],
    "link": "https://www.disco.com.ar/pure-de-fruta-sancor-bebe-manzana-90gr/p"
   },
-  "7622201705992": {
-   "nombre": "Jugo En Polvo Tang Manzana 15gr",
-   "marca": "TANG",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/806220/Jugo-En-Polvo-Tang-Sabor-Manzana-15g-1-941125.jpg?v=638400009864130000",
-   "precio": 599.0,
-   "unidad": "unidad",
-   "precio_lista": 599.0,
-   "ofertas": [
-    "35% en Marcas Prime",
-    "Hasta 3x2 en Bebidas",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
-   ],
-   "link": "https://www.disco.com.ar/jugo-en-polvo-tang-manzana-15gr-2/p"
-  },
-  "7790154008290": {
-   "nombre": "Jugo Del Valle Manzana 1 L",
-   "marca": "DEL VALLE",
+  "7790895647024": {
+   "nombre": "Cepita Del Valle Manzana 200 Ml",
+   "marca": "CEPITA",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Jugos/Listos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/797115/Jugo-Del-Valle-Manzana-1lt-1-869546.jpg?v=638327434523470000",
-   "precio": 2850.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/921749/7790895000720.jpg?v=639196283286270000",
+   "precio": 1450.0,
    "unidad": "unidad",
-   "precio_lista": 2850.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/jugo-del-valle-manzana-1-l/p"
-  },
-  "77952455": {
-   "nombre": "Pastillas 2 Manzana 28gr Mentho Plus",
-   "marca": "MENTHO PLUS",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Caramelos y Chicles/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/924570/Pastillas-2-Manzana-28gr-Mentho-Plus-2-1062722.jpg?v=639229223450600000",
-   "precio": 1300.0,
-   "unidad": "unidad",
-   "precio_lista": 1300.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/pastillas-2-manzana-28gr-mentho-plus/p"
-  },
-  "7798140257424": {
-   "nombre": "Bebida Isotónica Sabor Manzana 630 Ml Suerox",
-   "marca": "SUEROX",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Isotónicas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/916433/7798140257424-1.jpg?v=639156605661300000",
-   "precio": 3150.0,
-   "unidad": "unidad",
-   "precio_lista": 3150.0,
+   "precio_lista": 1450.0,
    "ofertas": [
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/bebida-isotonica-suerox-manzana-botella-630-ml/p"
-  },
-  "7792052088527": {
-   "nombre": "Pulpa De Manzana 90 Grs Cuisine & Co",
-   "marca": "Cuisine & CO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Conservas de Frutas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/824463/Pulpa-De-Manzana-Cuisine-Co-90-Gr-1-973315.jpg?v=638514813844200000",
-   "precio": 1600.0,
-   "unidad": "unidad",
-   "precio_lista": 1600.0,
-   "ofertas": [
-    "35% en Marca Propia",
-    "35% en Marcas Prime",
-    "Hasta 35% en Conservas",
-    "Hasta 35% en Conservas de Pescado, Frutas y Legumbres"
-   ],
-   "link": "https://www.disco.com.ar/pulpa-de-manzana-90-grs-cuisine-co/p"
-  },
-  "7799155001743": {
-   "nombre": "Bebida Isotónica Manzana 500 Ml Full Sport",
-   "marca": "FULL SPORT",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Isotónicas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922973/7799155001743.jpg?v=639214466719900000",
-   "precio": 1950.0,
-   "unidad": "unidad",
-   "precio_lista": 1950.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/isotonico-full-sport-manzana-500-ml/p"
-  },
-  "7792052998925": {
-   "nombre": "Vinagre De Manzana 1 Lts Cuisine & Co",
-   "marca": "Cuisine & CO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/638349/Vinagre-De-Manzana-Cuisine-Co-1l-1-869794.jpg?v=637546584566600000",
-   "precio": 4050.0,
-   "unidad": "unidad",
-   "precio_lista": 4050.0,
-   "ofertas": [
-    "35% en Marca Propia",
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 2do al 50% en Bebidas Sin Alcohol",
+    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas",
     "Hasta 3x2 en Bebidas",
-    "Jumbo Prime | 35% en Marca propia"
+    "Hasta 50% de descuento en la segunda unidad"
    ],
-   "link": "https://www.disco.com.ar/vinagre-de-manzana-1-lts-cuisine-co/p"
+   "link": "https://www.disco.com.ar/cepita-del-valle-manzana-200-ml/p"
   },
-  "7798085682121": {
-   "nombre": "Jugo Citric Kids De Manzana X 200 Ml",
-   "marca": "CITRIC",
+  "7791250001857": {
+   "nombre": "Vodka Sabor Manzana 700 Ml Smirnoff",
+   "marca": "SMIRNOFF",
    "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Frescos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922034/Jugo-Citric-Kids-De-Manzana-X-200-Ml-1-1060286.jpg?v=639198345814730000",
-   "precio": 1600.0,
+   "categoria": "/Bebidas/Bebidas Blancas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/791054/Vodka-Smirnoff-Green-Apple-700cc-1-10306.jpg?v=638283369834670000",
+   "precio": 14750.0,
    "unidad": "unidad",
-   "precio_lista": 1600.0,
+   "precio_lista": 14750.0,
    "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Frescos y Congelados"
+    "40% en Licores y Destilados",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 35% en Destilados y Licores",
+    "Hasta 35% en Licores y Destilados"
    ],
-   "link": "https://www.disco.com.ar/jugo-citric-kids-de-manzana-x-200-ml/p"
+   "link": "https://www.disco.com.ar/vodka-smirnoff-green-apple-700-ml/p"
+  },
+  "7798290580090": {
+   "nombre": "Jugo Sabor Manzana 1 Lts Tutti",
+   "marca": "TUTTI",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Listos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895150/Jugo-Listo-Tutti-Manzana-1lt-1-36985.jpg?v=639033970012230000",
+   "precio": 2200.0,
+   "unidad": "unidad",
+   "precio_lista": 2200.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/jugo-listo-tutti-manzana-1lt/p"
+  },
+  "7790580154264": {
+   "nombre": "Jugo Listo De Manzana 200 Cc Bc",
+   "marca": "LA CAMPAGNOLA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Listos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/584773/Jugo-Bc-Manzana-200-Ml-1-23000.jpg?v=637249362200800000",
+   "precio": 850.0,
+   "unidad": "unidad",
+   "precio_lista": 850.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/jugo-listo-de-manzana-200-cc-bc/p"
   },
   "7790895640018": {
    "nombre": "Bebida Isotónica Sabor Manzana 500 Ml Powerade",
@@ -8007,50 +7914,127 @@
    "ofertas": [],
    "link": "https://www.disco.com.ar/jugo-nada-mas-que-manzana/p"
   },
-  "7622201703080": {
-   "nombre": "Jugo En Polvo Manzana Deliciosa 7 Grs Clight",
-   "marca": "CLIGHT",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895188/Jugo-En-Polvo-Clight-Manzana-Deliciosa-7-Gr-1-941107.jpg?v=639033970169970000",
-   "precio": 627.0,
+  "7792052998925": {
+   "nombre": "Vinagre De Manzana 1 Lts Cuisine & Co",
+   "marca": "Cuisine & CO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/638349/Vinagre-De-Manzana-Cuisine-Co-1l-1-869794.jpg?v=637546584566600000",
+   "precio": 4050.0,
    "unidad": "unidad",
-   "precio_lista": 627.0,
+   "precio_lista": 4050.0,
    "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 3x2 en Almacén y Bebidas",
+    "35% en Marca Propia",
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
     "Hasta 3x2 en Bebidas",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza"
+    "Jumbo Prime | 35% en Marca propia"
    ],
-   "link": "https://www.disco.com.ar/jugo-en-polvo-manzana-deliciosa-7-grs-clight/p"
+   "link": "https://www.disco.com.ar/vinagre-de-manzana-1-lts-cuisine-co/p"
   },
-  "7790950133370": {
-   "nombre": "Bebida de Hierbas Sabor Manzana 1,35 Lts Terma",
-   "marca": "TERMA",
+  "7798085682121": {
+   "nombre": "Jugo Citric Kids De Manzana X 200 Ml",
+   "marca": "CITRIC",
    "rubro": "Bebidas",
-   "categoria": "/Bebidas/A Base de Hierbas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/879403/Beb-Hierb-Terma-Manzana-C-1-35lt-1-26527.jpg?v=638900913780400000",
-   "precio": 3350.0,
-   "unidad": "unidad",
-   "precio_lista": 3350.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/beb-hierb-terma-manzana-c-1-35lt/p"
-  },
-  "7790895643743": {
-   "nombre": "Alimento Soja + Jugo De Manzana 200 Ml Ades",
-   "marca": "ADES",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Listos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/880954/Alimento-Soja-Jugo-de-Manzana-200-Ml-Ades-Alimento-Soja-Jugo-De-Manzana-200-Ml-Ades-1-17846.jpg?v=638913010907700000",
+   "categoria": "/Bebidas/Jugos/Frescos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922034/Jugo-Citric-Kids-De-Manzana-X-200-Ml-1-1060286.jpg?v=639198345814730000",
    "precio": 1600.0,
    "unidad": "unidad",
    "precio_lista": 1600.0,
    "ofertas": [
-    "Hasta 2do al 50% en Bebidas Sin Alcohol",
-    "Hasta 50% de descuento en la segunda unidad",
-    "Hasta 50% de descuento en la segunda unidad de gas"
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 4x3 en Frescos y Congelados"
    ],
-   "link": "https://www.disco.com.ar/alimento-soja-jugo-de-manzana-200-ml-ades/p"
+   "link": "https://www.disco.com.ar/jugo-citric-kids-de-manzana-x-200-ml/p"
+  },
+  "7798140257424": {
+   "nombre": "Bebida Isotónica Sabor Manzana 630 Ml Suerox",
+   "marca": "SUEROX",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Isotónicas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/916433/7798140257424-1.jpg?v=639156605661300000",
+   "precio": 3150.0,
+   "unidad": "unidad",
+   "precio_lista": 3150.0,
+   "ofertas": [
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/bebida-isotonica-suerox-manzana-botella-630-ml/p"
+  },
+  "7792052088527": {
+   "nombre": "Pulpa De Manzana 90 Grs Cuisine & Co",
+   "marca": "Cuisine & CO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Conservas de Frutas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/824463/Pulpa-De-Manzana-Cuisine-Co-90-Gr-1-973315.jpg?v=638514813844200000",
+   "precio": 1600.0,
+   "unidad": "unidad",
+   "precio_lista": 1600.0,
+   "ofertas": [
+    "35% en Marca Propia",
+    "35% en Marcas Prime",
+    "Hasta 35% en Conservas",
+    "Hasta 35% en Conservas de Pescado, Frutas y Legumbres"
+   ],
+   "link": "https://www.disco.com.ar/pulpa-de-manzana-90-grs-cuisine-co/p"
+  },
+  "7799155001743": {
+   "nombre": "Bebida Isotónica Manzana 500 Ml Full Sport",
+   "marca": "FULL SPORT",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Isotónicas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922973/7799155001743.jpg?v=639214466719900000",
+   "precio": 1950.0,
+   "unidad": "unidad",
+   "precio_lista": 1950.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/isotonico-full-sport-manzana-500-ml/p"
+  },
+  "7790580144142": {
+   "nombre": "Jugo en Polvo Sabor Manzana 15 Grs Arcor",
+   "marca": "ARCOR",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/En Polvo/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/843618/Jugo-En-Polvo-Arcor-Manzana-15gr-1-1028014.jpg?v=638658132369800000",
+   "precio": 450.0,
+   "unidad": "unidad",
+   "precio_lista": 450.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas"
+   ],
+   "link": "https://www.disco.com.ar/jugo-en-polvo-arcor-manzana-15g/p"
+  },
+  "7799155000999": {
+   "nombre": "Agua Saborizada Cero Sabor Manzana 500 Ml Levite",
+   "marca": "Levite",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833860/Saborizada-Levite-Cero-Manzana-500cc-1-469032.jpg?v=638615902320200000",
+   "precio": 2400.0,
+   "unidad": "unidad",
+   "precio_lista": 2400.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Bebidas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/saborizada-levite-cero-manzana-500cc/p"
+  },
+  "7798259430138": {
+   "nombre": "Jugo Exprimido De Manzana Roja 1 L Pura Fruta",
+   "marca": "PURA FRUTTA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Frescos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/621439/Jugo-Exprimido-Pura-Frutta-1-L-1-225995.jpg?v=637473577311100000",
+   "precio": 6250.0,
+   "unidad": "unidad",
+   "precio_lista": 6250.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.disco.com.ar/jugo-exprimido-de-manzana-roja-1-l-pura-fruta/p"
   },
   "7622202259852": {
    "nombre": "Jugo En Polvo Verao Manzana 12 Gr Rinde Dos",
@@ -8169,52 +8153,6 @@
    "precio_lista": 2400.0,
    "ofertas": [],
    "link": "https://www.disco.com.ar/fruggina-100jugo-prensado-manzana-verde-x-250-ml/p"
-  },
-  "7790580144142": {
-   "nombre": "Jugo en Polvo Sabor Manzana 15 Grs Arcor",
-   "marca": "ARCOR",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/843618/Jugo-En-Polvo-Arcor-Manzana-15gr-1-1028014.jpg?v=638658132369800000",
-   "precio": 450.0,
-   "unidad": "unidad",
-   "precio_lista": 450.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas"
-   ],
-   "link": "https://www.disco.com.ar/jugo-en-polvo-arcor-manzana-15g/p"
-  },
-  "7799155000999": {
-   "nombre": "Agua Saborizada Cero Sabor Manzana 500 Ml Levite",
-   "marca": "Levite",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833860/Saborizada-Levite-Cero-Manzana-500cc-1-469032.jpg?v=638615902320200000",
-   "precio": 2400.0,
-   "unidad": "unidad",
-   "precio_lista": 2400.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Bebidas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/saborizada-levite-cero-manzana-500cc/p"
-  },
-  "7798259430138": {
-   "nombre": "Jugo Exprimido De Manzana Roja 1 L Pura Fruta",
-   "marca": "PURA FRUTTA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Frescos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/621439/Jugo-Exprimido-Pura-Frutta-1-L-1-225995.jpg?v=637473577311100000",
-   "precio": 6250.0,
-   "unidad": "unidad",
-   "precio_lista": 6250.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.disco.com.ar/jugo-exprimido-de-manzana-roja-1-l-pura-fruta/p"
   },
   "7790045827641": {
    "nombre": "Galletitas Sabor Manzana y Canela 150 Grs Granix",
@@ -8830,57 +8768,6 @@
    ],
    "link": "https://www.disco.com.ar/naranja-para-jugo-por-kg-2/p"
   },
-  "7793360131554": {
-   "nombre": "Mermeladas Bc Naranja 390gr",
-   "marca": "BC",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Mermeladas y Jaleas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/688375/Mermelada-Bc-La-Campagnola-Naranja-X390gr-1-884298.jpg?v=637806225754500000",
-   "precio": 4512.0,
-   "unidad": "unidad",
-   "precio_lista": 4512.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 25% en Comestibles Seleccionado",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/mermeladas-bc-naranja-390gr/p"
-  },
-  "7799155000289": {
-   "nombre": "Saborizada Levite Naranja 1.5lt",
-   "marca": "Levite",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833855/Saborizada-Levite-Naranja-1-5lt-1-468890.jpg?v=638615902294030000",
-   "precio": 3700.0,
-   "unidad": "unidad",
-   "precio_lista": 3700.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Bebidas",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/saborizada-levite-naranja-1-5lt/p"
-  },
-  "7799155000449": {
-   "nombre": "Saborizada Levite Naranja 500cc",
-   "marca": "Levite",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833854/Saborizada-Levite-Naranja-500cc-1-468853.jpg?v=638615902289370000",
-   "precio": 2400.0,
-   "unidad": "unidad",
-   "precio_lista": 2400.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Bebidas",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/saborizada-levite-naranja-500cc/p"
-  },
   "7799155000340": {
    "nombre": "Saborizada Levite Naranja 2.25lt",
    "marca": "Levite",
@@ -8972,19 +8859,56 @@
    ],
    "link": "https://www.disco.com.ar/jugo-de-naranja-315ml-citric/p"
   },
-  "7790315100207": {
-   "nombre": "Saborizada Levite Cero Naranja 500cc",
+  "7793360131554": {
+   "nombre": "Mermeladas Bc Naranja 390gr",
+   "marca": "BC",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Mermeladas y Jaleas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/688375/Mermelada-Bc-La-Campagnola-Naranja-X390gr-1-884298.jpg?v=637806225754500000",
+   "precio": 4512.0,
+   "unidad": "unidad",
+   "precio_lista": 4512.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 25% en Comestibles Seleccionado",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.disco.com.ar/mermeladas-bc-naranja-390gr/p"
+  },
+  "7799155000289": {
+   "nombre": "Saborizada Levite Naranja 1.5lt",
    "marca": "Levite",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833859/Saborizada-Levite-Cero-Naranja-500cc-1-469025.jpg?v=638615902316830000",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833855/Saborizada-Levite-Naranja-1-5lt-1-468890.jpg?v=638615902294030000",
+   "precio": 3700.0,
+   "unidad": "unidad",
+   "precio_lista": 3700.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Bebidas",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/saborizada-levite-naranja-1-5lt/p"
+  },
+  "7799155000449": {
+   "nombre": "Saborizada Levite Naranja 500cc",
+   "marca": "Levite",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833854/Saborizada-Levite-Naranja-500cc-1-468853.jpg?v=638615902289370000",
    "precio": 2400.0,
    "unidad": "unidad",
    "precio_lista": 2400.0,
    "ofertas": [
-    "Hasta 2do al 80% en Bebidas"
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Bebidas",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 3x2 en Bebidas"
    ],
-   "link": "https://www.disco.com.ar/saborizada-levite-cero-naranja-500cc/p"
+   "link": "https://www.disco.com.ar/saborizada-levite-naranja-500cc/p"
   },
   "7799155000869": {
    "nombre": "Saborizada Levite Cero Naranja 1.5lt",
@@ -9049,98 +8973,19 @@
    ],
    "link": "https://www.disco.com.ar/saborizada-levite-cero-naranja-2-25lt/p"
   },
-  "7790895649301": {
-   "nombre": "Jugo Sabor Naranja 200 Cc Cepita",
-   "marca": "CEPITA",
+  "7790315100207": {
+   "nombre": "Saborizada Levite Cero Naranja 500cc",
+   "marca": "Levite",
    "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Listos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/921832/7790895649301.jpg?v=639196308887400000",
-   "precio": 1650.0,
+   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833859/Saborizada-Levite-Cero-Naranja-500cc-1-469025.jpg?v=638615902316830000",
+   "precio": 2400.0,
    "unidad": "unidad",
-   "precio_lista": 1650.0,
+   "precio_lista": 2400.0,
    "ofertas": [
-    "Hasta 2do al 50% en Bebidas Sin Alcohol",
-    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
+    "Hasta 2do al 80% en Bebidas"
    ],
-   "link": "https://www.disco.com.ar/jugo-naranja-200-ml-cepita-del-valle/p"
-  },
-  "7622201717414": {
-   "nombre": "Jugo En Polvo Verao Naranja 7gr",
-   "marca": "VERAO",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/775668/Jugo-En-Polvo-Verao-Naranja-7gr-1-941067.jpg?v=638163166846800000",
-   "precio": 303.0,
-   "unidad": "unidad",
-   "precio_lista": 303.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/jugo-en-polvo-verao-naranja-7gr/p"
-  },
-  "7790070100757": {
-   "nombre": "Gelatina Naranja X 25 Grs Exquisita",
-   "marca": "EXQUISITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Para Preparar/Gelatinas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/878848/Gelatina-Naranja-X-25-Grs-Exquisita-1-1042370.jpg?v=638895837753900000",
-   "precio": 1450.0,
-   "unidad": "unidad",
-   "precio_lista": 1450.0,
-   "ofertas": [
-    "Hasta 35% en Almacen",
-    "Hasta 3x2 en Almacen",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
-   ],
-   "link": "https://www.disco.com.ar/gelatina-naranja-x-25-grs-exquisita/p"
-  },
-  "7798259439537": {
-   "nombre": "Jugo De Naranja Salustiana Pura Frutta 1l",
-   "marca": "PURA FRUTTA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Frescos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/788782/Jugo-De-Naranja-Salustiana-Pura-Frutta-1l-1-974498.jpg?v=638258097883000000",
-   "precio": 6250.0,
-   "unidad": "unidad",
-   "precio_lista": 6250.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.disco.com.ar/jugo-de-naranja-salustiana-pura-frutta-1l/p"
-  },
-  "7891040142712": {
-   "nombre": "Esponja Scotch Brite Cero Raya Naranja",
-   "marca": "SCOTCH BRITE",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas y Guantes/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/527929/Fibra-Esponja-Scotch-Brite-Cero-Rayas-Naranja-1-41034.jpg?v=636890372172300000",
-   "precio": 2850.0,
-   "unidad": "unidad",
-   "precio_lista": 2850.0,
-   "ofertas": [
-    "25% en Limpieza",
-    "2do al 80% en Limpieza",
-    "Hasta 2do al 80% en Perfumería y Limpieza",
-    "Hasta 30% en Limpieza del Hogar"
-   ],
-   "link": "https://www.disco.com.ar/esponja-scotch-brite-cero-raya-naranja/p"
-  },
-  "7861002901855": {
-   "nombre": "Pastillas Naranja Tic Tac 100 U",
-   "marca": "TIC TAC",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Caramelos y Chicles/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/785397/Pastillas-Tic-Tac-Naranja-100-U-1-19185.jpg?v=638224401751630000",
-   "precio": 3000.0,
-   "unidad": "unidad",
-   "precio_lista": 3000.0,
-   "ofertas": [
-    "3x2",
-    "Hasta 25% en Comestibles Seleccionado"
-   ],
-   "link": "https://www.disco.com.ar/pastillas-naranja-tic-tac-100-u/p"
+   "link": "https://www.disco.com.ar/saborizada-levite-cero-naranja-500cc/p"
   },
   "7790895648267": {
    "nombre": "Jugo Sabor Naranja 1 Lts Cepita",
@@ -9318,22 +9163,115 @@
    ],
    "link": "https://www.disco.com.ar/procenex-limpiador-de-cocina-naranja-gatillo-500ml/p"
   },
-  "7622201735340": {
-   "nombre": "Jugo En Polvo Tang Naranja Dulce 15gr",
-   "marca": "TANG",
+  "7790895649301": {
+   "nombre": "Jugo Sabor Naranja 200 Cc Cepita",
+   "marca": "CEPITA",
    "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/806221/Jugo-En-Polvo-Tang-Sabor-Naranja-Dulce-15g-1-941123.jpg?v=638400009867900000",
-   "precio": 599.0,
+   "categoria": "/Bebidas/Jugos/Listos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/921832/7790895649301.jpg?v=639196308887400000",
+   "precio": 1650.0,
    "unidad": "unidad",
-   "precio_lista": 599.0,
+   "precio_lista": 1650.0,
    "ofertas": [
-    "35% en Marcas Prime",
-    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 50% en Bebidas Sin Alcohol",
+    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas",
     "Hasta 3x2 en Almacén y Bebidas",
     "Hasta 3x2 en Bebidas"
    ],
-   "link": "https://www.disco.com.ar/jugo-en-polvo-tang-naranja-dulce-15gr-2/p"
+   "link": "https://www.disco.com.ar/jugo-naranja-200-ml-cepita-del-valle/p"
+  },
+  "7622201717414": {
+   "nombre": "Jugo En Polvo Verao Naranja 7gr",
+   "marca": "VERAO",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/En Polvo/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/775668/Jugo-En-Polvo-Verao-Naranja-7gr-1-941067.jpg?v=638163166846800000",
+   "precio": 303.0,
+   "unidad": "unidad",
+   "precio_lista": 303.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/jugo-en-polvo-verao-naranja-7gr/p"
+  },
+  "7790070100757": {
+   "nombre": "Gelatina Naranja X 25 Grs Exquisita",
+   "marca": "EXQUISITA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Para Preparar/Gelatinas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/878848/Gelatina-Naranja-X-25-Grs-Exquisita-1-1042370.jpg?v=638895837753900000",
+   "precio": 1450.0,
+   "unidad": "unidad",
+   "precio_lista": 1450.0,
+   "ofertas": [
+    "Hasta 35% en Almacen",
+    "Hasta 3x2 en Almacen",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
+   ],
+   "link": "https://www.disco.com.ar/gelatina-naranja-x-25-grs-exquisita/p"
+  },
+  "7798259439537": {
+   "nombre": "Jugo De Naranja Salustiana Pura Frutta 1l",
+   "marca": "PURA FRUTTA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Frescos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/788782/Jugo-De-Naranja-Salustiana-Pura-Frutta-1l-1-974498.jpg?v=638258097883000000",
+   "precio": 6250.0,
+   "unidad": "unidad",
+   "precio_lista": 6250.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.disco.com.ar/jugo-de-naranja-salustiana-pura-frutta-1l/p"
+  },
+  "7891040142712": {
+   "nombre": "Esponja Scotch Brite Cero Raya Naranja",
+   "marca": "SCOTCH BRITE",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas y Guantes/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/527929/Fibra-Esponja-Scotch-Brite-Cero-Rayas-Naranja-1-41034.jpg?v=636890372172300000",
+   "precio": 2850.0,
+   "unidad": "unidad",
+   "precio_lista": 2850.0,
+   "ofertas": [
+    "25% en Limpieza",
+    "2do al 80% en Limpieza",
+    "Hasta 2do al 80% en Perfumería y Limpieza",
+    "Hasta 30% en Limpieza del Hogar"
+   ],
+   "link": "https://www.disco.com.ar/esponja-scotch-brite-cero-raya-naranja/p"
+  },
+  "7861002901855": {
+   "nombre": "Pastillas Naranja Tic Tac 100 U",
+   "marca": "TIC TAC",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Caramelos y Chicles/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/785397/Pastillas-Tic-Tac-Naranja-100-U-1-19185.jpg?v=638224401751630000",
+   "precio": 3000.0,
+   "unidad": "unidad",
+   "precio_lista": 3000.0,
+   "ofertas": [
+    "3x2",
+    "Hasta 25% en Comestibles Seleccionado"
+   ],
+   "link": "https://www.disco.com.ar/pastillas-naranja-tic-tac-100-u/p"
+  },
+  "7798085681469": {
+   "nombre": "Jugo Fresco Sabor Naranja 750 Ml Citric",
+   "marca": "CITRIC",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Frescos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/684677/Jugo-Citric-Naranja-750ml-1-883119.jpg?v=637780305800000000",
+   "precio": 4900.0,
+   "unidad": "unidad",
+   "precio_lista": 4900.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 35% en Frescos y Congelados",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
+   ],
+   "link": "https://www.disco.com.ar/jugo-de-naranja-750-ml-citric/p"
   },
   "7798085681568": {
    "nombre": "Jugo De Naranja Sin Pulpa 1 L Citric",
@@ -9400,23 +9338,6 @@
     "Hasta 25% en Comestibles Seleccionado"
    ],
    "link": "https://www.disco.com.ar/pastillas-sabor-naranja-tic-tac-33-u/p"
-  },
-  "7798085681469": {
-   "nombre": "Jugo Fresco Sabor Naranja 750 Ml Citric",
-   "marca": "CITRIC",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Frescos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/684677/Jugo-Citric-Naranja-750ml-1-883119.jpg?v=637780305800000000",
-   "precio": 4900.0,
-   "unidad": "unidad",
-   "precio_lista": 4900.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 35% en Frescos y Congelados",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
-   ],
-   "link": "https://www.disco.com.ar/jugo-de-naranja-750-ml-citric/p"
   },
   "7790580132774": {
    "nombre": "Jugo En Polvo De Naranja 7 Gr Bc",
@@ -11475,23 +11396,6 @@
    ],
    "link": "https://www.disco.com.ar/saborizada-levite-pera-500cc/p"
   },
-  "7799155000463": {
-   "nombre": "Saborizada Levite Pera 2.25lt",
-   "marca": "Levite",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833856/Saborizada-Levite-Pera-2-25lt-1-468926.jpg?v=638615902299930000",
-   "precio": 3801.0,
-   "unidad": "unidad",
-   "precio_lista": 3801.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Bebidas",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.disco.com.ar/saborizada-levite-pera-2-25lt/p"
-  },
   "2591884000005": {
    "nombre": "Pera Packhan Elegida Por Kg",
    "marca": "VERDULERIA PROPIA",
@@ -11539,6 +11443,23 @@
     "Hasta 3x2 en Almacén y Bebidas"
    ],
    "link": "https://www.disco.com.ar/saborizada-aquarius-pera-1-5lt/p"
+  },
+  "7799155000463": {
+   "nombre": "Saborizada Levite Pera 2.25lt",
+   "marca": "Levite",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833856/Saborizada-Levite-Pera-2-25lt-1-468926.jpg?v=638615902299930000",
+   "precio": 3801.0,
+   "unidad": "unidad",
+   "precio_lista": 3801.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Bebidas",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.disco.com.ar/saborizada-levite-pera-2-25lt/p"
   },
   "7798262020197": {
    "nombre": "Puré de Sabor Pera 110 Grs Zummy",
@@ -11732,6 +11653,20 @@
    ],
    "link": "https://www.disco.com.ar/galletitas-opera-92-gr/p"
   },
+  "7798391620084": {
+   "nombre": "Peras Deshidratadas  -  X 200gr",
+   "marca": "VERDULERIA PROPIA",
+   "rubro": "Verdulería",
+   "categoria": "/Frutas y Verduras/Frutas/Frutas Secas y Desecadas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/846239/Peras-Deshidratadas-En-Mitades-200-Gramos-Peras-Deshidratadas-X-200gr-1-1028914.jpg?v=638676490521670000",
+   "precio": 5999.0,
+   "unidad": "unidad",
+   "precio_lista": 5999.0,
+   "ofertas": [
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.disco.com.ar/peras-deshidratadas-x-200gr/p"
+  },
   "7790645001663": {
    "nombre": "Peras Gentleman 450 Gr",
    "marca": "GENTLEMAN",
@@ -11747,37 +11682,6 @@
     "Hasta 35% en Conservas de Pescado, Frutas, Verduras y Legumbres"
    ],
    "link": "https://www.disco.com.ar/peras-gentleman-450-gr/p"
-  },
-  "7798391620084": {
-   "nombre": "Peras Deshidratadas  -  X 200gr",
-   "marca": "VERDULERIA PROPIA",
-   "rubro": "Verdulería",
-   "categoria": "/Frutas y Verduras/Frutas/Frutas Secas y Desecadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/846239/Peras-Deshidratadas-En-Mitades-200-Gramos-Peras-Deshidratadas-X-200gr-1-1028914.jpg?v=638676490521670000",
-   "precio": 5999.0,
-   "unidad": "unidad",
-   "precio_lista": 5999.0,
-   "ofertas": [
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.disco.com.ar/peras-deshidratadas-x-200gr/p"
-  },
-  "7790040932005": {
-   "nombre": "Galletitas ópera Agrupadas 220 Gr",
-   "marca": "OPERA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/894342/Galletitas-pera-Agrupadas-220-Gr-1-3454.jpg?v=639023602367030000",
-   "precio": 3211.0,
-   "unidad": "unidad",
-   "precio_lista": 3211.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "3x2 en Galletitas",
-    "3x2 en Galletitas Dulces",
-    "4x2 en Galletitas"
-   ],
-   "link": "https://www.disco.com.ar/galletitas-opera-agrupadas-220-gr-2/p"
   },
   "7798196040735": {
    "nombre": "Peras En Mitades Pote 150 Gr",
@@ -11795,6 +11699,23 @@
     "Hasta 35% en Bodegas Seleccionadas y más"
    ],
    "link": "https://www.disco.com.ar/peras-en-mitades-pote-150-gr/p"
+  },
+  "7790040932005": {
+   "nombre": "Galletitas ópera Agrupadas 220 Gr",
+   "marca": "OPERA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/894342/Galletitas-pera-Agrupadas-220-Gr-1-3454.jpg?v=639023602367030000",
+   "precio": 3211.0,
+   "unidad": "unidad",
+   "precio_lista": 3211.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "3x2 en Galletitas",
+    "3x2 en Galletitas Dulces",
+    "4x2 en Galletitas"
+   ],
+   "link": "https://www.disco.com.ar/galletitas-opera-agrupadas-220-gr-2/p"
   },
   "7792052180399": {
    "nombre": "Peras en Mitades 820 Grs Cuisine y Co",
@@ -11829,6 +11750,20 @@
     "Hasta 35% en Bodegas Seleccionadas y más"
    ],
    "link": "https://www.disco.com.ar/peras-desecadas-x-150-grs-pot-un-1/p"
+  },
+  "7896025805040": {
+   "nombre": "Salsa Teriyaki Cepera 270 Ml Importada Brasil",
+   "marca": "CEPERA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aderezos/Salsas Frías/Salsas Frías II/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/798798/Salsa-Teriyaki-Libre-De-Gluten-Cepera-270ml-1-996748.jpg?v=638343634362000000",
+   "precio": 17100.0,
+   "unidad": "unidad",
+   "precio_lista": 17100.0,
+   "ofertas": [
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más"
+   ],
+   "link": "https://www.disco.com.ar/salsa-teriyaki-libre-de-gluten-cepera-270-ml/p"
   },
   "7896025803114": {
    "nombre": "Salsa Sabor Barbacoa 400 Grs Cepera",
@@ -11877,20 +11812,6 @@
     "4x2 en Bebidas"
    ],
    "link": "https://www.disco.com.ar/vino-callia-esperado-malbec/p"
-  },
-  "7896025805040": {
-   "nombre": "Salsa Teriyaki Cepera 270 Ml Importada Brasil",
-   "marca": "CEPERA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aderezos/Salsas Frías/Salsas Frías II/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/798798/Salsa-Teriyaki-Libre-De-Gluten-Cepera-270ml-1-996748.jpg?v=638343634362000000",
-   "precio": 17100.0,
-   "unidad": "unidad",
-   "precio_lista": 17100.0,
-   "ofertas": [
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más"
-   ],
-   "link": "https://www.disco.com.ar/salsa-teriyaki-libre-de-gluten-cepera-270-ml/p"
   },
   "7798108834292": {
    "nombre": "Vino Tinto Cabernet Sauvignon 750 Ml Esperado Callia",
@@ -12884,23 +12805,6 @@
     "Hasta 2do al 70% en Frescos y Congelados"
    ],
    "link": "https://www.disco.com.ar/leche-fermentada-frutilla-100-grs-actimel/p"
-  },
-  "7790787960361": {
-   "nombre": "Yogur Cremoso Frutilla X 120 Gr Ilolay",
-   "marca": "ILOLAY",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Yogures/Yogures Enteros/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853140/Yogur-Cremoso-Frutilla-X-120-Gr-Ilolay-1-1032173.jpg?v=638726493852100000",
-   "precio": 1200.0,
-   "unidad": "unidad",
-   "precio_lista": 1200.0,
-   "ofertas": [
-    "Hasta 2do al 50% en Frescos y Congelados",
-    "Hasta 2do al 50% en Yogures y Más",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Leches y Yogures"
-   ],
-   "link": "https://www.disco.com.ar/yogur-cremoso-frutilla-x-120-gr-ilolay/p"
   },
   "7790787960408": {
    "nombre": "Yogur Firme Frutilla X 120 Gr Ilolay",
@@ -15792,21 +15696,6 @@
     "20% en Carnes y más"
    ],
    "link": "https://www.disco.com.ar/milanesa-nalga-novillito-especial/p"
-  },
-  "2546061000002": {
-   "nombre": "Peceto Milanesa Novillito Especial",
-   "marca": "LA HACIENDA",
-   "rubro": "Carnicería",
-   "categoria": "/Carnes/Carne Vacuna/Novillito Especial/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/894350/Peceto-Milanesa-La-Hacienda-1-26837.jpg?v=639264601791200000",
-   "precio": 39625.0,
-   "unidad": "kg",
-   "precio_lista": 39625.0,
-   "ofertas": [
-    "20% en Carnes",
-    "20% en Carnes y más"
-   ],
-   "link": "https://www.disco.com.ar/peceto-milanesa-novillito-especial/p"
   },
   "2515215000007": {
    "nombre": "Milanesa De Novillito X Kg",
@@ -21056,18 +20945,6 @@
    "precio_lista": 96900.0,
    "ofertas": [],
    "link": "https://www.disco.com.ar/jamon-crudo-italiano-feteado-x-kilo-cuisine-co/p"
-  },
-  "7798140550570": {
-   "nombre": "Salame Fuet Doina 150 Gr",
-   "marca": "DOINA",
-   "rubro": "Fiambrería",
-   "categoria": "/Quesos y Fiambres/Fiambres/Otros Fiambres/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/793407/Salame-Fuet-Doina-X-150g-Salame-Fuet-Doina-150-Gr-1-849477.jpg?v=638303025676200000",
-   "precio": 4390.0,
-   "unidad": "unidad",
-   "precio_lista": 4390.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/salame-fuet-doina-150-gr/p"
   },
   "2522163000003": {
    "nombre": "Salame Lario Milan  100 G",
@@ -27479,6 +27356,296 @@
    ],
    "link": "https://www.disco.com.ar/dulce-de-leche-la-serenisima-clasico-400g-2/p"
   },
+  "7790742335500": {
+   "nombre": "Leche La Serenisima Entera Bot 1l",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853867/Leche-La-Serenisima-Entera-Bot-1l-1-807013.jpg?v=638733298551130000",
+   "precio": 3500.0,
+   "unidad": "unidad",
+   "precio_lista": 3500.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "4x3 en Leches Larga Vida",
+    "Hasta 2do al 50% en Frescos y Congelados",
+    "Hasta 2do al 70% en Frescos y Congelados"
+   ],
+   "link": "https://www.disco.com.ar/leche-la-serenisima-entera-bot-1l/p"
+  },
+  "7790742192301": {
+   "nombre": "Leche Entera Fresca 1 Lts Casanto",
+   "marca": "CASANTO",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Refrigeradas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853918/Leche-Entera-3casanto-1l-1-892107.jpg?v=638733299927370000",
+   "precio": 2200.0,
+   "unidad": "unidad",
+   "precio_lista": 2200.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay"
+   ],
+   "link": "https://www.disco.com.ar/leche-entera-3casanto-1l/p"
+  },
+  "7798060850095": {
+   "nombre": "Crema De Leche Tonadita Pasteurizada 200 Gr",
+   "marca": "TONADITA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Cremas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/919119/7798060850095.jpg?v=639174766951630000",
+   "precio": 2750.0,
+   "unidad": "unidad",
+   "precio_lista": 2750.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.disco.com.ar/crema-de-leche-tonadita-pasteurizada-200-gr/p"
+  },
+  "7790742335302": {
+   "nombre": "Leche Descremada 1 Lts La Serenisima",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/925469/Leche-Uat-Descremada-La-Seren-sima-0-1-1063412.jpg?v=639231965110330000",
+   "precio": 3500.0,
+   "unidad": "unidad",
+   "precio_lista": 3500.0,
+   "ofertas": [
+    "4x3 en Leches Larga Vida",
+    "Hasta 2do al 50% en Frescos y Congelados",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.disco.com.ar/leche-uat-descremada-la-serenisima-0-3/p"
+  },
+  "8445291171138": {
+   "nombre": "Leche Condensada Orgánica 395 Grs Nestlé®",
+   "marca": "NESTLE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Leches/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/875558/Leche-Condensada-Org-nica-395-Gr-Nestl-1-997866.jpg?v=638872403883900000",
+   "precio": 6200.0,
+   "unidad": "unidad",
+   "precio_lista": 6200.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacén",
+    "Hasta 3x2 en Almacén y Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/leche-condensada-organica-395-grs-nestle/p"
+  },
+  "7798147783223": {
+   "nombre": "Bombón De Frambuesa Franui Leche 150 Gr",
+   "marca": "Franui",
+   "rubro": "Congelados",
+   "categoria": "/Congelados/Helados y Postres/Helados/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/882833/Bomb-n-De-Frambuesa-Franui-Leche-150-Gr-1-195195.jpg?v=638925213657670000",
+   "precio": 8500.0,
+   "unidad": "unidad",
+   "precio_lista": 8500.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "35% en Marcas Prime"
+   ],
+   "link": "https://www.disco.com.ar/bombon-de-frambuesa-franui-leche-150-gr/p"
+  },
+  "7790742625403": {
+   "nombre": "Dulce De Leche La Serenisima Colonial 1kg",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Dulce de Leche/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/897546/Dulce-De-Leche-La-Serenisima-Colonial-1kg-Dulce-De-Leche-Colonial-La-Serenisima-1kg-1-861754.jpg?v=639056650044400000",
+   "precio": 11900.0,
+   "unidad": "unidad",
+   "precio_lista": 11900.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 40% en Lácteos",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.disco.com.ar/dulce-de-leche-la-serenisima-colonial-1kg-2/p"
+  },
+  "7622210795625": {
+   "nombre": "Chocolate Milka Con Leche 20 Gr",
+   "marca": "MILKA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/803278/Chocolate-Con-Leche-Milka-20g-1-251562.jpg?v=638379382662630000",
+   "precio": 2000.0,
+   "unidad": "unidad",
+   "precio_lista": 2000.0,
+   "ofertas": [
+    "2do al 80% en Galletitas y Chocolates",
+    "3x2",
+    "Hasta 25% en Comestibles Seleccionado",
+    "Hasta 2do al 70% en Almacén y Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/chocolate-milka-con-leche-20-gr-2/p"
+  },
+  "7790742625106": {
+   "nombre": "Dulce De Leche La Serenisima Colonial 250g",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Dulce de Leche/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/897543/Dulce-De-Leche-La-Serenisima-Colonial-250g-Dulce-De-Leche-Colonial-La-Serenisima-250-Gr-1-861745.jpg?v=639056650031900000",
+   "precio": 3600.0,
+   "unidad": "unidad",
+   "precio_lista": 3600.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 40% en Lácteos",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.disco.com.ar/dulce-de-leche-la-serenisima-colonial-250g/p"
+  },
+  "7790580139216": {
+   "nombre": "Chocolate Cofler Relleno Dulce De Leche 46gr",
+   "marca": "COFLER",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/926179/Chocolate-Cofler-Relleno-Dulce-De-Leche-46gr-1-1063820.jpg?v=639233661907570000",
+   "precio": 3350.0,
+   "unidad": "unidad",
+   "precio_lista": 3350.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/chocolate-cofler-relleno-dulce-de-leche-46gr/p"
+  },
+  "7790742387806": {
+   "nombre": "Dulce De Leche X 400 Grs Ser",
+   "marca": "SER",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Dulce de Leche/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/894120/Dulce-De-Leche-X-400-Grs-Ser-1-1052749.jpg?v=639020145780700000",
+   "precio": 5100.0,
+   "unidad": "unidad",
+   "precio_lista": 5100.0,
+   "ofertas": [
+    "Hasta 40% en Lácteos"
+   ],
+   "link": "https://www.disco.com.ar/dulce-de-leche-x-400-grs-ser/p"
+  },
+  "7790580111755": {
+   "nombre": "Chocolate Con Leche Cofler  45 Gr",
+   "marca": "COFLER",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/583140/Chocolate-Cofler-Con-Leche-45-Gr-1-226206.jpg?v=637234676858030000",
+   "precio": 2850.0,
+   "unidad": "unidad",
+   "precio_lista": 2850.0,
+   "ofertas": [
+    "3x2",
+    "Hasta 25% en Comestibles Seleccionado"
+   ],
+   "link": "https://www.disco.com.ar/chocolate-con-leche-cofler-45-gr/p"
+  },
+  "7891000402979": {
+   "nombre": "Biscuit Nestle Chocolate Con Leche 78gr",
+   "marca": "NESTLE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/926511/Biscuit-Nestle-Chocolate-Con-Leche-78gr-2-1063696.jpg?v=639238953653970000",
+   "precio": 5300.0,
+   "unidad": "unidad",
+   "precio_lista": 5300.0,
+   "ofertas": [
+    "3x2 en Galletitas Dulces",
+    "Hasta 35% en Almacen",
+    "Hasta 3x2 en Almacen"
+   ],
+   "link": "https://www.disco.com.ar/biscuit-nestle-chocolate-con-leche-78gr/p"
+  },
+  "7798165590469": {
+   "nombre": "Dulce De Leche Beepure Sin Azúcar 400g",
+   "marca": "BEEPURE",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Dulce de Leche/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/879593/Dulce-De-Leche-Beepure-Sin-Az-car-400g-1-887712.jpg?v=638902641841500000",
+   "precio": 16800.0,
+   "unidad": "unidad",
+   "precio_lista": 16800.0,
+   "ofertas": [
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.disco.com.ar/dulce-de-leche-beepure-sin-azucar-400g/p"
+  },
+  "8445291603622": {
+   "nombre": "Chocolate Con Leche 80 Grs Nestle",
+   "marca": "NESTLE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/915635/Chocolate-Nestle-Con-Leche-80gr-1-1058589.jpg?v=639148989954270000",
+   "precio": 6550.0,
+   "unidad": "unidad",
+   "precio_lista": 6550.0,
+   "ofertas": [
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 2x1 en Chocolates y Golosinas",
+    "Hasta 35% en Almacén",
+    "Hasta 3x2 en Almacen"
+   ],
+   "link": "https://www.disco.com.ar/chocolate-con-leche-80-grs-nestle/p"
+  },
+  "3472710051318": {
+   "nombre": "Ositos De Malvavisco-caramel-choc-leche Truffe",
+   "marca": "TRUFFETTES DE FRANCE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870712/Ositos-De-Malvavisco-caramel-choc-leche-Truffe-1-1036613.jpg?v=638850801765500000",
+   "precio": 18650.0,
+   "unidad": "unidad",
+   "precio_lista": 18650.0,
+   "ofertas": [
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.disco.com.ar/ositos-de-malvavisco-caramel-choc-leche-truffe/p"
+  },
+  "7792410008006": {
+   "nombre": "Licor Cusenier Dulce De Leche 700 Ml",
+   "marca": "CUSENIER",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Licores/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/550094/Licor-Cusenier-Dulce-De-Leche-700-Ml-1-6349.jpg?v=637056690811870000",
+   "precio": 9050.0,
+   "unidad": "unidad",
+   "precio_lista": 9050.0,
+   "ofertas": [
+    "35% en Marcas Prime",
+    "40% en Licores y Destilados",
+    "Hasta 35% en Destilados y Licores",
+    "Hasta 35% en Licores y Destilados"
+   ],
+   "link": "https://www.disco.com.ar/licor-cusenier-dulce-de-leche-700-ml/p"
+  },
+  "8445290649744": {
+   "nombre": "Leche En Polvo 800gr 1 Nidina",
+   "marca": "NIDINA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Leches/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/904067/Leche-En-Polvo-800gr-1-Nidina-1-999523.jpg?v=639111838107070000",
+   "precio": 41650.0,
+   "unidad": "unidad",
+   "precio_lista": 41650.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/leche-en-polvo-800gr-1-nidina/p"
+  },
+  "7610036003710": {
+   "nombre": "Chocolate Snacking Leche Y  Café Villars",
+   "marca": "VILLARS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/903920/11811353002.jpg?v=639111648982630000",
+   "precio": 12850.0,
+   "unidad": "unidad",
+   "precio_lista": 12850.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/chocolate-snacking-leche-y-cafe-villars/p"
+  },
   "7790742348203": {
    "nombre": "Leche Descremada La Serenísima 2sachet 1lt",
    "marca": "LA SERENISIMA",
@@ -27813,324 +27980,6 @@
    "precio_lista": 2850.0,
    "ofertas": [],
    "link": "https://www.disco.com.ar/leche-uat-190-ml-nidina-3/p"
-  },
-  "7791058000816": {
-   "nombre": "Leche Descremada Manfrey Uat 1 Lt",
-   "marca": "MANFREY",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/654799/Leche-Descremada-Manfrey-Uat-1-Lt-1-875665.jpg?v=637605348164270000",
-   "precio": 2150.0,
-   "unidad": "unidad",
-   "precio_lista": 2150.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.disco.com.ar/leche-descremada-manfrey-uat-1-lt/p"
-  },
-  "7790742348005": {
-   "nombre": "Leche Descremada La Serenísima 1sachet 1lt",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches Refrigeradas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853882/Leche-Descremada-La-Seren-sima-1sachet-1lt-1-849813.jpg?v=638733299806900000",
-   "precio": 2225.0,
-   "unidad": "unidad",
-   "precio_lista": 2225.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay"
-   ],
-   "link": "https://www.disco.com.ar/leche-descremada-la-serenisima-1sachet-1lt/p"
-  },
-  "7790742335500": {
-   "nombre": "Leche La Serenisima Entera Bot 1l",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853867/Leche-La-Serenisima-Entera-Bot-1l-1-807013.jpg?v=638733298551130000",
-   "precio": 3500.0,
-   "unidad": "unidad",
-   "precio_lista": 3500.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "4x3 en Leches Larga Vida",
-    "Hasta 2do al 50% en Frescos y Congelados",
-    "Hasta 2do al 70% en Frescos y Congelados"
-   ],
-   "link": "https://www.disco.com.ar/leche-la-serenisima-entera-bot-1l/p"
-  },
-  "7790742192301": {
-   "nombre": "Leche Entera Fresca 1 Lts Casanto",
-   "marca": "CASANTO",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches Refrigeradas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853918/Leche-Entera-3casanto-1l-1-892107.jpg?v=638733299927370000",
-   "precio": 2200.0,
-   "unidad": "unidad",
-   "precio_lista": 2200.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay"
-   ],
-   "link": "https://www.disco.com.ar/leche-entera-3casanto-1l/p"
-  },
-  "7798060850095": {
-   "nombre": "Crema De Leche Tonadita Pasteurizada 200 Gr",
-   "marca": "TONADITA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Cremas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/919119/7798060850095.jpg?v=639174766951630000",
-   "precio": 2750.0,
-   "unidad": "unidad",
-   "precio_lista": 2750.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.disco.com.ar/crema-de-leche-tonadita-pasteurizada-200-gr/p"
-  },
-  "7790742335302": {
-   "nombre": "Leche Descremada 1 Lts La Serenisima",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/925469/Leche-Uat-Descremada-La-Seren-sima-0-1-1063412.jpg?v=639231965110330000",
-   "precio": 3500.0,
-   "unidad": "unidad",
-   "precio_lista": 3500.0,
-   "ofertas": [
-    "4x3 en Leches Larga Vida",
-    "Hasta 2do al 50% en Frescos y Congelados",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.disco.com.ar/leche-uat-descremada-la-serenisima-0-3/p"
-  },
-  "8445291171138": {
-   "nombre": "Leche Condensada Orgánica 395 Grs Nestlé®",
-   "marca": "NESTLE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Leches/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/875558/Leche-Condensada-Org-nica-395-Gr-Nestl-1-997866.jpg?v=638872403883900000",
-   "precio": 6200.0,
-   "unidad": "unidad",
-   "precio_lista": 6200.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacén",
-    "Hasta 3x2 en Almacén y Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/leche-condensada-organica-395-grs-nestle/p"
-  },
-  "7798147783223": {
-   "nombre": "Bombón De Frambuesa Franui Leche 150 Gr",
-   "marca": "Franui",
-   "rubro": "Congelados",
-   "categoria": "/Congelados/Helados y Postres/Helados/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/882833/Bomb-n-De-Frambuesa-Franui-Leche-150-Gr-1-195195.jpg?v=638925213657670000",
-   "precio": 8500.0,
-   "unidad": "unidad",
-   "precio_lista": 8500.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "35% en Marcas Prime"
-   ],
-   "link": "https://www.disco.com.ar/bombon-de-frambuesa-franui-leche-150-gr/p"
-  },
-  "7790742625403": {
-   "nombre": "Dulce De Leche La Serenisima Colonial 1kg",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Dulce de Leche/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/897546/Dulce-De-Leche-La-Serenisima-Colonial-1kg-Dulce-De-Leche-Colonial-La-Serenisima-1kg-1-861754.jpg?v=639056650044400000",
-   "precio": 11900.0,
-   "unidad": "unidad",
-   "precio_lista": 11900.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 40% en Lácteos",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.disco.com.ar/dulce-de-leche-la-serenisima-colonial-1kg-2/p"
-  },
-  "7622210795625": {
-   "nombre": "Chocolate Milka Con Leche 20 Gr",
-   "marca": "MILKA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/803278/Chocolate-Con-Leche-Milka-20g-1-251562.jpg?v=638379382662630000",
-   "precio": 2000.0,
-   "unidad": "unidad",
-   "precio_lista": 2000.0,
-   "ofertas": [
-    "2do al 80% en Galletitas y Chocolates",
-    "3x2",
-    "Hasta 25% en Comestibles Seleccionado",
-    "Hasta 2do al 70% en Almacén y Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/chocolate-milka-con-leche-20-gr-2/p"
-  },
-  "7790742625106": {
-   "nombre": "Dulce De Leche La Serenisima Colonial 250g",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Dulce de Leche/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/897543/Dulce-De-Leche-La-Serenisima-Colonial-250g-Dulce-De-Leche-Colonial-La-Serenisima-250-Gr-1-861745.jpg?v=639056650031900000",
-   "precio": 3600.0,
-   "unidad": "unidad",
-   "precio_lista": 3600.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 40% en Lácteos",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.disco.com.ar/dulce-de-leche-la-serenisima-colonial-250g/p"
-  },
-  "7790580139216": {
-   "nombre": "Chocolate Cofler Relleno Dulce De Leche 46gr",
-   "marca": "COFLER",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/926179/Chocolate-Cofler-Relleno-Dulce-De-Leche-46gr-1-1063820.jpg?v=639233661907570000",
-   "precio": 3350.0,
-   "unidad": "unidad",
-   "precio_lista": 3350.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/chocolate-cofler-relleno-dulce-de-leche-46gr/p"
-  },
-  "7790742387806": {
-   "nombre": "Dulce De Leche X 400 Grs Ser",
-   "marca": "SER",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Dulce de Leche/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/894120/Dulce-De-Leche-X-400-Grs-Ser-1-1052749.jpg?v=639020145780700000",
-   "precio": 5100.0,
-   "unidad": "unidad",
-   "precio_lista": 5100.0,
-   "ofertas": [
-    "Hasta 40% en Lácteos"
-   ],
-   "link": "https://www.disco.com.ar/dulce-de-leche-x-400-grs-ser/p"
-  },
-  "7790580111755": {
-   "nombre": "Chocolate Con Leche Cofler  45 Gr",
-   "marca": "COFLER",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/583140/Chocolate-Cofler-Con-Leche-45-Gr-1-226206.jpg?v=637234676858030000",
-   "precio": 2850.0,
-   "unidad": "unidad",
-   "precio_lista": 2850.0,
-   "ofertas": [
-    "3x2",
-    "Hasta 25% en Comestibles Seleccionado"
-   ],
-   "link": "https://www.disco.com.ar/chocolate-con-leche-cofler-45-gr/p"
-  },
-  "7891000402979": {
-   "nombre": "Biscuit Nestle Chocolate Con Leche 78gr",
-   "marca": "NESTLE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/926511/Biscuit-Nestle-Chocolate-Con-Leche-78gr-2-1063696.jpg?v=639238953653970000",
-   "precio": 5300.0,
-   "unidad": "unidad",
-   "precio_lista": 5300.0,
-   "ofertas": [
-    "3x2 en Galletitas Dulces",
-    "Hasta 35% en Almacen",
-    "Hasta 3x2 en Almacen"
-   ],
-   "link": "https://www.disco.com.ar/biscuit-nestle-chocolate-con-leche-78gr/p"
-  },
-  "7798165590469": {
-   "nombre": "Dulce De Leche Beepure Sin Azúcar 400g",
-   "marca": "BEEPURE",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Dulce de Leche/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/879593/Dulce-De-Leche-Beepure-Sin-Az-car-400g-1-887712.jpg?v=638902641841500000",
-   "precio": 16800.0,
-   "unidad": "unidad",
-   "precio_lista": 16800.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.disco.com.ar/dulce-de-leche-beepure-sin-azucar-400g/p"
-  },
-  "8445291603622": {
-   "nombre": "Chocolate Con Leche 80 Grs Nestle",
-   "marca": "NESTLE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/915635/Chocolate-Nestle-Con-Leche-80gr-1-1058589.jpg?v=639148989954270000",
-   "precio": 6550.0,
-   "unidad": "unidad",
-   "precio_lista": 6550.0,
-   "ofertas": [
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 2x1 en Chocolates y Golosinas",
-    "Hasta 35% en Almacén",
-    "Hasta 3x2 en Almacen"
-   ],
-   "link": "https://www.disco.com.ar/chocolate-con-leche-80-grs-nestle/p"
-  },
-  "3472710051318": {
-   "nombre": "Ositos De Malvavisco-caramel-choc-leche Truffe",
-   "marca": "TRUFFETTES DE FRANCE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870712/Ositos-De-Malvavisco-caramel-choc-leche-Truffe-1-1036613.jpg?v=638850801765500000",
-   "precio": 18650.0,
-   "unidad": "unidad",
-   "precio_lista": 18650.0,
-   "ofertas": [
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/ositos-de-malvavisco-caramel-choc-leche-truffe/p"
-  },
-  "7792410008006": {
-   "nombre": "Licor Cusenier Dulce De Leche 700 Ml",
-   "marca": "CUSENIER",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Licores/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/550094/Licor-Cusenier-Dulce-De-Leche-700-Ml-1-6349.jpg?v=637056690811870000",
-   "precio": 9050.0,
-   "unidad": "unidad",
-   "precio_lista": 9050.0,
-   "ofertas": [
-    "35% en Marcas Prime",
-    "40% en Licores y Destilados",
-    "Hasta 35% en Destilados y Licores",
-    "Hasta 35% en Licores y Destilados"
-   ],
-   "link": "https://www.disco.com.ar/licor-cusenier-dulce-de-leche-700-ml/p"
-  },
-  "8445290649744": {
-   "nombre": "Leche En Polvo 800gr 1 Nidina",
-   "marca": "NIDINA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Leches/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/904067/Leche-En-Polvo-800gr-1-Nidina-1-999523.jpg?v=639111838107070000",
-   "precio": 41650.0,
-   "unidad": "unidad",
-   "precio_lista": 41650.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/leche-en-polvo-800gr-1-nidina/p"
-  },
-  "7610036003710": {
-   "nombre": "Chocolate Snacking Leche Y  Café Villars",
-   "marca": "VILLARS",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/903920/11811353002.jpg?v=639111648982630000",
-   "precio": 12850.0,
-   "unidad": "unidad",
-   "precio_lista": 12850.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/chocolate-snacking-leche-y-cafe-villars/p"
   },
   "7790742363008": {
    "nombre": "Leche Uat Serenisima 3 - 1 Lt",
@@ -28686,6 +28535,23 @@
    "ofertas": [],
    "link": "https://www.disco.com.ar/curry-en-polvo-badia-56-7g/p"
   },
+  "7622201735340": {
+   "nombre": "Jugo En Polvo Tang Naranja Dulce 15gr",
+   "marca": "TANG",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/En Polvo/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/806221/Jugo-En-Polvo-Tang-Sabor-Naranja-Dulce-15g-1-941123.jpg?v=638400009867900000",
+   "precio": 599.0,
+   "unidad": "unidad",
+   "precio_lista": 599.0,
+   "ofertas": [
+    "35% en Marcas Prime",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/jugo-en-polvo-tang-naranja-dulce-15gr-2/p"
+  },
   "8445290559975": {
    "nombre": "Cacao en Polvo Menos Azúcar 300 Grs Nesquik",
    "marca": "NESQUIK",
@@ -28860,6 +28726,23 @@
    "precio_lista": 5450.0,
    "ofertas": [],
    "link": "https://www.disco.com.ar/chocolate-con-leche-chocolatier-aguila-en-rama-40gr/p"
+  },
+  "7622201703080": {
+   "nombre": "Jugo En Polvo Manzana Deliciosa 7 Grs Clight",
+   "marca": "CLIGHT",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/En Polvo/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895188/Jugo-En-Polvo-Clight-Manzana-Deliciosa-7-Gr-1-941107.jpg?v=639033970169970000",
+   "precio": 627.0,
+   "unidad": "unidad",
+   "precio_lista": 627.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza"
+   ],
+   "link": "https://www.disco.com.ar/jugo-en-polvo-manzana-deliciosa-7-grs-clight/p"
   },
   "7702626219912": {
    "nombre": "Detergente para Lavavajillas en Polvo 1 Kg Finish",
@@ -32597,6 +32480,34 @@
    "precio_lista": 10850.0,
    "ofertas": [],
    "link": "https://www.disco.com.ar/choocolate-kinder-bueno-leche-y-crema-de-avell/p"
+  },
+  "7791058000816": {
+   "nombre": "Leche Descremada Manfrey Uat 1 Lt",
+   "marca": "MANFREY",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/654799/Leche-Descremada-Manfrey-Uat-1-Lt-1-875665.jpg?v=637605348164270000",
+   "precio": 2150.0,
+   "unidad": "unidad",
+   "precio_lista": 2150.0,
+   "ofertas": [
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.disco.com.ar/leche-descremada-manfrey-uat-1-lt/p"
+  },
+  "7790742348005": {
+   "nombre": "Leche Descremada La Serenísima 1sachet 1lt",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Refrigeradas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853882/Leche-Descremada-La-Seren-sima-1sachet-1lt-1-849813.jpg?v=638733299806900000",
+   "precio": 2225.0,
+   "unidad": "unidad",
+   "precio_lista": 2225.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay"
+   ],
+   "link": "https://www.disco.com.ar/leche-descremada-la-serenisima-1sachet-1lt/p"
   },
   "7730105821745": {
    "nombre": "Leche Conaprole Larga Vida Descremada 1 L",
@@ -39299,6 +39210,22 @@
    ],
    "link": "https://www.disco.com.ar/alimento-soja-jugo-de-frutas-tropicales-1-lts-ades/p"
   },
+  "7790895643743": {
+   "nombre": "Alimento Soja + Jugo De Manzana 200 Ml Ades",
+   "marca": "ADES",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Listos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/880954/Alimento-Soja-Jugo-de-Manzana-200-Ml-Ades-Alimento-Soja-Jugo-De-Manzana-200-Ml-Ades-1-17846.jpg?v=638913010907700000",
+   "precio": 1600.0,
+   "unidad": "unidad",
+   "precio_lista": 1600.0,
+   "ofertas": [
+    "Hasta 2do al 50% en Bebidas Sin Alcohol",
+    "Hasta 50% de descuento en la segunda unidad",
+    "Hasta 50% de descuento en la segunda unidad de gas"
+   ],
+   "link": "https://www.disco.com.ar/alimento-soja-jugo-de-manzana-200-ml-ades/p"
+  },
   "7794940000833": {
    "nombre": "Edulcorante Sweet 200 Ml Hileret",
    "marca": "HILERET",
@@ -41790,197 +41717,145 @@
    "ofertas": [],
    "link": "https://www.disco.com.ar/fideos-tagliatelle-x-500-grs-armando/p"
   },
-  "7790070336309": {
-   "nombre": "Fideos Spaghetti N°3 500 Grs Matarazzo",
+  "7790070336200": {
+   "nombre": "Fideos Penne Rigate N°48 500 Grs Matarazzo",
    "marca": "MATARAZZO",
    "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/932973/11460507016.jpg?v=639264731342330000",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929089/7790070336200.jpg?v=639252641434870000",
    "precio": 2350.0,
    "unidad": "unidad",
    "precio_lista": 2350.0,
    "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
     "Hasta 2do al 80% en Almacén",
     "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
+    "Hasta 35% en Almacén",
+    "Hasta 3x2 en Almacén y Bebidas"
    ],
-   "link": "https://www.disco.com.ar/fideos-matarazzo-spaghetti-n7-500gr/p"
+   "link": "https://www.disco.com.ar/fideos-penne-x-500-gr-matarazzo/p"
   },
-  "7790070335975": {
-   "nombre": "Fideos Spaghettini Integral 500 Grs Matarazzo",
+  "7790070336224": {
+   "nombre": "Fideos Tirabuzón Mix de Legumbres 500 Grs Matarazzo",
    "marca": "MATARAZZO",
    "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938468/11462518006.jpg?v=639305193350730000",
-   "precio": 2650.0,
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/932972/11460701049.jpg?v=639264731090470000",
+   "precio": 5250.0,
    "unidad": "unidad",
-   "precio_lista": 2650.0,
+   "precio_lista": 5250.0,
    "ofertas": [
     "Hasta 2do al 50% en Fideos y Salsas",
-    "Hasta 2do al 70% en Almacén y Bebidas",
     "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen"
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
    ],
-   "link": "https://www.disco.com.ar/fideos-matarazzo-spaghettini-int-x500g-2/p"
+   "link": "https://www.disco.com.ar/fideos-matarazzo-tirabuzon-mix-leg-x500g-2/p"
   },
-  "8004690051207": {
-   "nombre": "Fideos La Molisana Bucatini 500 Gr",
-   "marca": "LA MOLISANA",
+  "7790070337214": {
+   "nombre": "Fideos Fettuc Zap&zan 500g Don Vicente",
+   "marca": "DON VICENTE",
    "rubro": "Almacén",
    "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/816058/Fideos-La-Molisana-Bucatini-500-Gr-1-410016.jpg?v=638467192528800000",
-   "precio": 6100.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923587/7790070337214.jpg?v=639219708696600000",
+   "precio": 4800.0,
    "unidad": "unidad",
-   "precio_lista": 6100.0,
+   "precio_lista": 4800.0,
+   "ofertas": [
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén",
+    "Hasta 3x2 en Almacén y Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/fideos-fettuc-zap-zan-500g-don-vicente/p"
+  },
+  "8004690055502": {
+   "nombre": "Fideos La Molisana Chifferi Rigati 500 Gr",
+   "marca": "LA MOLISANA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/816049/Fideos-La-Molisana-Chifferi-Rigati-500-Gr-1-402924.jpg?v=638467192489000000",
+   "precio": 6300.0,
+   "unidad": "unidad",
+   "precio_lista": 6300.0,
+   "ofertas": [
+    "Hasta 30% en Conservas y Fideos",
+    "Hasta 35% en Almacen",
+    "Hasta 3x2 en Almacén y Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/fideos-la-molisana-chifferi-rigati-500-gr-2/p"
+  },
+  "8004690052815": {
+   "nombre": "Fideos La Molisana Caserecce Molisane 500 Gr",
+   "marca": "LA MOLISANA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/816045/Fideos-La-Molisana-Caserecce-Molisane-500-Gr-1-402919.jpg?v=638467190672930000",
+   "precio": 6300.0,
+   "unidad": "unidad",
+   "precio_lista": 6300.0,
    "ofertas": [
     "25% + 3 CSI con Cencopay",
     "Hasta 30% en Conservas y Fideos",
     "Hasta 35% en Almacen",
     "Hasta 3x2 en Almacén y Bebidas"
    ],
-   "link": "https://www.disco.com.ar/fideos-la-molisana-bucatini-500-gr-2/p"
+   "link": "https://www.disco.com.ar/fideos-la-molisana-caserecce-molisane-500-gr-2/p"
   },
-  "7790070320155": {
-   "nombre": "Fideos Soperos Lucchetti Cabello Angel  500gr",
-   "marca": "LUCCHETTI",
+  "8008343200660": {
+   "nombre": "Fideos Pennette Rigate N°70 500 Grs Rummo",
+   "marca": "RUMMO",
    "rubro": "Almacén",
    "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938465/11461905014.jpg?v=639305192819570000",
-   "precio": 3050.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/850868/Fideos-Penne-Rigate-N-66-X-500-Gr-Rummo-1-1031116.jpg?v=638709213668870000",
+   "precio": 10000.0,
    "unidad": "unidad",
-   "precio_lista": 3050.0,
+   "precio_lista": 10000.0,
    "ofertas": [
-    "Hasta 2do al 80% en Almacén",
     "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/fideos-soperos-lucchetti-cabello-angel-500gr/p"
-  },
-  "8076802085738": {
-   "nombre": "Fideos Penne Rigate Barilla 500 Gr",
-   "marca": "BARILLA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/848590/Fideos-Penne-Rigate-Barilla-500-Gr-1-3564.jpg?v=638696254188900000",
-   "precio": 9850.0,
-   "unidad": "unidad",
-   "precio_lista": 9850.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/fideos-penne-rigate-barilla-500-gr-2/p"
-  },
-  "8004690050620": {
-   "nombre": "Fideos La Molisana Linguine 500 Gr",
-   "marca": "LA MOLISANA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/816038/Fideos-La-Molisana-Linguine-500-Gr-1-244706.jpg?v=638467190648230000",
-   "precio": 6100.0,
-   "unidad": "unidad",
-   "precio_lista": 6100.0,
-   "ofertas": [
-    "Hasta 30% en Conservas y Fideos",
-    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén",
     "Hasta 3x2 en Almacén y Bebidas"
    ],
-   "link": "https://www.disco.com.ar/fideos-la-molisana-linguine-500-gr-2/p"
+   "link": "https://www.disco.com.ar/fideos-penne-rigate-n-66-x-500-gr-rummo/p"
   },
-  "7790070318374": {
-   "nombre": "Fideos Ave María 500 Grs Lucchetti",
-   "marca": "LUCCHETTI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938464/11461905012.jpg?v=639305192636030000",
-   "precio": 2004.0,
-   "unidad": "unidad",
-   "precio_lista": 2004.0,
-   "ofertas": [
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/fideos-soperos-lucchetti-ave-maria-500gr/p"
-  },
-  "8005709204188": {
-   "nombre": "Fideos Spaghettone X 500 Grs Armando",
-   "marca": "ARMANDO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/902268/Fideos-Armando-Spaghettone-500gr-1-1055985.jpg?v=639094557778130000",
-   "precio": 5450.0,
-   "unidad": "unidad",
-   "precio_lista": 5450.0,
-   "ofertas": [
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.disco.com.ar/fideos-spaghettone-x-500-grs-armando/p"
-  },
-  "7730114000797": {
-   "nombre": "Fideos Blue Patna Fettuccini X500gr",
-   "marca": "BLUE PATNA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/825747/11460765006.jpg?v=638539694944000000",
-   "precio": 7200.0,
-   "unidad": "unidad",
-   "precio_lista": 7200.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/fideos-blue-patna-fettuccini-x500gr-2/p"
-  },
-  "7730114100046": {
-   "nombre": "Fideos Tirabuzón 500 Gr Blue Patna",
-   "marca": "BLUE PATNA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/825637/11460765004.jpg?v=638538180090800000",
-   "precio": 7200.0,
-   "unidad": "unidad",
-   "precio_lista": 7200.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/fideos-tirabuzon-500-gr-blue-patna/p"
-  },
-  "7730114100015": {
-   "nombre": "Fideos Spaghetti 500 Gr Blue Patna",
-   "marca": "BLUE PATNA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/825744/11460183001.jpg?v=638539692903970000",
-   "precio": 7200.0,
-   "unidad": "unidad",
-   "precio_lista": 7200.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/fideos-spaghetti-500-gr-blue-patna/p"
-  },
-  "41789001925": {
-   "nombre": "Sopa De Fideos Maruchan De Carne 64 Gr",
+  "41789001956": {
+   "nombre": "Sopa de Fideos Sabor Camarón 64 Grs Maruchan",
    "marca": "MARUCHAN",
    "rubro": "Almacén",
    "categoria": "/Almacén/Caldos, Sopas, Puré y Bolsas para Horno/Sopas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/928595/Sopa-De-Fideos-Maruchan-De-Carne-64-Gr-1-1065024.jpg?v=639250841611600000",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/932858/11560203017.jpg?v=639263772910030000",
    "precio": 5600.0,
    "unidad": "unidad",
    "precio_lista": 5600.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/sopa-de-fideos-maruchan-de-carne-64-gr-2/p"
-  },
-  "8004323130378": {
-   "nombre": "Fideos Penne Rigate Colavita 500 Gr",
-   "marca": "COLAVITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/443635/Fideos-Penne-Rigate-Colavita-500-Gr-1-1990.jpg?v=636538350481330000",
-   "precio": 7000.0,
-   "unidad": "unidad",
-   "precio_lista": 7000.0,
    "ofertas": [
     "Hasta 35% en Almacén"
    ],
-   "link": "https://www.disco.com.ar/fideos-penne-rigate-colavita-500-gr/p"
+   "link": "https://www.disco.com.ar/sopa-de-fideos-maruchan-de-camarones-64-gr/p"
+  },
+  "7891079012901": {
+   "nombre": "Fideos Instantáneos Sabor a Carne 68 Grs Nissin",
+   "marca": "NISSIN",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Caldos, Sopas, Puré y Bolsas para Horno/Sopas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/928599/Cup-Noodles-Carne-Nissin-X68gr-1-1065043.jpg?v=639246837708470000",
+   "precio": 4250.0,
+   "unidad": "unidad",
+   "precio_lista": 4250.0,
+   "ofertas": [
+    "Hasta 3x2 en Almacen"
+   ],
+   "link": "https://www.disco.com.ar/cup-noodles-carne-nissin-x68gr-2/p"
+  },
+  "7790150440438": {
+   "nombre": "Sopade Fideos Con Verdura  Alicante 72 Gr",
+   "marca": "ALICANTE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Caldos, Sopas, Puré y Bolsas para Horno/Sopas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/696105/Sopa-Alicante-Fideos-Verdura-X72g-1-887148.jpg?v=637854610534670000",
+   "precio": 2250.0,
+   "unidad": "unidad",
+   "precio_lista": 2250.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/sopade-fideos-con-verdura-alicante-72-gr/p"
   },
   "7790070336316": {
    "nombre": "Fideos Tallarín N°11 500 Grs Matarazzo",
@@ -42231,135 +42106,6 @@
    ],
    "link": "https://www.disco.com.ar/fideos-protein-tirabuzon-400g-matarazzo/p"
   },
-  "7790070335968": {
-   "nombre": "Fideos Matarazzo Tirabuzón In N34 X500g",
-   "marca": "MATARAZZO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929082/7790070335968.jpg?v=639252636963930000",
-   "precio": 2650.0,
-   "unidad": "unidad",
-   "precio_lista": 2650.0,
-   "ofertas": [
-    "Hasta 2do al 50% en Fideos y Salsas",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.disco.com.ar/fideos-matarazzo-tirabuzon-in-n34-x500g-2/p"
-  },
-  "7790070100337": {
-   "nombre": "Fideos Casereccia al Huevo 500 Grs Rina",
-   "marca": "RINA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923566/7790070100337.jpg?v=639219692243000000",
-   "precio": 4250.0,
-   "unidad": "unidad",
-   "precio_lista": 4250.0,
-   "ofertas": [
-    "Hasta 2do al 50% en Fideos y Salsas",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/casereccia-al-huevo-rina-x-500-grs-matarazzo/p"
-  },
-  "7790070336057": {
-   "nombre": "Fideos Tirabuzón 3 Vegetales 500 Grs Lucchetti",
-   "marca": "LUCCHETTI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929086/7790070336057.jpg?v=639252640118170000",
-   "precio": 2500.0,
-   "unidad": "unidad",
-   "precio_lista": 2500.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.disco.com.ar/fideos-vegetales-lucchetti-tirabuzon-500gr/p"
-  },
-  "7790070336361": {
-   "nombre": "Fideos Penne Rigate N°45 500 Grs Lucchetti",
-   "marca": "LUCCHETTI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923575/7790070336361.jpg?v=639219705538870000",
-   "precio": 1950.0,
-   "unidad": "unidad",
-   "precio_lista": 1950.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/fideos-lucchetti-penne-rigatex500g-2/p"
-  },
-  "7792052999342": {
-   "nombre": "Fideos Dedalitos 500 Grs Cuisine & Co",
-   "marca": "Cuisine & CO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/691843/Fideos-Dedalitos-C-c-500gr-1-877747.jpg?v=637814110112570000",
-   "precio": 1750.0,
-   "unidad": "unidad",
-   "precio_lista": 1750.0,
-   "ofertas": [
-    "35% en Marca Propia",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/fideos-dedalitos-500-grs-cuisine-co/p"
-  },
-  "7790070337085": {
-   "nombre": "Fideos Guiseros Al Huevo Lucchetti Tirabuzon 500gr",
-   "marca": "LUCCHETTI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938462/11460911006.jpg?v=639305192294970000",
-   "precio": 2450.0,
-   "unidad": "unidad",
-   "precio_lista": 2450.0,
-   "ofertas": [
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén",
-    "Hasta 40% en Infaltables de Almacén"
-   ],
-   "link": "https://www.disco.com.ar/fideos-guiseros-al-huevo-lucchetti-tirabuzon-500gr/p"
-  },
-  "7891079012918": {
-   "nombre": "Fideos Instantáneos Sabor a Verduras 67 Grs Nissin",
-   "marca": "NISSIN",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Caldos, Sopas, Puré y Bolsas para Horno/Sopas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/928598/Cup-Noodles-Verdura-Nissin-X67gr-1-1065042.jpg?v=639246837703930000",
-   "precio": 4250.0,
-   "unidad": "unidad",
-   "precio_lista": 4250.0,
-   "ofertas": [
-    "Hasta 3x2 en Almacen"
-   ],
-   "link": "https://www.disco.com.ar/cup-noodles-verdura-nissin-x67gr-2/p"
-  },
-  "8008343200486": {
-   "nombre": "Fideos Fusilli N° 48 500 Grs Rummo",
-   "marca": "RUMMO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/850869/Fideos-Fusilli-N-48-X-500-Gr-Rummo-1-1031117.jpg?v=638709213670270000",
-   "precio": 10000.0,
-   "unidad": "unidad",
-   "precio_lista": 10000.0,
-   "ofertas": [
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.disco.com.ar/fideos-fusilli-n-48-x-500-gr-rummo/p"
-  },
   "7792590000159": {
    "nombre": "Harina Caserita 000 1 Kg",
    "marca": "CASERITA",
@@ -42428,49 +42174,6 @@
     "Hasta 25% en Comestibles Seleccionado"
    ],
    "link": "https://www.disco.com.ar/harina-de-maiz-egran-500-gr-2/p"
-  },
-  "7792180141095": {
-   "nombre": "Harina Integral 1 Kg Blancaflor",
-   "marca": "BLANCAFLOR",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923625/7792180141095.jpg?v=639219717117370000",
-   "precio": 2500.0,
-   "unidad": "unidad",
-   "precio_lista": 2500.0,
-   "ofertas": [
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén",
-    "Hasta 3x2 en Almacén y Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/harina-blancaflor-integral-x1kg/p"
-  },
-  "7790199000051": {
-   "nombre": "Harina Leudante Morixe 1 Kg",
-   "marca": "MORIXE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/504010/Harina-Morixe-Leudante-Sin-Atributo-Sin-Atributo-Sin-Atributo-Sin-Atributo-1-118323.jpg?v=636815766623100000",
-   "precio": 2050.0,
-   "unidad": "unidad",
-   "precio_lista": 2050.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/harina-leudante-morixe-1-kg/p"
-  },
-  "7791476025002": {
-   "nombre": "Harina De Maíz Egran 500 Gr",
-   "marca": "EGRAN",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/820572/Harina-De-Ma-z-Egran-500-Gr-1-21427.jpg?v=638497426859530000",
-   "precio": 1150.0,
-   "unidad": "unidad",
-   "precio_lista": 1150.0,
-   "ofertas": [
-    "Hasta 25% en Comestibles Seleccionado"
-   ],
-   "link": "https://www.disco.com.ar/harina-de-maiz-egran-500-gr/p"
   },
   "7792180134516": {
    "nombre": "Harina Integral 100pureza 1 Kg",
@@ -42546,6 +42249,49 @@
    ],
    "link": "https://www.disco.com.ar/harina-de-quinoa-sin-tacc-200-gr-dicomere/p"
   },
+  "7792180141095": {
+   "nombre": "Harina Integral 1 Kg Blancaflor",
+   "marca": "BLANCAFLOR",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923625/7792180141095.jpg?v=639219717117370000",
+   "precio": 2500.0,
+   "unidad": "unidad",
+   "precio_lista": 2500.0,
+   "ofertas": [
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén",
+    "Hasta 3x2 en Almacén y Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/harina-blancaflor-integral-x1kg/p"
+  },
+  "7790199000051": {
+   "nombre": "Harina Leudante Morixe 1 Kg",
+   "marca": "MORIXE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/504010/Harina-Morixe-Leudante-Sin-Atributo-Sin-Atributo-Sin-Atributo-Sin-Atributo-1-118323.jpg?v=636815766623100000",
+   "precio": 2050.0,
+   "unidad": "unidad",
+   "precio_lista": 2050.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/harina-leudante-morixe-1-kg/p"
+  },
+  "7791476025002": {
+   "nombre": "Harina De Maíz Egran 500 Gr",
+   "marca": "EGRAN",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/820572/Harina-De-Ma-z-Egran-500-Gr-1-21427.jpg?v=638497426859530000",
+   "precio": 1150.0,
+   "unidad": "unidad",
+   "precio_lista": 1150.0,
+   "ofertas": [
+    "Hasta 25% en Comestibles Seleccionado"
+   ],
+   "link": "https://www.disco.com.ar/harina-de-maiz-egran-500-gr/p"
+  },
   "7792590005239": {
    "nombre": "Harina Multicereal Chia 1 Kg Caserita",
    "marca": "CASERITA",
@@ -42559,37 +42305,6 @@
     "Hasta 35% en Almacen"
    ],
    "link": "https://www.disco.com.ar/harina-multicereal-chia-1-kg-caserita-3/p"
-  },
-  "7790070562180": {
-   "nombre": "Harina Leudante Fort Blancaflor 1 Kg",
-   "marca": "BLANCAFLOR",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/801840/Harina-Blancaflor-Leudante-Fort-X1kg-1-1001080.jpg?v=638373341252730000",
-   "precio": 2350.0,
-   "unidad": "unidad",
-   "precio_lista": 2350.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/harina-leudante-fort-blancaflor-1-kg/p"
-  },
-  "7792180004901": {
-   "nombre": "Harina Pureza Panes Caseros 1 Kg",
-   "marca": "PUREZA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/538450/Harina-Pureza-Panes-Caseros-1-Kg-1-2183.jpg?v=636983688239800000",
-   "precio": 2500.0,
-   "unidad": "unidad",
-   "precio_lista": 2500.0,
-   "ofertas": [
-    "Hasta 2do al 80% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/harina-pureza-panes-caseros-1-kg/p"
   },
   "7792180004567": {
    "nombre": "Harina Para Pizza Pureza 1 Kg",
@@ -42632,6 +42347,37 @@
    "precio_lista": 4800.0,
    "ofertas": [],
    "link": "https://www.disco.com.ar/harina-de-trigo-integral-1-kg-dicomere/p"
+  },
+  "7790070562180": {
+   "nombre": "Harina Leudante Fort Blancaflor 1 Kg",
+   "marca": "BLANCAFLOR",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/801840/Harina-Blancaflor-Leudante-Fort-X1kg-1-1001080.jpg?v=638373341252730000",
+   "precio": 2350.0,
+   "unidad": "unidad",
+   "precio_lista": 2350.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.disco.com.ar/harina-leudante-fort-blancaflor-1-kg/p"
+  },
+  "7792180004901": {
+   "nombre": "Harina Pureza Panes Caseros 1 Kg",
+   "marca": "PUREZA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/538450/Harina-Pureza-Panes-Caseros-1-Kg-1-2183.jpg?v=636983688239800000",
+   "precio": 2500.0,
+   "unidad": "unidad",
+   "precio_lista": 2500.0,
+   "ofertas": [
+    "Hasta 2do al 80% en Almacén"
+   ],
+   "link": "https://www.disco.com.ar/harina-pureza-panes-caseros-1-kg/p"
   },
   "7792180140708": {
    "nombre": "Harina Pureza Leudante Para Reposteria Ulta Refinada",
@@ -42692,6 +42438,47 @@
    ],
    "link": "https://www.disco.com.ar/harina-de-arroz-sin-tacc-1-kg-dicomere/p"
   },
+  "7790070562265": {
+   "nombre": "Harina 0000 Vit X 1 Kg Favorita",
+   "marca": "FAVORITA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923605/7790070562265.jpg?v=639219713623200000",
+   "precio": 1850.0,
+   "unidad": "unidad",
+   "precio_lista": 1850.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen"
+   ],
+   "link": "https://www.disco.com.ar/harina-0000-vit-x-1-kg-favorita/p"
+  },
+  "7792052097130": {
+   "nombre": "Harina De Trigo Tipo 0000 Mp 1kg Maxima",
+   "marca": "MAXIMA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/900898/Harina-De-Trigo-Tipo-0000-Mp-1Kg-Maxima-Harina-De-Trigo-Tipo-0000-Maxima-Mp-1-1055066.jpg?v=639191118211500000",
+   "precio": 1452.0,
+   "unidad": "unidad",
+   "precio_lista": 1452.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/harina-de-trigo-tipo-0000-mp-1kg-maxima/p"
+  },
+  "7792052097123": {
+   "nombre": "Harina De Trigo Tipo 000 Mp 1kg Maxima",
+   "marca": "MAXIMA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/900895/Harina-De-Trigo-Tipo-000-Mp-1Kg-Maxima-Harina-De-Trigo-Tipo-000-Maxima-Mp-1-1055063.jpg?v=639191118430530000",
+   "precio": 1090.0,
+   "unidad": "unidad",
+   "precio_lista": 1090.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/harina-de-trigo-tipo-000-mp-1kg-maxima/p"
+  },
   "7790070562258": {
    "nombre": "Harina 000 Vit X 1 Kg Favorita",
    "marca": "FAVORITA",
@@ -42735,47 +42522,6 @@
    ],
    "link": "https://www.disco.com.ar/harina-de-maiz-morixe-para-arepas-x1kg/p"
   },
-  "7790070562265": {
-   "nombre": "Harina 0000 Vit X 1 Kg Favorita",
-   "marca": "FAVORITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923605/7790070562265.jpg?v=639219713623200000",
-   "precio": 1850.0,
-   "unidad": "unidad",
-   "precio_lista": 1850.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.disco.com.ar/harina-0000-vit-x-1-kg-favorita/p"
-  },
-  "7792052097130": {
-   "nombre": "Harina De Trigo Tipo 0000 Mp 1kg Maxima",
-   "marca": "MAXIMA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/900898/Harina-De-Trigo-Tipo-0000-Mp-1Kg-Maxima-Harina-De-Trigo-Tipo-0000-Maxima-Mp-1-1055066.jpg?v=639191118211500000",
-   "precio": 1452.0,
-   "unidad": "unidad",
-   "precio_lista": 1452.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/harina-de-trigo-tipo-0000-mp-1kg-maxima/p"
-  },
-  "7792052097123": {
-   "nombre": "Harina De Trigo Tipo 000 Mp 1kg Maxima",
-   "marca": "MAXIMA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/900895/Harina-De-Trigo-Tipo-000-Mp-1Kg-Maxima-Harina-De-Trigo-Tipo-000-Maxima-Mp-1-1055063.jpg?v=639191118430530000",
-   "precio": 1090.0,
-   "unidad": "unidad",
-   "precio_lista": 1090.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/harina-de-trigo-tipo-000-mp-1kg-maxima/p"
-  },
   "7793323004895": {
    "nombre": "Harina De Garbanzo Sin Gluten X 450 Grs Dicomere",
    "marca": "DICOMERE",
@@ -42799,37 +42545,6 @@
    "precio_lista": 5200.0,
    "ofertas": [],
    "link": "https://www.disco.com.ar/harina-de-trigo-sarraceno-sin-tacc-450-gr-dicomere/p"
-  },
-  "7790310985137": {
-   "nombre": "Tubitos De Harina De Maíz 3d Mega Queso 143 G",
-   "marca": "3D´S",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Snacks/Snacks/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/826811/Tubitos-De-Harina-De-Ma-z-Sabor-Queso-3d-Mega-Queso-X-143-Gr-1-940895.jpg?v=638556933755830000",
-   "precio": 6450.0,
-   "unidad": "unidad",
-   "precio_lista": 6450.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "2x1 en Snacks",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/tubitos-de-harina-de-maiz-3d-mega-queso-143-g/p"
-  },
-  "7793323004505": {
-   "nombre": "Harina De Castañas De Cajú Sin Tacc 180 Gr Dicomere",
-   "marca": "DICOMERE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Harinas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/757702/Harina-De-Casta-as-De-Caju-Dicomere-180g-Harina-De-Casta-as-De-Caju-Sin-Tacc-Dicomere-180g-1-940286.jpg?v=638031863380930000",
-   "precio": 7850.0,
-   "unidad": "unidad",
-   "precio_lista": 7850.0,
-   "ofertas": [
-    "Hasta 25% en Comestibles Seleccionado"
-   ],
-   "link": "https://www.disco.com.ar/harina-de-castanas-de-caju-sin-tacc-180-gr-dicomere/p"
   },
   "7793323024992": {
    "nombre": "Harina De Avena Sin Gluten X 350 Grs Dicomere",
@@ -42875,6 +42590,37 @@
     "Jumbo Prime | 35% en Marca propia"
    ],
    "link": "https://www.disco.com.ar/polenta-instantanea-500-grs-cuisine-co/p"
+  },
+  "7790310985137": {
+   "nombre": "Tubitos De Harina De Maíz 3d Mega Queso 143 G",
+   "marca": "3D´S",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Snacks/Snacks/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/826811/Tubitos-De-Harina-De-Ma-z-Sabor-Queso-3d-Mega-Queso-X-143-Gr-1-940895.jpg?v=638556933755830000",
+   "precio": 6450.0,
+   "unidad": "unidad",
+   "precio_lista": 6450.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "2x1 en Snacks",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.disco.com.ar/tubitos-de-harina-de-maiz-3d-mega-queso-143-g/p"
+  },
+  "7793323004505": {
+   "nombre": "Harina De Castañas De Cajú Sin Tacc 180 Gr Dicomere",
+   "marca": "DICOMERE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Harinas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/757702/Harina-De-Casta-as-De-Caju-Dicomere-180g-Harina-De-Casta-as-De-Caju-Sin-Tacc-Dicomere-180g-1-940286.jpg?v=638031863380930000",
+   "precio": 7850.0,
+   "unidad": "unidad",
+   "precio_lista": 7850.0,
+   "ofertas": [
+    "Hasta 25% en Comestibles Seleccionado"
+   ],
+   "link": "https://www.disco.com.ar/harina-de-castanas-de-caju-sin-tacc-180-gr-dicomere/p"
   },
   "7790580138721": {
    "nombre": "Polenta Presto Pronta De Maíz Precocida 730gr",
@@ -43393,6 +43139,64 @@
    ],
    "link": "https://www.disco.com.ar/calamares-en-aceite-170-gr/p"
   },
+  "7790272001005": {
+   "nombre": "Aceite De Girasol Natura 900 Ml",
+   "marca": "NATURA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Aceites Comunes/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/687695/Aceite-De-Girasol-Natura-900-Ml-1-26543.jpg?v=637799421695770000",
+   "precio": 5100.0,
+   "unidad": "unidad",
+   "precio_lista": 5100.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/aceite-de-girasol-natura-900-ml/p"
+  },
+  "7798316700815": {
+   "nombre": "Aceite Girasol Legitimo 1.5 L",
+   "marca": "LEGITIMO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Aceites Comunes/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/713315/Aceite-Girasol-Legitimo-X1-5l-1-890347.jpg?v=637949973680600000",
+   "precio": 7350.0,
+   "unidad": "unidad",
+   "precio_lista": 7350.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/aceite-girasol-legitimo-1-5-l/p"
+  },
+  "7790580160807": {
+   "nombre": "Aceite De Maíz Arcor 900 Ml",
+   "marca": "ARCOR",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Aceites Comunes/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/581362/Aceite-De-Maiz-Arcor-900-Ml-1-27746.jpg?v=637226034365670000",
+   "precio": 7600.0,
+   "unidad": "unidad",
+   "precio_lista": 7600.0,
+   "ofertas": [
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/aceite-de-maiz-arcor-900-ml/p"
+  },
+  "7792180137944": {
+   "nombre": "Aceite Girasol Pureza 1.5 L",
+   "marca": "PUREZA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Aceites Comunes/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/591713/Aceite-Girasol-Pureza-1-5l-1-850474.jpg?v=637290848785530000",
+   "precio": 7850.0,
+   "unidad": "unidad",
+   "precio_lista": 7850.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/aceite-girasol-pureza-1-5-l/p"
+  },
   "7790070265357": {
    "nombre": "Aceite Oliva Fritolim 126 Cc",
    "marca": "FRITOLIM",
@@ -43486,64 +43290,6 @@
     "Hasta 3x2 en Bebidas"
    ],
    "link": "https://www.disco.com.ar/aceite-oliva-cocinero-puro-x250cc/p"
-  },
-  "7790272001005": {
-   "nombre": "Aceite De Girasol Natura 900 Ml",
-   "marca": "NATURA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Aceites Comunes/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/687695/Aceite-De-Girasol-Natura-900-Ml-1-26543.jpg?v=637799421695770000",
-   "precio": 5100.0,
-   "unidad": "unidad",
-   "precio_lista": 5100.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/aceite-de-girasol-natura-900-ml/p"
-  },
-  "7798316700815": {
-   "nombre": "Aceite Girasol Legitimo 1.5 L",
-   "marca": "LEGITIMO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Aceites Comunes/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/713315/Aceite-Girasol-Legitimo-X1-5l-1-890347.jpg?v=637949973680600000",
-   "precio": 7350.0,
-   "unidad": "unidad",
-   "precio_lista": 7350.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/aceite-girasol-legitimo-1-5-l/p"
-  },
-  "7790580160807": {
-   "nombre": "Aceite De Maíz Arcor 900 Ml",
-   "marca": "ARCOR",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Aceites Comunes/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/581362/Aceite-De-Maiz-Arcor-900-Ml-1-27746.jpg?v=637226034365670000",
-   "precio": 7600.0,
-   "unidad": "unidad",
-   "precio_lista": 7600.0,
-   "ofertas": [
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/aceite-de-maiz-arcor-900-ml/p"
-  },
-  "7792180137944": {
-   "nombre": "Aceite Girasol Pureza 1.5 L",
-   "marca": "PUREZA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Aceites Comunes/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/591713/Aceite-Girasol-Pureza-1-5l-1-850474.jpg?v=637290848785530000",
-   "precio": 7850.0,
-   "unidad": "unidad",
-   "precio_lista": 7850.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/aceite-girasol-pureza-1-5-l/p"
   },
   "7792052097109": {
    "nombre": "Aceite De Girasol 1500ml  Cuisine & Co",
@@ -43681,94 +43427,6 @@
    ],
    "link": "https://www.disco.com.ar/aceite-de-oliva-coratina-oliovita/p"
   },
-  "7790580131357": {
-   "nombre": "Atun La Campagnola En Aceite 170gr",
-   "marca": "LA CAMPAGNOLA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Conservas de Pescado/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/703708/Atun-La-Campagnola-En-Aceite-X170g-1-887997.jpg?v=637895325882100000",
-   "precio": 6467.0,
-   "unidad": "unidad",
-   "precio_lista": 6467.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/atun-la-campagnola-en-aceite-170gr/p"
-  },
-  "7790070265142": {
-   "nombre": "Aceite De Oliva Cocinero Puro X500cc",
-   "marca": "COCINERO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Aceites Especiales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/782788/Aceite-De-Oliva-Cocinero-Puro-X500cc-1-958460.jpg?v=638203881803430000",
-   "precio": 12150.0,
-   "unidad": "unidad",
-   "precio_lista": 12150.0,
-   "ofertas": [
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
-    "Hasta 35% en Aceites",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/aceite-de-oliva-cocinero-puro-x500cc/p"
-  },
-  "7790070231574": {
-   "nombre": "Aceite Olivado X 900 Ml Lira",
-   "marca": "LIRA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Aceites Comunes/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/614828/Aceite-Olivado-Lira-900-Ml-1-844873.jpg?v=637409204561330000",
-   "precio": 7350.0,
-   "unidad": "unidad",
-   "precio_lista": 7350.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/aceite-olivado-x-900-ml-lira/p"
-  },
-  "8006830982716": {
-   "nombre": "Aceite Ghee Premium 200 Ml Mantova",
-   "marca": "MANTOVA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Aceites Especiales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/882147/Aceite-Ghee-Manteca-Spray-Mantova-200-Ml-1-1011016.jpg?v=638920785788730000",
-   "precio": 26350.0,
-   "unidad": "unidad",
-   "precio_lista": 26350.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/aceite-ghee-manteca-spray-mantova-200-ml/p"
-  },
-  "7791728242720": {
-   "nombre": "Aceite De Oliva Organico Zuelo 500 Ml",
-   "marca": "ZUELO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Aceites Especiales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/907511/12610592018.jpg?v=639128918071570000",
-   "precio": 28200.0,
-   "unidad": "unidad",
-   "precio_lista": 28200.0,
-   "ofertas": [
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/aceite-de-oliva-organico-zuelo-500-ml/p"
-  },
-  "7798061190305": {
-   "nombre": "Aceite De Oliva Clásico Oliovita 250 Ml",
-   "marca": "OLIOVITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Aceites Especiales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/568753/Aceite-De-Oliva-Oliovita-Clasico-250-Ml-1-21888.jpg?v=637151736508100000",
-   "precio": 14300.0,
-   "unidad": "unidad",
-   "precio_lista": 14300.0,
-   "ofertas": [
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más"
-   ],
-   "link": "https://www.disco.com.ar/aceite-de-oliva-clasico-oliovita-250-ml-2/p"
-  },
   "7790147547751": {
    "nombre": "Aceite De Girasol 900 Ml Maxima Mp",
    "marca": "MAXIMA",
@@ -43895,6 +43553,94 @@
     "Hasta 3x2 en Almacén y Bebidas"
    ],
    "link": "https://www.disco.com.ar/aceite-de-oliva-extra-virgen-500ml-olitalia/p"
+  },
+  "7790580131357": {
+   "nombre": "Atun La Campagnola En Aceite 170gr",
+   "marca": "LA CAMPAGNOLA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Conservas de Pescado/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/703708/Atun-La-Campagnola-En-Aceite-X170g-1-887997.jpg?v=637895325882100000",
+   "precio": 6467.0,
+   "unidad": "unidad",
+   "precio_lista": 6467.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.disco.com.ar/atun-la-campagnola-en-aceite-170gr/p"
+  },
+  "7790070265142": {
+   "nombre": "Aceite De Oliva Cocinero Puro X500cc",
+   "marca": "COCINERO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Aceites Especiales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/782788/Aceite-De-Oliva-Cocinero-Puro-X500cc-1-958460.jpg?v=638203881803430000",
+   "precio": 12150.0,
+   "unidad": "unidad",
+   "precio_lista": 12150.0,
+   "ofertas": [
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 35% en Aceites",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/aceite-de-oliva-cocinero-puro-x500cc/p"
+  },
+  "7790070231574": {
+   "nombre": "Aceite Olivado X 900 Ml Lira",
+   "marca": "LIRA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Aceites Comunes/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/614828/Aceite-Olivado-Lira-900-Ml-1-844873.jpg?v=637409204561330000",
+   "precio": 7350.0,
+   "unidad": "unidad",
+   "precio_lista": 7350.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/aceite-olivado-x-900-ml-lira/p"
+  },
+  "8006830982716": {
+   "nombre": "Aceite Ghee Premium 200 Ml Mantova",
+   "marca": "MANTOVA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Aceites Especiales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/882147/Aceite-Ghee-Manteca-Spray-Mantova-200-Ml-1-1011016.jpg?v=638920785788730000",
+   "precio": 26350.0,
+   "unidad": "unidad",
+   "precio_lista": 26350.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/aceite-ghee-manteca-spray-mantova-200-ml/p"
+  },
+  "7791728242720": {
+   "nombre": "Aceite De Oliva Organico Zuelo 500 Ml",
+   "marca": "ZUELO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Aceites Especiales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/907511/12610592018.jpg?v=639128918071570000",
+   "precio": 28200.0,
+   "unidad": "unidad",
+   "precio_lista": 28200.0,
+   "ofertas": [
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/aceite-de-oliva-organico-zuelo-500-ml/p"
+  },
+  "7798061190305": {
+   "nombre": "Aceite De Oliva Clásico Oliovita 250 Ml",
+   "marca": "OLIOVITA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Aceites Especiales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/568753/Aceite-De-Oliva-Oliovita-Clasico-250-Ml-1-21888.jpg?v=637151736508100000",
+   "precio": 14300.0,
+   "unidad": "unidad",
+   "precio_lista": 14300.0,
+   "ofertas": [
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más"
+   ],
+   "link": "https://www.disco.com.ar/aceite-de-oliva-clasico-oliovita-250-ml-2/p"
   },
   "7790070231833": {
    "nombre": "Aceite Oliva Lira Extra Virgen Pet 500ml",
@@ -55082,6 +54828,18 @@
    ],
    "link": "https://www.disco.com.ar/sopa-knorr-crema-de-vegetales-60-gr/p"
   },
+  "41789001925": {
+   "nombre": "Sopa De Fideos Maruchan De Carne 64 Gr",
+   "marca": "MARUCHAN",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Caldos, Sopas, Puré y Bolsas para Horno/Sopas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/928595/Sopa-De-Fideos-Maruchan-De-Carne-64-Gr-1-1065024.jpg?v=639250841611600000",
+   "precio": 5600.0,
+   "unidad": "unidad",
+   "precio_lista": 5600.0,
+   "ofertas": [],
+   "link": "https://www.disco.com.ar/sopa-de-fideos-maruchan-de-carne-64-gr-2/p"
+  },
   "7790150441343": {
    "nombre": "Sopa Instantanea De La Abuela Campestre X68",
    "marca": "DE LA ABUELA",
@@ -55150,20 +54908,6 @@
     "Hasta 2do al 70% en Almacén y Bebidas"
    ],
    "link": "https://www.disco.com.ar/sopa-knorr-de-letras-con-vegetales-107-5-gr/p"
-  },
-  "41789001956": {
-   "nombre": "Sopa de Fideos Sabor Camarón 64 Grs Maruchan",
-   "marca": "MARUCHAN",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Caldos, Sopas, Puré y Bolsas para Horno/Sopas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/932858/11560203017.jpg?v=639263772910030000",
-   "precio": 5600.0,
-   "unidad": "unidad",
-   "precio_lista": 5600.0,
-   "ofertas": [
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.disco.com.ar/sopa-de-fideos-maruchan-de-camarones-64-gr/p"
   },
   "7794000005815": {
    "nombre": "Sopa Knorr De Vegetales Con Caracolitos Tricolor 107.5 Gr",
@@ -55283,18 +55027,6 @@
     "Jumbo Prime | 35% en Marca propia"
    ],
    "link": "https://www.disco.com.ar/sopa-instantanea-sabor-carne-65-grs-cuisine-co/p"
-  },
-  "7790150440438": {
-   "nombre": "Sopade Fideos Con Verdura  Alicante 72 Gr",
-   "marca": "ALICANTE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Caldos, Sopas, Puré y Bolsas para Horno/Sopas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/696105/Sopa-Alicante-Fideos-Verdura-X72g-1-887148.jpg?v=637854610534670000",
-   "precio": 2250.0,
-   "unidad": "unidad",
-   "precio_lista": 2250.0,
-   "ofertas": [],
-   "link": "https://www.disco.com.ar/sopade-fideos-con-verdura-alicante-72-gr/p"
   },
   "7792052100755": {
    "nombre": "Vinagre De Alcohol 960ml Maxima Mp",
@@ -62236,6 +61968,40 @@
    ],
    "link": "https://www.disco.com.ar/cerveza-dunkel-erdinger-330ml/p"
   },
+  "7792798014835": {
+   "nombre": "Cerveza Quilmes Clasica 710cc",
+   "marca": "QUILMES",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/907546/12440106102.jpg?v=639129031832400000",
+   "precio": 3830.0,
+   "unidad": "unidad",
+   "precio_lista": 3830.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2x1 en Cervezas",
+    "Hasta 35% en Vinos y Cervezas",
+    "Hasta 3x2 en Almacén y Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/cerveza-quilmes-clasica-710cc/p"
+  },
+  "7792798007400": {
+   "nombre": "Cerveza Quilmes Stout 1lt",
+   "marca": "QUILMES",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Nacionales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890500/Cerveza-Quilmes-Stout-1lt-1-18565.jpg?v=638987206051100000",
+   "precio": 4800.0,
+   "unidad": "unidad",
+   "precio_lista": 4800.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2x1 en Cervezas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/cerveza-quilmes-stout-1lt/p"
+  },
   "7793147009137": {
    "nombre": "Cerveza Heineken 330 Ml",
    "marca": "HEINEKEN",
@@ -62303,40 +62069,6 @@
     "V_T:008,944,114_3x980_3 x $980 en Cervezas"
    ],
    "link": "https://www.disco.com.ar/cerveza-imperial-stout-1lt-2/p"
-  },
-  "7792798014835": {
-   "nombre": "Cerveza Quilmes Clasica 710cc",
-   "marca": "QUILMES",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/907546/12440106102.jpg?v=639129031832400000",
-   "precio": 3830.0,
-   "unidad": "unidad",
-   "precio_lista": 3830.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2x1 en Cervezas",
-    "Hasta 35% en Vinos y Cervezas",
-    "Hasta 3x2 en Almacén y Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/cerveza-quilmes-clasica-710cc/p"
-  },
-  "7792798007400": {
-   "nombre": "Cerveza Quilmes Stout 1lt",
-   "marca": "QUILMES",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Nacionales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890500/Cerveza-Quilmes-Stout-1lt-1-18565.jpg?v=638987206051100000",
-   "precio": 4800.0,
-   "unidad": "unidad",
-   "precio_lista": 4800.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2x1 en Cervezas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/cerveza-quilmes-stout-1lt/p"
   },
   "7792798007387": {
    "nombre": "Cerveza Quilmes Clasica 1lt Ret",
@@ -62583,73 +62315,73 @@
    ],
    "link": "https://www.disco.com.ar/cerveza-oranjeboom-original-500cc-2/p"
   },
-  "7793147000899": {
-   "nombre": "Cerveza Heineken Rubia 1lt Ret",
-   "marca": "HEINEKEN",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Nacionales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/579428/Cerveza-Retornable-Heineken-1-L-1-236821.jpg?v=637215672574430000",
-   "precio": 7834.0,
-   "unidad": "unidad",
-   "precio_lista": 7834.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/cerveza-heineken-rubia-1lt-ret/p"
-  },
-  "7793147572624": {
-   "nombre": "Cerveza Golden 710 Cc Imperial",
-   "marca": "IMPERIAL",
+  "7793147570606": {
+   "nombre": "Cerveza Rubia 710 Cc Schneider",
+   "marca": "SCHNEIDER",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/891208/7793147572624.jpg?v=638996953623600000",
-   "precio": 5400.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/883177/Cerveza-Schneider-Lager-Rubia-710cc-1-417654.jpg?v=638931153879230000",
+   "precio": 3930.0,
    "unidad": "unidad",
-   "precio_lista": 5400.0,
+   "precio_lista": 3930.0,
    "ofertas": [
     "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2x1 en Cervezas",
     "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
+    "Hasta 3x2 en Bebidas",
+    "V_T:008,944,114_3x980_3 x $980 en Cervezas"
    ],
-   "link": "https://www.disco.com.ar/cerveza-imperial-golden-710cc/p"
+   "link": "https://www.disco.com.ar/cerveza-rubia-710-ml-schneider/p"
   },
-  "7793147573720": {
-   "nombre": "Cerveza Imperial Golden 1 L",
-   "marca": "IMPERIAL",
+  "7802100003270": {
+   "nombre": "Cerveza 0.0 330 Ml Heineken",
+   "marca": "HEINEKEN",
    "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Nacionales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/891212/7793147573720.jpg?v=638996954857900000",
-   "precio": 6500.0,
+   "categoria": "/Bebidas/Cervezas/Sin Alcohol/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/774493/Cerveza-Heineken-Cero-330cc-1-947634.jpg?v=638150854109100000",
+   "precio": 4000.0,
    "unidad": "unidad",
-   "precio_lista": 6500.0,
+   "precio_lista": 4000.0,
    "ofertas": [
-    "25% + 3 CSI con Cencopay",
+    "4x2 en Bebidas",
     "Hasta 2do al 70% en Almacén y Bebidas",
     "Hasta 2x1 en Cervezas",
     "Hasta 3x2 en Almacén y Bebidas"
    ],
-   "link": "https://www.disco.com.ar/cerveza-imperial-golden-1-l/p"
+   "link": "https://www.disco.com.ar/cerveza-heineken-cero-330-ml/p"
   },
-  "7792798002115": {
-   "nombre": "Cerveza Andes Origen Rubia 1lt",
-   "marca": "ANDES",
+  "7792798014705": {
+   "nombre": "Cerveza Rubia 473 Cc Corona",
+   "marca": "CORONA",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890515/Cerveza-Andes-Origen-Rubia-1lt-1-255758.jpg?v=638987206106030000",
-   "precio": 5950.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890566/Cerveza-Corona-Rubia-473cc-1-1018787.jpg?v=638987206328870000",
+   "precio": 5000.0,
    "unidad": "unidad",
-   "precio_lista": 5950.0,
+   "precio_lista": 5000.0,
    "ofertas": [
-    "2X1 en cervezas seleccionadas",
-    "3x2 en cervezas seleccionadas Andes Origen",
-    "4x2 en Bebidas",
-    "Hasta 25% off en Andes Origen seleccionados"
+    "Hasta 2x1 en Cervezas",
+    "Hasta 35% off en Corona 0.0 seleccionada",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
    ],
-   "link": "https://www.disco.com.ar/cerveza-andes-origen-rubia-1lt/p"
+   "link": "https://www.disco.com.ar/cerveza-corona-rubia-473cc-3/p"
+  },
+  "7793147573546": {
+   "nombre": "Cerveza Lager 473 Cc Amstel",
+   "marca": "AMSTEL",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/831379/12440520009.jpg?v=638599352913000000",
+   "precio": 3250.0,
+   "unidad": "unidad",
+   "precio_lista": 3250.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2x1 en Cervezas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/cerveza-amstel-lager-473-cc/p"
   },
   "7793147570330": {
    "nombre": "Cerveza Ipa 1 Lts Imperial",
@@ -62820,74 +62552,6 @@
    "precio_lista": 4300.0,
    "ofertas": [],
    "link": "https://www.disco.com.ar/cerveza-pilsen-x-305-ml-callao/p"
-  },
-  "7793147570606": {
-   "nombre": "Cerveza Rubia 710 Cc Schneider",
-   "marca": "SCHNEIDER",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/883177/Cerveza-Schneider-Lager-Rubia-710cc-1-417654.jpg?v=638931153879230000",
-   "precio": 3930.0,
-   "unidad": "unidad",
-   "precio_lista": 3930.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas",
-    "V_T:008,944,114_3x980_3 x $980 en Cervezas"
-   ],
-   "link": "https://www.disco.com.ar/cerveza-rubia-710-ml-schneider/p"
-  },
-  "7802100003270": {
-   "nombre": "Cerveza 0.0 330 Ml Heineken",
-   "marca": "HEINEKEN",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Sin Alcohol/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/774493/Cerveza-Heineken-Cero-330cc-1-947634.jpg?v=638150854109100000",
-   "precio": 4000.0,
-   "unidad": "unidad",
-   "precio_lista": 4000.0,
-   "ofertas": [
-    "4x2 en Bebidas",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2x1 en Cervezas",
-    "Hasta 3x2 en Almacén y Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/cerveza-heineken-cero-330-ml/p"
-  },
-  "7792798014705": {
-   "nombre": "Cerveza Rubia 473 Cc Corona",
-   "marca": "CORONA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890566/Cerveza-Corona-Rubia-473cc-1-1018787.jpg?v=638987206328870000",
-   "precio": 5000.0,
-   "unidad": "unidad",
-   "precio_lista": 5000.0,
-   "ofertas": [
-    "Hasta 2x1 en Cervezas",
-    "Hasta 35% off en Corona 0.0 seleccionada",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/cerveza-corona-rubia-473cc-3/p"
-  },
-  "7793147573546": {
-   "nombre": "Cerveza Lager 473 Cc Amstel",
-   "marca": "AMSTEL",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/831379/12440520009.jpg?v=638599352913000000",
-   "precio": 3250.0,
-   "unidad": "unidad",
-   "precio_lista": 3250.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2x1 en Cervezas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/cerveza-amstel-lager-473-cc/p"
   },
   "7793147570743": {
    "nombre": "Cerveza IPA 473 Cc Imperial",
@@ -63386,6 +63050,40 @@
     "Hasta 2do al 80% en Bebidas"
    ],
    "link": "https://www.disco.com.ar/cerveza-salta-cautiva-rubia-473cc-6un/p"
+  },
+  "7793147571863": {
+   "nombre": "Cerveza Heineken Premium 473 Ml Six Pack",
+   "marca": "HEINEKEN",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Nacionales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/579411/Cerveza-Heineken-Premium-473-Ml---Pack-6-1-34458.jpg?v=637215672523970000",
+   "precio": 26158.0,
+   "unidad": "unidad",
+   "precio_lista": 26158.0,
+   "ofertas": [
+    "4x2 en Bebidas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas",
+    "V_T:008,944,114_3x980_3 x $980 en Cervezas"
+   ],
+   "link": "https://www.disco.com.ar/cerveza-heineken-premium-473-ml-six-pack/p"
+  },
+  "7793147574024": {
+   "nombre": "Cerveza Belgian White 355 Cc Blue Moon",
+   "marca": "BLUE MOON",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890378/7793147574024.jpg?v=638986339863930000",
+   "precio": 6150.0,
+   "unidad": "unidad",
+   "precio_lista": 6150.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "4x2 en Bebidas",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/cerveza-blue-moon-belgian-white-355cc/p"
   },
   "7790240042108": {
    "nombre": "Vino Alma Mora Malbec 750cc",
@@ -65031,6 +64729,38 @@
    ],
    "link": "https://www.disco.com.ar/aperitivo-fernet-750-ml-1882/p"
   },
+  "7790290101602": {
+   "nombre": "Fernet Branca 750 Ml",
+   "marca": "BRANCA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aperitivos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/617349/Fernet-Branca-Bot-750-Cc-1-856717.jpg?v=637437282860830000",
+   "precio": 21000.0,
+   "unidad": "unidad",
+   "precio_lista": 21000.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/fernet-branca-750-ml-2/p"
+  },
+  "7790290001179": {
+   "nombre": "Fernet Branca 450 Ml",
+   "marca": "BRANCA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aperitivos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/585173/Fernet-Branca-450-Ml-1-238507.jpg?v=637251960757570000",
+   "precio": 13964.0,
+   "unidad": "unidad",
+   "precio_lista": 13964.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.disco.com.ar/fernet-branca-450-ml-2/p"
+  },
   "7790290000431": {
    "nombre": "Fernet Vittone 750 Ml",
    "marca": "VITTONE",
@@ -65075,38 +64805,6 @@
    "precio_lista": 12659.0,
    "ofertas": [],
    "link": "https://www.disco.com.ar/fernet-mandelo-700ml-buhero/p"
-  },
-  "7790290101602": {
-   "nombre": "Fernet Branca 750 Ml",
-   "marca": "BRANCA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aperitivos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/617349/Fernet-Branca-Bot-750-Cc-1-856717.jpg?v=637437282860830000",
-   "precio": 21000.0,
-   "unidad": "unidad",
-   "precio_lista": 21000.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/fernet-branca-750-ml-2/p"
-  },
-  "7790290001179": {
-   "nombre": "Fernet Branca 450 Ml",
-   "marca": "BRANCA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aperitivos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/585173/Fernet-Branca-450-Ml-1-238507.jpg?v=637251960757570000",
-   "precio": 13964.0,
-   "unidad": "unidad",
-   "precio_lista": 13964.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.disco.com.ar/fernet-branca-450-ml-2/p"
   },
   "7790290101473": {
    "nombre": "Fernet Branca Menta 750 Ml",

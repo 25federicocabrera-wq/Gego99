@@ -1,7 +1,7 @@
 {
  "super": "Vea",
  "fuente": "https://www.vea.com.ar",
- "actualizado": "18/12/2026 14:35",
+ "actualizado": "18/12/2026 14:50",
  "productos": {
   "7790895068096": {
    "nombre": "Coca-cola Zero 2,5 Lt",
@@ -2307,34 +2307,6 @@
    ],
    "link": "https://www.vea.com.ar/burritos-integrales-de-pollo-tomates-cherry-x-260-grs-amoedo/p"
   },
-  "2572163000008": {
-   "nombre": "Lechuga Francesa Por Kg",
-   "marca": "VERDULERIA PROPIA",
-   "rubro": "Verdulería",
-   "categoria": "/Frutas y Verduras/Verduras/Verduras Frescas de Hoja/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/421108/Lechuga-Francesa-Por-Kg-1-10908.jpg?v=636481016503270000",
-   "precio": 4999.0,
-   "unidad": "kg",
-   "precio_lista": 4999.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/lechuga-francesa-por-kg-2/p"
-  },
-  "2599270000004": {
-   "nombre": "Lechuga Morada Por Kg",
-   "marca": "VERDULERIA PROPIA",
-   "rubro": "Verdulería",
-   "categoria": "/Frutas y Verduras/Verduras/Verduras Frescas de Hoja/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/180092/Lechuga-Lechuga-Morada--1-Kg-1-10911.jpg?v=636383390346600000",
-   "precio": 4699.0,
-   "unidad": "kg",
-   "precio_lista": 4699.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/lechuga-morada-por-kg-4/p"
-  },
   "2572160000001": {
    "nombre": "Lechuga Capuchina Por Kg",
    "marca": "VERDULERIA PROPIA",
@@ -2363,6 +2335,34 @@
     "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
    ],
    "link": "https://www.vea.com.ar/lechuga-mantecosa-por-kg-3/p"
+  },
+  "2572163000008": {
+   "nombre": "Lechuga Francesa Por Kg",
+   "marca": "VERDULERIA PROPIA",
+   "rubro": "Verdulería",
+   "categoria": "/Frutas y Verduras/Verduras/Verduras Frescas de Hoja/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/421108/Lechuga-Francesa-Por-Kg-1-10908.jpg?v=636481016503270000",
+   "precio": 4999.0,
+   "unidad": "kg",
+   "precio_lista": 4999.0,
+   "ofertas": [
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/lechuga-francesa-por-kg-2/p"
+  },
+  "2599270000004": {
+   "nombre": "Lechuga Morada Por Kg",
+   "marca": "VERDULERIA PROPIA",
+   "rubro": "Verdulería",
+   "categoria": "/Frutas y Verduras/Verduras/Verduras Frescas de Hoja/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/180092/Lechuga-Lechuga-Morada--1-Kg-1-10911.jpg?v=636383390346600000",
+   "precio": 4699.0,
+   "unidad": "kg",
+   "precio_lista": 4699.0,
+   "ofertas": [
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/lechuga-morada-por-kg-4/p"
   },
   "7798067660031": {
    "nombre": "Lechuga Francesa Hidroponica Vequa",
@@ -2732,18 +2732,6 @@
    "ofertas": [],
    "link": "https://www.vea.com.ar/dulce-de-batata-esnaola-con-vainilla-trozado-sobre-1-kg/p"
   },
-  "7794211005307": {
-   "nombre": "Dulce De Batata Manzoni Light Con Vainilla 500 Gr",
-   "marca": "MANZONI",
-   "rubro": "Fiambrería",
-   "categoria": "/Quesos y Fiambres/Dulces/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/443829/Dulce-De-Batata-Manzoni-Light-Con-Vainilla-500-Gr-1-35597.jpg?v=636538352681430000",
-   "precio": 5390.0,
-   "unidad": "unidad",
-   "precio_lista": 5390.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/dulce-de-batata-manzoni-light-con-vainilla-500-gr/p"
-  },
   "2518041000005": {
    "nombre": "Dulce De Batata Esnaola Con Chocolate Trozado Sobre 1 Kg",
    "marca": "ESNAOLA",
@@ -2755,6 +2743,18 @@
    "precio_lista": 4390.0,
    "ofertas": [],
    "link": "https://www.vea.com.ar/dulce-de-batata-esnaola-con-chocolate-trozado-sobre-1-kg/p"
+  },
+  "7794211005307": {
+   "nombre": "Dulce De Batata Manzoni Light Con Vainilla 500 Gr",
+   "marca": "MANZONI",
+   "rubro": "Fiambrería",
+   "categoria": "/Quesos y Fiambres/Dulces/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/443829/Dulce-De-Batata-Manzoni-Light-Con-Vainilla-500-Gr-1-35597.jpg?v=636538352681430000",
+   "precio": 5390.0,
+   "unidad": "unidad",
+   "precio_lista": 5390.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/dulce-de-batata-manzoni-light-con-vainilla-500-gr/p"
   },
   "7798171732860": {
    "nombre": "Chips de Batata Sabor Merken Patagónico 80 Grs Nuestros Sabores",
@@ -4483,20 +4483,6 @@
    ],
    "link": "https://www.vea.com.ar/tarta-integral-de-calabaza-acelga-y-queso-x-260-grs-amoedo/p"
   },
-  "7792052016643": {
-   "nombre": "Espinaca Por U",
-   "marca": "VERDULERIA PROPIA",
-   "rubro": "Verdulería",
-   "categoria": "/Frutas y Verduras/Verduras/Verduras Frescas de Hoja/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/423918/Espinaca-Por-U-1-42352.jpg?v=636482197050530000",
-   "precio": 2899.0,
-   "unidad": "unidad",
-   "precio_lista": 2899.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/espinaca-por-u-2/p"
-  },
   "7790070036315": {
    "nombre": "Espinaca Supercongelada 400 Grs Lucchetti",
    "marca": "LUCCHETTI",
@@ -6036,36 +6022,6 @@
    ],
    "link": "https://www.vea.com.ar/manzana-pink-lady-por-kg/p"
   },
-  "7790130000089": {
-   "nombre": "Vinagre De Manzana Menoyo 1 L",
-   "marca": "MENOYO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/657918/Vinagre-De-Manzana-Menoyo-1-L-1-237443.jpg?v=637637193147870000",
-   "precio": 4490.0,
-   "unidad": "unidad",
-   "precio_lista": 4490.0,
-   "ofertas": [
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/vinagre-de-manzana-menoyo-1-l/p"
-  },
-  "2570125000004": {
-   "nombre": "Manzana Gran Smith X Kg",
-   "marca": "VERDULERIA PROPIA",
-   "rubro": "Verdulería",
-   "categoria": "/Frutas y Verduras/Frutas/Frutas Sueltas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/472810/Manzana-Gran-Smith-Elegida-Por-Kg-1-10920.jpg?v=636695562318370000",
-   "precio": 5999.0,
-   "unidad": "kg",
-   "precio_lista": 5999.0,
-   "ofertas": [
-    "35% en Marca Propia",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/manzana-gran-smith-x-kg-2/p"
-  },
   "7799155000708": {
    "nombre": "Saborizada Levite Cero Manzana 1.5lt",
    "marca": "Levite",
@@ -6151,51 +6107,88 @@
    ],
    "link": "https://www.vea.com.ar/vinagre-de-manzana-960ml-maxima-mp/p"
   },
-  "7790895647024": {
-   "nombre": "Cepita Del Valle Manzana 200 Ml",
-   "marca": "CEPITA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Listos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/921749/7790895000720.jpg?v=639196283286270000",
-   "precio": 1390.0,
-   "unidad": "unidad",
-   "precio_lista": 1390.0,
+  "2570125000004": {
+   "nombre": "Manzana Gran Smith X Kg",
+   "marca": "VERDULERIA PROPIA",
+   "rubro": "Verdulería",
+   "categoria": "/Frutas y Verduras/Frutas/Frutas Sueltas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/472810/Manzana-Gran-Smith-Elegida-Por-Kg-1-10920.jpg?v=636695562318370000",
+   "precio": 5999.0,
+   "unidad": "kg",
+   "precio_lista": 5999.0,
    "ofertas": [
-    "Hasta 2do al 50% en Bebidas Sin Alcohol",
-    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas",
+    "35% en Marca Propia",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/manzana-gran-smith-x-kg-2/p"
+  },
+  "7790130000089": {
+   "nombre": "Vinagre De Manzana Menoyo 1 L",
+   "marca": "MENOYO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/657918/Vinagre-De-Manzana-Menoyo-1-L-1-237443.jpg?v=637637193147870000",
+   "precio": 4490.0,
+   "unidad": "unidad",
+   "precio_lista": 4490.0,
+   "ofertas": [
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/vinagre-de-manzana-menoyo-1-l/p"
+  },
+  "7622201705992": {
+   "nombre": "Jugo En Polvo Tang Manzana 15gr",
+   "marca": "TANG",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/En Polvo/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/806220/Jugo-En-Polvo-Tang-Sabor-Manzana-15g-1-941125.jpg?v=638400009864130000",
+   "precio": 620.0,
+   "unidad": "unidad",
+   "precio_lista": 620.0,
+   "ofertas": [
+    "35% en Marcas Prime",
     "Hasta 3x2 en Bebidas",
-    "Hasta 50% de descuento en la segunda unidad"
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
    ],
-   "link": "https://www.vea.com.ar/cepita-del-valle-manzana-200-ml/p"
+   "link": "https://www.vea.com.ar/jugo-en-polvo-tang-manzana-15gr-2/p"
   },
-  "7791250001857": {
-   "nombre": "Vodka Sabor Manzana 700 Ml Smirnoff",
-   "marca": "SMIRNOFF",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Bebidas Blancas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/791054/Vodka-Smirnoff-Green-Apple-700cc-1-10306.jpg?v=638283369834670000",
-   "precio": 14290.0,
-   "unidad": "unidad",
-   "precio_lista": 14290.0,
-   "ofertas": [
-    "40% en Licores y Destilados",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 35% en Destilados y Licores",
-    "Hasta 35% en Licores y Destilados"
-   ],
-   "link": "https://www.vea.com.ar/vodka-smirnoff-green-apple-700-ml/p"
-  },
-  "7798290580090": {
-   "nombre": "Jugo Sabor Manzana 1 Lts Tutti",
-   "marca": "TUTTI",
+  "7790154008290": {
+   "nombre": "Jugo Del Valle Manzana 1 L",
+   "marca": "DEL VALLE",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Jugos/Listos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895150/Jugo-Listo-Tutti-Manzana-1lt-1-36985.jpg?v=639033970012230000",
-   "precio": 2190.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/797115/Jugo-Del-Valle-Manzana-1lt-1-869546.jpg?v=638327434523470000",
+   "precio": 2690.0,
    "unidad": "unidad",
-   "precio_lista": 2190.0,
+   "precio_lista": 2690.0,
    "ofertas": [],
-   "link": "https://www.vea.com.ar/jugo-listo-tutti-manzana-1lt/p"
+   "link": "https://www.vea.com.ar/jugo-del-valle-manzana-1-l/p"
+  },
+  "77952455": {
+   "nombre": "Pastillas 2 Manzana 28gr Mentho Plus",
+   "marca": "MENTHO PLUS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Caramelos y Chicles/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/924570/Pastillas-2-Manzana-28gr-Mentho-Plus-2-1062722.jpg?v=639229223450600000",
+   "precio": 1300.0,
+   "unidad": "unidad",
+   "precio_lista": 1300.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/pastillas-2-manzana-28gr-mentho-plus/p"
+  },
+  "7796435007792": {
+   "nombre": "Jugo Sabor Manzana 1.2 Lts Gergal",
+   "marca": "GERGAL",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Frescos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/901642/Jugo-Gergal-Manzana-X-1-2lts-1-1047087.jpg?v=639087538799500000",
+   "precio": 6699.0,
+   "unidad": "unidad",
+   "precio_lista": 6699.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/jugo-gergal-manzana-x-1-2lts/p"
   },
   "7622201717445": {
    "nombre": "Jugo En Polvo Verao Manzana 7gr",
@@ -6282,177 +6275,51 @@
    ],
    "link": "https://www.vea.com.ar/barra-de-cereal-manzana-45-gr-muecas/p"
   },
-  "7622201705992": {
-   "nombre": "Jugo En Polvo Tang Manzana 15gr",
-   "marca": "TANG",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/806220/Jugo-En-Polvo-Tang-Sabor-Manzana-15g-1-941125.jpg?v=638400009864130000",
-   "precio": 620.0,
-   "unidad": "unidad",
-   "precio_lista": 620.0,
-   "ofertas": [
-    "35% en Marcas Prime",
-    "Hasta 3x2 en Bebidas",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
-   ],
-   "link": "https://www.vea.com.ar/jugo-en-polvo-tang-manzana-15gr-2/p"
-  },
-  "7790154008290": {
-   "nombre": "Jugo Del Valle Manzana 1 L",
-   "marca": "DEL VALLE",
+  "7790895647024": {
+   "nombre": "Cepita Del Valle Manzana 200 Ml",
+   "marca": "CEPITA",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Jugos/Listos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/797115/Jugo-Del-Valle-Manzana-1lt-1-869546.jpg?v=638327434523470000",
-   "precio": 2690.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/921749/7790895000720.jpg?v=639196283286270000",
+   "precio": 1390.0,
    "unidad": "unidad",
-   "precio_lista": 2690.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/jugo-del-valle-manzana-1-l/p"
-  },
-  "77952455": {
-   "nombre": "Pastillas 2 Manzana 28gr Mentho Plus",
-   "marca": "MENTHO PLUS",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Caramelos y Chicles/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/924570/Pastillas-2-Manzana-28gr-Mentho-Plus-2-1062722.jpg?v=639229223450600000",
-   "precio": 1300.0,
-   "unidad": "unidad",
-   "precio_lista": 1300.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/pastillas-2-manzana-28gr-mentho-plus/p"
-  },
-  "7796435007792": {
-   "nombre": "Jugo Sabor Manzana 1.2 Lts Gergal",
-   "marca": "GERGAL",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Frescos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/901642/Jugo-Gergal-Manzana-X-1-2lts-1-1047087.jpg?v=639087538799500000",
-   "precio": 6699.0,
-   "unidad": "unidad",
-   "precio_lista": 6699.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/jugo-gergal-manzana-x-1-2lts/p"
-  },
-  "7798262020036": {
-   "nombre": "Puré de Frutas Sabor Manzana 90 Grs Zummy",
-   "marca": "ZUMMY",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Cereales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/800545/Pure-Zummy-Disney-Manzana-90g-1-1000097.jpg?v=638355731126300000",
-   "precio": 1590.0,
-   "unidad": "unidad",
-   "precio_lista": 1590.0,
-   "ofertas": [
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/pure-disney-manzana-zummy-90-gr/p"
-  },
-  "7798140257424": {
-   "nombre": "Bebida Isotónica Sabor Manzana 630 Ml Suerox",
-   "marca": "SUEROX",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Isotónicas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/916433/7798140257424-1.jpg?v=639156605661300000",
-   "precio": 2990.0,
-   "unidad": "unidad",
-   "precio_lista": 2990.0,
-   "ofertas": [
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/bebida-isotonica-suerox-manzana-botella-630-ml/p"
-  },
-  "7790895011245": {
-   "nombre": "Bebida Isotónica Sabor Manzana 1.5 Lts Powerade",
-   "marca": "POWERADE",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Isotónicas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895515/Isotonico-Powerade-Manzana-1-5lt-1-36996.jpg?v=639045287189500000",
-   "precio": 3490.0,
-   "unidad": "unidad",
-   "precio_lista": 3490.0,
+   "precio_lista": 1390.0,
    "ofertas": [
     "Hasta 2do al 50% en Bebidas Sin Alcohol",
-    "Hasta 2do al 50% en Bebidas sin Alcohol",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/bebida-isotonica-manzana-1-5-lts-powerade/p"
-  },
-  "7792052088527": {
-   "nombre": "Pulpa De Manzana 90 Grs Cuisine & Co",
-   "marca": "Cuisine & CO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Conservas de Frutas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/824463/Pulpa-De-Manzana-Cuisine-Co-90-Gr-1-973315.jpg?v=638514813844200000",
-   "precio": 1490.0,
-   "unidad": "unidad",
-   "precio_lista": 1490.0,
-   "ofertas": [
-    "35% en Marca Propia",
-    "35% en Marcas Prime",
-    "Hasta 35% en Conservas",
-    "Hasta 35% en Conservas de Pescado, Frutas y Legumbres"
-   ],
-   "link": "https://www.vea.com.ar/pulpa-de-manzana-90-grs-cuisine-co/p"
-  },
-  "7799155001743": {
-   "nombre": "Bebida Isotónica Manzana 500 Ml Full Sport",
-   "marca": "FULL SPORT",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Isotónicas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922973/7799155001743.jpg?v=639214466719900000",
-   "precio": 1790.0,
-   "unidad": "unidad",
-   "precio_lista": 1790.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/isotonico-full-sport-manzana-500-ml/p"
-  },
-  "7792052998925": {
-   "nombre": "Vinagre De Manzana 1 Lts Cuisine & Co",
-   "marca": "Cuisine & CO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/638349/Vinagre-De-Manzana-Cuisine-Co-1l-1-869794.jpg?v=637546584566600000",
-   "precio": 3790.0,
-   "unidad": "unidad",
-   "precio_lista": 3790.0,
-   "ofertas": [
-    "35% en Marca Propia",
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas",
     "Hasta 3x2 en Bebidas",
-    "Jumbo Prime | 35% en Marca propia"
+    "Hasta 50% de descuento en la segunda unidad"
    ],
-   "link": "https://www.vea.com.ar/vinagre-de-manzana-1-lts-cuisine-co/p"
+   "link": "https://www.vea.com.ar/cepita-del-valle-manzana-200-ml/p"
   },
-  "7798131061467": {
-   "nombre": "Vinagre de Manzana Orgánico 250 Cc Pampa Gourmet",
-   "marca": "Pampa Gourmet",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/621418/Vinagre-Manzana-Organico-Pampa-Gourmet-250g-1-857566.jpg?v=637473138588630000",
-   "precio": 9890.0,
+  "7791250001857": {
+   "nombre": "Vodka Sabor Manzana 700 Ml Smirnoff",
+   "marca": "SMIRNOFF",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Bebidas Blancas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/791054/Vodka-Smirnoff-Green-Apple-700cc-1-10306.jpg?v=638283369834670000",
+   "precio": 14290.0,
    "unidad": "unidad",
-   "precio_lista": 9890.0,
+   "precio_lista": 14290.0,
    "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
-    "Hasta 3x2 en Bebidas"
+    "40% en Licores y Destilados",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 35% en Destilados y Licores",
+    "Hasta 35% en Licores y Destilados"
    ],
-   "link": "https://www.vea.com.ar/vinagre-de-manzana-organico-250-gr-pampa-gourmet/p"
+   "link": "https://www.vea.com.ar/vodka-smirnoff-green-apple-700-ml/p"
   },
-  "7790139101176": {
-   "nombre": "Vinagre De Manzana Favinco Sin Tacc X 1l",
-   "marca": "FAVINCO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/825353/12620109003.jpg?v=638531297669270000",
-   "precio": 4741.0,
+  "7798290580090": {
+   "nombre": "Jugo Sabor Manzana 1 Lts Tutti",
+   "marca": "TUTTI",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Listos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895150/Jugo-Listo-Tutti-Manzana-1lt-1-36985.jpg?v=639033970012230000",
+   "precio": 2190.0,
    "unidad": "unidad",
-   "precio_lista": 4741.0,
+   "precio_lista": 2190.0,
    "ofertas": [],
-   "link": "https://www.vea.com.ar/vinagre-de-manzana-favinco-sin-tacc-x-1l-2/p"
+   "link": "https://www.vea.com.ar/jugo-listo-tutti-manzana-1lt/p"
   },
   "7790895640018": {
    "nombre": "Bebida Isotónica Sabor Manzana 500 Ml Powerade",
@@ -6532,62 +6399,185 @@
    "ofertas": [],
    "link": "https://www.vea.com.ar/jugo-nada-mas-que-manzana/p"
   },
-  "7622201703080": {
-   "nombre": "Jugo En Polvo Manzana Deliciosa 7 Grs Clight",
-   "marca": "CLIGHT",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895188/Jugo-En-Polvo-Clight-Manzana-Deliciosa-7-Gr-1-941107.jpg?v=639033970169970000",
-   "precio": 620.0,
+  "7792052998925": {
+   "nombre": "Vinagre De Manzana 1 Lts Cuisine & Co",
+   "marca": "Cuisine & CO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/638349/Vinagre-De-Manzana-Cuisine-Co-1l-1-869794.jpg?v=637546584566600000",
+   "precio": 3790.0,
    "unidad": "unidad",
-   "precio_lista": 620.0,
+   "precio_lista": 3790.0,
    "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 3x2 en Almacén y Bebidas",
+    "35% en Marca Propia",
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
     "Hasta 3x2 en Bebidas",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza"
+    "Jumbo Prime | 35% en Marca propia"
    ],
-   "link": "https://www.vea.com.ar/jugo-en-polvo-manzana-deliciosa-7-grs-clight/p"
+   "link": "https://www.vea.com.ar/vinagre-de-manzana-1-lts-cuisine-co/p"
   },
-  "7790950133370": {
-   "nombre": "Bebida de Hierbas Sabor Manzana 1,35 Lts Terma",
-   "marca": "TERMA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/A Base de Hierbas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/879403/Beb-Hierb-Terma-Manzana-C-1-35lt-1-26527.jpg?v=638900913780400000",
-   "precio": 3190.0,
+  "7798131061467": {
+   "nombre": "Vinagre de Manzana Orgánico 250 Cc Pampa Gourmet",
+   "marca": "Pampa Gourmet",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/621418/Vinagre-Manzana-Organico-Pampa-Gourmet-250g-1-857566.jpg?v=637473138588630000",
+   "precio": 9890.0,
    "unidad": "unidad",
-   "precio_lista": 3190.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/beb-hierb-terma-manzana-c-1-35lt/p"
+   "precio_lista": 9890.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/vinagre-de-manzana-organico-250-gr-pampa-gourmet/p"
   },
-  "7790895643743": {
-   "nombre": "Alimento Soja + Jugo De Manzana 200 Ml Ades",
-   "marca": "ADES",
+  "7790139101176": {
+   "nombre": "Vinagre De Manzana Favinco Sin Tacc X 1l",
+   "marca": "FAVINCO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Vinagres/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/825353/12620109003.jpg?v=638531297669270000",
+   "precio": 4741.0,
+   "unidad": "unidad",
+   "precio_lista": 4741.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/vinagre-de-manzana-favinco-sin-tacc-x-1l-2/p"
+  },
+  "7798262020036": {
+   "nombre": "Puré de Frutas Sabor Manzana 90 Grs Zummy",
+   "marca": "ZUMMY",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Cereales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/800545/Pure-Zummy-Disney-Manzana-90g-1-1000097.jpg?v=638355731126300000",
+   "precio": 1590.0,
+   "unidad": "unidad",
+   "precio_lista": 1590.0,
+   "ofertas": [
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/pure-disney-manzana-zummy-90-gr/p"
+  },
+  "7798140257424": {
+   "nombre": "Bebida Isotónica Sabor Manzana 630 Ml Suerox",
+   "marca": "SUEROX",
    "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Listos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/880954/Alimento-Soja-Jugo-de-Manzana-200-Ml-Ades-Alimento-Soja-Jugo-De-Manzana-200-Ml-Ades-1-17846.jpg?v=638913010907700000",
+   "categoria": "/Bebidas/Isotónicas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/916433/7798140257424-1.jpg?v=639156605661300000",
+   "precio": 2990.0,
+   "unidad": "unidad",
+   "precio_lista": 2990.0,
+   "ofertas": [
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/bebida-isotonica-suerox-manzana-botella-630-ml/p"
+  },
+  "7790895011245": {
+   "nombre": "Bebida Isotónica Sabor Manzana 1.5 Lts Powerade",
+   "marca": "POWERADE",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Isotónicas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895515/Isotonico-Powerade-Manzana-1-5lt-1-36996.jpg?v=639045287189500000",
+   "precio": 3490.0,
+   "unidad": "unidad",
+   "precio_lista": 3490.0,
+   "ofertas": [
+    "Hasta 2do al 50% en Bebidas Sin Alcohol",
+    "Hasta 2do al 50% en Bebidas sin Alcohol",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/bebida-isotonica-manzana-1-5-lts-powerade/p"
+  },
+  "7792052088527": {
+   "nombre": "Pulpa De Manzana 90 Grs Cuisine & Co",
+   "marca": "Cuisine & CO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Conservas de Frutas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/824463/Pulpa-De-Manzana-Cuisine-Co-90-Gr-1-973315.jpg?v=638514813844200000",
    "precio": 1490.0,
    "unidad": "unidad",
    "precio_lista": 1490.0,
    "ofertas": [
-    "Hasta 2do al 50% en Bebidas Sin Alcohol",
-    "Hasta 50% de descuento en la segunda unidad",
-    "Hasta 50% de descuento en la segunda unidad de gas"
+    "35% en Marca Propia",
+    "35% en Marcas Prime",
+    "Hasta 35% en Conservas",
+    "Hasta 35% en Conservas de Pescado, Frutas y Legumbres"
    ],
-   "link": "https://www.vea.com.ar/alimento-soja-jugo-de-manzana-200-ml-ades/p"
+   "link": "https://www.vea.com.ar/pulpa-de-manzana-90-grs-cuisine-co/p"
   },
-  "7622202259852": {
-   "nombre": "Jugo En Polvo Verao Manzana 12 Gr Rinde Dos",
-   "marca": "VERAO",
+  "7799155001743": {
+   "nombre": "Bebida Isotónica Manzana 500 Ml Full Sport",
+   "marca": "FULL SPORT",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Isotónicas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922973/7799155001743.jpg?v=639214466719900000",
+   "precio": 1790.0,
+   "unidad": "unidad",
+   "precio_lista": 1790.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/isotonico-full-sport-manzana-500-ml/p"
+  },
+  "7790580144142": {
+   "nombre": "Jugo en Polvo Sabor Manzana 15 Grs Arcor",
+   "marca": "ARCOR",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922304/Jugo-En-Polvo-Verao-Manzana-12-Gr-Rinde-Dos-1-1061558.jpg?v=639201693773270000",
-   "precio": 720.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/843618/Jugo-En-Polvo-Arcor-Manzana-15gr-1-1028014.jpg?v=638658132369800000",
+   "precio": 420.0,
    "unidad": "unidad",
-   "precio_lista": 720.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/jugo-en-polvo-verao-manzana-12-gr-rinde-dos/p"
+   "precio_lista": 420.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas"
+   ],
+   "link": "https://www.vea.com.ar/jugo-en-polvo-arcor-manzana-15g/p"
+  },
+  "7799155000999": {
+   "nombre": "Agua Saborizada Cero Sabor Manzana 500 Ml Levite",
+   "marca": "Levite",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833860/Saborizada-Levite-Cero-Manzana-500cc-1-469032.jpg?v=638615902320200000",
+   "precio": 2290.0,
+   "unidad": "unidad",
+   "precio_lista": 2290.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Bebidas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/saborizada-levite-cero-manzana-500cc/p"
+  },
+  "7798259430138": {
+   "nombre": "Jugo Exprimido De Manzana Roja 1 L Pura Fruta",
+   "marca": "PURA FRUTTA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Frescos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/621439/Jugo-Exprimido-Pura-Frutta-1-L-1-225995.jpg?v=637473577311100000",
+   "precio": 5890.0,
+   "unidad": "unidad",
+   "precio_lista": 5890.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/jugo-exprimido-de-manzana-roja-1-l-pura-fruta/p"
+  },
+  "7798259439605": {
+   "nombre": "Jugo Manzana Kids Pura Frutta Tetra X 250ml",
+   "marca": "PURA FRUTTA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Frescos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/822543/Jugo-Manzana-Kids-Pura-Frutta-Tetra-X-250ml-1-1007369.jpg?v=638508236786430000",
+   "precio": 1750.0,
+   "unidad": "unidad",
+   "precio_lista": 1750.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/jugo-manzana-kids-pura-frutta-tetra-x-250ml/p"
   },
   "7798125101407": {
    "nombre": "Granola Sabor Manzana y Canela 200 Grs Sturla",
@@ -6692,67 +6682,6 @@
    "precio_lista": 1990.0,
    "ofertas": [],
    "link": "https://www.vea.com.ar/fruggina-100jugo-prensado-manzana-verde-x-250-ml/p"
-  },
-  "7790580144142": {
-   "nombre": "Jugo en Polvo Sabor Manzana 15 Grs Arcor",
-   "marca": "ARCOR",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/843618/Jugo-En-Polvo-Arcor-Manzana-15gr-1-1028014.jpg?v=638658132369800000",
-   "precio": 420.0,
-   "unidad": "unidad",
-   "precio_lista": 420.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas"
-   ],
-   "link": "https://www.vea.com.ar/jugo-en-polvo-arcor-manzana-15g/p"
-  },
-  "7799155000999": {
-   "nombre": "Agua Saborizada Cero Sabor Manzana 500 Ml Levite",
-   "marca": "Levite",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833860/Saborizada-Levite-Cero-Manzana-500cc-1-469032.jpg?v=638615902320200000",
-   "precio": 2290.0,
-   "unidad": "unidad",
-   "precio_lista": 2290.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Bebidas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/saborizada-levite-cero-manzana-500cc/p"
-  },
-  "7798259430138": {
-   "nombre": "Jugo Exprimido De Manzana Roja 1 L Pura Fruta",
-   "marca": "PURA FRUTTA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Frescos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/621439/Jugo-Exprimido-Pura-Frutta-1-L-1-225995.jpg?v=637473577311100000",
-   "precio": 5890.0,
-   "unidad": "unidad",
-   "precio_lista": 5890.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/jugo-exprimido-de-manzana-roja-1-l-pura-fruta/p"
-  },
-  "7798259439605": {
-   "nombre": "Jugo Manzana Kids Pura Frutta Tetra X 250ml",
-   "marca": "PURA FRUTTA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Frescos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/822543/Jugo-Manzana-Kids-Pura-Frutta-Tetra-X-250ml-1-1007369.jpg?v=638508236786430000",
-   "precio": 1750.0,
-   "unidad": "unidad",
-   "precio_lista": 1750.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/jugo-manzana-kids-pura-frutta-tetra-x-250ml/p"
   },
   "7790064104822": {
    "nombre": "Oleo Calcareo Baby Con Manzana 250 Ml Estrella",
@@ -7247,6 +7176,37 @@
    ],
    "link": "https://www.vea.com.ar/naranja-oferta-x-1-kg/p"
   },
+  "7799155000340": {
+   "nombre": "Saborizada Levite Naranja 2.25lt",
+   "marca": "Levite",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833868/Saborizada-Levite-Naranja-2-25lt-1-469220.jpg?v=638615902359100000",
+   "precio": 2890.0,
+   "unidad": "unidad",
+   "precio_lista": 2890.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Bebidas",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/saborizada-levite-naranja-2-25lt/p"
+  },
+  "7798130954319": {
+   "nombre": "Chupetin Crazy Pop Naranja",
+   "marca": "CRAZY",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Caramelos y Chicles/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/815458/Chupetin-Crazy-Pop-Naranja-20-Tiras-1-1011605.jpg?v=638464598441070000",
+   "precio": 990.0,
+   "unidad": "unidad",
+   "precio_lista": 990.0,
+   "ofertas": [
+    "Hasta 35% en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/chupetin-crazy-pop-naranja/p"
+  },
   "7793360131554": {
    "nombre": "Mermeladas Bc Naranja 390gr",
    "marca": "BC",
@@ -7298,37 +7258,6 @@
    ],
    "link": "https://www.vea.com.ar/saborizada-levite-naranja-500cc/p"
   },
-  "7799155000340": {
-   "nombre": "Saborizada Levite Naranja 2.25lt",
-   "marca": "Levite",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833868/Saborizada-Levite-Naranja-2-25lt-1-469220.jpg?v=638615902359100000",
-   "precio": 2890.0,
-   "unidad": "unidad",
-   "precio_lista": 2890.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Bebidas",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/saborizada-levite-naranja-2-25lt/p"
-  },
-  "7798130954319": {
-   "nombre": "Chupetin Crazy Pop Naranja",
-   "marca": "CRAZY",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Caramelos y Chicles/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/815458/Chupetin-Crazy-Pop-Naranja-20-Tiras-1-1011605.jpg?v=638464598441070000",
-   "precio": 990.0,
-   "unidad": "unidad",
-   "precio_lista": 990.0,
-   "ofertas": [
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/chupetin-crazy-pop-naranja/p"
-  },
   "7799155000869": {
    "nombre": "Saborizada Levite Cero Naranja 1.5lt",
    "marca": "Levite",
@@ -7362,97 +7291,6 @@
     "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
    ],
    "link": "https://www.vea.com.ar/saborizada-levite-cero-naranja-2-25lt/p"
-  },
-  "7790895649301": {
-   "nombre": "Jugo Sabor Naranja 200 Cc Cepita",
-   "marca": "CEPITA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Listos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/921832/7790895649301.jpg?v=639196308887400000",
-   "precio": 1590.0,
-   "unidad": "unidad",
-   "precio_lista": 1590.0,
-   "ofertas": [
-    "Hasta 2do al 50% en Bebidas Sin Alcohol",
-    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/jugo-naranja-200-ml-cepita-del-valle/p"
-  },
-  "7622201717414": {
-   "nombre": "Jugo En Polvo Verao Naranja 7gr",
-   "marca": "VERAO",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/775668/Jugo-En-Polvo-Verao-Naranja-7gr-1-941067.jpg?v=638163166846800000",
-   "precio": 310.0,
-   "unidad": "unidad",
-   "precio_lista": 310.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/jugo-en-polvo-verao-naranja-7gr/p"
-  },
-  "7790070100757": {
-   "nombre": "Gelatina Naranja X 25 Grs Exquisita",
-   "marca": "EXQUISITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Para Preparar/Gelatinas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/878848/Gelatina-Naranja-X-25-Grs-Exquisita-1-1042370.jpg?v=638895837753900000",
-   "precio": 1390.0,
-   "unidad": "unidad",
-   "precio_lista": 1390.0,
-   "ofertas": [
-    "Hasta 35% en Almacen",
-    "Hasta 3x2 en Almacen",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
-   ],
-   "link": "https://www.vea.com.ar/gelatina-naranja-x-25-grs-exquisita/p"
-  },
-  "7790070432575": {
-   "nombre": "Gelatina Sabor Naranja 40 Grs Exquisita",
-   "marca": "EXQUISITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Para Preparar/Gelatinas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870184/Gelatina-Exquisita-Naranja-Fort-X40g-Gelatina-Exquisita-Naranja-Fort-X-40-Gr-1-1001165.jpg?v=638846482119970000",
-   "precio": 1290.0,
-   "unidad": "unidad",
-   "precio_lista": 1290.0,
-   "ofertas": [
-    "Hasta 35% en Almacen",
-    "Hasta 3x2 en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/gelatina-exquisita-naranja-fort-x-40-gr/p"
-  },
-  "7798259439537": {
-   "nombre": "Jugo De Naranja Salustiana Pura Frutta 1l",
-   "marca": "PURA FRUTTA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Frescos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/788782/Jugo-De-Naranja-Salustiana-Pura-Frutta-1l-1-974498.jpg?v=638258097883000000",
-   "precio": 5890.0,
-   "unidad": "unidad",
-   "precio_lista": 5890.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/jugo-de-naranja-salustiana-pura-frutta-1l/p"
-  },
-  "7861002901855": {
-   "nombre": "Pastillas Naranja Tic Tac 100 U",
-   "marca": "TIC TAC",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Caramelos y Chicles/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/785397/Pastillas-Tic-Tac-Naranja-100-U-1-19185.jpg?v=638224401751630000",
-   "precio": 2850.0,
-   "unidad": "unidad",
-   "precio_lista": 2850.0,
-   "ofertas": [
-    "3x2",
-    "Hasta 25% en Comestibles Seleccionado"
-   ],
-   "link": "https://www.vea.com.ar/pastillas-naranja-tic-tac-100-u/p"
   },
   "7790895648267": {
    "nombre": "Jugo Sabor Naranja 1 Lts Cepita",
@@ -7608,95 +7446,96 @@
    ],
    "link": "https://www.vea.com.ar/procenex-limpiador-de-cocina-naranja-gatillo-500ml/p"
   },
-  "7622201735340": {
-   "nombre": "Jugo En Polvo Tang Naranja Dulce 15gr",
-   "marca": "TANG",
+  "7790895649301": {
+   "nombre": "Jugo Sabor Naranja 200 Cc Cepita",
+   "marca": "CEPITA",
    "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/806221/Jugo-En-Polvo-Tang-Sabor-Naranja-Dulce-15g-1-941123.jpg?v=638400009867900000",
-   "precio": 620.0,
+   "categoria": "/Bebidas/Jugos/Listos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/921832/7790895649301.jpg?v=639196308887400000",
+   "precio": 1590.0,
    "unidad": "unidad",
-   "precio_lista": 620.0,
+   "precio_lista": 1590.0,
    "ofertas": [
-    "35% en Marcas Prime",
-    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 50% en Bebidas Sin Alcohol",
+    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas",
     "Hasta 3x2 en Almacén y Bebidas",
     "Hasta 3x2 en Bebidas"
    ],
-   "link": "https://www.vea.com.ar/jugo-en-polvo-tang-naranja-dulce-15gr-2/p"
+   "link": "https://www.vea.com.ar/jugo-naranja-200-ml-cepita-del-valle/p"
   },
-  "7798085681568": {
-   "nombre": "Jugo De Naranja Sin Pulpa 1 L Citric",
-   "marca": "CITRIC",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/Frescos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/684681/Jugo-Citric-Naranja-S-pulpa-1l-1-883123.jpg?v=637780305820200000",
-   "precio": 5990.0,
-   "unidad": "unidad",
-   "precio_lista": 5990.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 2do al 80% en Frescos y Congelados",
-    "Hasta 35% en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/jugo-de-naranja-sin-pulpa-1-l-citric/p"
-  },
-  "7622201717476": {
-   "nombre": "Jugo En Polvo Verao Naranja Durazno 7gr",
+  "7622201717414": {
+   "nombre": "Jugo En Polvo Verao Naranja 7gr",
    "marca": "VERAO",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/906370/Jugo-En-Polvo-Verao-Naranja-Durazno-7gr-1-941114.jpg?v=639123826658400000",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/775668/Jugo-En-Polvo-Verao-Naranja-7gr-1-941067.jpg?v=638163166846800000",
    "precio": 310.0,
    "unidad": "unidad",
    "precio_lista": 310.0,
    "ofertas": [],
-   "link": "https://www.vea.com.ar/jugo-en-polvo-verao-naranja-durazno-7gr/p"
+   "link": "https://www.vea.com.ar/jugo-en-polvo-verao-naranja-7gr/p"
   },
-  "7793360131431": {
-   "nombre": "Mermelada Sabor Naranja 454 Grs La Campagnola",
-   "marca": "LA CAMPAGNOLA",
+  "7790070100757": {
+   "nombre": "Gelatina Naranja X 25 Grs Exquisita",
+   "marca": "EXQUISITA",
    "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Mermeladas y Jaleas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/659650/Mermelada-La-Campagnola-Naranja-X454g-1-876683.jpg?v=637650155637900000",
-   "precio": 3990.0,
+   "categoria": "/Almacén/Para Preparar/Gelatinas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/878848/Gelatina-Naranja-X-25-Grs-Exquisita-1-1042370.jpg?v=638895837753900000",
+   "precio": 1390.0,
    "unidad": "unidad",
-   "precio_lista": 3990.0,
+   "precio_lista": 1390.0,
    "ofertas": [
-    "Hasta 25% en Comestibles Seleccionado",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 35% en Almacén"
+    "Hasta 35% en Almacen",
+    "Hasta 3x2 en Almacen",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
    ],
-   "link": "https://www.vea.com.ar/mermelada-la-campagnola-naranja-454gr/p"
+   "link": "https://www.vea.com.ar/gelatina-naranja-x-25-grs-exquisita/p"
   },
-  "78600027": {
-   "nombre": "Pastillas Sabor Naranja Tic Tac 33 U",
+  "7790070432575": {
+   "nombre": "Gelatina Sabor Naranja 40 Grs Exquisita",
+   "marca": "EXQUISITA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Para Preparar/Gelatinas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870184/Gelatina-Exquisita-Naranja-Fort-X40g-Gelatina-Exquisita-Naranja-Fort-X-40-Gr-1-1001165.jpg?v=638846482119970000",
+   "precio": 1290.0,
+   "unidad": "unidad",
+   "precio_lista": 1290.0,
+   "ofertas": [
+    "Hasta 35% en Almacen",
+    "Hasta 3x2 en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/gelatina-exquisita-naranja-fort-x-40-gr/p"
+  },
+  "7798259439537": {
+   "nombre": "Jugo De Naranja Salustiana Pura Frutta 1l",
+   "marca": "PURA FRUTTA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Frescos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/788782/Jugo-De-Naranja-Salustiana-Pura-Frutta-1l-1-974498.jpg?v=638258097883000000",
+   "precio": 5890.0,
+   "unidad": "unidad",
+   "precio_lista": 5890.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/jugo-de-naranja-salustiana-pura-frutta-1l/p"
+  },
+  "7861002901855": {
+   "nombre": "Pastillas Naranja Tic Tac 100 U",
    "marca": "TIC TAC",
    "rubro": "Almacén",
    "categoria": "/Almacén/Golosinas y Chocolates/Caramelos y Chicles/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/785409/Pastillas-Tic-Tac-Naranja-33-U-1-41368.jpg?v=638224401813870000",
-   "precio": 1100.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/785397/Pastillas-Tic-Tac-Naranja-100-U-1-19185.jpg?v=638224401751630000",
+   "precio": 2850.0,
    "unidad": "unidad",
-   "precio_lista": 1100.0,
+   "precio_lista": 2850.0,
    "ofertas": [
     "3x2",
     "Hasta 25% en Comestibles Seleccionado"
    ],
-   "link": "https://www.vea.com.ar/pastillas-sabor-naranja-tic-tac-33-u/p"
-  },
-  "7792758012239": {
-   "nombre": "Gaseosa Sabor Naranja 2,25 Lts Secco",
-   "marca": "SECCO",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Gaseosas/Naranja/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/562253/Gaseosa-Naranja-Secco-Botella-Pet-225-L-1-841196.jpg?v=637117604255570000",
-   "precio": 2590.0,
-   "unidad": "unidad",
-   "precio_lista": 2590.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/gaseosa-secco-naranja-2-25-lt/p"
+   "link": "https://www.vea.com.ar/pastillas-naranja-tic-tac-100-u/p"
   },
   "7798085681469": {
    "nombre": "Jugo Fresco Sabor Naranja 750 Ml Citric",
@@ -7776,6 +7615,101 @@
     "Hasta 35% en Frescos y Congelados"
    ],
    "link": "https://www.vea.com.ar/jugo-exprimido-de-naranja-1-5-l-citric/p"
+  },
+  "7790895012310": {
+   "nombre": "Gaseosa Zero Naranja 1,75 Lts Fanta",
+   "marca": "FANTA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Gaseosas/Naranja/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/879949/Gaseosa-Zero-Naranja-1-75-Lts-Fanta-GASEOSA-FANTA-ZERO-NARANJA-1-75-ML-1-766722.jpg?v=638907069867770000",
+   "precio": 5590.0,
+   "unidad": "unidad",
+   "precio_lista": 5590.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/gaseosa-zero-naranja-1-75-lts-fanta/p"
+  },
+  "7790895006951": {
+   "nombre": "Gaseosa Crush Sin Azúcar Naranja 2.25 L",
+   "marca": "CRUSH",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Gaseosas/Naranja/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/881744/Gaseosa-Crush-Sin-Az-car-Naranja-2-25-L-1-245812.jpg?v=638919058082830000",
+   "precio": 2690.0,
+   "unidad": "unidad",
+   "precio_lista": 2690.0,
+   "ofertas": [
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/gaseosa-crush-sin-azucar-naranja-2-25-l/p"
+  },
+  "7790070432988": {
+   "nombre": "Bizcochuelo Familiar Sabor Naranja 540 Grs Exquisita",
+   "marca": "EXQUISITA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Para Preparar/Bizcochuelos, Brownies y Tortas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929120/7790070432988.jpg?v=639252649722270000",
+   "precio": 4190.0,
+   "unidad": "unidad",
+   "precio_lista": 4190.0,
+   "ofertas": [
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén",
+    "Hasta 3x2 en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/bizcochuelo-exquisita-naranja-fort-x540g/p"
+  },
+  "7622201735340": {
+   "nombre": "Jugo En Polvo Tang Naranja Dulce 15gr",
+   "marca": "TANG",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/En Polvo/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/806221/Jugo-En-Polvo-Tang-Sabor-Naranja-Dulce-15g-1-941123.jpg?v=638400009867900000",
+   "precio": 620.0,
+   "unidad": "unidad",
+   "precio_lista": 620.0,
+   "ofertas": [
+    "35% en Marcas Prime",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/jugo-en-polvo-tang-naranja-dulce-15gr-2/p"
+  },
+  "7798085681568": {
+   "nombre": "Jugo De Naranja Sin Pulpa 1 L Citric",
+   "marca": "CITRIC",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Frescos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/684681/Jugo-Citric-Naranja-S-pulpa-1l-1-883123.jpg?v=637780305820200000",
+   "precio": 5990.0,
+   "unidad": "unidad",
+   "precio_lista": 5990.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 2do al 80% en Frescos y Congelados",
+    "Hasta 35% en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/jugo-de-naranja-sin-pulpa-1-l-citric/p"
+  },
+  "7622201717476": {
+   "nombre": "Jugo En Polvo Verao Naranja Durazno 7gr",
+   "marca": "VERAO",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/En Polvo/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/906370/Jugo-En-Polvo-Verao-Naranja-Durazno-7gr-1-941114.jpg?v=639123826658400000",
+   "precio": 310.0,
+   "unidad": "unidad",
+   "precio_lista": 310.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/jugo-en-polvo-verao-naranja-durazno-7gr/p"
   },
   "7790895643842": {
    "nombre": "Alimento Soja + Jugo De Naranja 1 Lts Ades",
@@ -9774,23 +9708,6 @@
    ],
    "link": "https://www.vea.com.ar/saborizada-levite-pera-500cc/p"
   },
-  "7799155000463": {
-   "nombre": "Saborizada Levite Pera 2.25lt",
-   "marca": "Levite",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833856/Saborizada-Levite-Pera-2-25lt-1-468926.jpg?v=638615902299930000",
-   "precio": 2890.0,
-   "unidad": "unidad",
-   "precio_lista": 2890.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Bebidas",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/saborizada-levite-pera-2-25lt/p"
-  },
   "2591884000005": {
    "nombre": "Pera Packhan Elegida Por Kg",
    "marca": "VERDULERIA PROPIA",
@@ -9821,6 +9738,23 @@
     "Hasta 40% en Sidras"
    ],
    "link": "https://www.vea.com.ar/sidra-1930-pera-750cc/p"
+  },
+  "7799155000463": {
+   "nombre": "Saborizada Levite Pera 2.25lt",
+   "marca": "Levite",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833856/Saborizada-Levite-Pera-2-25lt-1-468926.jpg?v=638615902299930000",
+   "precio": 2890.0,
+   "unidad": "unidad",
+   "precio_lista": 2890.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Bebidas",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/saborizada-levite-pera-2-25lt/p"
   },
   "7798262020104": {
    "nombre": "Puré Sabor Pera 90 Grs Zummy",
@@ -9998,23 +9932,6 @@
    ],
    "link": "https://www.vea.com.ar/peras-deshidratadas-x-200gr/p"
   },
-  "7790040932005": {
-   "nombre": "Galletitas ópera Agrupadas 220 Gr",
-   "marca": "OPERA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/894342/Galletitas-pera-Agrupadas-220-Gr-1-3454.jpg?v=639023602367030000",
-   "precio": 2890.0,
-   "unidad": "unidad",
-   "precio_lista": 2890.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "3x2 en Galletitas",
-    "3x2 en Galletitas Dulces",
-    "4x2 en Galletitas"
-   ],
-   "link": "https://www.vea.com.ar/galletitas-opera-agrupadas-220-gr-2/p"
-  },
   "7798196040735": {
    "nombre": "Peras En Mitades Pote 150 Gr",
    "marca": "VERDULERIA PROPIA",
@@ -10031,6 +9948,23 @@
     "Hasta 35% en Bodegas Seleccionadas y más"
    ],
    "link": "https://www.vea.com.ar/peras-en-mitades-pote-150-gr/p"
+  },
+  "7790040932005": {
+   "nombre": "Galletitas ópera Agrupadas 220 Gr",
+   "marca": "OPERA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/894342/Galletitas-pera-Agrupadas-220-Gr-1-3454.jpg?v=639023602367030000",
+   "precio": 2890.0,
+   "unidad": "unidad",
+   "precio_lista": 2890.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "3x2 en Galletitas",
+    "3x2 en Galletitas Dulces",
+    "4x2 en Galletitas"
+   ],
+   "link": "https://www.vea.com.ar/galletitas-opera-agrupadas-220-gr-2/p"
   },
   "7792052180399": {
    "nombre": "Peras en Mitades 820 Grs Cuisine y Co",
@@ -17436,18 +17370,6 @@
    ],
    "link": "https://www.vea.com.ar/queso-super-crem-1-4-horma-minimo-1-kg-mayorista/p"
   },
-  "7790787002931": {
-   "nombre": "Queso Rallado Ilolay 120 Gr",
-   "marca": "ILOLAY",
-   "rubro": "Fiambrería",
-   "categoria": "/Quesos y Fiambres/Quesos/Quesos Rallados/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853319/Queso-Rallado-Ilolay-120-Gr-1-843912.jpg?v=638730057692930000",
-   "precio": 6150.0,
-   "unidad": "unidad",
-   "precio_lista": 6150.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/queso-rallado-ilolay-120-gr/p"
-  },
   "7794820015247": {
    "nombre": "Queso Rallado Milakut 120 Gr",
    "marca": "SANTA ROSA",
@@ -17461,6 +17383,18 @@
     "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
    ],
    "link": "https://www.vea.com.ar/queso-rallado-milakut-120-gr/p"
+  },
+  "7790787002931": {
+   "nombre": "Queso Rallado Ilolay 120 Gr",
+   "marca": "ILOLAY",
+   "rubro": "Fiambrería",
+   "categoria": "/Quesos y Fiambres/Quesos/Quesos Rallados/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853319/Queso-Rallado-Ilolay-120-Gr-1-843912.jpg?v=638730057692930000",
+   "precio": 6150.0,
+   "unidad": "unidad",
+   "precio_lista": 6150.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/queso-rallado-ilolay-120-gr/p"
   },
   "7792052066006": {
    "nombre": "Queso Rallado Reggianito 100 Grs Cuisine & Co",
@@ -23504,6 +23438,23 @@
    ],
    "link": "https://www.vea.com.ar/salsa-blanca-dos-anclas-en-polvo-40-gr/p"
   },
+  "7622201703080": {
+   "nombre": "Jugo En Polvo Manzana Deliciosa 7 Grs Clight",
+   "marca": "CLIGHT",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/En Polvo/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895188/Jugo-En-Polvo-Clight-Manzana-Deliciosa-7-Gr-1-941107.jpg?v=639033970169970000",
+   "precio": 620.0,
+   "unidad": "unidad",
+   "precio_lista": 620.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza"
+   ],
+   "link": "https://www.vea.com.ar/jugo-en-polvo-manzana-deliciosa-7-grs-clight/p"
+  },
   "7702626219912": {
    "nombre": "Detergente para Lavavajillas en Polvo 1 Kg Finish",
    "marca": "FINISH",
@@ -23537,6 +23488,18 @@
     "Hasta 40% en Limpieza del Hogar"
    ],
    "link": "https://www.vea.com.ar/jabon-en-polvo-limpieza-profunda-baja-espuma-3-kg-ariel/p"
+  },
+  "7622202259852": {
+   "nombre": "Jugo En Polvo Verao Manzana 12 Gr Rinde Dos",
+   "marca": "VERAO",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/En Polvo/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922304/Jugo-En-Polvo-Verao-Manzana-12-Gr-Rinde-Dos-1-1061558.jpg?v=639201693773270000",
+   "precio": 720.0,
+   "unidad": "unidad",
+   "precio_lista": 720.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/jugo-en-polvo-verao-manzana-12-gr-rinde-dos/p"
   },
   "7622201703172": {
    "nombre": "Jugo En Polvo Pomelo Rosado 8 Grs Clight",
@@ -23790,23 +23753,6 @@
     "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
    ],
    "link": "https://www.vea.com.ar/jugo-en-polvo-pomelada-hibiscus-8-grs-clight/p"
-  },
-  "7622201682026": {
-   "nombre": "Jugo en Polvo Sabor Limonada Rosa 8 Grs Clight",
-   "marca": "CLIGHT",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Jugos/En Polvo/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895176/Jugo-En-Polvo-Clight-Limonada-Rosa-8-Gr-1-883381.jpg?v=639033970121470000",
-   "precio": 620.0,
-   "unidad": "unidad",
-   "precio_lista": 620.0,
-   "ofertas": [
-    "Hasta 3x2 en Bebidas",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza",
-    "¡Refrescate a tu manera! Hasta 50% en Clight seleccionados"
-   ],
-   "link": "https://www.vea.com.ar/jugo-en-polvo-limonada-rosa-8-grs-clight/p"
   },
   "7790490998101": {
    "nombre": "Edulcorante en polvo x 200 Un 160 Grs Hileret",
@@ -28484,20 +28430,6 @@
    ],
    "link": "https://www.vea.com.ar/yerba-mate-hierbas-serranas-cbse-1-kg/p"
   },
-  "7790387014624": {
-   "nombre": "Yerba Mate Suave con Palo 500 Grs Union",
-   "marca": "UNION",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Yerbas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/625718/Yerba-Mate-Union-4flex-1-2kg-1-853196.jpg?v=637524120692170000",
-   "precio": 3190.0,
-   "unidad": "unidad",
-   "precio_lista": 3190.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/yerba-mate-4flex-500-grs-union/p"
-  },
   "7790387013498": {
    "nombre": "Yerba Mate Sin Palo 4flex 1 Kg Taragui",
    "marca": "TARAGUI",
@@ -31879,21 +31811,6 @@
    ],
    "link": "https://www.vea.com.ar/chocolate-georgalos-sin-azucar-70-gr/p"
   },
-  "7790895006951": {
-   "nombre": "Gaseosa Crush Sin Azúcar Naranja 2.25 L",
-   "marca": "CRUSH",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Gaseosas/Naranja/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/881744/Gaseosa-Crush-Sin-Az-car-Naranja-2-25-L-1-245812.jpg?v=638919058082830000",
-   "precio": 2690.0,
-   "unidad": "unidad",
-   "precio_lista": 2690.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/gaseosa-crush-sin-azucar-naranja-2-25-l/p"
-  },
   "7792900990637": {
    "nombre": "Azúcar Fantasia Negra X 300 Gr Dos Anclas",
    "marca": "DOS ANCLAS",
@@ -32197,23 +32114,6 @@
    ],
    "link": "https://www.vea.com.ar/chicle-top-line-7-atomic-strong-14-7-gr/p"
   },
-  "7790895012310": {
-   "nombre": "Gaseosa Zero Naranja 1,75 Lts Fanta",
-   "marca": "FANTA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Gaseosas/Naranja/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/879949/Gaseosa-Zero-Naranja-1-75-Lts-Fanta-GASEOSA-FANTA-ZERO-NARANJA-1-75-ML-1-766722.jpg?v=638907069867770000",
-   "precio": 5590.0,
-   "unidad": "unidad",
-   "precio_lista": 5590.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Aguas, Jugos y Gaseosas",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/gaseosa-zero-naranja-1-75-lts-fanta/p"
-  },
   "7793046007753": {
    "nombre": "Mermelada Light Cormillot Damasco 390 Gr",
    "marca": "CORMILLOT",
@@ -32304,6 +32204,22 @@
     "Hasta 3x2 en Almacén y Bebidas"
    ],
    "link": "https://www.vea.com.ar/alimento-soja-jugo-de-frutas-tropicales-1-lts-ades/p"
+  },
+  "7790895643743": {
+   "nombre": "Alimento Soja + Jugo De Manzana 200 Ml Ades",
+   "marca": "ADES",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Jugos/Listos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/880954/Alimento-Soja-Jugo-de-Manzana-200-Ml-Ades-Alimento-Soja-Jugo-De-Manzana-200-Ml-Ades-1-17846.jpg?v=638913010907700000",
+   "precio": 1490.0,
+   "unidad": "unidad",
+   "precio_lista": 1490.0,
+   "ofertas": [
+    "Hasta 2do al 50% en Bebidas Sin Alcohol",
+    "Hasta 50% de descuento en la segunda unidad",
+    "Hasta 50% de descuento en la segunda unidad de gas"
+   ],
+   "link": "https://www.vea.com.ar/alimento-soja-jugo-de-manzana-200-ml-ades/p"
   },
   "7794940000833": {
    "nombre": "Edulcorante Sweet 200 Ml Hileret",
@@ -33937,6 +33853,117 @@
    ],
    "link": "https://www.vea.com.ar/fideos-dedalito-matarazzo-x500-gr-2/p"
   },
+  "7790070336026": {
+   "nombre": "Fideos Guiser Lucchetti Tirabuzon 500gr",
+   "marca": "LUCCHETTI",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929085/7790070336026.jpg?v=639252639870330000",
+   "precio": 1890.0,
+   "unidad": "unidad",
+   "precio_lista": 1890.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/fideos-guiser-lucchetti-tirabuzon-500gr/p"
+  },
+  "7790070335678": {
+   "nombre": "Fideos Coditos 500 Grs Terrabusi",
+   "marca": "TERRABUSI",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929079/7790070335678.jpg?v=639252636405470000",
+   "precio": 1390.0,
+   "unidad": "unidad",
+   "precio_lista": 1390.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/fideos-terrabusi-coditos-x500g-2/p"
+  },
+  "7790070317698": {
+   "nombre": "Fideos Spaghetti Favorita X500 Gr",
+   "marca": "FAVORITA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/592346/Fideos-Spaghetti-Favorita-500-Gr-1-27619.jpg?v=637296884071570000",
+   "precio": 1190.0,
+   "unidad": "unidad",
+   "precio_lista": 1190.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/fideos-spaghetti-favorita-x500-gr-2/p"
+  },
+  "7790070335982": {
+   "nombre": "Fideos Matarazzo Tirabuzón X500g",
+   "marca": "MATARAZZO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/932970/11462561002.jpg?v=639264730591070000",
+   "precio": 4990.0,
+   "unidad": "unidad",
+   "precio_lista": 4990.0,
+   "ofertas": [
+    "Hasta 2do al 50% en Fideos y Salsas",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/fideos-matarazzo-tirabuzon-x500g-2/p"
+  },
+  "7790070317674": {
+   "nombre": "Fideos Tallarín Favorita X500 Gr",
+   "marca": "FAVORITA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/592345/Fideos-Tallarines-Favorita-500-Gr-1-27613.jpg?v=637296884069500000",
+   "precio": 1190.0,
+   "unidad": "unidad",
+   "precio_lista": 1190.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/fideos-tallarin-favorita-x500-gr/p"
+  },
+  "8006680040291": {
+   "nombre": "Fideos Fusilli Delverde X500 Gr",
+   "marca": "DELVERDE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/592330/Fideos-Fusilli-Delverde-500-Gr-1-18427.jpg?v=637296884026030000",
+   "precio": 7290.0,
+   "unidad": "unidad",
+   "precio_lista": 7290.0,
+   "ofertas": [
+    "Hasta 2do al 50% en Fideos y Salsas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
+    "Hasta 40% en Fideos y Salsas"
+   ],
+   "link": "https://www.vea.com.ar/fideos-fusilli-delverde-x500-gr-2/p"
+  },
+  "7790230033031": {
+   "nombre": "Fideos Moño Matarazzo 500 Gr",
+   "marca": "MATARAZZO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929072/7790230033031.jpg?v=639252634940930000",
+   "precio": 3790.0,
+   "unidad": "unidad",
+   "precio_lista": 3790.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/fideos-mono-matarazzo-500-gr-2/p"
+  },
   "7790070336637": {
    "nombre": "Fideos Rina Rigatti Ce 500g",
    "marca": "RINA",
@@ -34139,117 +34166,6 @@
    ],
    "link": "https://www.vea.com.ar/fideos-guiser-lucchetti-dedalitos-500gr/p"
   },
-  "7790070336026": {
-   "nombre": "Fideos Guiser Lucchetti Tirabuzon 500gr",
-   "marca": "LUCCHETTI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929085/7790070336026.jpg?v=639252639870330000",
-   "precio": 1890.0,
-   "unidad": "unidad",
-   "precio_lista": 1890.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/fideos-guiser-lucchetti-tirabuzon-500gr/p"
-  },
-  "7790070335678": {
-   "nombre": "Fideos Coditos 500 Grs Terrabusi",
-   "marca": "TERRABUSI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929079/7790070335678.jpg?v=639252636405470000",
-   "precio": 1390.0,
-   "unidad": "unidad",
-   "precio_lista": 1390.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/fideos-terrabusi-coditos-x500g-2/p"
-  },
-  "7790070317698": {
-   "nombre": "Fideos Spaghetti Favorita X500 Gr",
-   "marca": "FAVORITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/592346/Fideos-Spaghetti-Favorita-500-Gr-1-27619.jpg?v=637296884071570000",
-   "precio": 1190.0,
-   "unidad": "unidad",
-   "precio_lista": 1190.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/fideos-spaghetti-favorita-x500-gr-2/p"
-  },
-  "7790070335982": {
-   "nombre": "Fideos Matarazzo Tirabuzón X500g",
-   "marca": "MATARAZZO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/932970/11462561002.jpg?v=639264730591070000",
-   "precio": 4990.0,
-   "unidad": "unidad",
-   "precio_lista": 4990.0,
-   "ofertas": [
-    "Hasta 2do al 50% en Fideos y Salsas",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/fideos-matarazzo-tirabuzon-x500g-2/p"
-  },
-  "7790070317674": {
-   "nombre": "Fideos Tallarín Favorita X500 Gr",
-   "marca": "FAVORITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/592345/Fideos-Tallarines-Favorita-500-Gr-1-27613.jpg?v=637296884069500000",
-   "precio": 1190.0,
-   "unidad": "unidad",
-   "precio_lista": 1190.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/fideos-tallarin-favorita-x500-gr/p"
-  },
-  "8006680040291": {
-   "nombre": "Fideos Fusilli Delverde X500 Gr",
-   "marca": "DELVERDE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/592330/Fideos-Fusilli-Delverde-500-Gr-1-18427.jpg?v=637296884026030000",
-   "precio": 7290.0,
-   "unidad": "unidad",
-   "precio_lista": 7290.0,
-   "ofertas": [
-    "Hasta 2do al 50% en Fideos y Salsas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
-    "Hasta 40% en Fideos y Salsas"
-   ],
-   "link": "https://www.vea.com.ar/fideos-fusilli-delverde-x500-gr-2/p"
-  },
-  "7790230033031": {
-   "nombre": "Fideos Moño Matarazzo 500 Gr",
-   "marca": "MATARAZZO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929072/7790230033031.jpg?v=639252634940930000",
-   "precio": 3790.0,
-   "unidad": "unidad",
-   "precio_lista": 3790.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/fideos-mono-matarazzo-500-gr-2/p"
-  },
   "7790070335937": {
    "nombre": "Fideos Matarazzo Tirabuzon 34 Vegetales 500g",
    "marca": "MATARAZZO",
@@ -34351,139 +34267,6 @@
     "Hasta 3x2 en Almacén y Bebidas"
    ],
    "link": "https://www.vea.com.ar/fideos-la-molisana-rigatoni-500-gr-2/p"
-  },
-  "7790070336309": {
-   "nombre": "Fideos Spaghetti N°3 500 Grs Matarazzo",
-   "marca": "MATARAZZO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/932973/11460507016.jpg?v=639264731342330000",
-   "precio": 2190.0,
-   "unidad": "unidad",
-   "precio_lista": 2190.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/fideos-matarazzo-spaghetti-n7-500gr/p"
-  },
-  "7790070335975": {
-   "nombre": "Fideos Spaghettini Integral 500 Grs Matarazzo",
-   "marca": "MATARAZZO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938468/11462518006.jpg?v=639305193350730000",
-   "precio": 2590.0,
-   "unidad": "unidad",
-   "precio_lista": 2590.0,
-   "ofertas": [
-    "Hasta 2do al 50% en Fideos y Salsas",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/fideos-matarazzo-spaghettini-int-x500g-2/p"
-  },
-  "7790070336460": {
-   "nombre": "Fideos Spaghetti N°3 500 Grs Terrabusi",
-   "marca": "TERRABUSI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/798883/Fideos-Terrabusi-Spaghetti-N3-X500g-1-998843.jpg?v=638343636500930000",
-   "precio": 1390.0,
-   "unidad": "unidad",
-   "precio_lista": 1390.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén",
-    "Hasta 3x2 en Almacén y Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/fideos-terrabusi-spaghetti-n3-x500g-2/p"
-  },
-  "7790070320155": {
-   "nombre": "Fideos Soperos Lucchetti Cabello Angel  500gr",
-   "marca": "LUCCHETTI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938465/11461905014.jpg?v=639305192819570000",
-   "precio": 2790.0,
-   "unidad": "unidad",
-   "precio_lista": 2790.0,
-   "ofertas": [
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/fideos-soperos-lucchetti-cabello-angel-500gr/p"
-  },
-  "7790070318374": {
-   "nombre": "Fideos Ave María 500 Grs Lucchetti",
-   "marca": "LUCCHETTI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938464/11461905012.jpg?v=639305192636030000",
-   "precio": 1890.0,
-   "unidad": "unidad",
-   "precio_lista": 1890.0,
-   "ofertas": [
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/fideos-soperos-lucchetti-ave-maria-500gr/p"
-  },
-  "7622300724283": {
-   "nombre": "Fideos Ave Maria Terrabusi X500 Gr",
-   "marca": "TERRABUSI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/601763/Fideos-Ave-Maria-Terrabusi-500-Gr-1-18686.jpg?v=637352619086370000",
-   "precio": 1390.0,
-   "unidad": "unidad",
-   "precio_lista": 1390.0,
-   "ofertas": [
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/fideos-ave-maria-terrabusi-x500-gr-2/p"
-  },
-  "7730114000797": {
-   "nombre": "Fideos Blue Patna Fettuccini X500gr",
-   "marca": "BLUE PATNA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/825747/11460765006.jpg?v=638539694944000000",
-   "precio": 6790.0,
-   "unidad": "unidad",
-   "precio_lista": 6790.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/fideos-blue-patna-fettuccini-x500gr-2/p"
-  },
-  "7730114100046": {
-   "nombre": "Fideos Tirabuzón 500 Gr Blue Patna",
-   "marca": "BLUE PATNA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/825637/11460765004.jpg?v=638538180090800000",
-   "precio": 6790.0,
-   "unidad": "unidad",
-   "precio_lista": 6790.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/fideos-tirabuzon-500-gr-blue-patna/p"
-  },
-  "7730114100015": {
-   "nombre": "Fideos Spaghetti 500 Gr Blue Patna",
-   "marca": "BLUE PATNA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/825744/11460183001.jpg?v=638539692903970000",
-   "precio": 6790.0,
-   "unidad": "unidad",
-   "precio_lista": 6790.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/fideos-spaghetti-500-gr-blue-patna/p"
   },
   "7790070336316": {
    "nombre": "Fideos Tallarín N°11 500 Grs Matarazzo",
@@ -34654,6 +34437,139 @@
    "ofertas": [],
    "link": "https://www.vea.com.ar/fideos-mostachol-500-gr-blue-patna/p"
   },
+  "7790070336309": {
+   "nombre": "Fideos Spaghetti N°3 500 Grs Matarazzo",
+   "marca": "MATARAZZO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/932973/11460507016.jpg?v=639264731342330000",
+   "precio": 2190.0,
+   "unidad": "unidad",
+   "precio_lista": 2190.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/fideos-matarazzo-spaghetti-n7-500gr/p"
+  },
+  "7790070335975": {
+   "nombre": "Fideos Spaghettini Integral 500 Grs Matarazzo",
+   "marca": "MATARAZZO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938468/11462518006.jpg?v=639305193350730000",
+   "precio": 2590.0,
+   "unidad": "unidad",
+   "precio_lista": 2590.0,
+   "ofertas": [
+    "Hasta 2do al 50% en Fideos y Salsas",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/fideos-matarazzo-spaghettini-int-x500g-2/p"
+  },
+  "7790070336460": {
+   "nombre": "Fideos Spaghetti N°3 500 Grs Terrabusi",
+   "marca": "TERRABUSI",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/798883/Fideos-Terrabusi-Spaghetti-N3-X500g-1-998843.jpg?v=638343636500930000",
+   "precio": 1390.0,
+   "unidad": "unidad",
+   "precio_lista": 1390.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén",
+    "Hasta 3x2 en Almacén y Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/fideos-terrabusi-spaghetti-n3-x500g-2/p"
+  },
+  "7790070320155": {
+   "nombre": "Fideos Soperos Lucchetti Cabello Angel  500gr",
+   "marca": "LUCCHETTI",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938465/11461905014.jpg?v=639305192819570000",
+   "precio": 2790.0,
+   "unidad": "unidad",
+   "precio_lista": 2790.0,
+   "ofertas": [
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/fideos-soperos-lucchetti-cabello-angel-500gr/p"
+  },
+  "7790070318374": {
+   "nombre": "Fideos Ave María 500 Grs Lucchetti",
+   "marca": "LUCCHETTI",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938464/11461905012.jpg?v=639305192636030000",
+   "precio": 1890.0,
+   "unidad": "unidad",
+   "precio_lista": 1890.0,
+   "ofertas": [
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/fideos-soperos-lucchetti-ave-maria-500gr/p"
+  },
+  "7622300724283": {
+   "nombre": "Fideos Ave Maria Terrabusi X500 Gr",
+   "marca": "TERRABUSI",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/601763/Fideos-Ave-Maria-Terrabusi-500-Gr-1-18686.jpg?v=637352619086370000",
+   "precio": 1390.0,
+   "unidad": "unidad",
+   "precio_lista": 1390.0,
+   "ofertas": [
+    "Hasta 35% en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/fideos-ave-maria-terrabusi-x500-gr-2/p"
+  },
+  "7730114000797": {
+   "nombre": "Fideos Blue Patna Fettuccini X500gr",
+   "marca": "BLUE PATNA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/825747/11460765006.jpg?v=638539694944000000",
+   "precio": 6790.0,
+   "unidad": "unidad",
+   "precio_lista": 6790.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/fideos-blue-patna-fettuccini-x500gr-2/p"
+  },
+  "7730114100046": {
+   "nombre": "Fideos Tirabuzón 500 Gr Blue Patna",
+   "marca": "BLUE PATNA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/825637/11460765004.jpg?v=638538180090800000",
+   "precio": 6790.0,
+   "unidad": "unidad",
+   "precio_lista": 6790.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/fideos-tirabuzon-500-gr-blue-patna/p"
+  },
+  "7730114100015": {
+   "nombre": "Fideos Spaghetti 500 Gr Blue Patna",
+   "marca": "BLUE PATNA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/825744/11460183001.jpg?v=638539692903970000",
+   "precio": 6790.0,
+   "unidad": "unidad",
+   "precio_lista": 6790.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/fideos-spaghetti-500-gr-blue-patna/p"
+  },
   "7790070322074": {
    "nombre": "Fideos Tirabuzón Proteína Plus 400 Grs Matarazzo",
    "marca": "MATARAZZO",
@@ -34803,6 +34719,56 @@
    ],
    "link": "https://www.vea.com.ar/cup-noodles-verdura-nissin-x67gr-2/p"
   },
+  "8004690052044": {
+   "nombre": "Fideos La Molisana Penne Rigate 500 Gr",
+   "marca": "LA MOLISANA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/816043/Fideos-La-Molisana-Penne-Rigate-500-Gr-1-402916.jpg?v=638467190666830000",
+   "precio": 5890.0,
+   "unidad": "unidad",
+   "precio_lista": 5890.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 30% en Conservas y Fideos",
+    "Hasta 35% en Almacen",
+    "Hasta 3x2 en Almacén y Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/fideos-la-molisana-penne-rigate-500-gr-2/p"
+  },
+  "8004690616567": {
+   "nombre": "Fideos Radiatori Integrales 500 Grs La Molisana",
+   "marca": "LA MOLISANA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/816057/Fideos-Integrales-La-Molisana-Radiatori-500-Gr-1-402933.jpg?v=638467192524900000",
+   "precio": 5990.0,
+   "unidad": "unidad",
+   "precio_lista": 5990.0,
+   "ofertas": [
+    "Hasta 30% en Conservas y Fideos",
+    "Hasta 35% en Almacen",
+    "Hasta 3x2 en Almacén y Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/fideos-integr-ales-radiatori-500-gr-la-molisana/p"
+  },
+  "7790070320001": {
+   "nombre": "Fideos Nidos Cabello de Ángel 500 Grs Matarazzo",
+   "marca": "MATARAZZO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929076/7790070320001.jpg?v=639252635689000000",
+   "precio": 3490.0,
+   "unidad": "unidad",
+   "precio_lista": 3490.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/fideos-cabello-de-angel-matarazzo-x500-gr-2/p"
+  },
   "7792052999281": {
    "nombre": "Fideos Tirabuzon 500 Grs Cuisine & Co",
    "marca": "Cuisine & CO",
@@ -34901,56 +34867,6 @@
     "Hasta 3x2 en Almacen"
    ],
    "link": "https://www.vea.com.ar/cup-noodles-carne-nissin-x68gr-2/p"
-  },
-  "8004690052044": {
-   "nombre": "Fideos La Molisana Penne Rigate 500 Gr",
-   "marca": "LA MOLISANA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/816043/Fideos-La-Molisana-Penne-Rigate-500-Gr-1-402916.jpg?v=638467190666830000",
-   "precio": 5890.0,
-   "unidad": "unidad",
-   "precio_lista": 5890.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 30% en Conservas y Fideos",
-    "Hasta 35% en Almacen",
-    "Hasta 3x2 en Almacén y Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/fideos-la-molisana-penne-rigate-500-gr-2/p"
-  },
-  "8004690616567": {
-   "nombre": "Fideos Radiatori Integrales 500 Grs La Molisana",
-   "marca": "LA MOLISANA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/816057/Fideos-Integrales-La-Molisana-Radiatori-500-Gr-1-402933.jpg?v=638467192524900000",
-   "precio": 5990.0,
-   "unidad": "unidad",
-   "precio_lista": 5990.0,
-   "ofertas": [
-    "Hasta 30% en Conservas y Fideos",
-    "Hasta 35% en Almacen",
-    "Hasta 3x2 en Almacén y Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/fideos-integr-ales-radiatori-500-gr-la-molisana/p"
-  },
-  "7790070320001": {
-   "nombre": "Fideos Nidos Cabello de Ángel 500 Grs Matarazzo",
-   "marca": "MATARAZZO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Guiseras/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929076/7790070320001.jpg?v=639252635689000000",
-   "precio": 3490.0,
-   "unidad": "unidad",
-   "precio_lista": 3490.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/fideos-cabello-de-angel-matarazzo-x500-gr-2/p"
   },
   "7790070336576": {
    "nombre": "Fideos Tallarín al Huevo 500 Grs Don Vicente",
@@ -35065,39 +34981,6 @@
    ],
    "link": "https://www.vea.com.ar/cup-noodles-cheddar-nissin-69-gr-2/p"
   },
-  "7790070336552": {
-   "nombre": "Fideos Caserito al Huevo 500 Grs Don Vicente",
-   "marca": "DON VICENTE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923577/7790070336552.jpg?v=639219706163400000",
-   "precio": 4190.0,
-   "unidad": "unidad",
-   "precio_lista": 4190.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/fideos-don-vicente-caserito-x500g-2/p"
-  },
-  "7790070106230": {
-   "nombre": "Fideos Al Huevo Don Felipe Nido Spaghetti 500g",
-   "marca": "DON FELIPE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922066/Fideos-Al-Huevo-Don-Felipe-Nido-Spaghetti-500g-1-1060505.jpg?v=639198345936400000",
-   "precio": 2790.0,
-   "unidad": "unidad",
-   "precio_lista": 2790.0,
-   "ofertas": [
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén",
-    "Hasta 3x2 en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/fideos-al-huevo-don-felipe-nido-spaghetti-500g/p"
-  },
   "7790070336545": {
    "nombre": "Fideos Fettuccini al Huevo 500 Grs Don Vicente",
    "marca": "DON VICENTE",
@@ -35158,6 +35041,39 @@
     "Hasta 35% en Almacén"
    ],
    "link": "https://www.vea.com.ar/fideos-spagheti-huevo-x-500-gr-lucchetti/p"
+  },
+  "7790070336552": {
+   "nombre": "Fideos Caserito al Huevo 500 Grs Don Vicente",
+   "marca": "DON VICENTE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923577/7790070336552.jpg?v=639219706163400000",
+   "precio": 4190.0,
+   "unidad": "unidad",
+   "precio_lista": 4190.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/fideos-don-vicente-caserito-x500g-2/p"
+  },
+  "7790070106230": {
+   "nombre": "Fideos Al Huevo Don Felipe Nido Spaghetti 500g",
+   "marca": "DON FELIPE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas y Salsas/Pastas Secas Largas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922066/Fideos-Al-Huevo-Don-Felipe-Nido-Spaghetti-500g-1-1060505.jpg?v=639198345936400000",
+   "precio": 2790.0,
+   "unidad": "unidad",
+   "precio_lista": 2790.0,
+   "ofertas": [
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén",
+    "Hasta 3x2 en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/fideos-al-huevo-don-felipe-nido-spaghetti-500g/p"
   },
   "8004690612002": {
    "nombre": "Fideos Integr Ales Penne Rigate 500 Gr La Molisana",
@@ -44403,6 +44319,23 @@
    "ofertas": [],
    "link": "https://www.vea.com.ar/mermelada-fornero-420g-damasco-pte-azul/p"
   },
+  "7793360131431": {
+   "nombre": "Mermelada Sabor Naranja 454 Grs La Campagnola",
+   "marca": "LA CAMPAGNOLA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Mermeladas y Jaleas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/659650/Mermelada-La-Campagnola-Naranja-X454g-1-876683.jpg?v=637650155637900000",
+   "precio": 3990.0,
+   "unidad": "unidad",
+   "precio_lista": 3990.0,
+   "ofertas": [
+    "Hasta 25% en Comestibles Seleccionado",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/mermelada-la-campagnola-naranja-454gr/p"
+  },
   "7798088960264": {
    "nombre": "Mermelada De Frutos Rojos 420 Gr El Brocal",
    "marca": "EL BROCAL",
@@ -48961,23 +48894,6 @@
    ],
    "link": "https://www.vea.com.ar/bizcochuelo-coco-exquisita-x-540-gr/p"
   },
-  "7790070432988": {
-   "nombre": "Bizcochuelo Familiar Sabor Naranja 540 Grs Exquisita",
-   "marca": "EXQUISITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Para Preparar/Bizcochuelos, Brownies y Tortas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929120/7790070432988.jpg?v=639252649722270000",
-   "precio": 4190.0,
-   "unidad": "unidad",
-   "precio_lista": 4190.0,
-   "ofertas": [
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén",
-    "Hasta 3x2 en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/bizcochuelo-exquisita-naranja-fort-x540g/p"
-  },
   "7792180139627": {
    "nombre": "Bizcochuelo Sabor Chocolate 540 Grs Mama Cocina",
    "marca": "MAMA COCINA",
@@ -49603,6 +49519,18 @@
    ],
    "link": "https://www.vea.com.ar/gaseosa-secco-pomelo-2-25-lt/p"
   },
+  "7792758012239": {
+   "nombre": "Gaseosa Sabor Naranja 2,25 Lts Secco",
+   "marca": "SECCO",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Gaseosas/Naranja/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/562253/Gaseosa-Naranja-Secco-Botella-Pet-225-L-1-841196.jpg?v=637117604255570000",
+   "precio": 2590.0,
+   "unidad": "unidad",
+   "precio_lista": 2590.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/gaseosa-secco-naranja-2-25-lt/p"
+  },
   "7790895648014": {
    "nombre": "Gaseosa Agua Tónica Zero 1.5 Lts Schweppes",
    "marca": "SCHWEPPES",
@@ -50028,23 +49956,6 @@
    ],
    "link": "https://www.vea.com.ar/agua-eco-de-los-andes-con-gas-botella-500mlx1/p"
   },
-  "7799155000852": {
-   "nombre": "Agua Saborizada Villa Del Sur Levite Pomelo Sin Gas 1.5 L",
-   "marca": "Levite",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833853/Agua-Saborizada-Villa-Del-Sur-Levite-Pomelo-Sin-Gas-1-5-L-1-468798.jpg?v=638615902282370000",
-   "precio": 3390.0,
-   "unidad": "unidad",
-   "precio_lista": 3390.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Bebidas",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/agua-saborizada-villa-del-sur-levite-pomelo-sin-gas-1-5-l/p"
-  },
   "7795930002097": {
    "nombre": "Agua Sin Gas Eco De Los Andes 850 Ml",
    "marca": "ECO DE LOS ANDES",
@@ -50061,6 +49972,23 @@
     "Hasta 3x2 en Bebidas"
    ],
    "link": "https://www.vea.com.ar/agua-sin-gas-eco-de-los-andes-850-ml/p"
+  },
+  "7799155000852": {
+   "nombre": "Agua Saborizada Villa Del Sur Levite Pomelo Sin Gas 1.5 L",
+   "marca": "Levite",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Aguas Saborizadas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/833853/Agua-Saborizada-Villa-Del-Sur-Levite-Pomelo-Sin-Gas-1-5-L-1-468798.jpg?v=638615902282370000",
+   "precio": 3390.0,
+   "unidad": "unidad",
+   "precio_lista": 3390.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2do al 80% en Bebidas",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/agua-saborizada-villa-del-sur-levite-pomelo-sin-gas-1-5-l/p"
   },
   "7790315058201": {
    "nombre": "Agua Villavicencio Pet Sin Gas 750 Ml",
@@ -50945,23 +50873,6 @@
    ],
    "link": "https://www.vea.com.ar/cerveza-michelob-ultra-sin-gluten-473-ml/p"
   },
-  "7792798014163": {
-   "nombre": "Cerveza Andes Origen Rubia 710 Cc 4 U",
-   "marca": "ANDES",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890559/Cerveza-Andes-Origen-Rubia-710-Cc-4-U-1-1000360.jpg?v=638987206298270000",
-   "precio": 19690.0,
-   "unidad": "unidad",
-   "precio_lista": 19690.0,
-   "ofertas": [
-    "Hasta 25% off en Andes Origen seleccionados",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 70% en Cervezas y Snacks",
-    "Hasta 2do al 80% en Cervezas y Snacks"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-andes-origen-rubia-710-cc-4-u/p"
-  },
   "7792798014873": {
    "nombre": "cerveza CORONA Cero 330cc - PO-330-cc. - (Sin Atributo)",
    "marca": "CORONA",
@@ -51472,6 +51383,90 @@
    ],
    "link": "https://www.vea.com.ar/cerveza-andes-origen-rubia-1lt/p"
   },
+  "7793147573546": {
+   "nombre": "Cerveza Lager 473 Cc Amstel",
+   "marca": "AMSTEL",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/831379/12440520009.jpg?v=638599352913000000",
+   "precio": 2990.0,
+   "unidad": "unidad",
+   "precio_lista": 2990.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2x1 en Cervezas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/cerveza-amstel-lager-473-cc/p"
+  },
+  "7795742084540": {
+   "nombre": "Cerveza Brahma Chopp Lata 354mlx1",
+   "marca": "BRAHMA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Nacionales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890512/Cerveza-Brahma-Chopp-Lata-354mlx1-1-247926.jpg?v=638987206096100000",
+   "precio": 2190.0,
+   "unidad": "unidad",
+   "precio_lista": 2190.0,
+   "ofertas": [
+    "4x2 en Bebidas",
+    "Hasta 2do al 80% en Bebidas",
+    "Hasta 2x1 en Cervezas",
+    "Hasta 3x2 en Almacén y Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/cerveza-brahma-chopp-lata-354mlx1/p"
+  },
+  "7793147574307": {
+   "nombre": "Cerveza Stones Rubia Maracuya 473ml",
+   "marca": "SIN MARCA.",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Nacionales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/934104/12440199001-1.jpg?v=639280942752330000",
+   "precio": 3190.0,
+   "unidad": "unidad",
+   "precio_lista": 3190.0,
+   "ofertas": [
+    "Hasta 2x1 en Cervezas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/cerveza-stones-rubia-maracuya-473ml/p"
+  },
+  "7807910033264": {
+   "nombre": "Cerveza Landvik Lager 330 Ml",
+   "marca": "LANDVIK",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/656018/Cerveza-Lager-4-5landvik-330ml-1-851751.jpg?v=637619157253100000",
+   "precio": 1490.0,
+   "unidad": "unidad",
+   "precio_lista": 1490.0,
+   "ofertas": [
+    "35% en Marca Propia",
+    "4x2 en Bebidas",
+    "Hasta 2do al 80% en Bebidas",
+    "Hasta 4x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/cerveza-landvik-lager-330-ml/p"
+  },
+  "7792798013395": {
+   "nombre": "Cerveza Quilmes Ipa 473cc Sixpack",
+   "marca": "QUILMES",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890547/Cerveza-Quilmes-Ipa-473cc-Sixpack-1-958233.jpg?v=638987206232470000",
+   "precio": 16790.0,
+   "unidad": "unidad",
+   "precio_lista": 16790.0,
+   "ofertas": [
+    "4x2 en Bebidas",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2x1 en Cervezas",
+    "Hasta 3x2 en Almacén y Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/cerveza-quilmes-ipa-473cc-sixpack/p"
+  },
   "7793147570330": {
    "nombre": "Cerveza Ipa 1 Lts Imperial",
    "marca": "IMPERIAL",
@@ -51600,175 +51595,6 @@
     "Hasta 2do al 80% en Bebidas"
    ],
    "link": "https://www.vea.com.ar/cerveza-bierhaus-chalalager-473-ml-2/p"
-  },
-  "7793147570606": {
-   "nombre": "Cerveza Rubia 710 Cc Schneider",
-   "marca": "SCHNEIDER",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/883177/Cerveza-Schneider-Lager-Rubia-710cc-1-417654.jpg?v=638931153879230000",
-   "precio": 3890.0,
-   "unidad": "unidad",
-   "precio_lista": 3890.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas",
-    "V_T:008,944,114_3x980_3 x $980 en Cervezas"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-rubia-710-ml-schneider/p"
-  },
-  "7792798013357": {
-   "nombre": "Cerveza Rubia 710 Cc Budweiser",
-   "marca": "BUDWEISER",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890550/Cerveza-Budweiser-Rubia-710-Ml-1-985806.jpg?v=638987206249900000",
-   "precio": 4390.0,
-   "unidad": "unidad",
-   "precio_lista": 4390.0,
-   "ofertas": [
-    "4x2 en Bebidas",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 70% en Cervezas y Snacks",
-    "Hasta 35% en Vinos y Cervezas"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-budweiser-rubia-710-ml-2/p"
-  },
-  "7802100003270": {
-   "nombre": "Cerveza 0.0 330 Ml Heineken",
-   "marca": "HEINEKEN",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Sin Alcohol/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/774493/Cerveza-Heineken-Cero-330cc-1-947634.jpg?v=638150854109100000",
-   "precio": 3790.0,
-   "unidad": "unidad",
-   "precio_lista": 3790.0,
-   "ofertas": [
-    "4x2 en Bebidas",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2x1 en Cervezas",
-    "Hasta 3x2 en Almacén y Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-heineken-cero-330-ml/p"
-  },
-  "7793147570866": {
-   "nombre": "Cerveza Pilsner 473 Cc Grolsch",
-   "marca": "GROLSCH",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/917413/12440749019.jpg?v=639160854330630000",
-   "precio": 4290.0,
-   "unidad": "unidad",
-   "precio_lista": 4290.0,
-   "ofertas": [
-    "4x2 en Bebidas",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Bebidas",
-    "Hasta 2x1 en Cervezas"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-grolsch-pilsner-473cc/p"
-  },
-  "7792798014705": {
-   "nombre": "Cerveza Rubia 473 Cc Corona",
-   "marca": "CORONA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890566/Cerveza-Corona-Rubia-473cc-1-1018787.jpg?v=638987206328870000",
-   "precio": 4990.0,
-   "unidad": "unidad",
-   "precio_lista": 4990.0,
-   "ofertas": [
-    "Hasta 2x1 en Cervezas",
-    "Hasta 35% off en Corona 0.0 seleccionada",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-corona-rubia-473cc-3/p"
-  },
-  "7793147573546": {
-   "nombre": "Cerveza Lager 473 Cc Amstel",
-   "marca": "AMSTEL",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/831379/12440520009.jpg?v=638599352913000000",
-   "precio": 2990.0,
-   "unidad": "unidad",
-   "precio_lista": 2990.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2x1 en Cervezas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-amstel-lager-473-cc/p"
-  },
-  "7795742084540": {
-   "nombre": "Cerveza Brahma Chopp Lata 354mlx1",
-   "marca": "BRAHMA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Nacionales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890512/Cerveza-Brahma-Chopp-Lata-354mlx1-1-247926.jpg?v=638987206096100000",
-   "precio": 2190.0,
-   "unidad": "unidad",
-   "precio_lista": 2190.0,
-   "ofertas": [
-    "4x2 en Bebidas",
-    "Hasta 2do al 80% en Bebidas",
-    "Hasta 2x1 en Cervezas",
-    "Hasta 3x2 en Almacén y Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-brahma-chopp-lata-354mlx1/p"
-  },
-  "7793147574307": {
-   "nombre": "Cerveza Stones Rubia Maracuya 473ml",
-   "marca": "SIN MARCA.",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Nacionales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/934104/12440199001-1.jpg?v=639280942752330000",
-   "precio": 3190.0,
-   "unidad": "unidad",
-   "precio_lista": 3190.0,
-   "ofertas": [
-    "Hasta 2x1 en Cervezas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-stones-rubia-maracuya-473ml/p"
-  },
-  "7807910033264": {
-   "nombre": "Cerveza Landvik Lager 330 Ml",
-   "marca": "LANDVIK",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/656018/Cerveza-Lager-4-5landvik-330ml-1-851751.jpg?v=637619157253100000",
-   "precio": 1490.0,
-   "unidad": "unidad",
-   "precio_lista": 1490.0,
-   "ofertas": [
-    "35% en Marca Propia",
-    "4x2 en Bebidas",
-    "Hasta 2do al 80% en Bebidas",
-    "Hasta 4x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-landvik-lager-330-ml/p"
-  },
-  "7792798013395": {
-   "nombre": "Cerveza Quilmes Ipa 473cc Sixpack",
-   "marca": "QUILMES",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890547/Cerveza-Quilmes-Ipa-473cc-Sixpack-1-958233.jpg?v=638987206232470000",
-   "precio": 16790.0,
-   "unidad": "unidad",
-   "precio_lista": 16790.0,
-   "ofertas": [
-    "4x2 en Bebidas",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2x1 en Cervezas",
-    "Hasta 3x2 en Almacén y Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-quilmes-ipa-473cc-sixpack/p"
   },
   "7793147574093": {
    "nombre": "Cerveza Cero X 473 Cc Heineken",
@@ -51934,103 +51760,6 @@
    ],
    "link": "https://www.vea.com.ar/cerveza-salta-cautiva-rubia-1lt-ret/p"
   },
-  "7792798010608": {
-   "nombre": "Cerveza Negra 269 Cc Stella Artois",
-   "marca": "STELLA ARTOIS",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/924863/Cerveza-Stella-Artois-Noire-269cc-1-877851.jpg?v=639229224890900000",
-   "precio": 1050.0,
-   "unidad": "unidad",
-   "precio_lista": 1050.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/cerveza-stella-artois-noire-269cc/p"
-  },
-  "7792798002122": {
-   "nombre": "Cerveza Roja 1l Retornable Andes Origen",
-   "marca": "ANDES",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890514/Cerveza-Roja-1l-Retornable-Andes-Origen-1-255757.jpg?v=638987206102770000",
-   "precio": 6290.0,
-   "unidad": "unidad",
-   "precio_lista": 6290.0,
-   "ofertas": [
-    "2X1 en cervezas seleccionadas",
-    "3x2 en cervezas seleccionadas Andes Origen",
-    "4x2 en Bebidas",
-    "Hasta 25% off en Andes Origen seleccionados"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-roja-1l-retornable-andes-origen/p"
-  },
-  "7792798010615": {
-   "nombre": "Cerveza Rubia 473 Cc Stella Artois",
-   "marca": "STELLA ARTOIS",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890507/Cerveza-Stella-Artois-Rubia-473-Ml-1-38031.jpg?v=638987206078500000",
-   "precio": 4390.0,
-   "unidad": "unidad",
-   "precio_lista": 4390.0,
-   "ofertas": [
-    "35% en Quesos La Suerte y Cervezas Stella Artois",
-    "4x2 en Bebidas",
-    "Hasta 2do al 80% en Bebidas",
-    "Hasta 30% off en productos seleccionados"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-stella-artois-rubia-473-ml/p"
-  },
-  "7792798015696": {
-   "nombre": "Cerveza Michelob Rubia 710 Ml Fourpack",
-   "marca": "MICHELOB",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Nacionales/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/933439/Cerveza-Michelob-Rubia-710-Ml-Fourpack-1-1066032.jpg?v=639270921854370000",
-   "precio": 18190.0,
-   "unidad": "unidad",
-   "precio_lista": 18190.0,
-   "ofertas": [
-    "Hasta 2x1 en Cervezas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 3x2 en Bebidas",
-    "Hasta 40% en Cervezas y Vinos"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-michelob-rubia-710-ml-fourpack/p"
-  },
-  "7792798002726": {
-   "nombre": "Cerveza Ipa Andina 473 Cc Andes",
-   "marca": "ANDES",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890528/Cerveza-Andes-Origen-Ipa-473-Ml-1-501063.jpg?v=639165435916030000",
-   "precio": 3690.0,
-   "unidad": "unidad",
-   "precio_lista": 3690.0,
-   "ofertas": [
-    "2X1 en cervezas seleccionadas",
-    "3x2 en cervezas seleccionadas Andes Origen",
-    "Hasta 25% off en Andes Origen seleccionados",
-    "Hasta 2do al 70% en Cervezas y Snacks"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-andes-origen-ipa-473-ml/p"
-  },
-  "7792798014156": {
-   "nombre": "Cerveza Andes Origen Rubia 710 Ml",
-   "marca": "ANDES",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890556/Cerveza-Andes-Origen-Rubia-710-Ml-1-997605.jpg?v=638987206283470000",
-   "precio": 4890.0,
-   "unidad": "unidad",
-   "precio_lista": 4890.0,
-   "ofertas": [
-    "2X1 en cervezas seleccionadas",
-    "3x2 en cervezas seleccionadas Andes Origen",
-    "Hasta 25% off en Andes Origen seleccionados",
-    "Hasta 2do al 70% en Cervezas y Snacks"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-andes-origen-rubia-710-ml/p"
-  },
   "7792798010721": {
    "nombre": "Cerveza Stella Artois Rubia 710 Ml",
    "marca": "STELLA ARTOIS",
@@ -52195,6 +51924,86 @@
    ],
    "link": "https://www.vea.com.ar/cerveza-salta-cautiva-rubia-473cc-6un/p"
   },
+  "7792798010608": {
+   "nombre": "Cerveza Negra 269 Cc Stella Artois",
+   "marca": "STELLA ARTOIS",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/924863/Cerveza-Stella-Artois-Noire-269cc-1-877851.jpg?v=639229224890900000",
+   "precio": 1050.0,
+   "unidad": "unidad",
+   "precio_lista": 1050.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/cerveza-stella-artois-noire-269cc/p"
+  },
+  "7792798002122": {
+   "nombre": "Cerveza Roja 1l Retornable Andes Origen",
+   "marca": "ANDES",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890514/Cerveza-Roja-1l-Retornable-Andes-Origen-1-255757.jpg?v=638987206102770000",
+   "precio": 6290.0,
+   "unidad": "unidad",
+   "precio_lista": 6290.0,
+   "ofertas": [
+    "2X1 en cervezas seleccionadas",
+    "3x2 en cervezas seleccionadas Andes Origen",
+    "4x2 en Bebidas",
+    "Hasta 25% off en Andes Origen seleccionados"
+   ],
+   "link": "https://www.vea.com.ar/cerveza-roja-1l-retornable-andes-origen/p"
+  },
+  "7792798010615": {
+   "nombre": "Cerveza Rubia 473 Cc Stella Artois",
+   "marca": "STELLA ARTOIS",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890507/Cerveza-Stella-Artois-Rubia-473-Ml-1-38031.jpg?v=638987206078500000",
+   "precio": 4390.0,
+   "unidad": "unidad",
+   "precio_lista": 4390.0,
+   "ofertas": [
+    "35% en Quesos La Suerte y Cervezas Stella Artois",
+    "4x2 en Bebidas",
+    "Hasta 2do al 80% en Bebidas",
+    "Hasta 30% off en productos seleccionados"
+   ],
+   "link": "https://www.vea.com.ar/cerveza-stella-artois-rubia-473-ml/p"
+  },
+  "7792798015696": {
+   "nombre": "Cerveza Michelob Rubia 710 Ml Fourpack",
+   "marca": "MICHELOB",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Nacionales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/933439/Cerveza-Michelob-Rubia-710-Ml-Fourpack-1-1066032.jpg?v=639270921854370000",
+   "precio": 18190.0,
+   "unidad": "unidad",
+   "precio_lista": 18190.0,
+   "ofertas": [
+    "Hasta 2x1 en Cervezas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas",
+    "Hasta 40% en Cervezas y Vinos"
+   ],
+   "link": "https://www.vea.com.ar/cerveza-michelob-rubia-710-ml-fourpack/p"
+  },
+  "7792798002726": {
+   "nombre": "Cerveza Ipa Andina 473 Cc Andes",
+   "marca": "ANDES",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890528/Cerveza-Andes-Origen-Ipa-473-Ml-1-501063.jpg?v=639165435916030000",
+   "precio": 3690.0,
+   "unidad": "unidad",
+   "precio_lista": 3690.0,
+   "ofertas": [
+    "2X1 en cervezas seleccionadas",
+    "3x2 en cervezas seleccionadas Andes Origen",
+    "Hasta 25% off en Andes Origen seleccionados",
+    "Hasta 2do al 70% en Cervezas y Snacks"
+   ],
+   "link": "https://www.vea.com.ar/cerveza-andes-origen-ipa-473-ml/p"
+  },
   "7793147571863": {
    "nombre": "Cerveza Heineken Premium 473 Ml Six Pack",
    "marca": "HEINEKEN",
@@ -52245,6 +52054,22 @@
     "Hasta 40% en Cervezas y Vinos"
    ],
    "link": "https://www.vea.com.ar/cerveza-ultra-rubia-275cc-six-pack-michelob/p"
+  },
+  "7792798015405": {
+   "nombre": "Cerveza Stella Artois Pure Gold 473cc Sixpack",
+   "marca": "STELLA ARTOIS",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Nacionales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/917616/Cerveza-Stella-Artois-Pure-Gold-473cc-Sixpack-1-1059123.jpg?v=639162057801700000",
+   "precio": 26390.0,
+   "unidad": "unidad",
+   "precio_lista": 26390.0,
+   "ofertas": [
+    "Hasta 2x1 en Cervezas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/cerveza-stella-artois-pure-gold-473cc-sixpack/p"
   },
   "7790240042108": {
    "nombre": "Vino Alma Mora Malbec 750cc",
@@ -53057,6 +52882,244 @@
    ],
    "link": "https://www.vea.com.ar/vino-cafayate-reserve-malbec-750cc/p"
   },
+  "7790717152002": {
+   "nombre": "Vino Novecento Malbec Botella 750mlx1",
+   "marca": "NOVECENTO",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/764708/Vino-Tinto-Novecento-Malbec-750-Cc-1-17752.jpg?v=638091453667400000",
+   "precio": 5690.0,
+   "unidad": "unidad",
+   "precio_lista": 5690.0,
+   "ofertas": [
+    "3x2",
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/vino-novecento-malbec-botella-750mlx1/p"
+  },
+  "7790093521812": {
+   "nombre": "Vino Rose 750 Cc Cafayate",
+   "marca": "CAFAYATE",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Rosados/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/766943/Vino-Cafayate-Rose-750-Ml-1-854230.jpg?v=638108851821300000",
+   "precio": 7290.0,
+   "unidad": "unidad",
+   "precio_lista": 7290.0,
+   "ofertas": [
+    "3x2",
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "Hasta 3x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/vino-cafayate-rose-750cc/p"
+  },
+  "7797942007244": {
+   "nombre": "Vino Putruele Malbec Estate 750cc",
+   "marca": "SANTA ERCILIA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922558/Vino-Putruele-Malbec-Estate-750cc-1-989491.jpg?v=639203529928330000",
+   "precio": 7190.0,
+   "unidad": "unidad",
+   "precio_lista": 7190.0,
+   "ofertas": [
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Bebidas",
+    "4x2 en Vinos"
+   ],
+   "link": "https://www.vea.com.ar/vino-putruele-malbec-estate-750cc-3/p"
+  },
+  "7798359120205": {
+   "nombre": "Vino Ojo De Buen Cubero Malbec",
+   "marca": "OJO DE BUEN CUBERO",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/791193/Vino-Ojo-De-Buen-Cubero-Malbec-1-987165.jpg?v=638284233802230000",
+   "precio": 14390.0,
+   "unidad": "unidad",
+   "precio_lista": 14390.0,
+   "ofertas": [
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Bebidas",
+    "4x2 en Vinos",
+    "4x2 en Vinos y Champagnes Seleccionados"
+   ],
+   "link": "https://www.vea.com.ar/vino-ojo-de-buen-cubero-malbec/p"
+  },
+  "7790314079672": {
+   "nombre": "Vino Malbec 750 Ml Dilema",
+   "marca": "SEPTIMA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/921349/Vino-Malbec-750-Ml-Dilema-1-1061300.jpg?v=639194202666930000",
+   "precio": 5390.0,
+   "unidad": "unidad",
+   "precio_lista": 5390.0,
+   "ofertas": [
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Bebidas",
+    "4x2 en Vinos"
+   ],
+   "link": "https://www.vea.com.ar/vino-malbec-750-ml-dilema-2/p"
+  },
+  "7798074865191": {
+   "nombre": "Vino Malbec 750 Cc Killka",
+   "marca": "KILLKA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/789340/Vino-Killka-Malbec-1-985768.jpg?v=638264145966700000",
+   "precio": 10290.0,
+   "unidad": "unidad",
+   "precio_lista": 10290.0,
+   "ofertas": [
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Bebidas",
+    "4x2 en Vinos"
+   ],
+   "link": "https://www.vea.com.ar/vino-malbec-750-cc-killka/p"
+  },
+  "7790070760623": {
+   "nombre": "Vino Benjamin Tardia Blanco 750",
+   "marca": "BENJAMIN NIETO",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Blancos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/786335/Vino-Benjamin-Tardia-Blanco-750-1-971949.jpg?v=638234014175330000",
+   "precio": 6990.0,
+   "unidad": "unidad",
+   "precio_lista": 6990.0,
+   "ofertas": [
+    "35% en Vinos seleccionados",
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/vino-benjamin-tardia-blanco-750/p"
+  },
+  "7790070760821": {
+   "nombre": "Vino Nieto Senetiner Malbec 750ml",
+   "marca": "NIETO & SENETINER",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/783207/Vino-Nieto-Senetiner-Malbec-750ml-1-958375.jpg?v=638206731521700000",
+   "precio": 11990.0,
+   "unidad": "unidad",
+   "precio_lista": 11990.0,
+   "ofertas": [
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Bebidas",
+    "4x2 en Vinos"
+   ],
+   "link": "https://www.vea.com.ar/vino-nieto-senetiner-malbec-750ml/p"
+  },
+  "7790070760760": {
+   "nombre": "Vino Emilia Cabernet Sauvignon 750cc",
+   "marca": "EMILIA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/786351/Vino-Emilia-Cabernet-Sauvignon-750cc-1-971964.jpg?v=638234014229800000",
+   "precio": 9490.0,
+   "unidad": "unidad",
+   "precio_lista": 9490.0,
+   "ofertas": [
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Bebidas",
+    "4x2 en Vinos"
+   ],
+   "link": "https://www.vea.com.ar/vino-emilia-cabernet-sauvignon-750cc/p"
+  },
+  "7791843008935": {
+   "nombre": "Vino Nampe Cabernet Sauvignon 750cc",
+   "marca": "NAMPE",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/624741/Vino-Tinto-Nampe-Cabernet-750-Cc-1-17480.jpg?v=637510296775570000",
+   "precio": 4790.0,
+   "unidad": "unidad",
+   "precio_lista": 4790.0,
+   "ofertas": [
+    "3x2",
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Vinos"
+   ],
+   "link": "https://www.vea.com.ar/vino-nampe-cabernet-sauvignon-750cc/p"
+  },
+  "7790314080142": {
+   "nombre": "Vino Canciller Blend Tinto 1125cc",
+   "marca": "CANCILLER",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/813394/Vino-Canciller-Blend-Tinto-1125cc-3-1-1008797.jpg?v=638441481996270000",
+   "precio": 4290.0,
+   "unidad": "unidad",
+   "precio_lista": 4290.0,
+   "ofertas": [
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Vinos",
+    "Hasta 2do al 70% en Almacén y Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/vino-canciller-blend-tinto-1125cc/p"
+  },
+  "7798108834070": {
+   "nombre": "Vino Callia Suavignon Blanco 750cc",
+   "marca": "CALLIA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Blancos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/939810/12252504002.jpg?v=639319235232600000",
+   "precio": 6290.0,
+   "unidad": "unidad",
+   "precio_lista": 6290.0,
+   "ofertas": [
+    "35% en Marcas Prime",
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Vinos"
+   ],
+   "link": "https://www.vea.com.ar/vino-callia-suavignon-blanco-750cc/p"
+  },
+  "7790070760807": {
+   "nombre": "Vino Nieto Senetiner Chardonnay 750ml",
+   "marca": "NIETO & SENETINER",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Espumantes/Chardonnay IV/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853945/Vino-Nieto-Senetiner-Chardonnay-750ml-1-974635.jpg?v=638733300013400000",
+   "precio": 11890.0,
+   "unidad": "unidad",
+   "precio_lista": 11890.0,
+   "ofertas": [
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Bebidas",
+    "4x2 en Vinos"
+   ],
+   "link": "https://www.vea.com.ar/vino-nieto-senetiner-chardonnay-750ml/p"
+  },
+  "7791843020746": {
+   "nombre": "Vino Conejo Verde Malbec 750",
+   "marca": "GASCON",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922470/Vino-Conejo-Verde-Malbec-750-1-957524.jpg?v=639203421724530000",
+   "precio": 6190.0,
+   "unidad": "unidad",
+   "precio_lista": 6190.0,
+   "ofertas": [
+    "3x2 en Vinos",
+    "3x2 en Vinos y Espumantes",
+    "4x2 en Vinos",
+    "Hasta 3x2 en Almacén y Bebidas"
+   ],
+   "link": "https://www.vea.com.ar/vino-conejo-verde-malbec-750/p"
+  },
   "7790240092011": {
    "nombre": "Vino Trapiche Medalla Malbec 750cc",
    "marca": "TRAPICHE",
@@ -53172,91 +53235,6 @@
     "4x2 en Vinos"
    ],
    "link": "https://www.vea.com.ar/vino-callia-cabernet-sauvignon-750cc/p"
-  },
-  "7790717152002": {
-   "nombre": "Vino Novecento Malbec Botella 750mlx1",
-   "marca": "NOVECENTO",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/764708/Vino-Tinto-Novecento-Malbec-750-Cc-1-17752.jpg?v=638091453667400000",
-   "precio": 5690.0,
-   "unidad": "unidad",
-   "precio_lista": 5690.0,
-   "ofertas": [
-    "3x2",
-    "3x2 en Vinos",
-    "3x2 en Vinos y Espumantes",
-    "4x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/vino-novecento-malbec-botella-750mlx1/p"
-  },
-  "7790093521812": {
-   "nombre": "Vino Rose 750 Cc Cafayate",
-   "marca": "CAFAYATE",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos Rosados/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/766943/Vino-Cafayate-Rose-750-Ml-1-854230.jpg?v=638108851821300000",
-   "precio": 7290.0,
-   "unidad": "unidad",
-   "precio_lista": 7290.0,
-   "ofertas": [
-    "3x2",
-    "3x2 en Vinos",
-    "3x2 en Vinos y Espumantes",
-    "Hasta 3x2 en Bebidas"
-   ],
-   "link": "https://www.vea.com.ar/vino-cafayate-rose-750cc/p"
-  },
-  "7797942007244": {
-   "nombre": "Vino Putruele Malbec Estate 750cc",
-   "marca": "SANTA ERCILIA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922558/Vino-Putruele-Malbec-Estate-750cc-1-989491.jpg?v=639203529928330000",
-   "precio": 7190.0,
-   "unidad": "unidad",
-   "precio_lista": 7190.0,
-   "ofertas": [
-    "3x2 en Vinos",
-    "3x2 en Vinos y Espumantes",
-    "4x2 en Bebidas",
-    "4x2 en Vinos"
-   ],
-   "link": "https://www.vea.com.ar/vino-putruele-malbec-estate-750cc-3/p"
-  },
-  "7798359120205": {
-   "nombre": "Vino Ojo De Buen Cubero Malbec",
-   "marca": "OJO DE BUEN CUBERO",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/791193/Vino-Ojo-De-Buen-Cubero-Malbec-1-987165.jpg?v=638284233802230000",
-   "precio": 14390.0,
-   "unidad": "unidad",
-   "precio_lista": 14390.0,
-   "ofertas": [
-    "3x2 en Vinos y Espumantes",
-    "4x2 en Bebidas",
-    "4x2 en Vinos",
-    "4x2 en Vinos y Champagnes Seleccionados"
-   ],
-   "link": "https://www.vea.com.ar/vino-ojo-de-buen-cubero-malbec/p"
-  },
-  "7790314079672": {
-   "nombre": "Vino Malbec 750 Ml Dilema",
-   "marca": "SEPTIMA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Vinos/Vinos Tintos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/921349/Vino-Malbec-750-Ml-Dilema-1-1061300.jpg?v=639194202666930000",
-   "precio": 5390.0,
-   "unidad": "unidad",
-   "precio_lista": 5390.0,
-   "ofertas": [
-    "3x2 en Vinos",
-    "3x2 en Vinos y Espumantes",
-    "4x2 en Bebidas",
-    "4x2 en Vinos"
-   ],
-   "link": "https://www.vea.com.ar/vino-malbec-750-ml-dilema-2/p"
   },
   "7791843008317": {
    "nombre": "Vino Chablis 1000 Cc Viñas De Balbo",

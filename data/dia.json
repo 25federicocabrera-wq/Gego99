@@ -1,7 +1,7 @@
 {
  "super": "Día",
  "fuente": "https://diaonline.supermercadosdia.com.ar",
- "actualizado": "18/12/2026 14:35",
+ "actualizado": "18/12/2026 14:50",
  "productos": {
   "2490094000000": {
    "nombre": "Papa Negra x Kg.",
@@ -14140,20 +14140,6 @@
    ],
    "link": "https://diaonline.supermercadosdia.com.ar/palitos-salados-sabor-quesp-pep-x-84-gr-46579/p"
   },
-  "8480017151605": {
-   "nombre": "Tostadas de Arroz DIA 150 Gr.",
-   "marca": "DIA",
-   "rubro": "Almacén",
-   "categoria": "/Desayuno y Merienda/Galletitas/Galletas de arroz/",
-   "foto": "https://ardiaprod.vteximg.com.br/arquivos/ids/347987/Tostadas-de-Arroz-DIA-150-Gr-_1.jpg?v=638787806502130000",
-   "precio": 2050.0,
-   "unidad": "unidad",
-   "precio_lista": 2050.0,
-   "ofertas": [
-    "HS 2do 50 Galletitas y Tostadas"
-   ],
-   "link": "https://diaonline.supermercadosdia.com.ar/tostadas-de-arroz-dia-150-gr-207403/p"
-  },
   "8480017179562": {
    "nombre": "Tostadas de Mesa Dia 200 Gr.",
    "marca": "DIA",
@@ -14168,6 +14154,20 @@
     "HS Hasta 2do al 70"
    ],
    "link": "https://diaonline.supermercadosdia.com.ar/tostadas-de-mesa-dia-200-gr-224556/p"
+  },
+  "8480017151605": {
+   "nombre": "Tostadas de Arroz DIA 150 Gr.",
+   "marca": "DIA",
+   "rubro": "Almacén",
+   "categoria": "/Desayuno y Merienda/Galletitas/Galletas de arroz/",
+   "foto": "https://ardiaprod.vteximg.com.br/arquivos/ids/347987/Tostadas-de-Arroz-DIA-150-Gr-_1.jpg?v=638787806502130000",
+   "precio": 2050.0,
+   "unidad": "unidad",
+   "precio_lista": 2050.0,
+   "ofertas": [
+    "HS 2do 50 Galletitas y Tostadas"
+   ],
+   "link": "https://diaonline.supermercadosdia.com.ar/tostadas-de-arroz-dia-150-gr-207403/p"
   },
   "7791120102769": {
    "nombre": "Tostadas Clasicas Molinos Ala 100 Gr.",
