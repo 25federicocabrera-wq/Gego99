@@ -53,6 +53,34 @@ BUSQUEDAS = {
                    "toallitas húmedas", "toallas femeninas", "protector solar", "afeitadora", "algodón"],
     "Mascotas": ["alimento para perros", "alimento para gatos", "piedras sanitarias"],
 }
+# rubro según la categoría que usa el propio súper (más confiable que la palabra buscada)
+RUBROS = [("frutas", "Verdulería"), ("verdu", "Verdulería"), ("fiambre", "Fiambrería"), ("pescad", "Pescadería"),
+          ("congelad", "Congelados"), ("carne", "Carnicería"), ("carnic", "Carnicería"), ("panader", "Panadería"),
+          ("lácteo", "Lácteos"), ("lacteo", "Lácteos"), ("bebida", "Bebidas"), ("limpieza", "Limpieza"),
+          ("perfumer", "Perfumería"), ("cuidado personal", "Perfumería"), ("bebé", "Perfumería"), ("mascota", "Mascotas"),
+          ("almac", "Almacén"), ("desayuno", "Almacén"), ("queso", "Fiambrería"), ("leche", "Lácteos"),
+          ("yogur", "Lácteos"), ("pasta", "Panadería"), ("masa", "Panadería"), ("farmacia", "Perfumería")]
+
+
+FUERA = ("hogar", "electro", "tiempo libre", "aire libre", "automotor", "juguet", "indumentaria", "librer", "bazar", "jardín")
+
+
+def rubro_de(categoria, por_defecto):
+    """Devuelve el rubro según la categoría del súper, o None si no es de supermercado (electro, hogar, etc.)."""
+    partes = [p.lower() for p in categoria.strip("/").split("/") if p]
+    if not partes:
+        return por_defecto
+    if any(f in partes[0] for f in FUERA):
+        return None
+    for nivel in partes[:2]:  # raíz y, si es genérica (ej. "Frescos"), el segundo nivel
+        for clave, rubro in RUBROS:
+            if clave in nivel:
+                return rubro
+    if "bebe" in partes[0] or "bebé" in partes[0]:
+        return "Perfumería"
+    return por_defecto
+
+
 OFERTA = re.compile(r"\d+\s*x\s*\d+|2do|segunda|\d+\s*%", re.I)
 POR_PAGINA = 50
 MAX_POR_BUSQUEDA = 100
@@ -94,11 +122,14 @@ def leer_super(base):
                         continue
                     textos = [t.get("Name", "") for t in oferta.get("Teasers", []) + oferta.get("PromotionTeasers", [])]
                     textos += [n for n in prod.get("productClusters", {}).values() if OFERTA.search(n)]
+                    rubro_final = rubro_de((prod.get("categories") or [""])[0], rubro)
+                    if rubro_final is None:
+                        continue
                     fotos = item.get("images") or []
                     productos[ean] = {
                         "nombre": prod.get("productName", "").strip(),
                         "marca": prod.get("brand", "").strip(),
-                        "rubro": rubro,
+                        "rubro": rubro_final,
                         "categoria": (prod.get("categories") or [""])[0],
                         "foto": fotos[0]["imageUrl"] if fotos else "",
                         "precio": precio,
