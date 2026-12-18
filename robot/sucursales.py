@@ -4,7 +4,7 @@ Junta la ubicación de los supermercados y mayoristas de toda Argentina desde Op
 (datos abiertos, licencia ODbL) y los guarda en data/sucursales.json, para que la app
 muestre los súper cercanos a cada usuario. Corre una vez por semana.
 """
-import json, unicodedata, urllib.parse, urllib.request
+import json, time, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -36,10 +36,21 @@ def cadena_de(nombre):
 
 def main():
     datos = urllib.parse.urlencode({"data": CONSULTA}).encode()
-    req = urllib.request.Request("https://overpass-api.de/api/interpreter", data=datos,
-                                 headers={"User-Agent": "MiChanguito/0.1 (robot de sucursales)"})
-    with urllib.request.urlopen(req, timeout=900) as r:
-        elementos = json.loads(r.read().decode("utf-8"))["elements"]
+    servidores = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
+                  "https://overpass.private.coffee/api/interpreter"]
+    elementos = None
+    for intento in range(6):  # si un servidor está saturado, se prueba otro después de esperar
+        url = servidores[intento % len(servidores)]
+        try:
+            req = urllib.request.Request(url, data=datos, headers={"User-Agent": "MiChanguito/0.1 (robot de sucursales)"})
+            with urllib.request.urlopen(req, timeout=900) as r:
+                elementos = json.loads(r.read().decode("utf-8"))["elements"]
+            break
+        except Exception as e:
+            print(f"{url}: {e}. Reintento en 60 segundos.")
+            time.sleep(60)
+    if elementos is None:
+        raise SystemExit("Ningún servidor respondió; se mantiene el archivo anterior.")
     sucursales = []
     for e in elementos:
         t = e.get("tags", {})
