@@ -1,40 +1,40 @@
 {
- "actualizado": "18/12/2026 14:34",
+ "actualizado": "18/12/2026 14:48",
  "supers": {
   "vea": {
    "super": "Vea",
-   "productos": 4766,
-   "actualizado": "18/12/2026 14:22",
+   "productos": 4610,
+   "actualizado": "18/12/2026 14:35",
    "estado": "ok"
   },
   "dia": {
    "super": "Día",
-   "productos": 3435,
-   "actualizado": "18/12/2026 14:22",
+   "productos": 3446,
+   "actualizado": "18/12/2026 14:35",
    "estado": "ok"
   },
   "changomas": {
    "super": "ChangoMás",
-   "productos": 5628,
-   "actualizado": "18/12/2026 14:22",
+   "productos": 5316,
+   "actualizado": "18/12/2026 14:35",
    "estado": "ok"
   },
   "jumbo": {
    "super": "Jumbo",
-   "productos": 6202,
-   "actualizado": "18/12/2026 14:22",
+   "productos": 5901,
+   "actualizado": "18/12/2026 14:35",
    "estado": "ok"
   },
   "disco": {
    "super": "Disco",
-   "productos": 5654,
-   "actualizado": "18/12/2026 14:22",
+   "productos": 5558,
+   "actualizado": "18/12/2026 14:35",
    "estado": "ok"
   },
   "carrefour": {
    "super": "Carrefour",
-   "productos": 7338,
-   "actualizado": "18/12/2026 14:22",
+   "productos": 6855,
+   "actualizado": "18/12/2026 14:35",
    "estado": "ok"
   },
   "libertad": {
