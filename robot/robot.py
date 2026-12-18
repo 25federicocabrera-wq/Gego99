@@ -185,7 +185,7 @@ def leer_por_gondolas(base):
     return productos
 
 
-def leer_por_palabras(base):
+def leer_por_palabras(base, gondolas=None):
     productos, fallas = {}, 0
     for rubro, palabras in BUSQUEDAS.items():
         for termino in palabras:
@@ -202,21 +202,44 @@ def leer_por_palabras(base):
                     time.sleep(1)
                 for prod in lista or []:
                     guardar(productos, prod, rubro)
+                    if gondolas is not None and prod.get("categoriesIds"):
+                        gondolas[prod["categoriesIds"][0]] = (prod.get("categories") or ["/Almacén/"])[0]
                 if not lista or len(lista) < POR_PAGINA:
                     break
     return productos
 
 
+def recorrer(base, productos, gondolas):
+    """Recorre completas las góndolas (categorías) descubiertas, de a 50 productos."""
+    fallas = 0
+    for ruta, nombre in gondolas.items():
+        for desde in range(0, 2500, POR_PAGINA):
+            url = f"{base}/api/catalog_system/pub/products/search?fq=C:{ruta}&_from={desde}&_to={desde + POR_PAGINA - 1}"
+            try:
+                lista = pedir(url)
+            except Exception as e:
+                fallas += 1
+                if fallas <= 3:
+                    print(f"  falla en {url}: {e}")
+                if fallas > 60:
+                    return
+                break
+            finally:
+                time.sleep(1.5)  # leer despacio, sin saturar la página del súper
+            for prod in lista or []:
+                guardar(productos, prod, rubro_de(nombre, "Almacén") or "Almacén")
+            if not lista or len(lista) < POR_PAGINA:
+                break
+
+
 def leer_super(base):
-    """Recorre todas las góndolas del súper; si su página no lo permite, busca por palabras."""
-    try:
-        productos = leer_por_gondolas(base)
-        print(f"  {base}: {len(productos)} productos recorriendo góndolas")
-        if len(productos) > 500:
-            return productos
-    except Exception as e:
-        print(f"  {base}: no se pudo recorrer por góndolas ({e}); se busca por palabras")
-    return leer_por_palabras(base)
+    """1) busca por palabras y anota las góndolas donde aparecen productos; 2) recorre esas góndolas completas."""
+    gondolas = {}
+    productos = leer_por_palabras(base, gondolas)
+    antes = len(productos)
+    recorrer(base, productos, gondolas)
+    print(f"  {base}: {antes} por palabras + {len(productos) - antes} recorriendo {len(gondolas)} góndolas")
+    return productos
 
 
 def procesar(clave):
