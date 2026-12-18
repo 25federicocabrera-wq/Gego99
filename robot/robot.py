@@ -18,6 +18,15 @@ SUPERS = {
     "disco": ("Disco", "https://www.disco.com.ar"),
     "carrefour": ("Carrefour", "https://www.carrefour.com.ar"),
     "libertad": ("Libertad", "https://www.hiperlibertad.com.ar"),
+    # cadenas regionales y más chicas con tienda online (si alguna no responde, queda marcada con error)
+    "cordiez": ("Cordiez", "https://www.cordiez.com.ar"),
+    "toledo": ("Toledo", "https://www.toledodigital.com.ar"),
+    "atomo": ("Átomo", "https://www.atomoconviene.com"),
+    "dino": ("Super Mami / Dino", "https://www.dinoonline.com.ar"),
+    "josimar": ("Josimar", "https://www.josimar.com.ar"),
+    "elnene": ("El Nene", "https://www.grupoelnene.com.ar"),
+    "lacoope": ("La Coope", "https://www.lacoopeencasa.coop"),
+    "anonima": ("La Anónima", "https://supermercado.laanonimaonline.com"),
 }
 BUSQUEDAS = {
     "Verdulería": ["papa", "cebolla", "tomate", "lechuga", "zanahoria", "zapallo", "zapallito", "batata", "morrón",
