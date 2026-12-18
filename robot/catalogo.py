@@ -57,6 +57,7 @@ def main():
         hoja.save(carpeta / f"hoja{(pos - 1) // POR_HOJA}.jpg", quality=74)
     salida = {"actualizado": act, "supers": SUPERS, "lado": LADO, "cols": COLS,
               "productos": [dict(e=ean, **{k: v for k, v in x.items() if k != "f"}) for ean, x in prods]}
+    import shutil; shutil.copy(RAIZ / "data" / "promos.json", RAIZ / "app" / "promos.json")
     (RAIZ / "app" / "catalogo.json").write_text(json.dumps(salida, ensure_ascii=False, separators=(",", ":")), "utf-8")
     print(f"{len(prods)} productos en el catálogo, {len(comparables)} comparables, {pos} con foto en {(pos + POR_HOJA - 1) // POR_HOJA} hojas")
 

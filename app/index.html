@@ -62,6 +62,7 @@ header h1{font-size:26px;font-weight:800}
 <main class="wrap">
 
 <section id="s-compra" class="scr">
+  <div id="hoy"></div>
   <h2 class="q">¿Qué necesitás comprar?</h2>
   <div class="srch"><span aria-hidden="true">🔍</span><input id="q" type="search" placeholder="Buscar: yerba, fideos, leche…" autocomplete="off" aria-label="Buscar producto"></div>
   <div class="chips" id="rubros"></div>
@@ -77,6 +78,13 @@ header h1{font-size:26px;font-weight:800}
 .cc{aspect-ratio:1.586;width:100%;border-radius:14px;border:0;background:var(--c);color:#fff;padding:12px;text-align:start;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;opacity:.45;filter:grayscale(.5);box-shadow:0 2px 6px #0003}
 .cc.on{opacity:1;filter:none;outline:4px solid var(--y);outline-offset:3px}
 .cc-name{font-weight:800;font-size:17px;line-height:1.15;text-shadow:0 1px 2px #0006}
+.cc-pr{font-size:14px;font-weight:800;background:#fff;color:#111;border-radius:999px;padding:3px 9px;margin:4px 0}
+.hoy{background:var(--y);color:var(--yi);border-radius:18px;padding:14px 16px;margin:0 0 14px}
+.hoy h3{margin:0 0 6px;font-size:20px}
+.hoy .pl{padding:8px 0;border-top:1px solid #0002;font-size:17px;line-height:1.3}
+.hoy .pl:first-of-type{border-top:0}
+.hoy small{display:block;font-size:14px;opacity:.85}
+.hoy button{margin-top:8px;background:none;border:2px solid currentColor;color:inherit;border-radius:12px;padding:8px 12px;font:inherit;font-size:16px;font-weight:800}
 .cc-st{font-size:14px;font-weight:800;background:#0008;border-radius:999px;padding:4px 10px}
 .ct{display:flex;gap:6px}
 .mini{flex:1;border:3px solid var(--ln);background:var(--bg);border-radius:12px;min-height:48px;font-size:16px;font-weight:800}
@@ -169,7 +177,7 @@ const ENT=[['mp','Mercado Pago','w'],['modo','MODO','w'],['naranjax','Naranja X'
 const COLOR={visa:'#1a1f71',master:'#2b2b2b',cabal:'#0a4ea2',amex:'#2e77bc',naranja:'#ff6c0c',cordobesa:'#00796b',mp:'#0098d4',modo:'#0f9d76',uala:'#ff4c5b',naranjax:'#fe5000',personal:'#6c2bd9',nacion:'#0f5ba7',bancor:'#13843f',galicia:'#e2601a',macro:'#0d2d6c',santander:'#e30613',bbva:'#072146',supervielle:'#c8102e',credicoop:'#00866b',columbia:'#1d3f8f',bancodelsol:'#e6a100',patagonia:'#003a70',carrefourbanco:'#1e4fa1'};
 const TYPES={c:'crédito',d:'débito'};
 const two=e=>e[2]==='b'||e[2]==='t';
-const methodsOf=e=>e[2]==='w'?[[e[0],'Billetera']]:e[2]==='n'?[[e[0]+'-c','Crédito']]:[[e[0]+'-c','Crédito'],[e[0]+'-d','Débito']];
+const methodsOf=e=>e[2]==='w'||e[2]==='x'?[[e[0],'Billetera']]:e[2]==='n'?[[e[0]+'-c','Crédito']]:[[e[0]+'-c','Crédito'],[e[0]+'-d','Débito']];
 const STORES=[
   {id:'vea',name:'Vea',q:'Vea supermercado Río Tercero Córdoba'},
   {id:'changomas',name:'ChangoMás',q:'ChangoMás Río Tercero Córdoba'},
@@ -182,7 +190,7 @@ let CAT=new Map(),LIST=[],SIDE=96,COLS=10,UPD={};
 const ICON={'Verdulería':'🥬','Carnicería':'🥩','Fiambrería':'🧀','Pescadería':'🐟','Panadería':'🥖','Congelados':'🧊','Lácteos':'🥛','Almacén':'🥫','Bebidas':'🥤','Limpieza':'🧴','Perfumería':'🧼','Mascotas':'🐾'};
 const RUBROS=Object.keys(ICON);
 // Promos bancarias reales de diciembre 2026 (w = tarjeta o billetera; null = cualquier medio). Se ocultan solas al vencer.
-const PROMOS=[
+let PROMOS=[
   {s:'dia',w:'columbia',only:'c',pct:20,days:[1,5],cap:10000,capTxt:'$10.000 por compra',hasta:'2026-12-31'},
   {s:'dia',w:'naranjax',pct:20,days:[2],cap:3000,capTxt:'$3.000 por semana',hasta:'2026-12-31',note:'Con Plan Turbo es 25% y con Plan Épico 30% (topes más altos).'},
   {s:'dia',w:'bancodelsol',only:'d',pct:25,days:[2],cap:10000,capTxt:'$10.000 por mes',hasta:'2026-12-31'},
@@ -201,6 +209,35 @@ const PROMOS=[
   {s:'changomas',w:'supervielle',only:'d',pct:20,days:[2],cap:25000,capTxt:'$25.000',jub:true,hasta:'2026-12-31'},
   {s:'vea',w:null,pct:10,days:[1,2,3,4],capTxt:'sin tope',jub:true,hasta:'2026-12-31',note:'Para jubilados y pensionados de ANSES. 20% en perfumería y limpieza.'}
 ];
+
+// Convierte data/promos.json (lo actualiza el robot y borra las vencidas) al formato de la app
+const DN={domingo:0,lunes:1,martes:2,'miércoles':3,miercoles:3,jueves:4,viernes:5,'sábado':6,sabado:6};
+const EMAP=[['naranja x','naranjax'],['tarjeta naranja','naranja'],['mercado pago','mp'],['bna','nacion'],['banco nación','nacion'],['banco nacion','nacion'],['personal pay','personal'],['ualá','uala'],['uala','uala'],['supervielle','supervielle'],['credicoop','credicoop'],['columbia','columbia'],['banco del sol','bancodelsol'],['patagonia','patagonia'],['carrefour banco','carrefourbanco'],['galicia','galicia'],['macro','macro'],['santander','santander'],['bbva','bbva'],['bancor','bancor'],['cordobesa','cordobesa'],['modo','modo']];
+const num=t=>{const m=String(t||'').match(/\$\s?([\d.]+)/);return m?+m[1].replace(/\./g,''):undefined};
+function cargarPromos(d){
+  const out=[];
+  for(const p of d.promos||[]){
+    if(p.zona&&!/c[oó]rdoba|todo el pa[ií]s/i.test(p.zona))continue;
+    const ent0=(p.entidad||'').toLowerCase(),med=(p.medio||'').toLowerCase();
+    let w=null;
+    if(!/anses/.test(ent0)){const hit=EMAP.find(([k])=>(ent0+' '+med).includes(k));w=hit?hit[1]:ent0.normalize('NFD').replace(/[^a-z0-9]/g,'');
+      if(!ENT.some(e=>e[0]===w)){ENT.push([w,p.entidad,'x']);COLOR[w]=COLOR[w]||'#555'}}
+    const e=w&&ENT.find(x=>x[0]===w);let only;
+    if(e&&two(e)){if(/d[eé]bito/.test(med)&&!/cr[eé]dito/.test(med))only='d';else if(/cr[eé]dito/.test(med)&&!/d[eé]bito/.test(med))only='c'}
+    const days=(p.dias||[]).map(x=>DN[x.toLowerCase()]).filter(x=>x!=null);
+    const cap=/sin tope/i.test(p.tope||'')?undefined:num(p.tope);
+    const note=[p.medio&&p.medio!==p.entidad?'Con '+p.medio:'',p.solo_para?'Solo '+p.solo_para:'',p.condiciones||''].filter(Boolean).join('. ');
+    for(const s of p.supers||[])if(STORES.some(x=>x.id===s))out.push({s,w,only,pct:p.pct,days:days.length?days:[0,1,2,3,4,5,6],cap,capTxt:p.tope||'sin tope',min:num(p.minimo),jub:/jubilad/i.test(p.solo_para||''),hasta:p.hasta||'2099-12-31',note});
+  }
+  if(out.length)PROMOS=out;
+}
+function renderHoy(){
+  const d=today(),l=PROMOS.filter(p=>p.hasta>=iso()&&p.days.includes(d)).sort((a,b)=>(has(b)&&b.w?1:0)-(has(a)&&a.w?1:0)||b.pct-a.pct);
+  if(!l.length){$('hoy').innerHTML='';return}
+  const ver=S.verHoy?l:l.slice(0,3);
+  $('hoy').innerHTML=`<div class="hoy"><h3>🎁 Descuentos de hoy ${DAYS[d]}</h3>${ver.map(p=>`<div class="pl"><b>${esc(STORES.find(s=>s.id===p.s).name)}: ${p.pct}% con ${esc(pName(p))}</b>${p.w&&has(p)?' <span class="badge" style="background:#111;color:#fff">✓ La tenés</span>':''}<small>Tope ${esc(p.capTxt)}${p.min?' · compra mínima '+ars.format(p.min):''}${p.jub?' · solo jubilados':''}</small></div>`).join('')}${l.length>3?`<button id="verHoy">${S.verHoy?'Ver menos':'Ver los '+l.length+' descuentos de hoy'}</button>`:''}${S.pay.length?'':'<small style="margin-top:8px">En el paso 2 marcás tus tarjetas y te avisamos cuáles te sirven.</small>'}</div>`;
+}
+const promoDe=w=>{const l=PROMOS.filter(p=>p.w===w&&p.hasta>=iso());if(!l.length)return'';const b=l.reduce((a,p)=>p.pct>a.pct?p:a);return`🎁 ${b.pct}% en ${STORES.find(s=>s.id===b.s).name} los ${b.days.length===7?'días':b.days.map(x=>DAYS[x]).join(' y ')}`};
 
 // ---------- ESTADO ----------
 const KEY='mi-changuito-v4';
@@ -265,6 +302,7 @@ function card(p){const q=S.cart[p.e]||0,ps=STORES.filter(s=>p.p[s.id]),min=Math.
   return`<div class="prod${q?' on':''}">${img(p)}<b>${esc(p.n)}</b><span class="from">${p.u==='kg'?'por kilo · ':''}desde ${$$(min)} · en ${ps.length===1?'solo '+esc(ps[0].name):ps.length+' súper'}</span>${q?`<div class="qty"><button data-q="${esc(p.e)}" data-d="-1" aria-label="Uno menos">−</button><span>${q}${unit(p)?' kg':''}</span><button data-q="${esc(p.e)}" data-d="1" aria-label="Uno más">+</button></div>`:`<button class="addb" data-q="${esc(p.e)}" data-d="1">Agregar</button>`}</div>`}
 const norm=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function renderCompra(){
+  renderHoy();
   if(!LIST.length){$('prods').innerHTML='<p class="help">Cargando productos…</p>';return}
   const q=norm(($('q').value||'').trim()),words=q.split(/\s+/).filter(Boolean);
   $('rubros').innerHTML=RUBROS.map(r=>`<button class="chip${S.rubro===r&&!q?' on':''}" data-rubro="${r}">${ICON[r]} ${r}</button>`).join('');
@@ -279,8 +317,8 @@ function renderCompra(){
 function renderPago(){
   $('jub').className='jub'+(S.jub?' on':'');
   $('jub').innerHTML=`<span class="box">${S.jub?'✓':''}</span><span>Sí, soy jubilado/a<small>Hay descuentos especiales para jubilados.</small></span>`;
-  const card=e=>{const on=hasEnt(e[0]);return`<div class="cw"><button class="cc${on?' on':''}" data-card="${e[0]}" style="--c:${COLOR[e[0]]}" aria-pressed="${on}"><span class="cc-name">${esc(e[1])}</span><span class="cc-st">${on?'✓ La tengo':'Tocá si la tenés'}</span></button>${on&&two(e)?`<div class="ct">${methodsOf(e).map(([m,l])=>`<button class="mini${S.pay.includes(m)?' on':''}" data-pay="${m}">${S.pay.includes(m)?'✓ ':''}${l}</button>`).join('')}</div>`:''}</div>`};
-  $('wallets').innerHTML=[['Billeteras del celular',e=>e[2]==='w'],['Bancos',e=>e[2]==='b'],['Tarjetas',e=>e[2]==='t'||e[2]==='n']].map(([t,f])=>`<h3 class="grp">${t}</h3><div class="cards">${ENT.filter(f).map(card).join('')}</div>`).join('');
+  const card=e=>{const on=hasEnt(e[0]);return`<div class="cw"><button class="cc${on?' on':''}" data-card="${e[0]}" style="--c:${COLOR[e[0]]}" aria-pressed="${on}"><span class="cc-name">${esc(e[1])}</span>${promoDe(e[0])?`<span class="cc-pr">${esc(promoDe(e[0]))}</span>`:''}<span class="cc-st">${on?'✓ La tengo':'Tocá si la tenés'}</span></button>${on&&two(e)?`<div class="ct">${methodsOf(e).map(([m,l])=>`<button class="mini${S.pay.includes(m)?' on':''}" data-pay="${m}">${S.pay.includes(m)?'✓ ':''}${l}</button>`).join('')}</div>`:''}</div>`};
+  $('wallets').innerHTML=[['Billeteras del celular',e=>e[2]==='w'],['Bancos',e=>e[2]==='b'],['Tarjetas',e=>e[2]==='t'||e[2]==='n'],['Clubes y credenciales',e=>e[2]==='x']].filter(([t,f])=>ENT.some(f)).map(([t,f])=>`<h3 class="grp">${t}</h3><div class="cards">${ENT.filter(f).map(card).join('')}</div>`).join('');
 }
 let lastSay='';
 function renderRes(){
@@ -327,6 +365,7 @@ document.addEventListener('click',e=>{
   const m=e.target.closest('[data-pay]');if(m){const k=m.dataset.pay;S.pay=S.pay.includes(k)?S.pay.filter(x=>x!==k):[...S.pay,k];save();renderPago();return}
   const rb=e.target.closest('[data-rubro]');if(rb){S.rubro=S.rubro===rb.dataset.rubro?null:rb.dataset.rubro;$('q').value='';save();renderCompra();return}
   const o=e.target.closest('[data-opt]');if(o){S.opt=o.dataset.opt;save();renderRes();scrollTo(0,0);return}
+  if(e.target.closest('#verHoy')){S.verHoy=!S.verHoy;save();renderHoy();return}
   if(e.target.closest('#jub')){S.jub=!S.jub;save();renderPago();return}
   if(e.target.closest('#seeDet')){e.preventDefault();S.open=true;$('det').open=true;$('det').scrollIntoView({behavior:'smooth'});return}
   if(e.target.closest('#say')){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(lastSay);u.lang='es-AR';u.rate=.9;speechSynthesis.speak(u)}catch(err){}return}
@@ -343,6 +382,7 @@ function start(d){
   if(!saved){try{saved=JSON.parse(localStorage.getItem(KEY))}catch(e){}}
   if(saved&&typeof saved==='object')S={...S,...saved};
   render();
+  fetch('promos.json').then(r=>r.json()).then(d=>{cargarPromos(d);render()}).catch(()=>{});
   fetch('catalogo.json').then(r=>r.json()).then(d=>{SIDE=d.lado;COLS=d.cols;UPD=d.actualizado;LIST=d.productos.map(p=>({...p,k:norm(p.n+' '+p.b+' '+p.r)}));CAT=new Map(LIST.map(p=>[p.e,p]));render()}).catch(()=>{$('prods').innerHTML='<p class="help">No se pudieron cargar los productos. Probá de nuevo más tarde.</p>'});
 }
 const H=window.claude?.hot;

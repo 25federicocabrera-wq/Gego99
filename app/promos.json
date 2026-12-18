@@ -1,0 +1,531 @@
+{
+ "actualizado": "18/12/2026",
+ "nota": "Promos cargadas a mano desde los calendarios de diciembre 2026. Cada una se borra sola cuando pasa su fecha 'hasta'.",
+ "promos": [
+  {
+   "supers": [
+    "carrefour"
+   ],
+   "entidad": "Club La Nación",
+   "medio": "Credencial Club La Nación",
+   "pct": 15,
+   "dias": [
+    "lunes"
+   ],
+   "tope": null,
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "No incluye electro ni carnicería.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16800/carrefour-diciembre-2026-descuentos-promociones.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "carrefour"
+   ],
+   "entidad": "Carrefour Banco",
+   "medio": "Tarjeta de crédito Carrefour",
+   "pct": 20,
+   "dias": [
+    "martes"
+   ],
+   "tope": null,
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "Se aplica en el momento. No incluye carnicería, huevos ni electro.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16800/carrefour-diciembre-2026-descuentos-promociones.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "carrefour"
+   ],
+   "entidad": "Banco Patagonia",
+   "medio": "Débito o crédito",
+   "pct": 15,
+   "dias": [
+    "miércoles"
+   ],
+   "tope": "$10.000 por mes por cuenta",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "Con plan sueldo Plus 20% (tope $15.000); con plan sueldo Singular 30% (tope $20.000).",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16800/carrefour-diciembre-2026-descuentos-promociones.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "carrefour"
+   ],
+   "entidad": "Cuenta DNI",
+   "medio": "Dinero en cuenta",
+   "pct": 10,
+   "dias": [
+    "miércoles"
+   ],
+   "tope": "Sin tope",
+   "minimo": "$20.000",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": "Buenos Aires",
+   "solo_para": null,
+   "condiciones": "Jubilados suman 5% extra.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16800/carrefour-diciembre-2026-descuentos-promociones.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "carrefour"
+   ],
+   "entidad": "Mercado Pago",
+   "medio": "Mercado Pago",
+   "pct": 15,
+   "dias": [
+    "jueves"
+   ],
+   "tope": "Sin tope",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "Combinable con otras promociones.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16800/carrefour-diciembre-2026-descuentos-promociones.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "carrefour"
+   ],
+   "entidad": "Carrefour Banco",
+   "medio": "Cuenta Digital o crédito Carrefour",
+   "pct": 20,
+   "dias": [
+    "jueves"
+   ],
+   "tope": "$10.000",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "Solo en carrefour.com.ar, en 1 pago. Excluye carnicería, frutas, verduras y ofertones.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16800/carrefour-diciembre-2026-descuentos-promociones.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "carrefour"
+   ],
+   "entidad": "Carrefour Banco",
+   "medio": "Cuenta Digital Carrefour",
+   "pct": 15,
+   "dias": [
+    "viernes"
+   ],
+   "tope": "Sin tope",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "Acumulable con otras promos.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16800/carrefour-diciembre-2026-descuentos-promociones.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "carrefour"
+   ],
+   "entidad": "Mercado Pago",
+   "medio": "Dinero en cuenta",
+   "pct": 10,
+   "dias": [
+    "viernes"
+   ],
+   "tope": "Sin tope",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "Solo en Carrefour Maxi.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16800/carrefour-diciembre-2026-descuentos-promociones.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "carrefour"
+   ],
+   "entidad": "Carrefour Banco",
+   "medio": "Cuenta Digital Carrefour",
+   "pct": 10,
+   "dias": [
+    "sábado",
+    "domingo"
+   ],
+   "tope": "Sin tope",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "Acumulable.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16800/carrefour-diciembre-2026-descuentos-promociones.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "carrefour"
+   ],
+   "entidad": "ANSES",
+   "medio": "Credencial Mi Carrefour",
+   "pct": 10,
+   "dias": [
+    "lunes",
+    "martes",
+    "miércoles"
+   ],
+   "tope": "$10.000",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": "jubilados",
+   "condiciones": "Jubilados, beneficiarios de ANSES o mayores de 60. No incluye carnicería, huevos ni electro.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16800/carrefour-diciembre-2026-descuentos-promociones.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "dia"
+   ],
+   "entidad": "Cuenta DNI",
+   "medio": "Dinero en cuenta",
+   "pct": 10,
+   "dias": [
+    "lunes"
+   ],
+   "tope": "Sin tope",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": "Buenos Aires",
+   "solo_para": null,
+   "condiciones": "",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "dia"
+   ],
+   "entidad": "Cuenta DNI",
+   "medio": "Visa por NFC desde la app",
+   "pct": 20,
+   "dias": [
+    "lunes",
+    "sábado"
+   ],
+   "tope": "Sin tope",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": "Buenos Aires",
+   "solo_para": null,
+   "condiciones": "",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "dia"
+   ],
+   "entidad": "Banco Columbia",
+   "medio": "Tarjeta de crédito",
+   "pct": 20,
+   "dias": [
+    "lunes",
+    "viernes"
+   ],
+   "tope": "$10.000 por compra",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "dia"
+   ],
+   "entidad": "Naranja X",
+   "medio": "Naranja X",
+   "pct": 30,
+   "dias": [
+    "martes"
+   ],
+   "tope": "$12.000 por semana",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "30% con Plan Épico (tope $12.000/semana), 25% con Plan Turbo (tope $9.500), 20% con plan inicial (tope $3.000).",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "dia"
+   ],
+   "entidad": "Banco del Sol",
+   "medio": "Débito",
+   "pct": 25,
+   "dias": [
+    "martes"
+   ],
+   "tope": "$10.000 por mes",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "dia"
+   ],
+   "entidad": "Credicoop",
+   "medio": "Cabal Credicoop (app o MODO)",
+   "pct": 25,
+   "dias": [
+    "miércoles"
+   ],
+   "tope": "$15.000 por semana",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "dia"
+   ],
+   "entidad": "Mercado Pago",
+   "medio": "Dinero en cuenta",
+   "pct": 10,
+   "dias": [
+    "miércoles"
+   ],
+   "tope": "Sin tope",
+   "minimo": "$20.000",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "dia"
+   ],
+   "entidad": "Personal Pay",
+   "medio": "Visa Personal Pay (NFC o QR)",
+   "pct": 15,
+   "dias": [
+    "jueves"
+   ],
+   "tope": "Sin tope",
+   "minimo": "$20.000",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "dia"
+   ],
+   "entidad": "MODO",
+   "medio": "Débito o crédito de bancos adheridos",
+   "pct": 20,
+   "dias": [
+    "viernes",
+    "sábado"
+   ],
+   "tope": "$20.000 por mes por banco",
+   "minimo": "$35.000",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16804/promociones-dia-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "dia"
+   ],
+   "entidad": "Banco Nación",
+   "medio": "MODO BNA+ (Visa/Mastercard BNA)",
+   "pct": 20,
+   "dias": [
+    "viernes",
+    "sábado"
+   ],
+   "tope": "$20.000 por mes",
+   "minimo": "$35.000",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "En local y online.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16779/descuentos-supermercados-banco-nacion-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "josimar"
+   ],
+   "entidad": "Banco Nación",
+   "medio": "MODO BNA+ (Visa/Mastercard BNA)",
+   "pct": 20,
+   "dias": [
+    "viernes"
+   ],
+   "tope": "$6.000 por semana",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "En local y online.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16779/descuentos-supermercados-banco-nacion-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "elnene"
+   ],
+   "entidad": "Banco Nación",
+   "medio": "MODO BNA+ (Visa/Mastercard BNA)",
+   "pct": 20,
+   "dias": [
+    "lunes"
+   ],
+   "tope": "$20.000 por mes",
+   "minimo": "$60.000",
+   "desde": "2026-12-01",
+   "hasta": "2026-12-28",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16779/descuentos-supermercados-banco-nacion-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "carrefour",
+    "changomas",
+    "jumbo",
+    "vea",
+    "disco",
+    "josimar",
+    "dia"
+   ],
+   "entidad": "Banco Nación",
+   "medio": "MODO BNA+ (Visa/Mastercard BNA)",
+   "pct": 5,
+   "dias": [
+    "lunes",
+    "martes",
+    "miércoles",
+    "jueves",
+    "viernes"
+   ],
+   "tope": "$5.000 por semana / $20.000 por mes",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2027-01-31",
+   "zona": null,
+   "solo_para": "jubilados que cobran en Banco Nación",
+   "condiciones": "5% extra que se suma a la promo del día.",
+   "fuente": "https://calcularsueldo.com.ar/finanzas/16779/descuentos-supermercados-banco-nacion-diciembre-2026.html",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "jumbo",
+    "disco",
+    "vea",
+    "changomas"
+   ],
+   "entidad": "Supervielle",
+   "medio": "Débito (o QR)",
+   "pct": 20,
+   "dias": [
+    "martes"
+   ],
+   "tope": "$25.000 con débito / $15.000 con QR",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": "jubilados que cobran en Supervielle",
+   "condiciones": "",
+   "fuente": "https://derechadiario.com.ar/economia/descuentos-jubilados-en-diciembre-2026-que-supermercados-ofrecen-rebajas-35",
+   "verificado": "2026-12-18"
+  },
+  {
+   "supers": [
+    "jumbo",
+    "disco",
+    "vea"
+   ],
+   "entidad": "ANSES",
+   "medio": "Credencial",
+   "pct": 10,
+   "dias": [
+    "lunes",
+    "martes",
+    "miércoles",
+    "jueves"
+   ],
+   "tope": "Sin tope",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": "jubilados y pensionados de ANSES",
+   "condiciones": "10% en todos los rubros excepto electro y 20% en perfumería y limpieza.",
+   "fuente": "https://derechadiario.com.ar/economia/descuentos-jubilados-en-diciembre-2026-que-supermercados-ofrecen-rebajas-35",
+   "verificado": "2026-12-18"
+  }
+ ]
+}
