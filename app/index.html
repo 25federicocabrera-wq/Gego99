@@ -54,7 +54,7 @@ header h1{font-size:26px;font-weight:800}
 .chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}
 .chip{flex:none;border:3px solid var(--ln);background:var(--bg);border-radius:999px;padding:8px 14px;min-height:52px;font-size:17px;font-weight:700}
 .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.pic{display:block;width:100%;aspect-ratio:1;border-radius:12px;background-color:#fff;background-size:1000% 1000%;background-repeat:no-repeat}
+.pic{display:block;width:100%;aspect-ratio:1;border-radius:12px;background-color:#fff;background-repeat:no-repeat}
 .pic.ico{display:grid;place-items:center;font-size:56px;background:var(--pn)}
 .it .pic{flex:none;width:52px;height:52px;aspect-ratio:auto}
 .it .pic.ico{font-size:26px}
@@ -255,7 +255,7 @@ function recommend(all){
 }
 
 // ---------- PANTALLAS ----------
-const img=(p,cls='')=>p.s?`<span class="pic ${cls}" role="img" aria-label="${esc(p.n)}" style="background-image:url(fotos/hoja${p.s[0]}.jpg);background-position:${(p.s[1]%COLS)/(COLS-1)*100}% ${Math.floor(p.s[1]/COLS)/(COLS-1)*100}%"></span>`:`<span class="pic ico ${cls}" role="img" aria-label="${esc(p.n)}">${ICON[p.r]||'🛒'}</span>`;
+const img=(p,cls='')=>p.s?`<span class="pic ${cls}" role="img" aria-label="${esc(p.n)}" style="background-image:url(fotos/hoja${p.s[0]}.jpg);background-size:${COLS*100}% ${COLS*100}%;background-position:${(p.s[1]%COLS)/(COLS-1)*100}% ${Math.floor(p.s[1]/COLS)/(COLS-1)*100}%"></span>`:`<span class="pic ico ${cls}" role="img" aria-label="${esc(p.n)}">${ICON[p.r]||'🛒'}</span>`;
 const unit=p=>p.u==='kg'?'kg':'';
 function renderSteps(){
   const order=['compra','pago','res'],k=order.indexOf(S.step);
