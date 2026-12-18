@@ -5,7 +5,7 @@ nombre, marca, código de barras, foto, precio y ofertas en data/<super>.json.
 Corre solo todos los días a las 8:30 con GitHub Actions (.github/workflows/robot.yml).
 Para sumar un súper: agregarlo en SUPERS. Para sumar productos: agregar palabras en BUSQUEDAS.
 """
-import json, re, time, urllib.parse, urllib.request
+import json, os, re, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
@@ -154,13 +154,17 @@ def hojas(base):
 
 def leer_por_gondolas(base):
     productos, fallas = {}, 0
-    for ruta, raiz in hojas(base):
+    lista_hojas = hojas(base)
+    print(f"  {base}: {len(lista_hojas)} góndolas")
+    for ruta, raiz in lista_hojas:
         for desde in range(0, 2500, POR_PAGINA):
             url = f"{base}/api/catalog_system/pub/products/search?fq=C:{ruta}&_from={desde}&_to={desde + POR_PAGINA - 1}"
             try:
                 lista = pedir(url)
-            except Exception:
+            except Exception as e:
                 fallas += 1
+                if fallas <= 3:
+                    print(f"  falla en {url}: {e}")
                 if fallas > 40:
                     raise
                 break
@@ -199,10 +203,11 @@ def leer_super(base):
     """Recorre todas las góndolas del súper; si su página no lo permite, busca por palabras."""
     try:
         productos = leer_por_gondolas(base)
+        print(f"  {base}: {len(productos)} productos recorriendo góndolas")
         if len(productos) > 500:
             return productos
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"  {base}: no se pudo recorrer por góndolas ({e}); se busca por palabras")
     return leer_por_palabras(base)
 
 
@@ -224,8 +229,9 @@ def procesar(clave):
 
 def main():
     CARPETA.mkdir(exist_ok=True)
-    with ThreadPoolExecutor(max_workers=len(SUPERS)) as pool:
-        resumen = dict(pool.map(procesar, SUPERS))
+    claves = [c for c in SUPERS if not os.environ.get("SOLO") or c == os.environ["SOLO"]]
+    with ThreadPoolExecutor(max_workers=len(claves)) as pool:
+        resumen = dict(pool.map(procesar, claves))
     for r in resumen.values():
         print(f"{r['super']}: {r['productos']} productos ({r['estado']})")
     (CARPETA / "resumen.json").write_text(json.dumps({"actualizado": datetime.now(AR).strftime("%d/%m/%Y %H:%M"), "supers": resumen}, ensure_ascii=False, indent=1), "utf-8")

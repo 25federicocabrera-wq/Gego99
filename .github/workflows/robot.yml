@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "30 11 * * *"  # todos los días a las 8:30 de Argentina, después de que los súper actualizan
   workflow_dispatch:       # botón para correrlo a mano
+    inputs:
+      solo:
+        description: "Correr un solo súper (ej: vea). Vacío = todos"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -19,6 +24,8 @@ jobs:
           python-version: "3.12"
       - name: Leer precios de los súper
         run: python robot/robot.py
+        env:
+          SOLO: ${{ github.event.inputs.solo }}
       - name: Borrar promos vencidas
         run: python robot/limpiar_promos.py
       - name: Guardar los precios nuevos
