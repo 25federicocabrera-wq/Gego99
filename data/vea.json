@@ -1,7 +1,7 @@
 {
  "super": "Vea",
  "fuente": "https://www.vea.com.ar",
- "actualizado": "18/12/2026 17:15",
+ "actualizado": "18/12/2026 17:28",
  "productos": {
   "7790895068096": {
    "nombre": "Coca-cola Zero 2,5 Lt",
@@ -3672,23 +3672,6 @@
     "3x2"
    ],
    "link": "https://www.vea.com.ar/alfajor-guaymallen-frutado-228-gr/p"
-  },
-  "7790070418227": {
-   "nombre": "Alfajor De Arroz Dulce De Leche 22 Gr  X 6 Un Chocoarroz",
-   "marca": "CHOCOARROZ",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923592/7790070418227.jpg?v=639219710802330000",
-   "precio": 10490.0,
-   "unidad": "unidad",
-   "precio_lista": 10490.0,
-   "ofertas": [
-    "3x2",
-    "Hasta 2do al 70% en Alfajores y Golosinas",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2do al 80% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/alfajor-de-arroz-dulce-de-leche-22-gr-x-6-un-chocoarroz/p"
   },
   "7790040133600": {
    "nombre": "Alfajor Minitorta Coco Aguilax 70.5 Gr",
@@ -12854,20 +12837,6 @@
    ],
    "link": "https://www.vea.com.ar/chips-ahumadores-manzano/p"
   },
-  "7798142850036": {
-   "nombre": "Chips Ahumadores Humos Olivo 140 Gr",
-   "marca": "HUMOS",
-   "rubro": "Carnicería",
-   "categoria": "/Carnes/Carbón y Leña/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/208188/Astilla-Ahumadora-Olivo-Astilla-Ahumadora-Olivo-cja-gr-150-1-44588.jpg?v=636383712550730000",
-   "precio": 3999.0,
-   "unidad": "unidad",
-   "precio_lista": 3999.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/chips-ahumadores-humos-olivo-140-gr/p"
-  },
   "8710906797608": {
    "nombre": "Chips Ahumadores Humos Espinillo 140 Gr",
    "marca": "HUMOS",
@@ -12881,6 +12850,20 @@
     "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
    ],
    "link": "https://www.vea.com.ar/chips-ahumadores-humos-espinillo-140-gr/p"
+  },
+  "7798142850036": {
+   "nombre": "Chips Ahumadores Humos Olivo 140 Gr",
+   "marca": "HUMOS",
+   "rubro": "Carnicería",
+   "categoria": "/Carnes/Carbón y Leña/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/208188/Astilla-Ahumadora-Olivo-Astilla-Ahumadora-Olivo-cja-gr-150-1-44588.jpg?v=636383712550730000",
+   "precio": 3999.0,
+   "unidad": "unidad",
+   "precio_lista": 3999.0,
+   "ofertas": [
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/chips-ahumadores-humos-olivo-140-gr/p"
   },
   "7798140550587": {
    "nombre": "Carne Picada de Cerdo 500 Grs",
@@ -15972,49 +15955,6 @@
    ],
    "link": "https://www.vea.com.ar/hamburguesa-paty-de-carne-4u-x288g/p"
   },
-  "7790670050650": {
-   "nombre": "Hamburguesa de Carne Vacuna x 4 Un 320 Grs Paty",
-   "marca": "PATY",
-   "rubro": "Congelados",
-   "categoria": "/Congelados/Hamburguesas y Milanesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/934157/21440103047.jpg?v=639281167049070000",
-   "precio": 9990.0,
-   "unidad": "unidad",
-   "precio_lista": 9990.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 40%"
-   ],
-   "link": "https://www.vea.com.ar/hamburguesas-paty-de-carne-4-u-320-gr/p"
-  },
-  "7793890259353": {
-   "nombre": "Pan para Hamburguesa Briosh x 4 Un 210 Grs",
-   "marca": "ELABORACION PROPIA",
-   "rubro": "Panadería",
-   "categoria": "/Panaderia y Pasteleria/Panadería Salada/Panificados/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870635/Pan-Para-Hamburguesa-1-999952.jpg?v=638848210431530000",
-   "precio": 3690.0,
-   "unidad": "unidad",
-   "precio_lista": 3690.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/pan-para-hamburguesa-4-un-210-grs-briosh/p"
-  },
-  "7790360026606": {
-   "nombre": "Hamburguesa de Carne Vacuna x 2 Un 160 Grs Swift",
-   "marca": "SWIFT",
-   "rubro": "Congelados",
-   "categoria": "/Congelados/Hamburguesas y Milanesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/769175/Hamburguesa-Swift-De-Carne-Doble-Burger-2-U-160-Gr-1-8747.jpg?v=638119749822900000",
-   "precio": 4990.0,
-   "unidad": "unidad",
-   "precio_lista": 4990.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/hamburguesa-swift-de-carne-doble-burger-2-u-160-gr/p"
-  },
   "7790360026590": {
    "nombre": "Hamburguesa de Carne Clásica x 12 Un 960 Grs Swift",
    "marca": "SWIFT",
@@ -16063,6 +16003,49 @@
    ],
    "link": "https://www.vea.com.ar/not-burguer-quick-2-u-de-65-gr/p"
   },
+  "7790670050650": {
+   "nombre": "Hamburguesa de Carne Vacuna x 4 Un 320 Grs Paty",
+   "marca": "PATY",
+   "rubro": "Congelados",
+   "categoria": "/Congelados/Hamburguesas y Milanesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/934157/21440103047.jpg?v=639281167049070000",
+   "precio": 9990.0,
+   "unidad": "unidad",
+   "precio_lista": 9990.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 40%"
+   ],
+   "link": "https://www.vea.com.ar/hamburguesas-paty-de-carne-4-u-320-gr/p"
+  },
+  "7793890259353": {
+   "nombre": "Pan para Hamburguesa Briosh x 4 Un 210 Grs",
+   "marca": "ELABORACION PROPIA",
+   "rubro": "Panadería",
+   "categoria": "/Panaderia y Pasteleria/Panadería Salada/Panificados/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870635/Pan-Para-Hamburguesa-1-999952.jpg?v=638848210431530000",
+   "precio": 3690.0,
+   "unidad": "unidad",
+   "precio_lista": 3690.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/pan-para-hamburguesa-4-un-210-grs-briosh/p"
+  },
+  "7790360026606": {
+   "nombre": "Hamburguesa de Carne Vacuna x 2 Un 160 Grs Swift",
+   "marca": "SWIFT",
+   "rubro": "Congelados",
+   "categoria": "/Congelados/Hamburguesas y Milanesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/769175/Hamburguesa-Swift-De-Carne-Doble-Burger-2-U-160-Gr-1-8747.jpg?v=638119749822900000",
+   "precio": 4990.0,
+   "unidad": "unidad",
+   "precio_lista": 4990.0,
+   "ofertas": [
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/hamburguesa-swift-de-carne-doble-burger-2-u-160-gr/p"
+  },
   "7790360026576": {
    "nombre": "Hamburguesa Clásica de Carne Vacuna x 4 Un 320 Grs Swift",
    "marca": "SWIFT",
@@ -16093,6 +16076,22 @@
     "Hasta 4x3 en Frescos y Congelados"
    ],
    "link": "https://www.vea.com.ar/hamburguesas-union-ganadera-supergigantes-2-u-280-gr/p"
+  },
+  "7790670050674": {
+   "nombre": "Hamburguesa de Carne Vacuna Clásico x 2 Un 160 Grs Paty",
+   "marca": "PATY",
+   "rubro": "Congelados",
+   "categoria": "/Congelados/Hamburguesas y Milanesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/934155/21440103052.jpg?v=639281165733830000",
+   "precio": 5190.0,
+   "unidad": "unidad",
+   "precio_lista": 5190.0,
+   "ofertas": [
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 40%",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/hamburguesas-paty-de-carne-flow-2-u-160-gr/p"
   },
   "7793890259070": {
    "nombre": "Pan de Hamburguesa Sabor Sésamo 210 Grs x 4 Un Bimbo",
@@ -16125,37 +16124,6 @@
     "Hasta 4x3 en Frescos y Congelados"
    ],
    "link": "https://www.vea.com.ar/hamburguesas-paty-de-carne-finitas-2-u-110-gr/p"
-  },
-  "7790670050674": {
-   "nombre": "Hamburguesa de Carne Vacuna Clásico x 2 Un 160 Grs Paty",
-   "marca": "PATY",
-   "rubro": "Congelados",
-   "categoria": "/Congelados/Hamburguesas y Milanesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/934155/21440103052.jpg?v=639281165733830000",
-   "precio": 5190.0,
-   "unidad": "unidad",
-   "precio_lista": 5190.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 40%",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/hamburguesas-paty-de-carne-flow-2-u-160-gr/p"
-  },
-  "7790360967411": {
-   "nombre": "Hamburguesa Carne Vacuna Clásica Xl x 2 Un 250 Grs Swift",
-   "marca": "SWIFT",
-   "rubro": "Congelados",
-   "categoria": "/Congelados/Hamburguesas y Milanesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/769179/Hamburguesa-Clasica-Xl-Swift-2-U-250-Gr-1-244674.jpg?v=638119749836600000",
-   "precio": 7690.0,
-   "unidad": "unidad",
-   "precio_lista": 7690.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/hamburguesa-swift-clasica-xl-2-u-250-gr/p"
   },
   "7790670050780": {
    "nombre": "Hamburguesa Sabor Clásico de Carne Vacuna x 20 Un 1.6 Kg Paty",
@@ -16214,6 +16182,21 @@
    "ofertas": [],
    "link": "https://www.vea.com.ar/hamburguesa-swift-x-trema-1-u-x-185-gr/p"
   },
+  "7790360967411": {
+   "nombre": "Hamburguesa Carne Vacuna Clásica Xl x 2 Un 250 Grs Swift",
+   "marca": "SWIFT",
+   "rubro": "Congelados",
+   "categoria": "/Congelados/Hamburguesas y Milanesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/769179/Hamburguesa-Clasica-Xl-Swift-2-U-250-Gr-1-244674.jpg?v=638119749836600000",
+   "precio": 7690.0,
+   "unidad": "unidad",
+   "precio_lista": 7690.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/hamburguesa-swift-clasica-xl-2-u-250-gr/p"
+  },
   "7793890258998": {
    "nombre": "Pan de Hamburguesa Artesano Sabor blanco 240 Grs x 4 Un Bimbo",
    "marca": "BIMBO",
@@ -16243,34 +16226,6 @@
     "Hasta 35% en Almacen"
    ],
    "link": "https://www.vea.com.ar/premezcla-para-hamburguesa-vegetal-natural-pop-210-gr-2/p"
-  },
-  "7790670050605": {
-   "nombre": "Hamburguesas Paty De Carne 4 U - 480 Gr",
-   "marca": "PATY",
-   "rubro": "Congelados",
-   "categoria": "/Congelados/Hamburguesas y Milanesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/934159/21440103048.jpg?v=639281168102700000",
-   "precio": 15590.0,
-   "unidad": "unidad",
-   "precio_lista": 15590.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 40%"
-   ],
-   "link": "https://www.vea.com.ar/hamburguesas-paty-de-carne-4-u-480-gr/p"
-  },
-  "7792052181709": {
-   "nombre": "Pan De Hamburguesas Cuisine  Co",
-   "marca": "Cuisine & CO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Pan Para Hamburguesas y Panchos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/917156/Pan-De-Hamburguesas-Cuisine-Co-1-1058422.jpg?v=639160222398470000",
-   "precio": 3190.0,
-   "unidad": "unidad",
-   "precio_lista": 3190.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/pan-de-hamburguesas-cuisine-co/p"
   },
   "7793281493496": {
    "nombre": "Hamburguesas Clasicas Union Ganadera 20x83g",
@@ -16319,6 +16274,50 @@
     "Jumbo Prime | 35% en Marca propia"
    ],
    "link": "https://www.vea.com.ar/hamburguesas-de-carne-x-2-un-110-grs-cuisine-co/p"
+  },
+  "7793281493526": {
+   "nombre": "Hamburguesas de Carne Vacuna Medianas x 4 Un 276 Grs Union Ganadera",
+   "marca": "UNION GANADERA",
+   "rubro": "Congelados",
+   "categoria": "/Congelados/Hamburguesas y Milanesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938877/21440166020.jpg?v=639313176955130000",
+   "precio": 9390.0,
+   "unidad": "unidad",
+   "precio_lista": 9390.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 40%",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/hamburguesas-union-ganadera-medianas-4-u-276-gr/p"
+  },
+  "7790670050605": {
+   "nombre": "Hamburguesas Paty De Carne 4 U - 480 Gr",
+   "marca": "PATY",
+   "rubro": "Congelados",
+   "categoria": "/Congelados/Hamburguesas y Milanesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/934159/21440103048.jpg?v=639281168102700000",
+   "precio": 15590.0,
+   "unidad": "unidad",
+   "precio_lista": 15590.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 40%"
+   ],
+   "link": "https://www.vea.com.ar/hamburguesas-paty-de-carne-4-u-480-gr/p"
+  },
+  "7792052181709": {
+   "nombre": "Pan De Hamburguesas Cuisine  Co",
+   "marca": "Cuisine & CO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Pan Para Hamburguesas y Panchos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/917156/Pan-De-Hamburguesas-Cuisine-Co-1-1058422.jpg?v=639160222398470000",
+   "precio": 3190.0,
+   "unidad": "unidad",
+   "precio_lista": 3190.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/pan-de-hamburguesas-cuisine-co/p"
   },
   "7790150533000": {
    "nombre": "Mix Parilla Hamburguesas X 25 Grs Alicante",
@@ -16457,22 +16456,6 @@
     "Hasta 4x3 en Frescos y Congelados"
    ],
    "link": "https://www.vea.com.ar/hamburguesa-vegetalex-soja-300-gr/p"
-  },
-  "7793281493526": {
-   "nombre": "Hamburguesas de Carne Vacuna Medianas x 4 Un 276 Grs Union Ganadera",
-   "marca": "UNION GANADERA",
-   "rubro": "Congelados",
-   "categoria": "/Congelados/Hamburguesas y Milanesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938877/21440166020.jpg?v=639313176955130000",
-   "precio": 9390.0,
-   "unidad": "unidad",
-   "precio_lista": 9390.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 40%",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/hamburguesas-union-ganadera-medianas-4-u-276-gr/p"
   },
   "7793281493489": {
    "nombre": "Hamburguesas Clasicas de Carne Vacuna x 12 Un 996 Grs Union Ganadera",
@@ -17851,6 +17834,33 @@
    ],
    "link": "https://www.vea.com.ar/pan-dulce-cuisine-co/p"
   },
+  "7793890258776": {
+   "nombre": "Pan Salvado 330 Grs Lactal",
+   "marca": "LACTAL",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Integral y Salvado/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870593/Pan-Salvado-Lactal-330-Gr-1-944091.jpg?v=638848210272570000",
+   "precio": 4190.0,
+   "unidad": "unidad",
+   "precio_lista": 4190.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/pan-salvado-330-grs-lactal/p"
+  },
+  "7793890259308": {
+   "nombre": "Pan de Salvado 330 Grs Briosh",
+   "marca": "ELABORACION PROPIA",
+   "rubro": "Panadería",
+   "categoria": "/Panaderia y Pasteleria/Panadería Salada/Panificados/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870637/Pan-Salvado-330-G-1-999959.jpg?v=638848210439100000",
+   "precio": 5290.0,
+   "unidad": "unidad",
+   "precio_lista": 5290.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/pan-salvado-330-grs-briosh/p"
+  },
   "7793890261196": {
    "nombre": "Pan Integral 420 Grs Bimbo",
    "marca": "BIMBO",
@@ -17878,33 +17888,6 @@
     "Hasta 4x3 en Frescos y Congelados"
    ],
    "link": "https://www.vea.com.ar/pan-rallado-morixe-500-gr/p"
-  },
-  "7793890258776": {
-   "nombre": "Pan Salvado 330 Grs Lactal",
-   "marca": "LACTAL",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Integral y Salvado/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870593/Pan-Salvado-Lactal-330-Gr-1-944091.jpg?v=638848210272570000",
-   "precio": 4190.0,
-   "unidad": "unidad",
-   "precio_lista": 4190.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/pan-salvado-330-grs-lactal/p"
-  },
-  "7793890259308": {
-   "nombre": "Pan de Salvado 330 Grs Briosh",
-   "marca": "ELABORACION PROPIA",
-   "rubro": "Panadería",
-   "categoria": "/Panaderia y Pasteleria/Panadería Salada/Panificados/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870637/Pan-Salvado-330-G-1-999959.jpg?v=638848210439100000",
-   "precio": 5290.0,
-   "unidad": "unidad",
-   "precio_lista": 5290.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/pan-salvado-330-grs-briosh/p"
   },
   "7793890258769": {
    "nombre": "Pan Blanco 315 Grs Lactal",
@@ -17946,6 +17929,128 @@
    "precio_lista": 4690.0,
    "ofertas": [],
    "link": "https://www.vea.com.ar/pan-blanco-315-grs-briosh/p"
+  },
+  "7790070433176": {
+   "nombre": "Pan Rallado Familiar 1 Kg Preferido",
+   "marca": "PREFERIDO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Pan Rallado y Rebozador/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929097/7790070433176.jpg?v=639252644137470000",
+   "precio": 3990.0,
+   "unidad": "unidad",
+   "precio_lista": 3990.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 2do al 80% en Frescos y Congelados",
+    "Hasta 35% en Frescos y Congelados",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza"
+   ],
+   "link": "https://www.vea.com.ar/pan-rallado-fortificado-preferido-1-kg/p"
+  },
+  "7793890262155": {
+   "nombre": "Pan Lacteado X 510 Grs Fargo",
+   "marca": "FARGO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Lacteados/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/926225/21710106042.jpg?v=639234547724370000",
+   "precio": 7590.0,
+   "unidad": "unidad",
+   "precio_lista": 7590.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/pan-lacteado-x-510-grs-fargo/p"
+  },
+  "7793890261462": {
+   "nombre": "Pan de Molde Salvado 390 Grs Fargo",
+   "marca": "FARGO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Integral y Salvado/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/926252/21730330016.jpg?v=639234549515570000",
+   "precio": 6018.0,
+   "unidad": "unidad",
+   "precio_lista": 6018.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay"
+   ],
+   "link": "https://www.vea.com.ar/pan-salvado-x-390-grs-fargo/p"
+  },
+  "7794218106120": {
+   "nombre": "Jabón En Pan Argentino 400 Gr",
+   "marca": "ARGENTINO",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Cuidado Para La Ropa/Jabón en Pan/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/762004/Jab-n-En-Pan-Argentino-400-Gr-1-26361.jpg?v=638060457671000000",
+   "precio": 2590.0,
+   "unidad": "unidad",
+   "precio_lista": 2590.0,
+   "ofertas": [
+    "25% en Limpieza",
+    "25% en Perfumería y Limpieza",
+    "Hasta 40% en Limpieza",
+    "Hasta 40% en Limpieza del Hogar"
+   ],
+   "link": "https://www.vea.com.ar/jabon-en-pan-argentino-400-gr/p"
+  },
+  "2997182000004": {
+   "nombre": "Pan Dulce Especial Jumbo 1 Kg",
+   "marca": "ELABORACION PROPIA",
+   "rubro": "Panadería",
+   "categoria": "/Panaderia y Pasteleria/Pasteleria/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/501554/Pan-Dulce-Especial-Jumbo-1-Kg-1-5983.jpg?v=636804534704530000",
+   "precio": 20290.0,
+   "unidad": "unidad",
+   "precio_lista": 20290.0,
+   "ofertas": [
+    "35% en Marca Propia",
+    "35% en Panadería, Pasta Fresca y más",
+    "Hasta 35% en Pan Dulce y Budines"
+   ],
+   "link": "https://www.vea.com.ar/pan-dulce-especial-jumbo-1-kg/p"
+  },
+  "7891962064055": {
+   "nombre": "Pan Bauducco Integral X 390 Gr",
+   "marca": "BAUDUCCO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Integral y Salvado/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895865/Pan-Bauducco-Integral-X-390-Gr-1-1026562.jpg?v=639046065931830000",
+   "precio": 5290.0,
+   "unidad": "unidad",
+   "precio_lista": 5290.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/pan-bauducco-integral-x-390-gr/p"
+  },
+  "7798094221120": {
+   "nombre": "Pan Dulce Buon Natale 400 Grs",
+   "marca": "Buon Natale",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Mesa Dulce Navideña/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/414907/Pan-Dulce-Buon-Natale-X400g-paq-gr-400-1-240932.jpg?v=636442108232900000",
+   "precio": 2990.0,
+   "unidad": "unidad",
+   "precio_lista": 2990.0,
+   "ofertas": [
+    "Hasta 35% en Pan Dulce",
+    "Hasta 35% en Pan Dulce y Budines",
+    "Hasta 40% en Mesa Navideña"
+   ],
+   "link": "https://www.vea.com.ar/pan-dulce-buon-natale-400-gr/p"
+  },
+  "7790828104655": {
+   "nombre": "Jabon Pan Gigante For.econom 120g",
+   "marca": "GIGANTE",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Cuidado Para La Ropa/Jabón en Pan/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/468693/Jabon-Pan-Gigante-Foreconom-120g-1-301035.jpg?v=636680877191900000",
+   "precio": 1390.0,
+   "unidad": "unidad",
+   "precio_lista": 1390.0,
+   "ofertas": [
+    "25% en Limpieza",
+    "25% en Perfumería y Limpieza"
+   ],
+   "link": "https://www.vea.com.ar/jabon-pan-gigante-for-econom-120g/p"
   },
   "7793890262476": {
    "nombre": "Pan Lactal Blanco X 550 Gr",
@@ -18078,128 +18183,6 @@
    ],
    "link": "https://www.vea.com.ar/pan-integral-multicereal-200-gr-schar/p"
   },
-  "7790070433176": {
-   "nombre": "Pan Rallado Familiar 1 Kg Preferido",
-   "marca": "PREFERIDO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Pan Rallado y Rebozador/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929097/7790070433176.jpg?v=639252644137470000",
-   "precio": 3990.0,
-   "unidad": "unidad",
-   "precio_lista": 3990.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 2do al 80% en Frescos y Congelados",
-    "Hasta 35% en Frescos y Congelados",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza"
-   ],
-   "link": "https://www.vea.com.ar/pan-rallado-fortificado-preferido-1-kg/p"
-  },
-  "7793890262155": {
-   "nombre": "Pan Lacteado X 510 Grs Fargo",
-   "marca": "FARGO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Lacteados/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/926225/21710106042.jpg?v=639234547724370000",
-   "precio": 7590.0,
-   "unidad": "unidad",
-   "precio_lista": 7590.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/pan-lacteado-x-510-grs-fargo/p"
-  },
-  "7793890261462": {
-   "nombre": "Pan de Molde Salvado 390 Grs Fargo",
-   "marca": "FARGO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Integral y Salvado/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/926252/21730330016.jpg?v=639234549515570000",
-   "precio": 6018.0,
-   "unidad": "unidad",
-   "precio_lista": 6018.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay"
-   ],
-   "link": "https://www.vea.com.ar/pan-salvado-x-390-grs-fargo/p"
-  },
-  "7794218106120": {
-   "nombre": "Jabón En Pan Argentino 400 Gr",
-   "marca": "ARGENTINO",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Cuidado Para La Ropa/Jabón en Pan/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/762004/Jab-n-En-Pan-Argentino-400-Gr-1-26361.jpg?v=638060457671000000",
-   "precio": 2590.0,
-   "unidad": "unidad",
-   "precio_lista": 2590.0,
-   "ofertas": [
-    "25% en Limpieza",
-    "25% en Perfumería y Limpieza",
-    "Hasta 40% en Limpieza",
-    "Hasta 40% en Limpieza del Hogar"
-   ],
-   "link": "https://www.vea.com.ar/jabon-en-pan-argentino-400-gr/p"
-  },
-  "2997182000004": {
-   "nombre": "Pan Dulce Especial Jumbo 1 Kg",
-   "marca": "ELABORACION PROPIA",
-   "rubro": "Panadería",
-   "categoria": "/Panaderia y Pasteleria/Pasteleria/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/501554/Pan-Dulce-Especial-Jumbo-1-Kg-1-5983.jpg?v=636804534704530000",
-   "precio": 20290.0,
-   "unidad": "unidad",
-   "precio_lista": 20290.0,
-   "ofertas": [
-    "35% en Marca Propia",
-    "35% en Panadería, Pasta Fresca y más",
-    "Hasta 35% en Pan Dulce y Budines"
-   ],
-   "link": "https://www.vea.com.ar/pan-dulce-especial-jumbo-1-kg/p"
-  },
-  "7891962064055": {
-   "nombre": "Pan Bauducco Integral X 390 Gr",
-   "marca": "BAUDUCCO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Integral y Salvado/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895865/Pan-Bauducco-Integral-X-390-Gr-1-1026562.jpg?v=639046065931830000",
-   "precio": 5290.0,
-   "unidad": "unidad",
-   "precio_lista": 5290.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/pan-bauducco-integral-x-390-gr/p"
-  },
-  "7798094221120": {
-   "nombre": "Pan Dulce Buon Natale 400 Grs",
-   "marca": "Buon Natale",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Mesa Dulce Navideña/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/414907/Pan-Dulce-Buon-Natale-X400g-paq-gr-400-1-240932.jpg?v=636442108232900000",
-   "precio": 2990.0,
-   "unidad": "unidad",
-   "precio_lista": 2990.0,
-   "ofertas": [
-    "Hasta 35% en Pan Dulce",
-    "Hasta 35% en Pan Dulce y Budines",
-    "Hasta 40% en Mesa Navideña"
-   ],
-   "link": "https://www.vea.com.ar/pan-dulce-buon-natale-400-gr/p"
-  },
-  "7790828104655": {
-   "nombre": "Jabon Pan Gigante For.econom 120g",
-   "marca": "GIGANTE",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Cuidado Para La Ropa/Jabón en Pan/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/468693/Jabon-Pan-Gigante-Foreconom-120g-1-301035.jpg?v=636680877191900000",
-   "precio": 1390.0,
-   "unidad": "unidad",
-   "precio_lista": 1390.0,
-   "ofertas": [
-    "25% en Limpieza",
-    "25% en Perfumería y Limpieza"
-   ],
-   "link": "https://www.vea.com.ar/jabon-pan-gigante-for-econom-120g/p"
-  },
   "7793890262131": {
    "nombre": "Pan Blanco X 580 Grs Bimbo",
    "marca": "BIMBO",
@@ -18272,72 +18255,6 @@
    "precio_lista": 4290.0,
    "ofertas": [],
    "link": "https://www.vea.com.ar/premezcla-para-pan-500-gr-kapac/p"
-  },
-  "7790070433169": {
-   "nombre": "Pan Rallado Fortificado Familiar 500 Grs Preferido",
-   "marca": "PREFERIDO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Pan Rallado y Rebozador/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929096/7790070433169.jpg?v=639252643951300000",
-   "precio": 2190.0,
-   "unidad": "unidad",
-   "precio_lista": 2190.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 2do al 80% en Frescos y Congelados",
-    "Hasta 35% en Frescos y Congelados",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza"
-   ],
-   "link": "https://www.vea.com.ar/pan-rallado-fortificado-preferido-500-gr/p"
-  },
-  "7793890261233": {
-   "nombre": "Pan de Molde Blanco Familiar 400 Grs Bimbo",
-   "marca": "BIMBO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Lacteados/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870658/Pan-Blanco-X-400-Gr-Bimbo-1-1030701.jpg?v=638848210520600000",
-   "precio": 6290.0,
-   "unidad": "unidad",
-   "precio_lista": 6290.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/pan-blanco-400-grs-bimbo/p"
-  },
-  "7790040127272": {
-   "nombre": "Pan Dulce Arcor C/frutas X400gr",
-   "marca": "ARCOR",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Mesa Dulce Navideña/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/551419/Pan-Dulce-Arcor-C-frutas-X400gr-1-812510.jpg?v=637064474405200000",
-   "precio": 10490.0,
-   "unidad": "unidad",
-   "precio_lista": 10490.0,
-   "ofertas": [
-    "35% en Pan Dulce, Budines, Turrones y más",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacén",
-    "Hasta 35% en Pan Dulce"
-   ],
-   "link": "https://www.vea.com.ar/pan-dulce-arcor-c-frutas-x400gr/p"
-  },
-  "7790070433282": {
-   "nombre": "Pan Rallado Nutrivit Familiar 1 Kg Lucchetti",
-   "marca": "LUCCHETTI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Pan Rallado y Rebozador/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/823422/Pan-Rallado-Lucchetti-Nutrivit-X1kg-1-1015080.jpg?v=638508253633700000",
-   "precio": 3790.0,
-   "unidad": "unidad",
-   "precio_lista": 3790.0,
-   "ofertas": [
-    "Hasta 2do al 80% en Frescos y Congelados",
-    "Hasta 35% en Frescos y Congelados",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
-   ],
-   "link": "https://www.vea.com.ar/pan-rallado-lucchetti-nutrivit-x1kg/p"
   },
   "7793890261523": {
    "nombre": "Pan Semillas Masa Madre X 600 Grs Oroweat",
@@ -18461,196 +18378,71 @@
    ],
    "link": "https://www.vea.com.ar/pan-dulce-los-dos-chinos-premium-500-gr/p"
   },
-  "7792360091912": {
-   "nombre": "Pan Dulce Bonafide C/frutas X400gr",
-   "marca": "BONAFIDE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Mesa Dulce Navideña/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/551457/Pan-Dulce-Bonafide-C-frutas-X400gr-1-815507.jpg?v=637064474550000000",
-   "precio": 7390.0,
-   "unidad": "unidad",
-   "precio_lista": 7390.0,
-   "ofertas": [
-    "35% en Pan Dulce, Budines, Turrones y más",
-    "Hasta 35% en Pan Dulce",
-    "Hasta 35% en Pan Dulce y Budines",
-    "Hasta 40% en Mesa Navideña"
-   ],
-   "link": "https://www.vea.com.ar/pan-dulce-bonafide-c-frutas-x400gr/p"
-  },
-  "7790040127319": {
-   "nombre": "Pan Dulce Bagley C/frutas X400gr",
-   "marca": "BAGLEY",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Mesa Dulce Navideña/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/845610/11910309008.jpg?v=638669458465100000",
-   "precio": 11590.0,
-   "unidad": "unidad",
-   "precio_lista": 11590.0,
-   "ofertas": [
-    "35% en Pan Dulce, Budines, Turrones y más",
-    "Hasta 35% en Almacén",
-    "Hasta 35% en Pan Dulce",
-    "Hasta 35% en Pan Dulce y Budines"
-   ],
-   "link": "https://www.vea.com.ar/pan-dulce-bagley-c-frutas-x400gr/p"
-  },
-  "7791568005196": {
-   "nombre": "Pan Dulce Firenze Sin Frutas 500 Gr",
-   "marca": "FIRENZE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Mesa Dulce Navideña/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/804994/Pan-Dulce-Firenze-Sin-Frutas-X500g-Pan-Dulce-Firenze-Sin-Frutas-500-Gr-1-243780.jpg?v=638388562326500000",
-   "precio": 8890.0,
-   "unidad": "unidad",
-   "precio_lista": 8890.0,
-   "ofertas": [
-    "35% en Pan Dulce, Budines, Turrones y más",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 35% en Almacén",
-    "Hasta 35% en Pan Dulce"
-   ],
-   "link": "https://www.vea.com.ar/pan-dulce-firenze-sin-frutas-500-gr/p"
-  },
-  "7790070100283": {
-   "nombre": "Pan Rallado Libre De Glúten X 350 Gr Preferido",
+  "7790070433169": {
+   "nombre": "Pan Rallado Fortificado Familiar 500 Grs Preferido",
    "marca": "PREFERIDO",
    "rubro": "Almacén",
    "categoria": "/Almacén/Panificados/Pan Rallado y Rebozador/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/855224/Pan-Rallado-Libre-De-Gl-ten-X-350-Gr-Preferido-1-1034517.jpg?v=638749713814830000",
-   "precio": 4490.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929096/7790070433169.jpg?v=639252643951300000",
+   "precio": 2190.0,
    "unidad": "unidad",
-   "precio_lista": 4490.0,
+   "precio_lista": 2190.0,
    "ofertas": [
     "Hasta 2do al 70% en Frescos y Congelados",
     "Hasta 2do al 80% en Frescos y Congelados",
     "Hasta 35% en Frescos y Congelados",
     "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza"
    ],
-   "link": "https://www.vea.com.ar/pan-rallado-libre-de-gluten-x-350-gr-preferido/p"
+   "link": "https://www.vea.com.ar/pan-rallado-fortificado-preferido-500-gr/p"
   },
-  "7793890261516": {
-   "nombre": "Pan Multigrano Masa Madre X 600 Grs Oroweat",
-   "marca": "OROWEAT",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Integral y Salvado/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/903962/21730110007.jpg?v=639111667868600000",
-   "precio": 11490.0,
-   "unidad": "unidad",
-   "precio_lista": 11490.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/pan-multigrano-masa-madre-x-600-grs-oroweat/p"
-  },
-  "7793890261226": {
-   "nombre": "Pan de Molde Integral Cero Cero 430 Grs Bimbo",
+  "7793890261233": {
+   "nombre": "Pan de Molde Blanco Familiar 400 Grs Bimbo",
    "marca": "BIMBO",
    "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Integral y Salvado/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870659/Pan-Integral-Bimbo-Cero-Cero-X-430-Gr-Pan-Integral-Cero-Cero-X-430-Gr-Bimbo-1-1030702.jpg?v=638848210524000000",
-   "precio": 6890.0,
+   "categoria": "/Almacén/Panificados/Lacteados/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870658/Pan-Blanco-X-400-Gr-Bimbo-1-1030701.jpg?v=638848210520600000",
+   "precio": 6290.0,
    "unidad": "unidad",
-   "precio_lista": 6890.0,
+   "precio_lista": 6290.0,
    "ofertas": [
     "25% + 3 CSI con Cencopay",
     "Hasta 4x3 en Frescos y Congelados"
    ],
-   "link": "https://www.vea.com.ar/pan-integral-cero-cero-430-grs-bimbo/p"
+   "link": "https://www.vea.com.ar/pan-blanco-400-grs-bimbo/p"
   },
-  "7891962064048": {
-   "nombre": "Pan de Molde sabor Blanco Familiar 390 Grs Bauducco",
-   "marca": "BAUDUCCO",
+  "7790040127272": {
+   "nombre": "Pan Dulce Arcor C/frutas X400gr",
+   "marca": "ARCOR",
    "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Lacteados/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895864/Pan-Bauducco-Blanco-X-390-Gr-1-1026561.jpg?v=639046065926600000",
-   "precio": 4590.0,
-   "unidad": "unidad",
-   "precio_lista": 4590.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/pan-bauducco-blanco-x-390-gr/p"
-  },
-  "7792180136480": {
-   "nombre": "Pan Rallado Integral con semillas 350 Grs Pureza",
-   "marca": "PUREZA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Pan Rallado y Rebozador/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/599684/Pan-Rallado-Integral-Pureza-X-350-Gr-1-852530.jpg?v=637338792713970000",
-   "precio": 1890.0,
-   "unidad": "unidad",
-   "precio_lista": 1890.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/pan-rallado-pureza-integral-x-350-gr/p"
-  },
-  "7798164160991": {
-   "nombre": "Pan Dulce Balcarce Con Frutos Secos 400 Gr",
-   "marca": "BALCARCE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Bizcochuelos, Budines y Magdalenas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/837302/Pan-Dulce-Balcarce-Con-Frutos-Secos-400-Gr-1-1027579.jpg?v=638639121662100000",
+   "categoria": "/Almacén/Mesa Dulce Navideña/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/551419/Pan-Dulce-Arcor-C-frutas-X400gr-1-812510.jpg?v=637064474405200000",
    "precio": 10490.0,
    "unidad": "unidad",
    "precio_lista": 10490.0,
    "ofertas": [
+    "35% en Pan Dulce, Budines, Turrones y más",
     "Hasta 2do al 80% en Almacén",
     "Hasta 35% en Almacén",
-    "Hasta 35% en Pan Dulce",
-    "Hasta 35% en Pan Dulce y Budines"
+    "Hasta 35% en Pan Dulce"
    ],
-   "link": "https://www.vea.com.ar/pan-dulce-balcarce-con-frutos-secos-400-gr/p"
+   "link": "https://www.vea.com.ar/pan-dulce-arcor-c-frutas-x400gr/p"
   },
-  "7896074607725": {
-   "nombre": "Pan De Queso Forno De Minas Pops X 400 Gr",
-   "marca": "FORNO DE MINAS",
-   "rubro": "Congelados",
-   "categoria": "/Congelados/Comidas Congeladas/Comidas Congeladas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/935889/Pan-De-Queso-Forno-De-Minas-Pops-X-400-Gr-1-1066451.jpg?v=639283775817770000",
-   "precio": 13490.0,
-   "unidad": "unidad",
-   "precio_lista": 13490.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/pan-de-queso-forno-de-minas-pops-x-400-gr/p"
-  },
-  "7791568006117": {
-   "nombre": "Pan Dulce Matero Firenze Con Frutas X350g",
-   "marca": "MUSEL",
+  "7790070433282": {
+   "nombre": "Pan Rallado Nutrivit Familiar 1 Kg Lucchetti",
+   "marca": "LUCCHETTI",
    "rubro": "Almacén",
-   "categoria": "/Almacén/Mesa Dulce Navideña/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/859677/Pan-Dulce-Matero-Firenze-Con-Frutas-X350g-1-1035596.jpg?v=638779354661700000",
-   "precio": 4600.0,
+   "categoria": "/Almacén/Panificados/Pan Rallado y Rebozador/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/823422/Pan-Rallado-Lucchetti-Nutrivit-X1kg-1-1015080.jpg?v=638508253633700000",
+   "precio": 3790.0,
    "unidad": "unidad",
-   "precio_lista": 4600.0,
+   "precio_lista": 3790.0,
    "ofertas": [
-    "Hasta 35% en Pan Dulce",
-    "Hasta 35% en Pan Dulce y Budines",
-    "Hasta 3x2 en Almacen",
-    "Hasta 40% en Mesa Navideña"
+    "Hasta 2do al 80% en Frescos y Congelados",
+    "Hasta 35% en Frescos y Congelados",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
    ],
-   "link": "https://www.vea.com.ar/pan-dulce-matero-firenze-con-frutas-x350g-2/p"
-  },
-  "7891962067278": {
-   "nombre": "Pan de Molde Masa Madre Multigranos 390 Grs Bauducco",
-   "marca": "BAUDUCCO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Integral y Salvado/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895869/Pan-Multigranos-X-390-Grs-Bauducco-1-1051802.jpg?v=639046065953000000",
-   "precio": 5190.0,
-   "unidad": "unidad",
-   "precio_lista": 5190.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/pan-multigranos-x-390-grs-bauducco/p"
+   "link": "https://www.vea.com.ar/pan-rallado-lucchetti-nutrivit-x1kg/p"
   },
   "7793890262643": {
    "nombre": "Pan Cereales Y Semillas X 400 Gr Fargo.",
@@ -18894,17 +18686,145 @@
    ],
    "link": "https://www.vea.com.ar/pan-dulce-matero-firenze-con-chips-x350g/p"
   },
-  "7793890259698": {
-   "nombre": "Pan de Pancho Superpancho x 6 Un 390 Grs Fargo",
-   "marca": "FARGO",
+  "7790070100283": {
+   "nombre": "Pan Rallado Libre De Glúten X 350 Gr Preferido",
+   "marca": "PREFERIDO",
    "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Pan Para Hamburguesas y Panchos/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/926233/21710503012.jpg?v=639234548249700000",
-   "precio": 5990.0,
+   "categoria": "/Almacén/Panificados/Pan Rallado y Rebozador/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/855224/Pan-Rallado-Libre-De-Gl-ten-X-350-Gr-Preferido-1-1034517.jpg?v=638749713814830000",
+   "precio": 4490.0,
    "unidad": "unidad",
-   "precio_lista": 5990.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/pan-de-superpancho-6-un-390-grs-fargo/p"
+   "precio_lista": 4490.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 2do al 80% en Frescos y Congelados",
+    "Hasta 35% en Frescos y Congelados",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza"
+   ],
+   "link": "https://www.vea.com.ar/pan-rallado-libre-de-gluten-x-350-gr-preferido/p"
+  },
+  "7793890261516": {
+   "nombre": "Pan Multigrano Masa Madre X 600 Grs Oroweat",
+   "marca": "OROWEAT",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Integral y Salvado/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/903962/21730110007.jpg?v=639111667868600000",
+   "precio": 11490.0,
+   "unidad": "unidad",
+   "precio_lista": 11490.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/pan-multigrano-masa-madre-x-600-grs-oroweat/p"
+  },
+  "7793890261226": {
+   "nombre": "Pan de Molde Integral Cero Cero 430 Grs Bimbo",
+   "marca": "BIMBO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Integral y Salvado/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870659/Pan-Integral-Bimbo-Cero-Cero-X-430-Gr-Pan-Integral-Cero-Cero-X-430-Gr-Bimbo-1-1030702.jpg?v=638848210524000000",
+   "precio": 6890.0,
+   "unidad": "unidad",
+   "precio_lista": 6890.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/pan-integral-cero-cero-430-grs-bimbo/p"
+  },
+  "7891962064048": {
+   "nombre": "Pan de Molde sabor Blanco Familiar 390 Grs Bauducco",
+   "marca": "BAUDUCCO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Lacteados/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895864/Pan-Bauducco-Blanco-X-390-Gr-1-1026561.jpg?v=639046065926600000",
+   "precio": 4590.0,
+   "unidad": "unidad",
+   "precio_lista": 4590.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/pan-bauducco-blanco-x-390-gr/p"
+  },
+  "7792180136480": {
+   "nombre": "Pan Rallado Integral con semillas 350 Grs Pureza",
+   "marca": "PUREZA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Pan Rallado y Rebozador/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/599684/Pan-Rallado-Integral-Pureza-X-350-Gr-1-852530.jpg?v=637338792713970000",
+   "precio": 1890.0,
+   "unidad": "unidad",
+   "precio_lista": 1890.0,
+   "ofertas": [
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/pan-rallado-pureza-integral-x-350-gr/p"
+  },
+  "7798164160991": {
+   "nombre": "Pan Dulce Balcarce Con Frutos Secos 400 Gr",
+   "marca": "BALCARCE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Bizcochuelos, Budines y Magdalenas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/837302/Pan-Dulce-Balcarce-Con-Frutos-Secos-400-Gr-1-1027579.jpg?v=638639121662100000",
+   "precio": 10490.0,
+   "unidad": "unidad",
+   "precio_lista": 10490.0,
+   "ofertas": [
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacén",
+    "Hasta 35% en Pan Dulce",
+    "Hasta 35% en Pan Dulce y Budines"
+   ],
+   "link": "https://www.vea.com.ar/pan-dulce-balcarce-con-frutos-secos-400-gr/p"
+  },
+  "7896074607725": {
+   "nombre": "Pan De Queso Forno De Minas Pops X 400 Gr",
+   "marca": "FORNO DE MINAS",
+   "rubro": "Congelados",
+   "categoria": "/Congelados/Comidas Congeladas/Comidas Congeladas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/935889/Pan-De-Queso-Forno-De-Minas-Pops-X-400-Gr-1-1066451.jpg?v=639283775817770000",
+   "precio": 13490.0,
+   "unidad": "unidad",
+   "precio_lista": 13490.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/pan-de-queso-forno-de-minas-pops-x-400-gr/p"
+  },
+  "7791568006117": {
+   "nombre": "Pan Dulce Matero Firenze Con Frutas X350g",
+   "marca": "MUSEL",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Mesa Dulce Navideña/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/859677/Pan-Dulce-Matero-Firenze-Con-Frutas-X350g-1-1035596.jpg?v=638779354661700000",
+   "precio": 4600.0,
+   "unidad": "unidad",
+   "precio_lista": 4600.0,
+   "ofertas": [
+    "Hasta 35% en Pan Dulce",
+    "Hasta 35% en Pan Dulce y Budines",
+    "Hasta 3x2 en Almacen",
+    "Hasta 40% en Mesa Navideña"
+   ],
+   "link": "https://www.vea.com.ar/pan-dulce-matero-firenze-con-frutas-x350g-2/p"
+  },
+  "7891962067278": {
+   "nombre": "Pan de Molde Masa Madre Multigranos 390 Grs Bauducco",
+   "marca": "BAUDUCCO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Integral y Salvado/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895869/Pan-Multigranos-X-390-Grs-Bauducco-1-1051802.jpg?v=639046065953000000",
+   "precio": 5190.0,
+   "unidad": "unidad",
+   "precio_lista": 5190.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/pan-multigranos-x-390-grs-bauducco/p"
   },
   "7792052090605": {
    "nombre": "Pan Lacteado Antonio Artesano 540 Grs Cuisine & Co",
@@ -18991,6 +18911,67 @@
    "ofertas": [],
    "link": "https://www.vea.com.ar/pan-para-pancho-6-un-210-grs-briosh/p"
   },
+  "7793890259698": {
+   "nombre": "Pan de Pancho Superpancho x 6 Un 390 Grs Fargo",
+   "marca": "FARGO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Pan Para Hamburguesas y Panchos/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/926233/21710503012.jpg?v=639234548249700000",
+   "precio": 5990.0,
+   "unidad": "unidad",
+   "precio_lista": 5990.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/pan-de-superpancho-6-un-390-grs-fargo/p"
+  },
+  "7792052088619": {
+   "nombre": "Pan Dulce de Frutas Confitadas y Pasas 500 Grs Cuisine & Co",
+   "marca": "CUISINE & CO",
+   "rubro": "Panadería",
+   "categoria": "/Panaderia y Pasteleria/Pasteleria/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/804406/Pan-Dulce-Cuisine-Co-Frutas-Confitadas-Y-Pasas-1-999961.jpg?v=638385970291870000",
+   "precio": 7990.0,
+   "unidad": "unidad",
+   "precio_lista": 7990.0,
+   "ofertas": [
+    "Hasta 25% en Rotisería y Panadería",
+    "Hasta 35% en Pan Dulce y Budines"
+   ],
+   "link": "https://www.vea.com.ar/pan-dulce-frutas-confitadas-y-pasas-cuisine-co/p"
+  },
+  "7796854001098": {
+   "nombre": "Pan Dulce Los Dos Chinos Con Frutas X 500 Grs-bsa-gr.-600",
+   "marca": "LOS DOS CHINOS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Mesa Dulce Navideña/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/501628/Pan-Dulce-Los-Dos-Chinos-Con-Frutas-X600-Grs-bsa-gr-600-1-245113.jpg?v=636804534995630000",
+   "precio": 9390.0,
+   "unidad": "unidad",
+   "precio_lista": 9390.0,
+   "ofertas": [
+    "35% en Pan Dulce, Budines, Turrones y más",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 35% en Almacén",
+    "Hasta 35% en Pan Dulce"
+   ],
+   "link": "https://www.vea.com.ar/pan-dulce-los-dos-chinos-con-frutas-x-500-grs-bsa-gr-600/p"
+  },
+  "7798164160267": {
+   "nombre": "Pan Dulce con Frutas y Pasas 100 Ducados 500 Grs",
+   "marca": "100 DUCADOS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Mesa Dulce Navideña/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938896/11910365001.jpg?v=639316444680900000",
+   "precio": 7500.0,
+   "unidad": "unidad",
+   "precio_lista": 7500.0,
+   "ofertas": [
+    "35% en Pan Dulce, Budines, Turrones y más",
+    "Hasta 35% en Pan Dulce",
+    "Hasta 35% en Pan Dulce y Budines",
+    "Hasta 40% en Mesa Navideña"
+   ],
+   "link": "https://www.vea.com.ar/pan-dulce-100-ducados-con-frutas-y-pasas/p"
+  },
   "7792052088626": {
    "nombre": "Pan Dulce con Chips de Chocolate 500 Grs Cuisine & Co",
    "marca": "CUISINE & CO",
@@ -19022,38 +19003,6 @@
     "Hasta 35% en Pan Dulce"
    ],
    "link": "https://www.vea.com.ar/pan-dulce-musel-sin-frutas-con-chips-de-chocolate-pouch-500-gr/p"
-  },
-  "7790040127265": {
-   "nombre": "Pan Dulce Arcor Sin Fruta Madrileño Con Chocolate 500 Gr",
-   "marca": "ARCOR",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Mesa Dulce Navideña/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/427625/Pan-Dulce-Arcor-Sin-Fruta-Madrileño-Con-Chocolate-Pouch-500-G-1-238969.jpg?v=636495153000870000",
-   "precio": 11590.0,
-   "unidad": "unidad",
-   "precio_lista": 11590.0,
-   "ofertas": [
-    "35% en Pan Dulce, Budines, Turrones y más",
-    "Hasta 35% en Almacén",
-    "Hasta 35% en Pan Dulce",
-    "Hasta 35% en Pan Dulce y Budines"
-   ],
-   "link": "https://www.vea.com.ar/pan-dulce-arcor-sin-fruta-madrileno-con-chocolate-500-gr/p"
-  },
-  "7792052088619": {
-   "nombre": "Pan Dulce de Frutas Confitadas y Pasas 500 Grs Cuisine & Co",
-   "marca": "CUISINE & CO",
-   "rubro": "Panadería",
-   "categoria": "/Panaderia y Pasteleria/Pasteleria/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/804406/Pan-Dulce-Cuisine-Co-Frutas-Confitadas-Y-Pasas-1-999961.jpg?v=638385970291870000",
-   "precio": 7990.0,
-   "unidad": "unidad",
-   "precio_lista": 7990.0,
-   "ofertas": [
-    "Hasta 25% en Rotisería y Panadería",
-    "Hasta 35% en Pan Dulce y Budines"
-   ],
-   "link": "https://www.vea.com.ar/pan-dulce-frutas-confitadas-y-pasas-cuisine-co/p"
   },
   "7798004241323": {
    "nombre": "Bay Biscuit Chips",
@@ -20728,39 +20677,73 @@
    ],
    "link": "https://www.vea.com.ar/caja-navidena-roja-1-u/p"
   },
-  "7798164160267": {
-   "nombre": "Pan Dulce con Frutas y Pasas 100 Ducados 500 Grs",
-   "marca": "100 DUCADOS",
+  "7792360091912": {
+   "nombre": "Pan Dulce Bonafide C/frutas X400gr",
+   "marca": "BONAFIDE",
    "rubro": "Almacén",
    "categoria": "/Almacén/Mesa Dulce Navideña/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/938896/11910365001.jpg?v=639316444680900000",
-   "precio": 7500.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/551457/Pan-Dulce-Bonafide-C-frutas-X400gr-1-815507.jpg?v=637064474550000000",
+   "precio": 7390.0,
    "unidad": "unidad",
-   "precio_lista": 7500.0,
+   "precio_lista": 7390.0,
    "ofertas": [
     "35% en Pan Dulce, Budines, Turrones y más",
     "Hasta 35% en Pan Dulce",
     "Hasta 35% en Pan Dulce y Budines",
     "Hasta 40% en Mesa Navideña"
    ],
-   "link": "https://www.vea.com.ar/pan-dulce-100-ducados-con-frutas-y-pasas/p"
+   "link": "https://www.vea.com.ar/pan-dulce-bonafide-c-frutas-x400gr/p"
   },
-  "7796854001098": {
-   "nombre": "Pan Dulce Los Dos Chinos Con Frutas X 500 Grs-bsa-gr.-600",
-   "marca": "LOS DOS CHINOS",
+  "7790040127319": {
+   "nombre": "Pan Dulce Bagley C/frutas X400gr",
+   "marca": "BAGLEY",
    "rubro": "Almacén",
    "categoria": "/Almacén/Mesa Dulce Navideña/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/501628/Pan-Dulce-Los-Dos-Chinos-Con-Frutas-X600-Grs-bsa-gr-600-1-245113.jpg?v=636804534995630000",
-   "precio": 9390.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/845610/11910309008.jpg?v=638669458465100000",
+   "precio": 11590.0,
    "unidad": "unidad",
-   "precio_lista": 9390.0,
+   "precio_lista": 11590.0,
+   "ofertas": [
+    "35% en Pan Dulce, Budines, Turrones y más",
+    "Hasta 35% en Almacén",
+    "Hasta 35% en Pan Dulce",
+    "Hasta 35% en Pan Dulce y Budines"
+   ],
+   "link": "https://www.vea.com.ar/pan-dulce-bagley-c-frutas-x400gr/p"
+  },
+  "7791568005196": {
+   "nombre": "Pan Dulce Firenze Sin Frutas 500 Gr",
+   "marca": "FIRENZE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Mesa Dulce Navideña/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/804994/Pan-Dulce-Firenze-Sin-Frutas-X500g-Pan-Dulce-Firenze-Sin-Frutas-500-Gr-1-243780.jpg?v=638388562326500000",
+   "precio": 8890.0,
+   "unidad": "unidad",
+   "precio_lista": 8890.0,
    "ofertas": [
     "35% en Pan Dulce, Budines, Turrones y más",
     "Hasta 2do al 80% en Almacén",
     "Hasta 35% en Almacén",
     "Hasta 35% en Pan Dulce"
    ],
-   "link": "https://www.vea.com.ar/pan-dulce-los-dos-chinos-con-frutas-x-500-grs-bsa-gr-600/p"
+   "link": "https://www.vea.com.ar/pan-dulce-firenze-sin-frutas-500-gr/p"
+  },
+  "7790040127265": {
+   "nombre": "Pan Dulce Arcor Sin Fruta Madrileño Con Chocolate 500 Gr",
+   "marca": "ARCOR",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Mesa Dulce Navideña/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/427625/Pan-Dulce-Arcor-Sin-Fruta-Madrileño-Con-Chocolate-Pouch-500-G-1-238969.jpg?v=636495153000870000",
+   "precio": 11590.0,
+   "unidad": "unidad",
+   "precio_lista": 11590.0,
+   "ofertas": [
+    "35% en Pan Dulce, Budines, Turrones y más",
+    "Hasta 35% en Almacén",
+    "Hasta 35% en Pan Dulce",
+    "Hasta 35% en Pan Dulce y Budines"
+   ],
+   "link": "https://www.vea.com.ar/pan-dulce-arcor-sin-fruta-madrileno-con-chocolate-500-gr/p"
   },
   "7795254004067": {
    "nombre": "Caja Navideña Negra 1 U",
@@ -21335,57 +21318,6 @@
    ],
    "link": "https://www.vea.com.ar/leche-chocolotada-200ml-nesquik/p"
   },
-  "7791337007253": {
-   "nombre": "Leche Chocolatada 1 L Cindor",
-   "marca": "CINDOR",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/934140/21160101009.jpg?v=639281147284000000",
-   "precio": 8490.0,
-   "unidad": "unidad",
-   "precio_lista": 8490.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 50% en Frescos y Congelados",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 2do al 80% en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/leche-chocolatada-1-l-cindor-2/p"
-  },
-  "7791337007260": {
-   "nombre": "Leche Chocolatada ?200 Ml Cindor",
-   "marca": "CINDOR",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/937177/7791337007260.jpg?v=639288180178600000",
-   "precio": 2890.0,
-   "unidad": "unidad",
-   "precio_lista": 2890.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 50% en Frescos y Congelados",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 2do al 80% en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/leche-chocolatada-200-ml-cindor/p"
-  },
-  "7790040153486": {
-   "nombre": "Galletitas Formis Dulce De Leche 54gr",
-   "marca": "FORMIS",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/930726/Galletitas-Formis-Dulce-De-Leche-54gr-1-942968.jpg?v=639257098020370000",
-   "precio": 990.0,
-   "unidad": "unidad",
-   "precio_lista": 990.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "3x2 en Galletitas",
-    "3x2 en Galletitas Dulces",
-    "4x2 en Galletitas"
-   ],
-   "link": "https://www.vea.com.ar/galletitas-formis-dulce-de-leche-54gr-2/p"
-  },
   "7794820903117": {
    "nombre": "Leche Uat Milkaut Descremada 1l",
    "marca": "MILKAUT",
@@ -21536,6 +21468,57 @@
    ],
    "link": "https://www.vea.com.ar/muffin-vainilla-con-dulce-de-leche-fresh-2/p"
   },
+  "7791337007253": {
+   "nombre": "Leche Chocolatada 1 L Cindor",
+   "marca": "CINDOR",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Saborizadas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/934140/21160101009.jpg?v=639281147284000000",
+   "precio": 8490.0,
+   "unidad": "unidad",
+   "precio_lista": 8490.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 50% en Frescos y Congelados",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 2do al 80% en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/leche-chocolatada-1-l-cindor-2/p"
+  },
+  "7791337007260": {
+   "nombre": "Leche Chocolatada ?200 Ml Cindor",
+   "marca": "CINDOR",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Saborizadas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/937177/7791337007260.jpg?v=639288180178600000",
+   "precio": 2890.0,
+   "unidad": "unidad",
+   "precio_lista": 2890.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 50% en Frescos y Congelados",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 2do al 80% en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/leche-chocolatada-200-ml-cindor/p"
+  },
+  "7790040153486": {
+   "nombre": "Galletitas Formis Dulce De Leche 54gr",
+   "marca": "FORMIS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/930726/Galletitas-Formis-Dulce-De-Leche-54gr-1-942968.jpg?v=639257098020370000",
+   "precio": 990.0,
+   "unidad": "unidad",
+   "precio_lista": 990.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "3x2 en Galletitas",
+    "3x2 en Galletitas Dulces",
+    "4x2 en Galletitas"
+   ],
+   "link": "https://www.vea.com.ar/galletitas-formis-dulce-de-leche-54gr-2/p"
+  },
   "7790742192103": {
    "nombre": "Leche Descremada 1 Lts Casanto",
    "marca": "CASANTO",
@@ -21607,6 +21590,155 @@
    "precio_lista": 6990.0,
    "ofertas": [],
    "link": "https://www.vea.com.ar/bon-o-bon-leche-150-grs/p"
+  },
+  "7790742333605": {
+   "nombre": "Leche La Serenisima Zerolact Bot 1l",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/907858/7790742333605.jpg?v=639130738612670000",
+   "precio": 3390.0,
+   "unidad": "unidad",
+   "precio_lista": 3390.0,
+   "ofertas": [
+    "4x3 en Leches Larga Vida",
+    "Hasta 2do al 50% en Frescos y Congelados",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 40% en Lácteos"
+   ],
+   "link": "https://www.vea.com.ar/leche-la-serenisima-zerolact-bot-1l-2/p"
+  },
+  "7790580607210": {
+   "nombre": "Chocolate Arcor Con Leche 25 Gr",
+   "marca": "ARCOR",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/180955/Chocolate-Arcor-Con-Leche-X-25-Gr-Chocolate-Arcor-Con-Leche-X-25-Gr---S-e-25-Gr-1-14113.jpg?v=636383405105030000",
+   "precio": 1790.0,
+   "unidad": "unidad",
+   "precio_lista": 1790.0,
+   "ofertas": [
+    "3x2",
+    "Hasta 25% en Comestibles Seleccionado"
+   ],
+   "link": "https://www.vea.com.ar/chocolate-arcor-con-leche-25-gr/p"
+  },
+  "7794820902943": {
+   "nombre": "Dulce de Leche Repostero 400 Grs Milkaut",
+   "marca": "MILKAUT",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Dulce de Leche/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/787834/Dulce-De-Leche-Milkaut-Repostero-Pote-X-400-Gr-1-973774.jpg?v=638246002059000000",
+   "precio": 5490.0,
+   "unidad": "unidad",
+   "precio_lista": 5490.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay"
+   ],
+   "link": "https://www.vea.com.ar/dulce-de-leche-milkaut-repostero-400g/p"
+  },
+  "7790263110839": {
+   "nombre": "Galletitas Sabor Leche 165 Grs Okebon",
+   "marca": "OKEBON",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/892744/Galletitas-Okebon-Leche-Cl-sicas-165-Gr-1-2242.jpg?v=639003730736670000",
+   "precio": 1490.0,
+   "unidad": "unidad",
+   "precio_lista": 1490.0,
+   "ofertas": [
+    "3x2 en Galletitas",
+    "3x2 en Galletitas Dulces",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 3x2 en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/galletitas-okebon-leche-clasicas-165-gr/p"
+  },
+  "4000411016207": {
+   "nombre": "Chocolate Karina Con Leche X100gr",
+   "marca": "KARINA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/471717/Chocolate-Karina-Con-Leche-X100gr-1-267951.jpg?v=636693847475200000",
+   "precio": 6290.0,
+   "unidad": "unidad",
+   "precio_lista": 6290.0,
+   "ofertas": [
+    "3x2",
+    "Hasta 25% en Comestibles Seleccionado"
+   ],
+   "link": "https://www.vea.com.ar/chocolate-karina-con-leche-x100gr/p"
+  },
+  "8445291539075": {
+   "nombre": "Leche Chocolatada X 185 Ml Nescao",
+   "marca": "NESCAO",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Saborizadas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895210/Leche-Chocolatada-X-185-Ml-Nescao-1-1048115.jpg?v=639033970264270000",
+   "precio": 1600.0,
+   "unidad": "unidad",
+   "precio_lista": 1600.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 2do al 80% en Frescos y Congelados",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza"
+   ],
+   "link": "https://www.vea.com.ar/leche-chocolatada-x-185-ml-nescao/p"
+  },
+  "7790580103484": {
+   "nombre": "Chocolate Con Leche Cofler 55 Gr",
+   "marca": "COFLER",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/860709/Chocolate-Con-Leche-Cofler-55-Gr-1-46206.jpg?v=638787621933930000",
+   "precio": 4990.0,
+   "unidad": "unidad",
+   "precio_lista": 4990.0,
+   "ofertas": [
+    "3x2",
+    "Hasta 25% en Comestibles Seleccionado"
+   ],
+   "link": "https://www.vea.com.ar/chocolate-con-leche-cofler-55-gr/p"
+  },
+  "7802215114878": {
+   "nombre": "Chocolate En Rama Bonafide De Leche 115gr",
+   "marca": "BONAFIDE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/916039/Chocolate-En-Rama-Bonafide-Blanco-115gr-1-1058706.jpg?v=639155145792500000",
+   "precio": 10190.0,
+   "unidad": "unidad",
+   "precio_lista": 10190.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/chocolate-en-rama-bonafide-de-leche-115gr-2/p"
+  },
+  "8445291104440": {
+   "nombre": "Leche Polvo Orgánica 800 Grs Nido®",
+   "marca": "NIDO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Leches/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/906128/Leche-Polvo-Org-nica-800-Grs-Nido-1-999529.jpg?v=639123178455870000",
+   "precio": 25690.0,
+   "unidad": "unidad",
+   "precio_lista": 25690.0,
+   "ofertas": [
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/leche-polvo-organica-800-grs-nido/p"
+  },
+  "8445290648150": {
+   "nombre": "Leche En Polvo 800gr 3 Nidina",
+   "marca": "NIDINA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Leches/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/906136/Leche-En-Polvo-800gr-3-Nidina-1-1018046.jpg?v=639123178487430000",
+   "precio": 32290.0,
+   "unidad": "unidad",
+   "precio_lista": 32290.0,
+   "ofertas": [
+    "Hasta 35% en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/leche-en-polvo-800gr-3-nidina/p"
   },
   "7790742335609": {
    "nombre": "Leche La Serenisima Liviana Bot 1l",
@@ -21829,147 +21961,64 @@
    "ofertas": [],
    "link": "https://www.vea.com.ar/crema-de-leche-pote-200-ml-ilolay/p"
   },
-  "7790263119603": {
-   "nombre": "Galletitas Okebon Leche Chocolatada 290 Gr",
-   "marca": "OKEBON",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/892745/Galletitas-Okebon-Leche-Chocolatada-290-Gr-1-2243.jpg?v=639003730741400000",
-   "precio": 2190.0,
-   "unidad": "unidad",
-   "precio_lista": 2190.0,
-   "ofertas": [
-    "3x2 en Galletitas",
-    "3x2 en Galletitas Dulces",
-    "4x2 en Galletitas",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/galletitas-okebon-leche-chocolatada-290-gr/p"
-  },
-  "7795323775331": {
-   "nombre": "Leche Uat Nutrilon 2 200 Ml",
-   "marca": "NUTRILON",
-   "rubro": "Perfumería",
-   "categoria": "/Mundo Bebe/Alimentación/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/863925/Leche-Uat-Nutrilon-2-200-Ml-Leche-Uat-Nutrilon-2-200ml-1-958507.jpg?v=638804145862030000",
-   "precio": 3490.0,
-   "unidad": "unidad",
-   "precio_lista": 3490.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/leche-uat-nutrilon-2-200-ml/p"
-  },
-  "8445290180186": {
-   "nombre": "Leche Uat 190 Ml Nidina 1",
-   "marca": "NIDINA",
-   "rubro": "Perfumería",
-   "categoria": "/Mundo Bebe/Alimentación/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/904054/Leche-En-Polvo-Lista-Para-Tomar-200ml-1-Nidina-1-888652.jpg?v=639183594870600000",
-   "precio": 2190.0,
-   "unidad": "unidad",
-   "precio_lista": 2190.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/leche-uat-190-ml-nidina-1/p"
-  },
-  "7622300871949": {
-   "nombre": "Postre Royal Dulce De Leche 75 Gr",
-   "marca": "ROYAL",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Para Preparar/Postres/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/569168/Postre-Royal-Dulce-De-Leche-75-Gr-1-26889.jpg?v=637152602686000000",
-   "precio": 1990.0,
-   "unidad": "unidad",
-   "precio_lista": 1990.0,
-   "ofertas": [
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/postre-royal-dulce-de-leche-75-gr/p"
-  },
-  "7792360098225": {
-   "nombre": "Chocolate Bonafide De Leche Con Cereal 72gr",
-   "marca": "BONAFIDE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/916038/Chocolate-Bonafide-De-Leche-Con-Cereal-72gr-1-1058705.jpg?v=639155145787900000",
-   "precio": 3890.0,
-   "unidad": "unidad",
-   "precio_lista": 3890.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/chocolate-bonafide-de-leche-con-cereal-72gr/p"
-  },
-  "8445290238238": {
-   "nombre": "Leche Uat 190 Ml Nidina 3",
-   "marca": "NAN",
-   "rubro": "Perfumería",
-   "categoria": "/Mundo Bebe/Alimentación/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/904055/Leche-En-Polvo-Optipro-190ml-3-Nan-1-888653.jpg?v=639183598772400000",
-   "precio": 2790.0,
-   "unidad": "unidad",
-   "precio_lista": 2790.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/leche-uat-190-ml-nidina-3/p"
-  },
-  "7790742333605": {
-   "nombre": "Leche La Serenisima Zerolact Bot 1l",
-   "marca": "LA SERENISIMA",
+  "7791058000816": {
+   "nombre": "Leche Descremada Manfrey Uat 1 Lt",
+   "marca": "MANFREY",
    "rubro": "Lácteos",
    "categoria": "/Lácteos/Leches/Leches Larga Vida/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/907858/7790742333605.jpg?v=639130738612670000",
-   "precio": 3390.0,
-   "unidad": "unidad",
-   "precio_lista": 3390.0,
-   "ofertas": [
-    "4x3 en Leches Larga Vida",
-    "Hasta 2do al 50% en Frescos y Congelados",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 40% en Lácteos"
-   ],
-   "link": "https://www.vea.com.ar/leche-la-serenisima-zerolact-bot-1l-2/p"
-  },
-  "7790580607210": {
-   "nombre": "Chocolate Arcor Con Leche 25 Gr",
-   "marca": "ARCOR",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/180955/Chocolate-Arcor-Con-Leche-X-25-Gr-Chocolate-Arcor-Con-Leche-X-25-Gr---S-e-25-Gr-1-14113.jpg?v=636383405105030000",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/654799/Leche-Descremada-Manfrey-Uat-1-Lt-1-875665.jpg?v=637605348164270000",
    "precio": 1790.0,
    "unidad": "unidad",
    "precio_lista": 1790.0,
    "ofertas": [
-    "3x2",
-    "Hasta 25% en Comestibles Seleccionado"
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
    ],
-   "link": "https://www.vea.com.ar/chocolate-arcor-con-leche-25-gr/p"
+   "link": "https://www.vea.com.ar/leche-descremada-manfrey-uat-1-lt/p"
   },
-  "7794820902943": {
-   "nombre": "Dulce de Leche Repostero 400 Grs Milkaut",
-   "marca": "MILKAUT",
+  "7790742348005": {
+   "nombre": "Leche Descremada La Serenísima 1sachet 1lt",
+   "marca": "LA SERENISIMA",
    "rubro": "Lácteos",
-   "categoria": "/Lácteos/Dulce de Leche/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/787834/Dulce-De-Leche-Milkaut-Repostero-Pote-X-400-Gr-1-973774.jpg?v=638246002059000000",
-   "precio": 5490.0,
+   "categoria": "/Lácteos/Leches/Leches Refrigeradas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853882/Leche-Descremada-La-Seren-sima-1sachet-1lt-1-849813.jpg?v=638733299806900000",
+   "precio": 2190.0,
    "unidad": "unidad",
-   "precio_lista": 5490.0,
+   "precio_lista": 2190.0,
    "ofertas": [
     "25% + 3 CSI con Cencopay"
    ],
-   "link": "https://www.vea.com.ar/dulce-de-leche-milkaut-repostero-400g/p"
+   "link": "https://www.vea.com.ar/leche-descremada-la-serenisima-1sachet-1lt/p"
   },
-  "7790263110839": {
-   "nombre": "Galletitas Sabor Leche 165 Grs Okebon",
-   "marca": "OKEBON",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/892744/Galletitas-Okebon-Leche-Cl-sicas-165-Gr-1-2242.jpg?v=639003730736670000",
-   "precio": 1490.0,
+  "7790742335500": {
+   "nombre": "Leche La Serenisima Entera Bot 1l",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853867/Leche-La-Serenisima-Entera-Bot-1l-1-807013.jpg?v=638733298551130000",
+   "precio": 3290.0,
    "unidad": "unidad",
-   "precio_lista": 1490.0,
+   "precio_lista": 3290.0,
    "ofertas": [
-    "3x2 en Galletitas",
-    "3x2 en Galletitas Dulces",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 3x2 en Almacen"
+    "25% + 3 CSI con Cencopay",
+    "4x3 en Leches Larga Vida",
+    "Hasta 2do al 50% en Frescos y Congelados",
+    "Hasta 2do al 70% en Frescos y Congelados"
    ],
-   "link": "https://www.vea.com.ar/galletitas-okebon-leche-clasicas-165-gr/p"
+   "link": "https://www.vea.com.ar/leche-la-serenisima-entera-bot-1l/p"
+  },
+  "7790742192301": {
+   "nombre": "Leche Entera Fresca 1 Lts Casanto",
+   "marca": "CASANTO",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Refrigeradas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853918/Leche-Entera-3casanto-1l-1-892107.jpg?v=638733299927370000",
+   "precio": 1890.0,
+   "unidad": "unidad",
+   "precio_lista": 1890.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay"
+   ],
+   "link": "https://www.vea.com.ar/leche-entera-3casanto-1l/p"
   },
   "7798060850095": {
    "nombre": "Crema De Leche Tonadita Pasteurizada 200 Gr",
@@ -22152,92 +22201,6 @@
    "precio_lista": 39190.0,
    "ofertas": [],
    "link": "https://www.vea.com.ar/leche-en-polvo-800gr-1-nidina/p"
-  },
-  "4000411016207": {
-   "nombre": "Chocolate Karina Con Leche X100gr",
-   "marca": "KARINA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/471717/Chocolate-Karina-Con-Leche-X100gr-1-267951.jpg?v=636693847475200000",
-   "precio": 6290.0,
-   "unidad": "unidad",
-   "precio_lista": 6290.0,
-   "ofertas": [
-    "3x2",
-    "Hasta 25% en Comestibles Seleccionado"
-   ],
-   "link": "https://www.vea.com.ar/chocolate-karina-con-leche-x100gr/p"
-  },
-  "8445291539075": {
-   "nombre": "Leche Chocolatada X 185 Ml Nescao",
-   "marca": "NESCAO",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/895210/Leche-Chocolatada-X-185-Ml-Nescao-1-1048115.jpg?v=639033970264270000",
-   "precio": 1600.0,
-   "unidad": "unidad",
-   "precio_lista": 1600.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 2do al 80% en Frescos y Congelados",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza"
-   ],
-   "link": "https://www.vea.com.ar/leche-chocolatada-x-185-ml-nescao/p"
-  },
-  "7790580103484": {
-   "nombre": "Chocolate Con Leche Cofler 55 Gr",
-   "marca": "COFLER",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/860709/Chocolate-Con-Leche-Cofler-55-Gr-1-46206.jpg?v=638787621933930000",
-   "precio": 4990.0,
-   "unidad": "unidad",
-   "precio_lista": 4990.0,
-   "ofertas": [
-    "3x2",
-    "Hasta 25% en Comestibles Seleccionado"
-   ],
-   "link": "https://www.vea.com.ar/chocolate-con-leche-cofler-55-gr/p"
-  },
-  "7802215114878": {
-   "nombre": "Chocolate En Rama Bonafide De Leche 115gr",
-   "marca": "BONAFIDE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/916039/Chocolate-En-Rama-Bonafide-Blanco-115gr-1-1058706.jpg?v=639155145792500000",
-   "precio": 10190.0,
-   "unidad": "unidad",
-   "precio_lista": 10190.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/chocolate-en-rama-bonafide-de-leche-115gr-2/p"
-  },
-  "8445291104440": {
-   "nombre": "Leche Polvo Orgánica 800 Grs Nido®",
-   "marca": "NIDO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Leches/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/906128/Leche-Polvo-Org-nica-800-Grs-Nido-1-999529.jpg?v=639123178455870000",
-   "precio": 25690.0,
-   "unidad": "unidad",
-   "precio_lista": 25690.0,
-   "ofertas": [
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/leche-polvo-organica-800-grs-nido/p"
-  },
-  "8445290648150": {
-   "nombre": "Leche En Polvo 800gr 3 Nidina",
-   "marca": "NIDINA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Leches/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/906136/Leche-En-Polvo-800gr-3-Nidina-1-1018046.jpg?v=639123178487430000",
-   "precio": 32290.0,
-   "unidad": "unidad",
-   "precio_lista": 32290.0,
-   "ofertas": [
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/leche-en-polvo-800gr-3-nidina/p"
   },
   "7798338290035": {
    "nombre": "Leche Uat Descremada 1l Las Tres Niñas",
@@ -22455,12 +22418,29 @@
    "ofertas": [],
    "link": "https://www.vea.com.ar/dulce-de-leche-la-serenisima-sachet-900-ml/p"
   },
-  "7790742335807": {
-   "nombre": "Leche Uat Descremada La Serenísima Hierro 1lt",
+  "7790742363008": {
+   "nombre": "Leche Uat Serenisima 3 - 1 Lt",
    "marca": "LA SERENISIMA",
    "rubro": "Lácteos",
    "categoria": "/Lácteos/Leches/Leches Larga Vida/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/918350/7790742335807-1.jpg?v=639167101351100000",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853941/Leche-Uat-Serenisima-3-1-Lt-1-958307.jpg?v=638733299999970000",
+   "precio": 2990.0,
+   "unidad": "unidad",
+   "precio_lista": 2990.0,
+   "ofertas": [
+    "4x3 en Leches Larga Vida",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 40% en Lácteos"
+   ],
+   "link": "https://www.vea.com.ar/leche-uat-serenisima-3-1-lt/p"
+  },
+  "7790742358608": {
+   "nombre": "Leche Uat Proteina 1 Lts La Serenísima",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/907867/7790742358608.jpg?v=639130740514670000",
    "precio": 3390.0,
    "unidad": "unidad",
    "precio_lista": 3390.0,
@@ -22468,73 +22448,140 @@
     "4x3 en Leches Larga Vida",
     "Hasta 2do al 50% en Frescos y Congelados",
     "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Frescos y Congelados"
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
    ],
-   "link": "https://www.vea.com.ar/leche-uat-descremada-la-serenisima-hierro-1lt/p"
+   "link": "https://www.vea.com.ar/leche-uat-proteina-1-lts-la-serenisima/p"
   },
-  "7790742067005": {
-   "nombre": "Dulce de Leche Repostero 400 Grs La Serenisima",
+  "7798338290028": {
+   "nombre": "Leche Uat Entera Las Tres Niñas 1l",
+   "marca": "LAS TRES NIÑAS",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/923726/7798338290028.jpg?v=639220532162430000",
+   "precio": 2890.0,
+   "unidad": "unidad",
+   "precio_lista": 2890.0,
+   "ofertas": [
+    "4x3 en Leches Larga Vida",
+    "Hasta 2do al 50% en Frescos y Congelados",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 40% en Lácteos"
+   ],
+   "link": "https://www.vea.com.ar/leche-uat-entera-las-tres-ninas-1l/p"
+  },
+  "7798338291803": {
+   "nombre": "Leche Uat Las Tres Niñas Proteinas 1l",
+   "marca": "LAS TRES NIÑAS",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Leches/Bebidas Vegetales/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/922788/7798338291803.jpg?v=639210182950430000",
+   "precio": 3290.0,
+   "unidad": "unidad",
+   "precio_lista": 3290.0,
+   "ofertas": [
+    "4x3 en Leches Larga Vida",
+    "Hasta 2do al 50% en Frescos y Congelados",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 40% en Lácteos"
+   ],
+   "link": "https://www.vea.com.ar/leche-uat-las-tres-ninas-proteinas-1l-2/p"
+  },
+  "7790742625205": {
+   "nombre": "Dulce De Leche La Serenisima Colonial 400 G",
    "marca": "LA SERENISIMA",
    "rubro": "Lácteos",
    "categoria": "/Lácteos/Dulce de Leche/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/897533/Dulce-De-Leche-La-Seren-sima-Repostero-400g-Dulce-De-Leche-Repostero-La-Serenisima-400gr-1-35524.jpg?v=639056649987970000",
-   "precio": 4590.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/897544/Dulce-De-Leche-La-Serenisima-Colonial-400-G-Dulce-De-Leche-Colonial-La-Serenisima-400-Gr-1-861752.jpg?v=639056650036900000",
+   "precio": 4990.0,
    "unidad": "unidad",
-   "precio_lista": 4590.0,
+   "precio_lista": 4990.0,
    "ofertas": [
     "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
     "Hasta 40% en Lácteos",
     "Hasta 4x3 en Frescos y Congelados"
    ],
-   "link": "https://www.vea.com.ar/dulce-de-leche-la-serenisima-repostero-400g/p"
+   "link": "https://www.vea.com.ar/dulce-de-leche-la-serenisima-colonial-400-g/p"
   },
-  "7798338291315": {
-   "nombre": "Leche Uat Choc Las Tres Niñas 1l",
+  "7798338291933": {
+   "nombre": "Leche Uat Entera 3las Tres Niñas 200ml",
    "marca": "LAS TRES NIÑAS",
    "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/800656/Leche-Uat-Choc-Las-Tres-Ni-as-1l-1-1000312.jpg?v=638356732146530000",
-   "precio": 6190.0,
+   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/933804/Leche-Uat-Entera-3las-Tres-Ni-as-200ml-1-1065913.jpg?v=639275997669700000",
+   "precio": 1200.0,
    "unidad": "unidad",
-   "precio_lista": 6190.0,
+   "precio_lista": 1200.0,
    "ofertas": [
-    "25% + 3 CSI con Cencopay",
+    "4x3 en Leches Larga Vida",
     "Hasta 2do al 70% en Frescos y Congelados",
     "Hasta 4x3 en Frescos y Congelados",
     "Hasta 4x3 en Leches y Yogures"
    ],
-   "link": "https://www.vea.com.ar/leche-uat-choc-las-tres-ninas-1l-2/p"
+   "link": "https://www.vea.com.ar/leche-uat-entera-3las-tres-ninas-200ml/p"
   },
-  "7791337008410": {
-   "nombre": "Leche Chocolatada 200 Ml La Serenísima Clásico",
-   "marca": "LA SERENÍSIMA CLÁSICO",
+  "7792052178815": {
+   "nombre": "Crema de Leche 200 Ml Cuisine y Co",
+   "marca": "Cuisine & CO",
    "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches Saborizadas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/907536/7791337008410.jpg?v=639129021000900000",
-   "precio": 2490.0,
+   "categoria": "/Lácteos/Cremas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/606403/Crema-De-Leche-Cuisine-cox200gr-1-854150.jpg?v=637372052628600000",
+   "precio": 2990.0,
    "unidad": "unidad",
-   "precio_lista": 2490.0,
+   "precio_lista": 2990.0,
    "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "35% en Marca Propia",
+    "DISCO_rpaprimecpay2x1off-05al11sar",
     "Hasta 2do al 70% en Frescos y Congelados"
    ],
-   "link": "https://www.vea.com.ar/leche-chocolatada-200-ml-la-serenisima-clasico/p"
+   "link": "https://www.vea.com.ar/crema-de-leche-200-gr-cuisine-co/p"
   },
-  "7790263119597": {
-   "nombre": "Galletitas Secas Sabor Leche 273 Grs Okebon",
-   "marca": "OKEBON",
+  "7792052174640": {
+   "nombre": "Leche Condensada 395 Grs Cuisine & Co",
+   "marca": "CUISINE & CO PREMIUM",
    "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/892746/Galletitas-Leche-Cl-sicas-Okebon-273-Gr-1-2258.jpg?v=639003730745470000",
+   "categoria": "/Almacén/Desayuno y Merienda/Leches/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/601138/Leche-Condensada-395-Gr-C-co-1-838356.jpg?v=637351320253300000",
+   "precio": 5390.0,
+   "unidad": "unidad",
+   "precio_lista": 5390.0,
+   "ofertas": [
+    "35% en Marca Propia",
+    "Hasta 25% en Comestibles Seleccionado",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Jumbo Prime | 35% en Marca propia"
+   ],
+   "link": "https://www.vea.com.ar/leche-condensada-395-grs-cuisine-co/p"
+  },
+  "7791337010628": {
+   "nombre": "Postre Dulce De Leche X 190 Grs Ser",
+   "marca": "SER",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Postres/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/902192/21260116052.jpg?v=639094418930600000",
+   "precio": 5390.0,
+   "unidad": "unidad",
+   "precio_lista": 5390.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 35% en postres La Serenisima seleccionados",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/postre-dulce-de-leche-x-190-grs-ser-2/p"
+  },
+  "7798181641459": {
+   "nombre": "Leche Bebé 3 Advanced 200 Ml Sancor",
+   "marca": "SANCOR BEBE",
+   "rubro": "Perfumería",
+   "categoria": "/Mundo Bebe/Alimentación/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/828315/21150302013.jpg?v=638568385190330000",
    "precio": 2190.0,
    "unidad": "unidad",
    "precio_lista": 2190.0,
-   "ofertas": [
-    "3x2 en Galletitas",
-    "3x2 en Galletitas Dulces",
-    "4x2 en Galletitas",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/galletitas-de-leche-273-grs-okebon/p"
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/leche-sancor-bebe-3-advanced-200-ml/p"
   },
   "7790742437709": {
    "nombre": "Leche En Polvo La Serenisima Protein 400gr",
@@ -22547,22 +22594,6 @@
    "precio_lista": 12890.0,
    "ofertas": [],
    "link": "https://www.vea.com.ar/leche-en-polvo-la-serenisima-protein-400gr-2/p"
-  },
-  "7790070432353": {
-   "nombre": "Mousse Dulce De Leche Exquisita X 95 Gr",
-   "marca": "EXQUISITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Para Preparar/Mousse/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/859900/Mousse-Dulce-De-Leche-Exquisita-X-95-Gr-1-1034523.jpg?v=638785354090530000",
-   "precio": 2990.0,
-   "unidad": "unidad",
-   "precio_lista": 2990.0,
-   "ofertas": [
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén",
-    "Hasta 3x2 en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/mousse-dulce-de-leche-exquisita-x-95-gr-2/p"
   },
   "7798095172049": {
    "nombre": "Leche en Polvo Deslactosada 400 Grs Purisima",
@@ -22577,50 +22608,6 @@
     "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
    ],
    "link": "https://www.vea.com.ar/leche-en-polvo-purisima-0grasa-deslactosada/p"
-  },
-  "7622201812744": {
-   "nombre": "Chocolate Milka Aireado Con Leche 110 Gr",
-   "marca": "MILKA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/803285/Chocolate-De-Leche-Aireado-Milka-110g-1-870486.jpg?v=638379382695870000",
-   "precio": 10690.0,
-   "unidad": "unidad",
-   "precio_lista": 10690.0,
-   "ofertas": [
-    "2do al 80% en Galletitas y Chocolates",
-    "3x2",
-    "Hasta 25% en Comestibles Seleccionado",
-    "Hasta 2do al 80% en Chocolates y Golosinas"
-   ],
-   "link": "https://www.vea.com.ar/chocolate-milka-aireado-con-leche-110-gr-2/p"
-  },
-  "7790070417916": {
-   "nombre": "Postre Sabor Dulce De Leche 80 Grs Exquisita",
-   "marca": "EXQUISITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Para Preparar/Postres/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/771521/Exquisita-Postre-Dulce-De-Leche-X80-Gr-1-44922.jpg?v=638132062257070000",
-   "precio": 1390.0,
-   "unidad": "unidad",
-   "precio_lista": 1390.0,
-   "ofertas": [
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/exquisita-postre-dulce-de-leche-x80-gr-2/p"
-  },
-  "7790244941889": {
-   "nombre": "Dulce de Leche Tradicional 450 Grs San Ignacio",
-   "marca": "SAN IGNACIO",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Dulce de Leche/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/881064/21280108025.jpg?v=638917228078100000",
-   "precio": 7390.0,
-   "unidad": "unidad",
-   "precio_lista": 7390.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/dulce-de-leche-san-ignacio-frasco-450g/p"
   },
   "8445290391872": {
    "nombre": "Leche en Polvo Fortigrow 370 Grs Nido",
@@ -23597,23 +23584,6 @@
    "precio_lista": 970.0,
    "ofertas": [],
    "link": "https://www.vea.com.ar/barra-de-cereal-flow-yogur-27gr/p"
-  },
-  "7791564136856": {
-   "nombre": "Yogur Milkaut Cremoso Natural 500g",
-   "marca": "MILKAUT",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Yogures/Yogures Enteros/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/935404/Yogur-Milkaut-Cremoso-Natural-500g-2-1066467.jpg?v=639283773825300000",
-   "precio": 6250.0,
-   "unidad": "unidad",
-   "precio_lista": 6250.0,
-   "ofertas": [
-    "Hasta 2do al 50% en Frescos y Congelados",
-    "Hasta 2do al 50% en Yogures y Más",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 4x3 en Leches y Yogures"
-   ],
-   "link": "https://www.vea.com.ar/yogur-milkaut-cremoso-natural-500g/p"
   },
   "7791337010925": {
    "nombre": "Yogur Griego Firme Vainilla 180g Yogurisimo",
@@ -25896,78 +25866,78 @@
    "ofertas": [],
    "link": "https://www.vea.com.ar/salsa-queso-cheddar-adler-250-g/p"
   },
-  "7790742625205": {
-   "nombre": "Dulce De Leche La Serenisima Colonial 400 G",
+  "7622300871949": {
+   "nombre": "Postre Royal Dulce De Leche 75 Gr",
+   "marca": "ROYAL",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Para Preparar/Postres/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/569168/Postre-Royal-Dulce-De-Leche-75-Gr-1-26889.jpg?v=637152602686000000",
+   "precio": 1990.0,
+   "unidad": "unidad",
+   "precio_lista": 1990.0,
+   "ofertas": [
+    "Hasta 35% en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/postre-royal-dulce-de-leche-75-gr/p"
+  },
+  "7790742067005": {
+   "nombre": "Dulce de Leche Repostero 400 Grs La Serenisima",
    "marca": "LA SERENISIMA",
    "rubro": "Lácteos",
    "categoria": "/Lácteos/Dulce de Leche/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/897544/Dulce-De-Leche-La-Serenisima-Colonial-400-G-Dulce-De-Leche-Colonial-La-Serenisima-400-Gr-1-861752.jpg?v=639056650036900000",
-   "precio": 4990.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/897533/Dulce-De-Leche-La-Seren-sima-Repostero-400g-Dulce-De-Leche-Repostero-La-Serenisima-400gr-1-35524.jpg?v=639056649987970000",
+   "precio": 4590.0,
    "unidad": "unidad",
-   "precio_lista": 4990.0,
+   "precio_lista": 4590.0,
    "ofertas": [
     "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
     "Hasta 40% en Lácteos",
     "Hasta 4x3 en Frescos y Congelados"
    ],
-   "link": "https://www.vea.com.ar/dulce-de-leche-la-serenisima-colonial-400-g/p"
+   "link": "https://www.vea.com.ar/dulce-de-leche-la-serenisima-repostero-400g/p"
   },
-  "7791337010628": {
-   "nombre": "Postre Dulce De Leche X 190 Grs Ser",
-   "marca": "SER",
+  "7790070432353": {
+   "nombre": "Mousse Dulce De Leche Exquisita X 95 Gr",
+   "marca": "EXQUISITA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Para Preparar/Mousse/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/859900/Mousse-Dulce-De-Leche-Exquisita-X-95-Gr-1-1034523.jpg?v=638785354090530000",
+   "precio": 2990.0,
+   "unidad": "unidad",
+   "precio_lista": 2990.0,
+   "ofertas": [
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén",
+    "Hasta 3x2 en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/mousse-dulce-de-leche-exquisita-x-95-gr-2/p"
+  },
+  "7790070417916": {
+   "nombre": "Postre Sabor Dulce De Leche 80 Grs Exquisita",
+   "marca": "EXQUISITA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Para Preparar/Postres/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/771521/Exquisita-Postre-Dulce-De-Leche-X80-Gr-1-44922.jpg?v=638132062257070000",
+   "precio": 1390.0,
+   "unidad": "unidad",
+   "precio_lista": 1390.0,
+   "ofertas": [
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/exquisita-postre-dulce-de-leche-x80-gr-2/p"
+  },
+  "7790244941889": {
+   "nombre": "Dulce de Leche Tradicional 450 Grs San Ignacio",
+   "marca": "SAN IGNACIO",
    "rubro": "Lácteos",
-   "categoria": "/Lácteos/Postres/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/902192/21260116052.jpg?v=639094418930600000",
-   "precio": 5390.0,
+   "categoria": "/Lácteos/Dulce de Leche/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/881064/21280108025.jpg?v=638917228078100000",
+   "precio": 7390.0,
    "unidad": "unidad",
-   "precio_lista": 5390.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 35% en postres La Serenisima seleccionados",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/postre-dulce-de-leche-x-190-grs-ser-2/p"
-  },
-  "7798126073024": {
-   "nombre": "Magdalenas Chocolate Con Dulce De Leche 250 Gr Gaona",
-   "marca": "GAONA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Bizcochuelos, Budines y Magdalenas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/472968/Magdalenas-Gaona-Chocolate-C-ddl-X250gr-paq-gr-250-1-79786.jpg?v=636695568639430000",
-   "precio": 2290.0,
-   "unidad": "unidad",
-   "precio_lista": 2290.0,
+   "precio_lista": 7390.0,
    "ofertas": [],
-   "link": "https://www.vea.com.ar/magdalenas-chocolate-con-dulce-de-leche-250-gr-gaona/p"
-  },
-  "7794903232684": {
-   "nombre": "Alfajor Dulce De Leche Blister X 6 Un Chammas",
-   "marca": "CHAMMAS",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/863826/Alfajor-Dulce-De-Leche-Blister-X-6-Un-Chammas-1-1036765.jpg?v=638803498056630000",
-   "precio": 5890.0,
-   "unidad": "unidad",
-   "precio_lista": 5890.0,
-   "ofertas": [],
-   "link": "https://www.vea.com.ar/alfajor-dulce-de-leche-blister-x-6-un-chammas/p"
-  },
-  "7790957000026": {
-   "nombre": "Alfajor Negro Con Dulce De Leche Jorgito 330 Gr",
-   "marca": "JORGITO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/193754/Alfajores-Jorgito-Negros-C-dceleche-Alfajor-Negro-Con-Dulce-De-Leche-Jorgito-330-Gr-1-30113.jpg?v=636383546048700000",
-   "precio": 8990.0,
-   "unidad": "unidad",
-   "precio_lista": 8990.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "3x2"
-   ],
-   "link": "https://www.vea.com.ar/alfajor-negro-con-dulce-de-leche-jorgito-330-gr/p"
+   "link": "https://www.vea.com.ar/dulce-de-leche-san-ignacio-frasco-450g/p"
   },
   "7790244941568": {
    "nombre": "Dulce De Leche San Ignacio Grasas Reducidas X 410g",
@@ -25983,38 +25953,20 @@
    ],
    "link": "https://www.vea.com.ar/dulce-de-leche-san-ignacio-grasas-reducidas-x-410g/p"
   },
-  "7792052074957": {
-   "nombre": "Dulce de Leche Sabor Original 400 Grs Cuisine y Co",
-   "marca": "Cuisine & CO",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Dulce de Leche/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/886413/edit-Recuperado.jpg?v=638960628781970000",
-   "precio": 3590.0,
+  "7790957000026": {
+   "nombre": "Alfajor Negro Con Dulce De Leche Jorgito 330 Gr",
+   "marca": "JORGITO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/193754/Alfajores-Jorgito-Negros-C-dceleche-Alfajor-Negro-Con-Dulce-De-Leche-Jorgito-330-Gr-1-30113.jpg?v=636383546048700000",
+   "precio": 8990.0,
    "unidad": "unidad",
-   "precio_lista": 3590.0,
+   "precio_lista": 8990.0,
    "ofertas": [
     "25% + 3 CSI con Cencopay",
-    "35% en Marca Propia",
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+    "3x2"
    ],
-   "link": "https://www.vea.com.ar/dulce-de-leche-400-grs-cuisine-co/p"
-  },
-  "7790742624109": {
-   "nombre": "Dulce De Leche Zero Lactosa X 250 Grs La Serenisima",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Dulce de Leche/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/897579/Dulce-De-Leche-Zero-Lactosa-X-250-Grs-La-Serenisima-1-1052747.jpg?v=639056650170530000",
-   "precio": 3490.0,
-   "unidad": "unidad",
-   "precio_lista": 3490.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Frescos y Congelados",
-    "Hasta 40% en Lácteos",
-    "Hasta 4x3 en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/dulce-de-leche-zero-lactosa-x-250-grs-la-serenisima/p"
+   "link": "https://www.vea.com.ar/alfajor-negro-con-dulce-de-leche-jorgito-330-gr/p"
   },
   "7622300844943": {
    "nombre": "Chocolate Milka Relleno Dulce De Leche 67,5 Gr",
@@ -26074,19 +26026,29 @@
    ],
    "link": "https://www.vea.com.ar/mix-cappuccino-la-virginia-dulce-de-leche-dp/p"
   },
-  "7793890259100": {
-   "nombre": "Magdalenas Sabor Vainilla con Dulce de Leche 200 Grs Valente",
-   "marca": "VALENTE",
+  "7798126073024": {
+   "nombre": "Magdalenas Chocolate Con Dulce De Leche 250 Gr Gaona",
+   "marca": "GAONA",
    "rubro": "Almacén",
    "categoria": "/Almacén/Desayuno y Merienda/Bizcochuelos, Budines y Magdalenas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870599/Madalenas-Rellenas-Con-Dulce-De-Leche-Valente-180-Gr-1-944842.jpg?v=638848210294670000",
-   "precio": 3390.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/472968/Magdalenas-Gaona-Chocolate-C-ddl-X250gr-paq-gr-250-1-79786.jpg?v=636695568639430000",
+   "precio": 2290.0,
    "unidad": "unidad",
-   "precio_lista": 3390.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/madalenas-rellenas-con-dulce-de-leche-180-grs-valente/p"
+   "precio_lista": 2290.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/magdalenas-chocolate-con-dulce-de-leche-250-gr-gaona/p"
+  },
+  "7794903232684": {
+   "nombre": "Alfajor Dulce De Leche Blister X 6 Un Chammas",
+   "marca": "CHAMMAS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/863826/Alfajor-Dulce-De-Leche-Blister-X-6-Un-Chammas-1-1036765.jpg?v=638803498056630000",
+   "precio": 5890.0,
+   "unidad": "unidad",
+   "precio_lista": 5890.0,
+   "ofertas": [],
+   "link": "https://www.vea.com.ar/alfajor-dulce-de-leche-blister-x-6-un-chammas/p"
   },
   "7792052099264": {
    "nombre": "Dulce de Leche Sabor Repostero 400 Grs Cuisine & Co",
@@ -26102,6 +26064,39 @@
     "Hasta 4x3 en Frescos y Congelados"
    ],
    "link": "https://www.vea.com.ar/dulce-de-leche-repostero-x-400-grs-cuisine-co/p"
+  },
+  "7792052074957": {
+   "nombre": "Dulce de Leche Sabor Original 400 Grs Cuisine y Co",
+   "marca": "Cuisine & CO",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Dulce de Leche/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/886413/edit-Recuperado.jpg?v=638960628781970000",
+   "precio": 3590.0,
+   "unidad": "unidad",
+   "precio_lista": 3590.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "35% en Marca Propia",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/dulce-de-leche-400-grs-cuisine-co/p"
+  },
+  "7790742624109": {
+   "nombre": "Dulce De Leche Zero Lactosa X 250 Grs La Serenisima",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Lácteos/Dulce de Leche/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/897579/Dulce-De-Leche-Zero-Lactosa-X-250-Grs-La-Serenisima-1-1052747.jpg?v=639056650170530000",
+   "precio": 3490.0,
+   "unidad": "unidad",
+   "precio_lista": 3490.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 40% en Lácteos",
+    "Hasta 4x3 en Frescos y Congelados"
+   ],
+   "link": "https://www.vea.com.ar/dulce-de-leche-zero-lactosa-x-250-grs-la-serenisima/p"
   },
   "7622202370021": {
    "nombre": "Alfajor Simple Super Dulce De Leche X 70 Grs Milka",
@@ -26193,22 +26188,19 @@
    "ofertas": [],
    "link": "https://www.vea.com.ar/postre-dulce-de-leche-con-chocolate-esnaola-700-gr/p"
   },
-  "7622202370045": {
-   "nombre": "Alfajor Simple Super Dulce De Leche Blanco X 70 Grs Milka",
-   "marca": "MILKA",
+  "7793890259100": {
+   "nombre": "Magdalenas Sabor Vainilla con Dulce de Leche 200 Grs Valente",
+   "marca": "VALENTE",
    "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/904202/Alfajor-Simple-Super-Dulce-De-Leche-Blanco-X-70-Grs-Milka-1-1056355.jpg?v=639111945812870000",
-   "precio": 2490.0,
+   "categoria": "/Almacén/Desayuno y Merienda/Bizcochuelos, Budines y Magdalenas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/870599/Madalenas-Rellenas-Con-Dulce-De-Leche-Valente-180-Gr-1-944842.jpg?v=638848210294670000",
+   "precio": 3390.0,
    "unidad": "unidad",
-   "precio_lista": 2490.0,
+   "precio_lista": 3390.0,
    "ofertas": [
-    "Hasta 2do al 70% en Alfajores y Golosinas",
-    "Hasta 3x2 en Almacén y Bebidas",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
-    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
    ],
-   "link": "https://www.vea.com.ar/alfajor-simple-super-dulce-de-leche-blanco-x-70-grs-milka/p"
+   "link": "https://www.vea.com.ar/madalenas-rellenas-con-dulce-de-leche-180-grs-valente/p"
   },
   "7792052073905": {
    "nombre": "Madalenas Chocolate Con Dulce De Leche 180 Grs Cuisine & Co",
@@ -26282,6 +26274,23 @@
    "ofertas": [],
    "link": "https://www.vea.com.ar/alfajores-jorgelin-blancos/p"
   },
+  "7622202370045": {
+   "nombre": "Alfajor Simple Super Dulce De Leche Blanco X 70 Grs Milka",
+   "marca": "MILKA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/904202/Alfajor-Simple-Super-Dulce-De-Leche-Blanco-X-70-Grs-Milka-1-1056355.jpg?v=639111945812870000",
+   "precio": 2490.0,
+   "unidad": "unidad",
+   "precio_lista": 2490.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Alfajores y Golosinas",
+    "Hasta 3x2 en Almacén y Bebidas",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumeria y Limpieza",
+    "Hasta 40% en Almacén, Bebidas, Frescos, Perfumería y Limpieza"
+   ],
+   "link": "https://www.vea.com.ar/alfajor-simple-super-dulce-de-leche-blanco-x-70-grs-milka/p"
+  },
   "7790150090169": {
    "nombre": "Cappuccino Sabor Dulce de Leche 104 Grs x 8 Un La Virginia",
    "marca": "LA VIRGINIA",
@@ -26327,6 +26336,23 @@
     "Hasta 35% en Almacén"
    ],
    "link": "https://www.vea.com.ar/galletitas-dulces-sabor-leche-260-grs-cuisine-co/p"
+  },
+  "7790263119603": {
+   "nombre": "Galletitas Okebon Leche Chocolatada 290 Gr",
+   "marca": "OKEBON",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/892745/Galletitas-Okebon-Leche-Chocolatada-290-Gr-1-2243.jpg?v=639003730741400000",
+   "precio": 2190.0,
+   "unidad": "unidad",
+   "precio_lista": 2190.0,
+   "ofertas": [
+    "3x2 en Galletitas",
+    "3x2 en Galletitas Dulces",
+    "4x2 en Galletitas",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/galletitas-okebon-leche-chocolatada-290-gr/p"
   },
   "77956699": {
    "nombre": "Alfajor Con Maní Triple 60 Gr Shot",
@@ -26442,23 +26468,6 @@
    ],
    "link": "https://www.vea.com.ar/alfajor-terrabusi-triple-torta-70g/p"
   },
-  "7792052178815": {
-   "nombre": "Crema de Leche 200 Ml Cuisine y Co",
-   "marca": "Cuisine & CO",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Cremas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/606403/Crema-De-Leche-Cuisine-cox200gr-1-854150.jpg?v=637372052628600000",
-   "precio": 2990.0,
-   "unidad": "unidad",
-   "precio_lista": 2990.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "35% en Marca Propia",
-    "DISCO_rpaprimecpay2x1off-05al11sar",
-    "Hasta 2do al 70% en Frescos y Congelados"
-   ],
-   "link": "https://www.vea.com.ar/crema-de-leche-200-gr-cuisine-co/p"
-  },
   "7790398000265": {
    "nombre": "Crema De Leche La Paulina Pote X 200 Cc.",
    "marca": "LA PAULINA",
@@ -26542,33 +26551,22 @@
    ],
    "link": "https://www.vea.com.ar/crema-la-serenisima-culinaria-200ml/p"
   },
-  "7791058000816": {
-   "nombre": "Leche Descremada Manfrey Uat 1 Lt",
-   "marca": "MANFREY",
-   "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/654799/Leche-Descremada-Manfrey-Uat-1-Lt-1-875665.jpg?v=637605348164270000",
-   "precio": 1790.0,
-   "unidad": "unidad",
-   "precio_lista": 1790.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/leche-descremada-manfrey-uat-1-lt/p"
-  },
-  "7790742348005": {
-   "nombre": "Leche Descremada La Serenísima 1sachet 1lt",
+  "7790742335807": {
+   "nombre": "Leche Uat Descremada La Serenísima Hierro 1lt",
    "marca": "LA SERENISIMA",
    "rubro": "Lácteos",
-   "categoria": "/Lácteos/Leches/Leches Refrigeradas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/853882/Leche-Descremada-La-Seren-sima-1sachet-1lt-1-849813.jpg?v=638733299806900000",
-   "precio": 2190.0,
+   "categoria": "/Lácteos/Leches/Leches Larga Vida/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/918350/7790742335807-1.jpg?v=639167101351100000",
+   "precio": 3390.0,
    "unidad": "unidad",
-   "precio_lista": 2190.0,
+   "precio_lista": 3390.0,
    "ofertas": [
-    "25% + 3 CSI con Cencopay"
+    "4x3 en Leches Larga Vida",
+    "Hasta 2do al 50% en Frescos y Congelados",
+    "Hasta 2do al 70% en Frescos y Congelados",
+    "Hasta 4x3 en Frescos y Congelados"
    ],
-   "link": "https://www.vea.com.ar/leche-descremada-la-serenisima-1sachet-1lt/p"
+   "link": "https://www.vea.com.ar/leche-uat-descremada-la-serenisima-hierro-1lt/p"
   },
   "7792052999137": {
    "nombre": "Leche Semi Descremada 1 Lts Cuisine & Co",
@@ -28373,6 +28371,37 @@
    ],
    "link": "https://www.vea.com.ar/mate-cocido-playadito-75-gr/p"
   },
+  "7790070507273": {
+   "nombre": "Yerba Mate con Palo Tradicional 500 Grs Nobleza Gaucha",
+   "marca": "NOBLEZA GAUCHA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Yerbas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929105/7790070507273.jpg?v=639252645905830000",
+   "precio": 2690.0,
+   "unidad": "unidad",
+   "precio_lista": 2690.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Desayuno",
+    "Hasta 2do al 80% en Almacén",
+    "Hasta 2do al 80% en Café, Té y Yerbas",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/yerba-mate-seleccion-nobleza-gaucha-500-gr/p"
+  },
+  "7790710003332": {
+   "nombre": "Yerba Mate con Palo Sabor Jengibre 500 Grs CBSé",
+   "marca": "CBSE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Yerbas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/696725/Yerba-Mate-Cbs-Jengibre-X500-1-870615.jpg?v=637855582220400000",
+   "precio": 2790.0,
+   "unidad": "unidad",
+   "precio_lista": 2790.0,
+   "ofertas": [
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
+   ],
+   "link": "https://www.vea.com.ar/yerba-mate-jengibre-cbse-500-gr/p"
+  },
   "7792052074797": {
    "nombre": "Yerba Mate Con Hierbas 500 Grs Cuisine & Co",
    "marca": "Cuisine & CO",
@@ -28420,37 +28449,6 @@
    ],
    "link": "https://www.vea.com.ar/yerba-mate-boldo-500-grs-verdeflor/p"
   },
-  "7790070507273": {
-   "nombre": "Yerba Mate con Palo Tradicional 500 Grs Nobleza Gaucha",
-   "marca": "NOBLEZA GAUCHA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Yerbas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/929105/7790070507273.jpg?v=639252645905830000",
-   "precio": 2690.0,
-   "unidad": "unidad",
-   "precio_lista": 2690.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Desayuno",
-    "Hasta 2do al 80% en Almacén",
-    "Hasta 2do al 80% en Café, Té y Yerbas",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/yerba-mate-seleccion-nobleza-gaucha-500-gr/p"
-  },
-  "7790710003332": {
-   "nombre": "Yerba Mate con Palo Sabor Jengibre 500 Grs CBSé",
-   "marca": "CBSE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Yerbas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/696725/Yerba-Mate-Cbs-Jengibre-X500-1-870615.jpg?v=637855582220400000",
-   "precio": 2790.0,
-   "unidad": "unidad",
-   "precio_lista": 2790.0,
-   "ofertas": [
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
-   ],
-   "link": "https://www.vea.com.ar/yerba-mate-jengibre-cbse-500-gr/p"
-  },
   "7792052072908": {
    "nombre": "Yerba Mate En Saquitos X 100 Un Cuisine & Co",
    "marca": "Cuisine & CO",
@@ -28482,40 +28480,6 @@
     "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza"
    ],
    "link": "https://www.vea.com.ar/yerba-mate-sin-tacc-chamigo-1-kg/p"
-  },
-  "7790070507266": {
-   "nombre": "Yerba Mate Selección Especial con Palo 1 Kg Cruz De Malta",
-   "marca": "CRUZ DE MALTA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Yerbas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/919146/7790070507266.jpg?v=639174818520800000",
-   "precio": 5990.0,
-   "unidad": "unidad",
-   "precio_lista": 5990.0,
-   "ofertas": [
-    "Hasta 2do al 70% en Desayuno",
-    "Hasta 2do al 80% en Café, Té y Yerbas",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/yerba-mate-seleccion-especial-cruz-de-malta-1-kg/p"
-  },
-  "7790480089741": {
-   "nombre": "Yerba Mate con Palo Selección Especial 1 Kg La Tranquera",
-   "marca": "LA TRANQUERA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Yerbas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/625007/Yerba-la-tranquera-selecc-especial-nm-6-x-1-1-859234.jpg?v=637514623268500000",
-   "precio": 4690.0,
-   "unidad": "unidad",
-   "precio_lista": 4690.0,
-   "ofertas": [
-    "Hasta 2do al 80% en Café, Té y Yerbas",
-    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/yerba-seleccion-especial-la-tranquera-1-kg/p"
   },
   "7790387015447": {
    "nombre": "Yerba Con Palo Campo Sur  X 1 Kg La Merced",
@@ -28550,6 +28514,40 @@
     "Hasta 35% en Almacen"
    ],
    "link": "https://www.vea.com.ar/yerba-mate-en-saquitos-x-25-un-cuisine-co/p"
+  },
+  "7790070507266": {
+   "nombre": "Yerba Mate Selección Especial con Palo 1 Kg Cruz De Malta",
+   "marca": "CRUZ DE MALTA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Yerbas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/919146/7790070507266.jpg?v=639174818520800000",
+   "precio": 5990.0,
+   "unidad": "unidad",
+   "precio_lista": 5990.0,
+   "ofertas": [
+    "Hasta 2do al 70% en Desayuno",
+    "Hasta 2do al 80% en Café, Té y Yerbas",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 35% en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/yerba-mate-seleccion-especial-cruz-de-malta-1-kg/p"
+  },
+  "7790480089741": {
+   "nombre": "Yerba Mate con Palo Selección Especial 1 Kg La Tranquera",
+   "marca": "LA TRANQUERA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Yerbas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/625007/Yerba-la-tranquera-selecc-especial-nm-6-x-1-1-859234.jpg?v=637514623268500000",
+   "precio": 4690.0,
+   "unidad": "unidad",
+   "precio_lista": 4690.0,
+   "ofertas": [
+    "Hasta 2do al 80% en Café, Té y Yerbas",
+    "Hasta 30% en bebidas, desayuno, almacén, frescos, perfumería y limpieza",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/yerba-seleccion-especial-la-tranquera-1-kg/p"
   },
   "7790387800197": {
    "nombre": "Yerba Mate con Palo Sabor Hierbas 500 Grs Buenas y Santas",
@@ -40136,6 +40134,22 @@
    ],
    "link": "https://www.vea.com.ar/pickles-nucete-en-vinagre-220-gr/p"
   },
+  "7798146138185": {
+   "nombre": "Mayonesa 200 Grs Heinz",
+   "marca": "HEINZ",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aderezos/Mayonesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/891483/Mayonesa-Heinz-200-Gr-1-260532.jpg?v=638997897910030000",
+   "precio": 1790.0,
+   "unidad": "unidad",
+   "precio_lista": 1790.0,
+   "ofertas": [
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 2x1",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/mayonesa-heinz-200-gr/p"
+  },
   "7794000009677": {
    "nombre": "Mayonesa Pesto 250gr Hellman's",
    "marca": "HELLMANN´S",
@@ -40288,21 +40302,86 @@
    ],
    "link": "https://www.vea.com.ar/mayonesa-sin-tacc-340-gr-arytza/p"
   },
-  "7798146138185": {
-   "nombre": "Mayonesa 200 Grs Heinz",
-   "marca": "HEINZ",
+  "7791866001364": {
+   "nombre": "Aderezo Mayonesa 475 Gr Natura",
+   "marca": "NATURA",
    "rubro": "Almacén",
    "categoria": "/Almacén/Aderezos/Mayonesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/891483/Mayonesa-Heinz-200-Gr-1-260532.jpg?v=638997897910030000",
-   "precio": 1790.0,
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/685480/Aderezo-Mayonesa-Natura-475-Gr-1-9501.jpg?v=637786569809200000",
+   "precio": 2990.0,
    "unidad": "unidad",
-   "precio_lista": 1790.0,
+   "precio_lista": 2990.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 2x1",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/aderezo-mayonesa-475-gr-natura/p"
+  },
+  "7791620187723": {
+   "nombre": "Mayonesa D Fiesta X237g",
+   "marca": "DANICA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aderezos/Mayonesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/785335/Mayonesa-D-Fiesta-X237g-1-971818.jpg?v=638223765592200000",
+   "precio": 890.0,
+   "unidad": "unidad",
+   "precio_lista": 890.0,
+   "ofertas": [
+    "Hasta 2x1"
+   ],
+   "link": "https://www.vea.com.ar/mayonesa-d-fiesta-x237g/p"
+  },
+  "7794000007086": {
+   "nombre": "Mayonesa Liviana 950 Grs Hellmann's",
+   "marca": "HELLMANN´S",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aderezos/Mayonesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/856855/Mayonesa-Liviana-Doypack-950-Gr-Hellmann-s-Mayonesa-Hellmann-s-Liviana-Doypack-950-Gr-1-943078.jpg?v=638755979793570000",
+   "precio": 6190.0,
+   "unidad": "unidad",
+   "precio_lista": 6190.0,
+   "ofertas": [
+    "25% + 3 CSI con Cencopay",
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 2x1",
+    "Hasta 35% en Almacen"
+   ],
+   "link": "https://www.vea.com.ar/mayonesa-hellmann-s-liviana-doypack-950-gr/p"
+  },
+  "7790580135454": {
+   "nombre": "Mayonesa La Campagnola 500 Gr",
+   "marca": "LA CAMPAGNOLA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aderezos/Mayonesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/917711/Mayonesa-La-Campagnola-500-Gr-1-1059416.jpg?v=639163096743800000",
+   "precio": 2990.0,
+   "unidad": "unidad",
+   "precio_lista": 2990.0,
    "ofertas": [
     "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
     "Hasta 2x1",
     "Hasta 35% en Almacén"
    ],
-   "link": "https://www.vea.com.ar/mayonesa-heinz-200-gr/p"
+   "link": "https://www.vea.com.ar/mayonesa-la-campagnola-500-gr-2/p"
+  },
+  "7791866002477": {
+   "nombre": "Aderezo Mayonesa Mayoliva 1 Kg",
+   "marca": "MAYOLIVA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aderezos/Mayonesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/176406/Mayonesa-Mayoliva-X-1-Kg-1-853.jpg?v=636383329705700000",
+   "precio": 9890.0,
+   "unidad": "unidad",
+   "precio_lista": 9890.0,
+   "ofertas": [
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 2do al 70% en Almacén y Bebidas",
+    "Hasta 2x1",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/aderezo-mayonesa-mayoliva-1-kg/p"
   },
   "7791866001203": {
    "nombre": "Aderezo Mayonesa Natura 237 Gr",
@@ -40465,121 +40544,6 @@
    ],
    "link": "https://www.vea.com.ar/mayonesa-organica-pampa-gourmet-290gr/p"
   },
-  "7791866001364": {
-   "nombre": "Aderezo Mayonesa 475 Gr Natura",
-   "marca": "NATURA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aderezos/Mayonesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/685480/Aderezo-Mayonesa-Natura-475-Gr-1-9501.jpg?v=637786569809200000",
-   "precio": 2990.0,
-   "unidad": "unidad",
-   "precio_lista": 2990.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
-    "Hasta 2x1",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/aderezo-mayonesa-475-gr-natura/p"
-  },
-  "7791620187723": {
-   "nombre": "Mayonesa D Fiesta X237g",
-   "marca": "DANICA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aderezos/Mayonesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/785335/Mayonesa-D-Fiesta-X237g-1-971818.jpg?v=638223765592200000",
-   "precio": 890.0,
-   "unidad": "unidad",
-   "precio_lista": 890.0,
-   "ofertas": [
-    "Hasta 2x1"
-   ],
-   "link": "https://www.vea.com.ar/mayonesa-d-fiesta-x237g/p"
-  },
-  "7794000007086": {
-   "nombre": "Mayonesa Liviana 950 Grs Hellmann's",
-   "marca": "HELLMANN´S",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aderezos/Mayonesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/856855/Mayonesa-Liviana-Doypack-950-Gr-Hellmann-s-Mayonesa-Hellmann-s-Liviana-Doypack-950-Gr-1-943078.jpg?v=638755979793570000",
-   "precio": 6190.0,
-   "unidad": "unidad",
-   "precio_lista": 6190.0,
-   "ofertas": [
-    "25% + 3 CSI con Cencopay",
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
-    "Hasta 2x1",
-    "Hasta 35% en Almacen"
-   ],
-   "link": "https://www.vea.com.ar/mayonesa-hellmann-s-liviana-doypack-950-gr/p"
-  },
-  "7790580135454": {
-   "nombre": "Mayonesa La Campagnola 500 Gr",
-   "marca": "LA CAMPAGNOLA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aderezos/Mayonesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/917711/Mayonesa-La-Campagnola-500-Gr-1-1059416.jpg?v=639163096743800000",
-   "precio": 2990.0,
-   "unidad": "unidad",
-   "precio_lista": 2990.0,
-   "ofertas": [
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
-    "Hasta 2x1",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/mayonesa-la-campagnola-500-gr-2/p"
-  },
-  "7791866002477": {
-   "nombre": "Aderezo Mayonesa Mayoliva 1 Kg",
-   "marca": "MAYOLIVA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aderezos/Mayonesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/176406/Mayonesa-Mayoliva-X-1-Kg-1-853.jpg?v=636383329705700000",
-   "precio": 9890.0,
-   "unidad": "unidad",
-   "precio_lista": 9890.0,
-   "ofertas": [
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
-    "Hasta 2do al 70% en Almacén y Bebidas",
-    "Hasta 2x1",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/aderezo-mayonesa-mayoliva-1-kg/p"
-  },
-  "7794000009714": {
-   "nombre": "Mayonesa Clasica Pack Ahorro 275.5gr Hellman's",
-   "marca": "HELLMANN´S",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aderezos/Mayonesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/918965/Mayonesa-Hellmanns-Clasica-Pack-Ahorro-275gr-1-1059929.jpg?v=639174045783170000",
-   "precio": 2190.0,
-   "unidad": "unidad",
-   "precio_lista": 2190.0,
-   "ofertas": [
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
-    "Hasta 2x1",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/mayonesa-clasica-pack-ahorro-275-5gr-hellman-s/p"
-  },
-  "7794000009417": {
-   "nombre": "Mayonesa Sabor Bacon 250 Grs Hellmann's",
-   "marca": "HELLMANN´S",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aderezos/Mayonesas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/926204/11510201008.jpg?v=639234527434670000",
-   "precio": 3590.0,
-   "unidad": "unidad",
-   "precio_lista": 3590.0,
-   "ofertas": [
-    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
-    "Hasta 2x1",
-    "Hasta 35% en Almacen",
-    "Hasta 35% en Almacén"
-   ],
-   "link": "https://www.vea.com.ar/mayonesa-hellmann-s-bacon-250gr/p"
-  },
   "7794000007093": {
    "nombre": "Mayonesa Hellmann's Liviana Doypack 237 Gr",
    "marca": "HELLMANN´S",
@@ -40629,6 +40593,40 @@
     "Hasta 35% en Almacen"
    ],
    "link": "https://www.vea.com.ar/mayonesa-ahumada-x-250-gr-livian/p"
+  },
+  "7794000009714": {
+   "nombre": "Mayonesa Clasica Pack Ahorro 275.5gr Hellman's",
+   "marca": "HELLMANN´S",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aderezos/Mayonesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/918965/Mayonesa-Hellmanns-Clasica-Pack-Ahorro-275gr-1-1059929.jpg?v=639174045783170000",
+   "precio": 2190.0,
+   "unidad": "unidad",
+   "precio_lista": 2190.0,
+   "ofertas": [
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 2x1",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/mayonesa-clasica-pack-ahorro-275-5gr-hellman-s/p"
+  },
+  "7794000009417": {
+   "nombre": "Mayonesa Sabor Bacon 250 Grs Hellmann's",
+   "marca": "HELLMANN´S",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aderezos/Mayonesas/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/926204/11510201008.jpg?v=639234527434670000",
+   "precio": 3590.0,
+   "unidad": "unidad",
+   "precio_lista": 3590.0,
+   "ofertas": [
+    "Hasta 25% en Mayonesas, Aderezos, Vinagres, Aceites y Más",
+    "Hasta 2x1",
+    "Hasta 35% en Almacen",
+    "Hasta 35% en Almacén"
+   ],
+   "link": "https://www.vea.com.ar/mayonesa-hellmann-s-bacon-250gr/p"
   },
   "7798146139359": {
    "nombre": "Mayonesa Sabor Oliva 290 Grs Tau Delta",
@@ -45988,6 +45986,23 @@
    "ofertas": [],
    "link": "https://www.vea.com.ar/chocolate-con-leche-biznikke-nevado-28-gr/p"
   },
+  "7622201812744": {
+   "nombre": "Chocolate Milka Aireado Con Leche 110 Gr",
+   "marca": "MILKA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/803285/Chocolate-De-Leche-Aireado-Milka-110g-1-870486.jpg?v=638379382695870000",
+   "precio": 10690.0,
+   "unidad": "unidad",
+   "precio_lista": 10690.0,
+   "ofertas": [
+    "2do al 80% en Galletitas y Chocolates",
+    "3x2",
+    "Hasta 25% en Comestibles Seleccionado",
+    "Hasta 2do al 80% en Chocolates y Golosinas"
+   ],
+   "link": "https://www.vea.com.ar/chocolate-milka-aireado-con-leche-110-gr-2/p"
+  },
   "7622201807405": {
    "nombre": "Chocolate Con Almendras Cadbury 82 Gr",
    "marca": "CADBURY",
@@ -50869,21 +50884,6 @@
     "Hasta 3x2 en Bebidas"
    ],
    "link": "https://www.vea.com.ar/cerveza-golden-state-lager-473cc-bierhaus-2/p"
-  },
-  "7792798014934": {
-   "nombre": "Cerveza Andes Origen Rubia Oro 473cc",
-   "marca": "ANDES",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/",
-   "foto": "https://jumboargentina.vteximg.com.br/arquivos/ids/890576/Cerveza-Andes-Origen-Rubia-Oro-473cc-1-1030173.jpg?v=638987272985370000",
-   "precio": 3490.0,
-   "unidad": "unidad",
-   "precio_lista": 3490.0,
-   "ofertas": [
-    "Hasta 25% off en Andes Origen seleccionados",
-    "Hasta 2x1 en Cervezas"
-   ],
-   "link": "https://www.vea.com.ar/cerveza-andes-origen-rubia-oro-473cc/p"
   },
   "7793147570286": {
    "nombre": "Cerveza Rubia 473 Cc Santa Fe",
