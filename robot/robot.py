@@ -209,10 +209,16 @@ def leer_por_palabras(base, gondolas=None):
     return productos
 
 
-def recorrer(base, productos, gondolas):
+LIMITE_MIN = 150  # tiempo máximo por súper; si se pasa, se guarda lo que ya leyó
+
+
+def recorrer(base, productos, gondolas, inicio):
     """Recorre completas las góndolas (categorías) descubiertas, de a 50 productos."""
     fallas = 0
     for ruta, nombre in gondolas.items():
+        if time.time() - inicio > LIMITE_MIN * 60:
+            print(f"  {base}: se llegó al tiempo máximo, se guarda lo leído")
+            return
         for desde in range(0, 2500, POR_PAGINA):
             url = f"{base}/api/catalog_system/pub/products/search?fq=C:{ruta}&_from={desde}&_to={desde + POR_PAGINA - 1}"
             try:
@@ -234,10 +240,10 @@ def recorrer(base, productos, gondolas):
 
 def leer_super(base):
     """1) busca por palabras y anota las góndolas donde aparecen productos; 2) recorre esas góndolas completas."""
-    gondolas = {}
+    gondolas, inicio = {}, time.time()
     productos = leer_por_palabras(base, gondolas)
     antes = len(productos)
-    recorrer(base, productos, gondolas)
+    recorrer(base, productos, gondolas, inicio)
     print(f"  {base}: {antes} por palabras + {len(productos) - antes} recorriendo {len(gondolas)} góndolas")
     return productos
 

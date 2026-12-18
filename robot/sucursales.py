@@ -8,10 +8,10 @@ import json, time, unicodedata, urllib.parse, urllib.request
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
-PROVINCIAS = {"A": "Salta", "B": "Buenos Aires", "C": "CABA", "D": "San Luis", "E": "Entre Ríos", "F": "La Rioja",
+PROVINCIAS = {"X": "Córdoba", "A": "Salta", "B": "Buenos Aires", "C": "CABA", "D": "San Luis", "E": "Entre Ríos", "F": "La Rioja",
               "G": "Santiago del Estero", "H": "Chaco", "J": "San Juan", "K": "Catamarca", "L": "La Pampa",
               "M": "Mendoza", "N": "Misiones", "P": "Formosa", "Q": "Neuquén", "R": "Río Negro", "S": "Santa Fe",
-              "T": "Tucumán", "U": "Chubut", "V": "Tierra del Fuego", "W": "Corrientes", "X": "Córdoba",
+              "T": "Tucumán", "U": "Chubut", "V": "Tierra del Fuego", "W": "Corrientes",
               "Y": "Jujuy", "Z": "Santa Cruz"}
 CONSULTA = """[out:json][timeout:300];
 area["ISO3166-2"="AR-{cod}"]->.p;
@@ -43,11 +43,11 @@ def consultar(cod):
     datos = urllib.parse.urlencode({"data": CONSULTA.replace("{cod}", cod)}).encode()
     servidores = ["https://overpass-api.de/api/interpreter", "https://overpass.kumi.systems/api/interpreter",
                   "https://overpass.private.coffee/api/interpreter"]
-    for intento in range(6):  # si un servidor está saturado, se prueba otro después de esperar
+    for intento in range(3):  # si un servidor está saturado, se prueba otro después de esperar
         url = servidores[intento % len(servidores)]
         try:
             req = urllib.request.Request(url, data=datos, headers={"User-Agent": "MiChanguito/0.1 (robot de sucursales)"})
-            with urllib.request.urlopen(req, timeout=400) as r:
+            with urllib.request.urlopen(req, timeout=120) as r:
                 return json.loads(r.read().decode("utf-8"))["elements"]
         except Exception as e:
             print(f"  {url}: {e}. Reintento en 30 segundos.")
