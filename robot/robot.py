@@ -61,6 +61,8 @@ BUSQUEDAS = {
                    "cepillo de dientes", "enjuague bucal", "desodorante", "crema corporal", "pañales",
                    "toallitas húmedas", "toallas femeninas", "protector solar", "afeitadora", "algodón"],
     "Mascotas": ["alimento para perros", "alimento para gatos", "piedras sanitarias"],
+    "Juguetería": ["juguete", "muñeca", "peluche", "pelota", "autito", "juego de mesa", "rompecabezas", "masa para modelar",
+                   "regalo", "cotillón", "globos", "velas de cumpleaños", "cuaderno", "lápices de colores"],
 }
 # rubro según la categoría que usa el propio súper (más confiable que la palabra buscada)
 RUBROS = [("frutas", "Verdulería"), ("verdu", "Verdulería"), ("fiambre", "Fiambrería"), ("pescad", "Pescadería"),
@@ -68,10 +70,10 @@ RUBROS = [("frutas", "Verdulería"), ("verdu", "Verdulería"), ("fiambre", "Fiam
           ("lácteo", "Lácteos"), ("lacteo", "Lácteos"), ("bebida", "Bebidas"), ("limpieza", "Limpieza"),
           ("perfumer", "Perfumería"), ("cuidado personal", "Perfumería"), ("bebé", "Perfumería"), ("mascota", "Mascotas"),
           ("almac", "Almacén"), ("desayuno", "Almacén"), ("queso", "Fiambrería"), ("leche", "Lácteos"),
-          ("yogur", "Lácteos"), ("pasta", "Panadería"), ("masa", "Panadería"), ("farmacia", "Perfumería")]
+          ("yogur", "Lácteos"), ("juguet", "Juguetería"), ("regal", "Juguetería"), ("librer", "Juguetería"), ("cotill", "Juguetería"), ("pasta", "Panadería"), ("masa", "Panadería"), ("farmacia", "Perfumería")]
 
 
-FUERA = ("hogar", "electro", "tiempo libre", "aire libre", "automotor", "juguet", "indumentaria", "librer", "bazar", "jardín")
+FUERA = ("hogar", "electro", "tiempo libre", "aire libre", "automotor", "indumentaria", "bazar", "jardín")
 
 
 def rubro_de(categoria, por_defecto):
