@@ -93,6 +93,7 @@ header h1{font-size:26px;font-weight:800}
 <main class="wrap">
 
 <section id="s-compra" class="scr">
+  <button class="big2 y" id="instalar" hidden>📲 Instalar Mi Changuito en el celular (gratis)</button>
   <div id="hoy"></div>
   <h2 class="q">¿Qué necesitás comprar?</h2>
   <div class="srch xl"><span aria-hidden="true">🔍</span><input id="q" type="search" placeholder="Escribí o tocá el 🎤" autocomplete="off" aria-label="Buscar producto"><button class="mic" id="mic" hidden aria-label="Buscar hablando">🎤</button></div>
@@ -582,6 +583,11 @@ document.addEventListener('click',e=>{
   if(e.target.closest('#say')){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(lastSay);u.lang='es-AR';u.rate=.9;speechSynthesis.speak(u)}catch(err){}return}
 });
 $('q').addEventListener('input',()=>renderCompra());
+// instalar como app desde Chrome (sin archivos ni avisos de seguridad)
+let instalarEv=null;
+addEventListener('beforeinstallprompt',ev=>{ev.preventDefault();instalarEv=ev;$('instalar').hidden=false});
+addEventListener('appinstalled',()=>{$('instalar').hidden=true});
+$('instalar').addEventListener('click',async()=>{if(!instalarEv)return;instalarEv.prompt();try{await instalarEv.userChoice}catch(e){}instalarEv=null;$('instalar').hidden=true});
 $('qb').addEventListener('input',()=>renderPago());
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 if(SR)$('mic').hidden=false;
@@ -601,6 +607,7 @@ function start(d){
   fetch('promos.json').then(r=>r.json()).then(d=>{cargarPromos(d);render()}).catch(()=>{});
   fetch('catalogo.json').then(r=>r.json()).then(d=>{SIDE=d.lado;COLS=d.cols;UPD=d.actualizado;LIST=unir(d.productos.map(p=>({...p,k:norm(p.n+' '+p.b+' '+p.r+' '+(p.c||''))}))).map((p,i)=>({p,i})).sort((a,b)=>(nSt(a.p)<2)-(nSt(b.p)<2)||(!a.p.s)-(!b.p.s)||a.i-b.i).map(x=>x.p);CAT=new Map(LIST.map(p=>[p.e,p]));for(const [a,b] of Object.entries(ALIAS)){if(S.cart[a]){S.cart[b]=(S.cart[b]||0)+S.cart[a];delete S.cart[a]}if(S.fav&&S.fav[a]){S.fav[b]=S.fav[a];delete S.fav[a]}CAT.set(a,CAT.get(b))}if(S.favs)S.favs=[...new Set(S.favs.map(x=>ALIAS[x]||x))];BYTYPE=new Map();for(const p of LIST)if(p.c){if(!BYTYPE.has(p.c))BYTYPE.set(p.c,[]);BYTYPE.get(p.c).push(p)}ALT=new Map();render()}).catch(()=>{$('prods').innerHTML='<p class="help">No se pudieron cargar los productos. Probá de nuevo más tarde.</p>'});
 }
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
 const H=window.claude?.hot;
 H?.ready?H.ready(start):start(H?.data??null);
 }
