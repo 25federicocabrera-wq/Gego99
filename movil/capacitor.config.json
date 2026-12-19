@@ -1,0 +1,10 @@
+{
+  "appId": "ar.michanguito.app",
+  "appName": "Mi Changuito",
+  "webDir": "www",
+  "server": {
+    "url": "https://25federicocabrera-wq.github.io/Gego99/",
+    "androidScheme": "https"
+  },
+  "android": { "backgroundColor": "#ffd84d" }
+}
