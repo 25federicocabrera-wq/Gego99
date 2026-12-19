@@ -69,6 +69,11 @@ header h1{font-size:26px;font-weight:800}
 .near b{display:block;margin-bottom:6px}
 .sups{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 .sups .chip{min-height:46px}
+.sec{display:flex;align-items:center;gap:16px;width:100%;border:0;border-bottom:1px solid var(--ln);background:var(--bg);color:var(--ink);padding:16px 6px;font:inherit;font-size:21px;font-weight:800;text-align:start;min-height:64px}
+.sec span:first-child{font-size:30px;width:40px;text-align:center}
+.sec .arr{margin-inline-start:auto;font-size:28px;color:var(--sl)}
+.secb{border:0;background:none;color:var(--ink);font:inherit;font-size:18px;font-weight:800;padding:10px 0;min-height:48px}
+.subs{display:flex;flex-wrap:wrap;gap:8px}
 .arm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:6px 0 4px}
 .arm .big2{margin:0;font-size:16px;min-height:72px}
 .near .row{display:flex;justify-content:space-between;padding:4px 0;border-top:1px solid var(--ln)}
@@ -81,8 +86,8 @@ header h1{font-size:26px;font-weight:800}
   <h2 class="q">¿Qué necesitás comprar?</h2>
   <div class="srch"><span aria-hidden="true">🔍</span><input id="q" type="search" placeholder="Buscar: yerba, fideos, leche…" autocomplete="off" aria-label="Buscar producto"><button class="mic" id="mic" hidden aria-label="Buscar hablando">🎤</button></div>
   <div id="fav"></div>
-  <div class="chips" id="rubros"></div>
   <div id="mine"></div>
+  <div id="rubros"></div>
   <h3 class="grp" id="ttl"></h3>
   <div class="grid" id="prods"></div>
   <p class="note">Precios reales de las tiendas online de Vea, ChangoMás, Día, Carrefour y Cordiez, actualizados todos los días por nuestro robot. Son los precios que cada cadena publica para Córdoba; en el local pueden variar. <a href="privacidad.html">Privacidad</a></p>
@@ -359,21 +364,36 @@ const elegir=t=>{const ws=norm(t).split(/\s+/);return LIST.filter(p=>nSt(p)>=2&&
 function armadosHtml(){return`<h3 class="grp">⚡ ¿Querés probar rápido? Tocá un changuito armado</h3><div class="arm">${ARMADOS.map(([i,t],k)=>`<button class="big2" data-arm="${k}">${i} ${t}</button>`).join('')}</div>`}
 const DPL=d=>d===6?'sábados':d===0?'domingos':DAYS[d];
 function diasTxt(ds){if(ds.length===7)return'todos los días';const t=ds.map(DPL);return'los '+(t.length>1?t.slice(0,-1).join(', ')+' y '+t.at(-1):t[0])}
+const FRES={'Carnicería':'🥩 Carnes','Verdulería':'🥬 Frutas y verduras','Lácteos':'🥛 Lácteos','Fiambrería':'🧀 Quesos y fiambres','Congelados':'🧊 Congelados','Panadería':'🥖 Panadería','Pescadería':'🐟 Pescadería'};
+const SECS=[['🥫','Almacén',p=>p.r==='Almacén'],['🥤','Bebidas',p=>p.r==='Bebidas'],['🧀','Frescos',p=>p.r in FRES],['🧼','Perfumería',p=>p.r==='Perfumería'],['🧴','Limpieza',p=>p.r==='Limpieza'],['🐾','Mascotas',p=>p.r==='Mascotas']];
+const SUBS={
+ 'Almacén':[['Yerba',['yerba']],['Café, té y mate cocido',['cafe','mate cocido',' te ','tes ','infusion','te en saquito']],['Azúcar y endulzantes',['azucar','edulcorante','endulzante']],['Galletitas y tostadas',['galletit','tostada','bizcocho','crackers']],['Alfajores, chocolates y golosinas',['alfajor','golosina','chocolate','caramelo','chicle','turron','bombon','oblea']],['Fideos y pastas secas',['fideo','pasta']],['Arroz y legumbres',['arroz','lenteja','poroto','garbanzo','legumbre']],['Harinas y repostería',['harina','premezcla','polenta','bizcochuelo','levadura','postre','gelatina','flan']],['Aceites y vinagres',['aceite','vinagre']],['Salsas y aderezos',['salsa','mayonesa','ketchup','mostaza','aderezo','pure de tomate','tomate']],['Conservas y latas',['conserva','lata','atun','arveja','choclo','enlatad','caballa','sardina']],['Snacks',['papas fritas','snack','mani','palito','chizito']],['Cereales y avena',['cereal','avena','granola']],['Dulces y mermeladas',['mermelada','dulce de leche','miel','jalea','dulce de']],['Sopas y caldos',['sopa','caldo']],['Sal y especias',['sal ','especia','condimento','pimienta','oregano','hierbas secas','pimenton']],['Budines y panificados',['budin','magdalena','pan ','vainilla']]],
+ 'Bebidas':[['Aguas',['agua']],['Jugos',['jugo','en polvo']],['Gaseosas',['gaseosa','cola','lima','pomelo','tonica','naranja']],['Cervezas',['cerveza','rubia','artesanal','negra','ipa']],['Vinos y espumantes',['vino','espumante','champa','sidra','malbec']],['Aperitivos y bebidas blancas',['aperitivo','fernet','vodka','whisky','gin','ron ','licor','vermu']],['Energizantes e isotónicas',['energiz','isoton']]],
+ 'Perfumería':[['Cabello',['shampoo','acondicionador','enjuague capilar','crema de enjuague','tintura','coloracion','cabello','capilar']],['Higiene bucal',['dental','dientes','bucal','cepillo']],['Desodorantes',['desodorante','antitranspirante']],['Jabones',['jabon']],['Bebés y pañales',['panal','pañal','bebe']],['Cuidado femenino',['femenin','toallita','tampon','protector diario']],['Cremas y protección solar',['crema','solar','corporal']],['Afeitado',['afeit','maquinita','espuma','gillette']]],
+ 'Limpieza':[['Ropa',['ropa','suavizante','quitamanchas','jabon en polvo','jabon liquido','jabones para','apresto']],['Vajilla',['detergente','lavavajilla']],['Lavandina',['lavandina']],['Pisos y superficies',['piso','limpiador','desinfectante','aerosol','ambiente','difusor','tableta','lustramueble']],['Papel higiénico y rollos',['papel','rollo','servilleta','panuelo']],['Esponjas y accesorios',['esponja','guante','trapo','paño','pano','escoba','secador','balde','fibra']],['Bolsas y films',['bolsa','film','aluminio']],['Insecticidas',['insect','repelente','cucaracha','mosquito','raid']]],
+ 'Mascotas':[['Perros',['perro']],['Gatos',['gato']],['Accesorios e higiene',['accesorio','higiene','piedra','arena']]]};
+const subKey=(s,p)=>{if(s==='Frescos')return p.r;const t=' '+norm((p.c||'')+' '+p.n)+' ',l=SUBS[s]||[];const m=l.find(([n,ks])=>ks.some(k=>t.includes(k)));return m?m[0]:'Otros'};
+const subName=(s,k)=>s==='Frescos'?FRES[k]:k;
+function subsDe(s){const f=SECS.find(x=>x[1]===s)[2],n=new Map();for(const p of LIST)if(f(p)){const k=subKey(s,p);n.set(k,(n.get(k)||0)+1)}
+  const ord=s==='Frescos'?Object.keys(FRES):[...(SUBS[s]||[]).map(x=>x[0]),'Otros'];return ord.filter(k=>n.get(k)).map(k=>[k,n.get(k)])}
 function renderCompra(){
   renderHoy();
   if(!LIST.length){$('prods').innerHTML='<p class="help">Cargando productos…</p>';return}
   const q=norm(($('q').value||'').trim()),words=q.split(/\s+/).filter(Boolean);
-  $('rubros').innerHTML=RUBROS.map(r=>`<button class="chip${S.rubro===r&&!q?' on':''}" data-rubro="${r}">${ICON[r]} ${r}</button>`).join('');
-  let list=[],title='';
-  const mine=LIST.filter(p=>S.cart[p.e]);
-  if(words.length){list=LIST.filter(p=>words.every(w=>p.k.includes(w))).slice(0,40);title=list.length?`Encontramos ${list.length===40?'muchos':list.length} productos`:'No encontramos ese producto. Probá con otra palabra.'}
-  else if(S.rubro){list=LIST.filter(p=>p.r===S.rubro).slice(0,40);title=ICON[S.rubro]+' '+S.rubro}
+  const nav=!words.length;
+  let list=[],title='',menu='';
+  if(nav&&!S.sec){menu=`<h3 class="grp">📂 Categorías</h3>`+SECS.map(([i,t,f])=>`<button class="sec" data-sec="${t}"><span>${i}</span><span>${t}</span><span class="arr">›</span></button>`).join('')}
+  else if(nav){const [i,t,f]=SECS.find(x=>x[1]===S.sec);
+    menu=`<button class="secb" id="secBack">‹ Todas las categorías</button><h3 class="grp">${i} ${t}</h3><div class="subs"><button class="chip${!S.sub?' on':''}" data-sub="">Ver todo</button>${subsDe(t).map(([k])=>`<button class="chip${S.sub===k?' on':''}" data-sub="${esc(k)}">${esc(subName(t,k))}</button>`).join('')}</div>`;
+    list=LIST.filter(p=>f(p)&&(!S.sub||subKey(t,p)===S.sub)).slice(0,60);title=S.sub?subName(t,S.sub):'Lo más comparado en '+t}
+  else{list=LIST.filter(p=>words.every(w=>p.k.includes(w))).slice(0,40);title=list.length?`Encontramos ${list.length===40?'muchos':list.length} productos`:'No encontramos ese producto. Probá con otra palabra.'}
+  $('rubros').innerHTML=menu;
   $('ttl').textContent=title;
   $('prods').innerHTML=list.map(card).join('');
+  const home=nav&&!S.sec,mine=LIST.filter(p=>S.cart[p.e]);
   const fn=S.fav?Object.keys(S.fav).filter(e=>CAT.has(e)).length:0;
-  $('fav').innerHTML=!words.length&&!S.rubro?(count()?`<button class="big2" id="saveFav">⭐ Guardar como "mi compra de siempre"</button>`:'')+(fn&&!sameFav()?`<button class="big2 y" id="useFav">🔁 Repetir mi compra de siempre (${fn} productos)</button>`:''):'';
-  if(!count()&&!words.length&&!S.rubro)$('fav').innerHTML+=armadosHtml();
-  $('mine').innerHTML=mine.length&&!words.length&&!S.rubro?`<h3 class="grp">🛒 Tu changuito (${mine.length})</h3><div class="grid">${mine.map(card).join('')}</div>`:(!words.length&&!S.rubro?'<p class="help">Escribí arriba lo que buscás (por ejemplo: <b>yerba</b>, <b>fideos</b>, <b>leche</b>) o tocá un rubro.</p>':'');
+  $('fav').innerHTML=home?(count()?`<button class="big2" id="saveFav">⭐ Guardar como "mi compra de siempre"</button>`:'')+(fn&&!sameFav()?`<button class="big2 y" id="useFav">🔁 Repetir mi compra de siempre (${fn} productos)</button>`:'')+(count()?'':armadosHtml()):'';
+  $('mine').innerHTML=home&&mine.length?`<h3 class="grp">🛒 Tu changuito (${mine.length})</h3><div class="grid">${mine.map(card).join('')}</div>`:(home?'<p class="help">Escribí arriba lo que buscás (por ejemplo: <b>yerba</b>, <b>fideos</b>, <b>leche</b>) o elegí una categoría.</p>':'');
 }
 function renderPago(){
   $('jub').className='jub'+(S.jub?' on':'');
@@ -468,7 +488,9 @@ document.addEventListener('click',e=>{
   const q=e.target.closest('[data-q]');if(q){const id=q.dataset.q,n=(S.cart[id]||0)+ +q.dataset.d;if(n>0)S.cart[id]=n;else delete S.cart[id];save();render();return}
   const c=e.target.closest('[data-card]');if(c){const en=ent(c.dataset.card);S.pay=hasEnt(en[0])?S.pay.filter(m=>m.split('-')[0]!==en[0]):[...S.pay,...methodsOf(en).map(x=>x[0])];save();renderPago();return}
   const m=e.target.closest('[data-pay]');if(m){const k=m.dataset.pay;S.pay=S.pay.includes(k)?S.pay.filter(x=>x!==k):[...S.pay,k];save();renderPago();return}
-  const rb=e.target.closest('[data-rubro]');if(rb){S.rubro=S.rubro===rb.dataset.rubro?null:rb.dataset.rubro;$('q').value='';save();renderCompra();return}
+  const sc=e.target.closest('[data-sec]');if(sc){S.sec=sc.dataset.sec;S.sub=null;$('q').value='';save();renderCompra();scrollTo(0,$('rubros').offsetTop-80);return}
+  const sb=e.target.closest('[data-sub]');if(sb){S.sub=sb.dataset.sub||null;save();renderCompra();return}
+  if(e.target.closest('#secBack')){S.sec=null;S.sub=null;save();renderCompra();return}
   const o=e.target.closest('[data-opt]');if(o){S.opt=o.dataset.opt;save();renderRes();scrollTo(0,0);return}
   const sw=e.target.closest('[data-swap]');if(sw){const a=sw.dataset.swap,b=sw.dataset.to,n=S.cart[a]||1;delete S.cart[a];S.cart[b]=(S.cart[b]||0)+n;S.opt=null;save();render();return}
   if(e.target.closest('#saveFav')){S.fav={...S.cart};save();renderCompra();alert('Listo: guardamos tu compra de siempre. La próxima vez la repetís con un toque.');return}
@@ -476,7 +498,7 @@ document.addEventListener('click',e=>{
   if(e.target.closest('#verTodas')){S.verTodas=!S.verTodas;save();renderPago();return}
   if(e.target.closest('#ubi')){pedirUbicacion();return}
   if(e.target.closest('#olvUbi')){S.loc=null;S.opt=null;save();renderRes();return}
-  if(e.target.closest('#verAlt')){e.preventDefault();S.rubro=null;$('q').value='';go('compra');return}
+  if(e.target.closest('#verAlt')){e.preventDefault();S.sec=null;$('q').value='';go('compra');return}
   if(e.target.closest('#mic')){escuchar();return}
   const ar=e.target.closest('[data-arm]');if(ar){for(const t of ARMADOS[+ar.dataset.arm][2]){const p=elegir(t);if(p)S.cart[p.e]=(S.cart[p.e]||0)+1}save();render();return}
   const ns=e.target.closest('[data-nosup]');if(ns){const id=ns.dataset.nosup,no=S.no||[];S.no=no.includes(id)?no.filter(x=>x!==id):[...no,id];if(S.no.length>=STORES.length)S.no=S.no.filter(x=>x!==id);S.opt=null;save();renderRes();return}
