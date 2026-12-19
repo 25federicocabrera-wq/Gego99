@@ -485,6 +485,7 @@ function renderRes(){
   const rec0=recommend(all);
   const o=all.find(x=>x.key===S.opt)||rec0,isRec=o===rec0;
   const worst=Object.entries(S.cart).reduce((a,[pid,q])=>{const p=CAT.get(pid);return p?a+Math.max(...STORES.map(s=>rec(p,s)?.l||0))*q:a},0);
+  const ah=worst-o.total,eqv=equivale(ah);
   const names=o.parts.map(x=>x.st.name);
   const where=o.parts.length===1?names[0]:names.join(' y ');
   const promos=o.parts.filter(x=>x.promo);
@@ -500,7 +501,6 @@ function renderRes(){
   const alts=Object.keys(S.cart).map(e=>CAT.get(e)).filter(p=>p&&altDe(p));
   if(alts.length){const ah=alts.reduce((a,p)=>a+altDe(p).ahorro*S.cart[p.e],0);tips.push(`Si cambiás ${alts.length===1?'1 producto':alts.length+' productos'} por otra marca del mismo tamaño, ahorrás hasta <b>${$$(ah)}</b> más. <a href="#" id="verAlt">Ver cuáles</a>`)}
   lastSay=`${ah>=100?'¡Te ahorrás '+Math.round(ah)+' pesos! ':''}Te conviene ir a ${where}. ${promos.length?promos.map(x=>'Pagá con '+pName(x.promo)+(o.parts.length>1?' en '+x.st.name:'')+', te descuentan el '+x.promo.pct+' por ciento.').join(' '):'Hoy no hay descuento con tus tarjetas.'} Vas a gastar ${Math.round(o.total)} pesos y ahorrás ${Math.round(worst-o.total)} pesos.`;
-  const ah=worst-o.total,eqv=equivale(ah);
   const head=`<div class="ans">${ah>=100?`<p class="wow">🎉 ¡Te ahorrás ${$$(ah)}!</p>${eqv?`<p class="eq">${eqv}</p>`:''}`:`<p class="wow">👍 Ya elegiste lo más barato</p>`}<p class="k">${isRec?'Andá a':'Opción elegida'}</p><p class="big">${esc(where)}</p>${payHtml}<div class="nums"><div><small>Vas a gastar</small><strong>${$$(o.total)}</strong></div><div class="sv"><small>Ahorrás</small><strong>${$$(ah)}</strong></div></div><a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(waTxt(o,where,promos,ah))}">📲 MANDAR POR WHATSAPP</a><div class="acts">${o.parts.length===1?`<a class="btn" href="${mapa(o.parts[0].st)}" target="_blank" rel="noopener">📍 Cómo llegar</a>`:`<a class="btn" href="#det" id="seeDet">🛒 Qué llevar de cada uno</a>`}<button class="btn alt" id="say">🔊 Que me lo cuente</button></div></div>`;
   const tipHtml=tips.map(t=>`<div class="tip"><span>💡</span><span>${t}</span></div>`).join('');
   const dayHtml=`<div class="day"><label for="day">¿Qué día vas a ir?</label><select id="day">${DAYS.map((d,i)=>`<option value="${i}"${i===day()?' selected':''}>${i===today()?'Hoy ('+d+')':d[0].toUpperCase()+d.slice(1)}</option>`).join('')}</select></div>`;
