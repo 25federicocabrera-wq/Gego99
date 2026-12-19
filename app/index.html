@@ -271,12 +271,13 @@ function cargarPromos(d){
   if(out.length)PROMOS=out;
 }
 function renderHoy(){
-  const d=today(),l=PROMOS.filter(p=>p.hasta>=iso()&&p.days.includes(d)&&(!p.jub||S.jub)).sort((a,b)=>(has(b)&&b.w?1:0)-(has(a)&&a.w?1:0)||b.pct-a.pct);
+  const noche=new Date().getHours()>=18,d=noche?(today()+1)%7:today(),l=PROMOS.filter(p=>p.hasta>=iso()&&p.days.includes(d)&&(!p.jub||S.jub)).sort((a,b)=>(has(b)&&b.w?1:0)-(has(a)&&a.w?1:0)||b.pct-a.pct);
   if(!l.length){$('hoy').innerHTML='';return}
   const p=l[0],mia=p.w&&has(p)&&S.pay.length,st=STORES.find(s=>s.id===p.s).name;
-  const tit=mia?`HOY ${DAYS[d]}, con tu ${esc(pName(p))} tenés ${p.pct}% en ${esc(st)}. ¿Armamos la lista para hoy?`:`HOY ${DAYS[d]}: ${p.pct}% en ${esc(st)} con ${esc(pName(p))}.`;
+  const cuando=noche?'MAÑANA '+DAYS[d]:'HOY '+DAYS[d];
+  const tit=mia?`${cuando}, con tu ${esc(pName(p))} tenés ${p.pct}% en ${esc(st)}. ¿${noche?'La armamos para mañana':'Armamos la lista para hoy'}?`:`${cuando}: ${p.pct}% en ${esc(st)} con ${esc(pName(p))}.`;
   const resto=l.slice(1);
-  $('hoy').innerHTML=`<div class="tit">🎁 ${tit}<small>${/^sin tope/i.test(p.capTxt)?'Sin tope':'Tope '+esc(p.capTxt)}${p.min?' · compra mínima '+ars.format(p.min):''}${S.pay.length?'':' · En el paso 2 marcás tus tarjetas y te avisamos cuáles te sirven.'}</small>${S.verHoy?resto.map(x=>`<small>• ${esc(STORES.find(s=>s.id===x.s).name)}: ${x.pct}% con ${esc(pName(x))}${x.w&&has(x)?' ✓ la tenés':''}</small>`).join(''):''}${resto.length?`<button id="verHoy">${S.verHoy?'Ver menos':'Ver los otros '+resto.length+' descuentos de hoy'}</button>`:''}</div>`;
+  $('hoy').innerHTML=`<div class="tit">🎁 ${tit}<small>${/^sin tope/i.test(p.capTxt)?'Sin tope':'Tope '+esc(p.capTxt)}${p.min?' · compra mínima '+ars.format(p.min):''}${S.pay.length?'':' · En el paso 2 marcás tus tarjetas y te avisamos cuáles te sirven.'}</small>${S.verHoy?resto.map(x=>`<small>• ${esc(STORES.find(s=>s.id===x.s).name)}: ${x.pct}% con ${esc(pName(x))}${x.w&&has(x)?' ✓ la tenés':''}</small>`).join(''):''}${noche&&S.day!==d?`<button data-manana="${d}">📅 Armarla para mañana</button> `:''}${resto.length?`<button id="verHoy">${S.verHoy?'Ver menos':'Ver los otros '+resto.length+' descuentos de '+(noche?'mañana':'hoy')}</button>`:''}</div>`;
 }
 const promoDe=w=>{const l=PROMOS.filter(p=>p.w===w&&p.hasta>=iso());if(!l.length)return'';const b=l.reduce((a,p)=>p.pct>a.pct?p:a);return`🎁 ${b.pct}% en ${STORES.find(s=>s.id===b.s).name} ${diasTxt(b.days)}`};
 
@@ -406,7 +407,7 @@ const esP=p=>p.r==='Panadería'||(p.r==='Almacén'&&PANA.test(norm(p.n+' '+(p.c|
 const packN=p=>{const m=norm(p.n).match(/(?:x|pack|caja|display|bulto)\s*(\d{1,3})\s*(?:un|u\b|unid|latas?|botellas?|sobres?)|(\d{1,3})\s*(?:un|unidades)\b(?!.*\bgr)/);const n=m?+(m[1]||m[2]):0;return n>=6&&n<=200?n:0};
 const NOPACK=/\bte\b|mate cocido|caldo|cubo|edulcorante|cafe|saquito|sobre|panal|toallita|pastilla|chicle|capsula|servilleta|vela|algodon|hisopo|curita|fosforo|pan de|panuelo|rollo|filtro|tostada|toalla|tampon|protector|bolsa|huevo|caja para|aromatizante|feteado|doy ?pack|chorizo/;
 const esPack=p=>{const t=norm(p.n);return !NOPACK.test(t)&&(packN(p)>=6||/\b(pack|bulto|display|caja)\s*x?\s*\d/.test(t))};
-const SECS=[['❤️','Mis favoritos',esFav],['🥫','Almacén',p=>p.r==='Almacén'&&!esK(p)&&!esP(p)],['🍫','Kiosco: alfajores y chocolates',esK],['🥖','Panadería',esP],['🥤','Bebidas',p=>p.r==='Bebidas'],['🧀','Frescos',p=>p.r in FRES],['🧊','Congelados',p=>p.r==='Congelados'||(p.r==='Almacén'&&/helado/.test(norm(p.n)))],['🧼','Perfumería',p=>p.r==='Perfumería'],['🧴','Limpieza',p=>p.r==='Limpieza'],['🐾','Mascotas',p=>p.r==='Mascotas'],['🧸','Juguetería y regalería',p=>p.r==='Juguetería'],['📦','Packs de varias unidades',esPack]];
+const SECS=[['❤️','Mis favoritos',esFav],['🥫','Almacén',p=>p.r==='Almacén'&&!esK(p)&&!esP(p)],['🍫','Kiosco: alfajores y chocolates',esK],['🥖','Panadería',esP],['🥤','Bebidas',p=>p.r==='Bebidas'],['🧀','Frescos',p=>p.r in FRES],['🧊','Congelados',p=>p.r==='Congelados'||(p.r==='Almacén'&&/helado/.test(norm(p.n)))],['🧼','Perfumería',p=>p.r==='Perfumería'],['🧴','Limpieza',p=>p.r==='Limpieza'],['🐾','Mascotas',p=>p.r==='Mascotas'],['🧸','Juguetería y regalería',p=>p.r==='Juguetería']];
 const SUBS={
  'Almacén':[['Yerba',['yerba']],['Café, té y mate cocido',['cafe','mate cocido',' te ','tes ','infusion','te en saquito']],['Azúcar y endulzantes',['azucar','edulcorante','endulzante']],['Galletitas y tostadas',['galletit','tostada','bizcocho','crackers']],['Fideos y pastas secas',['fideo','pasta']],['Arroz y legumbres',['arroz','lenteja','poroto','garbanzo','legumbre']],['Harinas y repostería',['harina','premezcla','polenta','bizcochuelo','levadura','postre','gelatina','flan']],['Aceites y vinagres',['aceite','vinagre']],['Salsas y aderezos',['salsa','mayonesa','ketchup','mostaza','aderezo','pure de tomate','tomate']],['Conservas y latas',['conserva','lata','atun','arveja','choclo','enlatad','caballa','sardina']],['Snacks',['papas fritas','snack','mani','palito','chizito']],['Cereales y avena',['cereal','avena','granola']],['Dulces y mermeladas',['mermelada','dulce de leche','miel','jalea','dulce de']],['Sopas y caldos',['sopa','caldo']],['Sal y especias',['sal ','especia','condimento','pimienta','oregano','hierbas secas','pimenton']]],
  'Bebidas':[['Cervezas',['cerveza','rubia','artesanal','negra','ipa','stout','lager']],['Vinos y espumantes',['vino','espumante','champa','sidra','malbec','cabernet','blanco dulce','tinto']],['Fernet y aperitivos',['fernet','aperitivo','vermu','gancia','campari','cynar']],['Bebidas blancas y licores',['vodka','whisky','gin','ron ','licor','tequila','cana ','grappa']],['Aguas',['agua']],['Jugos',['jugo','en polvo','tang','clight','cepita','ades']],['Amargos y bebidas de hierbas',['amargo','terma','hierbas','hierb']],['Gaseosas',['gaseosa','cola','lima','pomelo','tonica','naranja','soda']],['Energizantes e isotónicas',['energiz','isoton','gatorade','powerade']]],
@@ -446,7 +447,8 @@ function renderCompra(){
   const home=nav&&!S.sec,mine=LIST.filter(p=>S.cart[p.e]);
   const fn=S.fav?Object.keys(S.fav).filter(e=>CAT.has(e)).length:0;
   const nf=(S.favs||[]).filter(e=>CAT.has(e)).length;
-  $('fav').innerHTML=home?favHtml()+avisoFav()+(fn&&!sameFav()?`<button class="big2 y" id="useFav">🔁 Mi compra de siempre (${fn} productos)</button>`:'')+(nf?`<button class="big2" data-sec="Mis favoritos">❤️ Mis favoritos (${nf})</button>`:'')+(count()?(sameFav()?'':`<button class="big2" id="saveFav">⭐ Guardar como "mi compra de siempre"</button>`):`<button class="big2${fn?'':' y'}" data-arm="0">🛒 Compra de la semana</button>`):'';
+  $('fav').innerHTML=home?favHtml()+avisoFav()+(fn&&!sameFav()?`<button class="big2 y" id="useFav">🔁 Mi compra de siempre (${fn} productos)</button>`:'')+(!count()&&S.ult&&!fn?`<button class="big2 y" id="useUlt">🔁 Repetir mi compra del ${esc(S.ult.f)} (${Object.keys(S.ult.cart).filter(e=>CAT.has(e)).length} productos)</button>`:'')+(count()?(sameFav()?'':`<button class="big2" id="saveFav">⭐ Guardar como "mi compra de siempre"</button>`):`<button class="big2${fn?'':' y'}" data-arm="0">🛒 Compra de la semana</button>`):'';
+  if(home&&nf)$('rubros').innerHTML=`<button class="secb" data-sec="Mis favoritos">❤️ Mis favoritos (${nf}) ›</button>`+$('rubros').innerHTML;
   if(home&&!count())$('rubros').innerHTML+=`<p class="small" style="margin-top:14px">⚡ Otros changuitos armados:</p><div class="arm">${ARMADOS.slice(1).map(([i,t],k)=>`<button class="big2" data-arm="${k+1}">${i} ${t}</button>`).join('')}</div>`;
   $('mine').innerHTML=home&&mine.length?`<h3 class="grp">🛒 Tu changuito (${mine.length})</h3><div class="grid">${mine.map(card).join('')}</div>`:(home?'<p class="help">Escribí arriba lo que buscás (por ejemplo: <b>yerba</b>, <b>fideos</b>, <b>leche</b>) o elegí una categoría.</p>':'');
 }
@@ -497,9 +499,10 @@ function waTxt(o,where,promos,ah){
   const l=o.parts.map(x=>(o.parts.length>1?'En '+x.st.name+':\n':'')+x.its.map(i=>'• '+i.q+(unit(i.p)?' kg':'')+' × '+i.p.n).join('\n')).join('\n');
   const link=location.origin+location.pathname;
   const eq=equivale(ah).replace(/^\S+ Es como llevarte/,'es como llevarme');
-  return `💰 ¡Me ahorré ${ars.format(Math.round(ah))} en el súper con Mi Changuito${eq?' ('+eq+')':''}! Fui a ${where}${promos.length?' y pagué con '+promos.map(x=>pName(x.promo)).join(' y '):''}. Probala gratis: ${link}\n\n🛒 Mi lista (total ${ars.format(Math.round(o.total))}):\n${l}`;
+  return `🛒 Che, fijate: esta semana en ${where}${promos.length?' pagando con '+promos.map(x=>pName(x.promo)).join(' y '):''} esta compra sale ${ars.format(Math.round(ah))} menos${eq?' ('+eq.replace('llevarme','llevarte')+')':''}. Lo vi en Mi Changuito, es gratis y te dice dónde conviene: ${link}\n\n🛒 Mi lista (total ${ars.format(Math.round(o.total))}):\n${l}`;
 }
 function renderRes(){
+  if(count()){const c=JSON.stringify(S.cart);if(!S.ult||JSON.stringify(S.ult.cart)!==c){const d=new Date();S.ult={cart:{...S.cart},f:DAYS[d.getDay()]+' '+d.getDate()+'/'+(d.getMonth()+1)};save()}}
   const all=allPlans();
   if(!all.length){$('res').innerHTML='<p class="q">Ningún súper tiene todos estos productos juntos.</p>';return}
   const rec0=recommend(all);
@@ -532,7 +535,7 @@ function renderRes(){
   const promList=`<h4>Descuentos del ${DAYS[day()]} en estos súper</h4>${ps.length?ps.map(x=>x.l.map(p=>`<div class="promo"><b>${esc(x.s.name)}: ${p.pct}% con ${esc(pName(p))}</b>${has(p)?' <span class="badge">La tenés</span>':''}<small>${/^sin tope/i.test(p.capTxt)?'Sin tope':'Tope '+esc(p.capTxt)}${p.min?' · compra mínima '+ars.format(p.min):''}${p.jub?' · solo jubilados':''}${p.note?' · '+esc(p.note):''}</small></div>`).join('')).join(''):'<p class="small">Ese día no hay descuentos cargados en estos súper.</p>'}<p class="small" style="margin-top:10px">Precios de las tiendas online de cada cadena (${esc(Object.entries(UPD).map(([k,v])=>(STORES.find(s=>s.id===k)||{name:k}).name+' '+v).join(', '))}); en el local pueden variar. Descuentos de los calendarios de diciembre 2026: confirmá en la caja.</p>`;
   const A=activos(),lej=A.c?STORES.filter(s=>!A.l.includes(s)&&!(S.no||[]).includes(s.id)):[];
   const lejHtml=lej.length&&A.r?`<div class="tip"><span>🚗</span><span>No tuvimos en cuenta ${lej.map(s=>esc(s.name)+(A.c[s.id]?' ('+kmTxt(A.c[s.id].d)+')':' (sin sucursal cerca)')).join(', ')} porque te queda lejos. Si igual vas, cambialo abajo en "Ver el detalle".</span></div>`:'';
-  $('res').innerHTML=head+tipHtml+lejHtml+nearHtml(A)+dayHtml+`<details id="det"${S.open?' open':''}><summary>Ver el detalle</summary><div class="det">${supsHtml()}${stores}${cuentas}${opts}${promList}</div></details>`;
+  $('res').innerHTML=head+tipHtml+lejHtml+nearHtml(A)+dayHtml+`<details id="det"${S.open?' open':''}><summary>Ver por qué te conviene</summary><div class="det">${supsHtml()}${stores}${cuentas}${opts}${promList}</div></details>`;
 }
 const LABEL={compra:n=>n?`Listo (${n}) → Seguir`:'Elegí al menos un producto',pago:()=>'Ver dónde me conviene →',res:()=>'Cambiar mi changuito'};
 function render(){
@@ -556,6 +559,7 @@ document.addEventListener('click',e=>{
   const sw=e.target.closest('[data-swap]');if(sw){const a=sw.dataset.swap,b=sw.dataset.to,n=S.cart[a]||1;delete S.cart[a];S.cart[b]=(S.cart[b]||0)+n;S.opt=null;save();render();return}
   if(e.target.closest('#saveFav')){S.fav={...S.cart};S.favBase={t:totalFav(),f:hoyTxt()};save();renderCompra();alert('Listo: guardamos tu compra de siempre. La próxima vez la repetís con un toque.');return}
   if(e.target.closest('#useFav')){for(const [k,v] of Object.entries(S.fav))if(CAT.has(k))S.cart[k]=v;S.favBase={t:totalFav(),f:hoyTxt()};save();render();return}
+  if(e.target.closest('#useUlt')){for(const [k,v] of Object.entries(S.ult.cart))if(CAT.has(k))S.cart[k]=v;save();render();return}
   if(e.target.closest('#verTodas')){S.verTodas=!S.verTodas;save();renderPago();return}
   if(e.target.closest('#ubi')){pedirUbicacion();return}
   if(e.target.closest('#olvUbi')){S.loc=null;S.opt=null;save();renderRes();return}
@@ -563,6 +567,7 @@ document.addEventListener('click',e=>{
   if(e.target.closest('#mic')){escuchar();return}
   const ht=e.target.closest('[data-heart]');if(ht){const id=ht.dataset.heart,f=S.favs||[];S.favs=f.includes(id)?f.filter(x=>x!==id):[...f,id];save();S.step==='compra'?renderCompra():render();return}
   const um=e.target.closest('[data-umbral]');if(um){S.umbral=+um.dataset.umbral;save();renderCompra();return}
+  const mn=e.target.closest('[data-manana]');if(mn){S.day=+mn.dataset.manana;S.opt=null;save();renderHoy();return}
   if(e.target.closest('#verOf')){S.verOf=!S.verOf;save();renderCompra();return}
   const ar=e.target.closest('[data-arm]');if(ar){for(const t of ARMADOS[+ar.dataset.arm][2]){const p=elegir(t);if(p)S.cart[p.e]=(S.cart[p.e]||0)+1}save();render();return}
   const ns=e.target.closest('[data-nosup]');if(ns){const id=ns.dataset.nosup,on=activos().l.some(s=>s.id===id);S.no=(S.no||[]).filter(x=>x!==id);S.si=(S.si||[]).filter(x=>x!==id);if(on){if(activos().l.length>1)S.no.push(id)}else S.si.push(id);S.opt=null;save();renderRes();return}
