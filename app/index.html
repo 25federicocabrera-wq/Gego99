@@ -607,7 +607,7 @@ function start(d){
   fetch('promos.json').then(r=>r.json()).then(d=>{cargarPromos(d);render()}).catch(()=>{});
   fetch('catalogo.json').then(r=>r.json()).then(d=>{SIDE=d.lado;COLS=d.cols;UPD=d.actualizado;LIST=unir(d.productos.map(p=>({...p,k:norm(p.n+' '+p.b+' '+p.r+' '+(p.c||''))}))).map((p,i)=>({p,i})).sort((a,b)=>(nSt(a.p)<2)-(nSt(b.p)<2)||(!a.p.s)-(!b.p.s)||a.i-b.i).map(x=>x.p);CAT=new Map(LIST.map(p=>[p.e,p]));for(const [a,b] of Object.entries(ALIAS)){if(S.cart[a]){S.cart[b]=(S.cart[b]||0)+S.cart[a];delete S.cart[a]}if(S.fav&&S.fav[a]){S.fav[b]=S.fav[a];delete S.fav[a]}CAT.set(a,CAT.get(b))}if(S.favs)S.favs=[...new Set(S.favs.map(x=>ALIAS[x]||x))];BYTYPE=new Map();for(const p of LIST)if(p.c){if(!BYTYPE.has(p.c))BYTYPE.set(p.c,[]);BYTYPE.get(p.c).push(p)}ALT=new Map();render()}).catch(()=>{$('prods').innerHTML='<p class="help">No se pudieron cargar los productos. Probá de nuevo más tarde.</p>'});
 }
-if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+try{if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
 const H=window.claude?.hot;
 H?.ready?H.ready(start):start(H?.data??null);
 }
