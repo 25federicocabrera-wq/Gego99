@@ -95,6 +95,7 @@ header h1{font-size:26px;font-weight:800}
 <section id="s-compra" class="scr">
   <button class="big2 y" id="instalar" hidden>📲 Instalar Mi Changuito en el celular (gratis)</button>
   <div id="hoy"></div>
+  <div id="sumate"></div>
   <h2 class="q">¿Qué necesitás comprar?</h2>
   <div class="srch xl"><span aria-hidden="true">🔍</span><input id="q" type="search" placeholder="Escribí o tocá el 🎤" autocomplete="off" aria-label="Buscar producto"><button class="mic" id="mic" hidden aria-label="Buscar hablando">🎤</button></div>
   <div id="fav"></div>
@@ -258,6 +259,28 @@ function cargarPromos(d){
   }
   if(out.length)PROMOS=out;
 }
+
+// Sumarse: nombre de usuario + ciudad aproximada (opcional, solo si la persona acepta)
+const SB='https://xfmvyqvlqbsnwjikjodi.supabase.co',SBK='sb_publishable_MHx6-1Hvi6HRAUBuE-vZeA_opLuGEpr';
+function renderSumate(){const el=$('sumate');if(!el||el.dataset.r)return;el.dataset.r=1;
+  if(S.user){el.innerHTML='';return}
+  if(S.sumNo&&Date.now()-S.sumNo<30*864e5){el.innerHTML='';return}
+  el.innerHTML=`<div class="near"><b>👋 ¿Te sumás a Mi Changuito?</b><small class="small">Elegí un nombre de usuario. Así sabemos en qué ciudades se usa la app y sumamos los súper de tu zona. Es gratis y no hace falta mail ni teléfono.</small><input id="sumNom" maxlength="20" placeholder="Ej: Marta62" autocomplete="off" style="width:100%;font-size:20px;padding:12px;border-radius:12px;border:2px solid #ccc;margin:8px 0;box-sizing:border-box"><button class="big2" id="sumOk">Sumarme</button> <button class="mini" id="sumNo">Ahora no</button><small class="small" id="sumMsg">Guardamos solo tu nombre de usuario y tu ciudad (zona aproximada, nunca tu dirección). Te vamos a pedir permiso para ver la ubicación. <a href="privacidad.html">Privacidad</a></small></div>`}
+async function sumarme(){const n=($('sumNom').value||'').trim(),m=$('sumMsg');
+  if(!/^[A-Za-z0-9_.ÁÉÍÓÚÑáéíóúñ]{3,20}$/.test(n)){m.textContent='Usá de 3 a 20 letras o números, sin espacios.';return}
+  $('sumOk').disabled=true;m.textContent='Un momento…';
+  let lat=null,lon=null,ciudad=null,prov=null;
+  try{const p=await new Promise((ok,no)=>navigator.geolocation?navigator.geolocation.getCurrentPosition(ok,no,{enableHighAccuracy:false,timeout:15000,maximumAge:600000}):no());
+    lat=+p.coords.latitude.toFixed(2);lon=+p.coords.longitude.toFixed(2);
+    try{const r=await fetch(`https://nominatim.openstreetmap.org/reverse?format=json&zoom=10&accept-language=es&lat=${lat}&lon=${lon}`);const j=await r.json(),a=j.address||{};
+      ciudad=(a.city||a.town||a.village||a.municipality||a.county||'').slice(0,60)||null;prov=(a.state||'').slice(0,60)||null}catch(e){}
+    if(lat<-56||lat>-21||lon<-74||lon>-53){lat=lon=null}
+  }catch(e){}
+  try{const r=await fetch(SB+'/rest/v1/usuarios',{method:'POST',headers:{apikey:SBK,Authorization:'Bearer '+SBK,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({usuario:n,ciudad,provincia:prov,lat,lon})});
+    if(r.status===409){m.textContent='Ese nombre ya lo eligió otra persona. Probá con otro.';$('sumOk').disabled=false;return}
+    if(!r.ok)throw 0;
+    S.user=n;save();$('sumate').innerHTML=`<div class="near"><b>🎉 ¡Listo, ${esc(n)}! Ya sos parte de Mi Changuito.</b>${ciudad?`<small class="small">Te anotamos en ${esc(ciudad)}.</small>`:''}</div>`;
+  }catch(e){m.textContent='No se pudo guardar ahora. Probá de nuevo en un rato.';$('sumOk').disabled=false}}
 function renderHoy(){
   const noche=new Date().getHours()>=18,d=noche?(today()+1)%7:today(),l=PROMOS.filter(p=>vig(p,noche?1:0)&&p.days.includes(d)&&(!p.jub||S.jub)).sort((a,b)=>(has(b)&&b.w?1:0)-(has(a)&&a.w?1:0)||b.pct-a.pct);
   if(!l.length){$('hoy').innerHTML='';return}
@@ -416,7 +439,7 @@ const subName=(s,k)=>s==='Frescos'?FRES[k]:k;
 function subsDe(s){const f=SECS.find(x=>x[1]===s)[2],n=new Map();for(const p of LIST)if(f(p)){const k=subKey(s,p);n.set(k,(n.get(k)||0)+1)}
   const ord=s==='Frescos'?Object.keys(FRES):[...(SUBS[s]||[]).map(x=>x[0]),'Otros'];return ord.filter(k=>n.get(k)).map(k=>[k,n.get(k)])}
 function renderCompra(){
-  renderHoy();
+  renderHoy();renderSumate();
   if(!LIST.length){$('prods').innerHTML='<p class="help">Cargando productos…</p>';return}
   const q=norm(($('q').value||'').trim()),words=q.split(/\s+/).filter(Boolean);
   const nav=!words.length;
@@ -539,6 +562,8 @@ function go(step){S.step=step;save();render();scrollTo(0,0)}
 
 // ---------- EVENTOS ----------
 document.addEventListener('click',e=>{
+  if(e.target.closest('#sumOk')){sumarme();return}
+  if(e.target.closest('#sumNo')){S.sumNo=Date.now();save();$('sumate').innerHTML='';return}
   const q=e.target.closest('[data-q]');if(q){const id=q.dataset.q,n=(S.cart[id]||0)+ +q.dataset.d;if(n>0)S.cart[id]=n;else delete S.cart[id];save();render();return}
   const c=e.target.closest('[data-card]');if(c){const en=ent(c.dataset.card);S.pay=hasEnt(en[0])?S.pay.filter(m=>m.split('-')[0]!==en[0]):[...S.pay,...methodsOf(en).map(x=>x[0])];save();renderPago();return}
   const m=e.target.closest('[data-pay]');if(m){const k=m.dataset.pay;S.pay=S.pay.includes(k)?S.pay.filter(x=>x!==k):[...S.pay,k];save();renderPago();return}
