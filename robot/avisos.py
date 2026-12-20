@@ -13,6 +13,7 @@ req = urllib.request.Request(SB + "/rest/v1/rpc/zonas", data=b"{}", method="POST
 zonas = json.load(urllib.request.urlopen(req, timeout=30))
 
 suc = json.loads((RAIZ / "data" / "sucursales.json").read_text("utf-8"))
+if isinstance(suc, dict): suc = suc.get("sucursales", [])
 prov_de_ciudad = {norm(s.get("ciudad")): s.get("provincia") for s in suc if s.get("ciudad") and s.get("provincia")}
 for z in zonas:  # si escribió la ciudad a mano, buscamos su provincia
     if not z.get("provincia") and z.get("ciudad"):
