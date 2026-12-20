@@ -3,7 +3,7 @@
   "appName": "Mi Changuito",
   "webDir": "www",
   "server": {
-    "url": "https://25federicocabrera-wq.github.io/Gego99/",
+    "url": "https://minichanguito.github.io/",
     "androidScheme": "https"
   },
   "android": { "backgroundColor": "#ffd84d" }
