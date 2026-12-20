@@ -1,4 +1,19 @@
 {
- "total": 0,
- "zonas": []
+ "total": 2,
+ "zonas": [
+  {
+   "ciudad": null,
+   "provincia": null,
+   "lat": null,
+   "lon": null,
+   "usuarios": 1
+  },
+  {
+   "ciudad": "Prueba",
+   "provincia": null,
+   "lat": null,
+   "lon": null,
+   "usuarios": 1
+  }
+ ]
 }
