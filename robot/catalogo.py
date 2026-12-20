@@ -6,7 +6,14 @@ from pathlib import Path
 from PIL import Image
 
 RAIZ = Path(__file__).resolve().parent.parent
-SUPERS = {"vea": "Vea", "changomas": "ChangoMás", "dia": "Día", "carrefour": "Carrefour", "cordiez": "Cordiez"}
+NOMBRES = {"vea": "Vea", "changomas": "ChangoMás", "dia": "Día", "carrefour": "Carrefour", "cordiez": "Cordiez",
+           "jumbo": "Jumbo", "disco": "Disco", "toledo": "Toledo", "josimar": "Josimar", "elnene": "El Nene",
+           "libertad": "Libertad", "atomo": "Átomo", "dino": "Super Mami / Dino", "lacoope": "La Coope", "anonima": "La Anónima"}
+BASE = ["vea", "changomas", "dia", "carrefour", "cordiez"]
+# data/cadenas.json lo escribe el robot de avisos: cadenas con sucursales en las provincias donde hay usuarios
+_extra = json.loads((RAIZ / "data" / "cadenas.json").read_text("utf-8")).get("cadenas", []) if (RAIZ / "data" / "cadenas.json").exists() else []
+SUPERS = {c: NOMBRES[c] for c in BASE + [c for c in _extra if c in NOMBRES and c not in BASE]
+          if (RAIZ / "data" / f"{c}.json").exists()}
 LADO, COLS, POR_HOJA = 176, 5, 25
 
 

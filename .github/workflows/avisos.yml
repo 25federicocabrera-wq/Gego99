@@ -1,0 +1,38 @@
+name: Avisos de usuarios nuevos
+
+# Cada 30 minutos: si se registró alguien, avisa al celular del dueño (ntfy) con ciudad y provincia,
+# y si aparece una provincia nueva suma sus cadenas y vuelve a armar el catálogo.
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  avisos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ver usuarios nuevos y avisar
+        env:
+          SB: https://xfmvyqvlqbsnwjikjodi.supabase.co
+          SBK: sb_publishable_MHx6-1Hvi6HRAUBuE-vZeA_opLuGEpr
+          NTFY: ${{ secrets.NTFY_TOPIC || 'michanguito-d37f1b8efd' }}
+        run: python robot/avisos.py
+      - name: Guardar y, si hay cadenas nuevas, rearmar el catálogo
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "robot-de-avisos"
+          git config user.email "robot@users.noreply.github.com"
+          if git ls-files --error-unmatch data/cadenas.json >/dev/null 2>&1; then cambio_cadenas=$(git diff --quiet -- data/cadenas.json; echo $?); else cambio_cadenas=1; fi
+          git add data/zonas.json data/cadenas.json
+          git diff --cached --quiet || (git commit -m "Usuarios por zona $(date -u +%F)" && git pull --rebase && git push)
+          if [ "$cambio_cadenas" = "1" ]; then gh workflow run catalogo.yml; fi
