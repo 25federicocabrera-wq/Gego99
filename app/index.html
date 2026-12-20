@@ -265,7 +265,7 @@ const SB='https://xfmvyqvlqbsnwjikjodi.supabase.co',SBK='sb_publishable_MHx6-1Hv
 function renderSumate(){const el=$('sumate');if(!el||el.dataset.r)return;el.dataset.r=1;
   if(S.user){el.innerHTML='';return}
   if(S.sumNo&&Date.now()-S.sumNo<30*864e5){el.innerHTML='';return}
-  el.innerHTML=`<div class="near"><b>👋 ¿Te sumás a Mi Changuito?</b><small class="small">Elegí un nombre de usuario. Así sabemos en qué ciudades se usa la app y sumamos los súper de tu zona. Es gratis y no hace falta mail ni teléfono.</small><input id="sumNom" maxlength="20" placeholder="Ej: Marta62" autocomplete="off" style="width:100%;font-size:20px;padding:12px;border-radius:12px;border:2px solid #ccc;margin:8px 0;box-sizing:border-box"><button class="big2" id="sumOk">Sumarme</button> <button class="mini" id="sumNo">Ahora no</button><small class="small" id="sumMsg">Guardamos solo tu nombre de usuario y tu ciudad (zona aproximada, nunca tu dirección). Te vamos a pedir permiso para ver la ubicación. <a href="privacidad.html">Privacidad</a></small></div>`}
+  el.innerHTML=`<div class="near"><b>👋 ¿Te sumás a Mi Changuito?</b><small class="small">Elegí un nombre de usuario. Así sabemos en qué ciudades se usa la app y sumamos los súper de tu zona. Es gratis y no hace falta mail ni teléfono.</small><input id="sumNom" maxlength="20" placeholder="Ej: Marta62" autocomplete="off" style="width:100%;font-size:20px;padding:12px;border-radius:12px;border:2px solid #ccc;margin:8px 0;box-sizing:border-box"><button class="big2" id="sumOk">Sumarme</button> <button class="mini" id="sumNo">Ahora no</button><small class="small" id="sumMsg">Guardamos solo tu nombre de usuario y tu ciudad (zona aproximada, nunca tu dirección). Te vamos a pedir permiso para ver la ubicación; si no querés, podés escribir tu ciudad. <a href="privacidad.html">Privacidad</a></small></div>`}
 async function sumarme(){const n=($('sumNom').value||'').trim(),m=$('sumMsg');
   if(!/^[A-Za-z0-9_.ÁÉÍÓÚÑáéíóúñ]{3,20}$/.test(n)){m.textContent='Usá de 3 a 20 letras o números, sin espacios.';return}
   $('sumOk').disabled=true;m.textContent='Un momento…';
@@ -276,6 +276,11 @@ async function sumarme(){const n=($('sumNom').value||'').trim(),m=$('sumMsg');
       ciudad=(a.city||a.town||a.village||a.municipality||a.county||'').slice(0,60)||null;prov=(a.state||'').slice(0,60)||null}catch(e){}
     if(lat<-56||lat>-21||lon<-74||lon>-53){lat=lon=null}
   }catch(e){}
+  if(!ciudad){const c=$('sumCiu');
+    if(!c){m.insertAdjacentHTML('beforebegin','<input id="sumCiu" maxlength="60" placeholder="Tu ciudad, ej: Río Tercero" style="width:100%;font-size:20px;padding:12px;border-radius:12px;border:2px solid #f0b400;margin:0 0 8px;box-sizing:border-box">');
+      m.textContent='No pudimos ver tu ubicación. Escribí tu ciudad y tocá "Sumarme" de nuevo.';$('sumOk').disabled=false;$('sumCiu').focus();return}
+    const v=c.value.trim().replace(/\s+/g,' ');if(v.length<3){m.textContent='Escribí tu ciudad para poder sumarte.';$('sumOk').disabled=false;return}
+    ciudad=v.slice(0,60)}
   try{const r=await fetch(SB+'/rest/v1/usuarios',{method:'POST',headers:{apikey:SBK,Authorization:'Bearer '+SBK,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({usuario:n,ciudad,provincia:prov,lat,lon})});
     if(r.status===409){m.textContent='Ese nombre ya lo eligió otra persona. Probá con otro.';$('sumOk').disabled=false;return}
     if(!r.ok)throw 0;
