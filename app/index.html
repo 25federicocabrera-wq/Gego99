@@ -144,6 +144,7 @@ header h1{font-size:26px;font-weight:800}
 .wow{font-size:34px;font-weight:800;line-height:1.1;margin:0 0 4px}
 .eq{font-size:19px;font-weight:700;margin:0 0 14px}
 .wa{display:flex;align-items:center;justify-content:center;gap:8px;min-height:68px;border-radius:16px;background:#1faa59;color:#fff;font-size:21px;font-weight:800;text-decoration:none;margin-top:12px}
+.tit .fuente{font-size:14px;font-weight:600;opacity:.85}.tit .fuente a{color:inherit;text-decoration:underline}
 .tit{background:var(--y);color:var(--yi);border-radius:18px;padding:16px;margin:0 0 14px;font-size:20px;font-weight:800;line-height:1.25}
 .tit small{display:block;font-size:15px;font-weight:600;margin-top:6px}
 .tit button{margin-top:10px;background:none;border:2px solid currentColor;color:inherit;border-radius:12px;padding:8px 12px;font:inherit;font-size:16px;font-weight:800}
@@ -233,26 +234,8 @@ const STORES=[
 let CAT=new Map(),LIST=[],SIDE=96,COLS=10,UPD={};
 const ICON={'Verdulería':'🥬','Carnicería':'🥩','Fiambrería':'🧀','Pescadería':'🐟','Panadería':'🥖','Congelados':'🧊','Lácteos':'🥛','Almacén':'🥫','Bebidas':'🥤','Limpieza':'🧴','Perfumería':'🧼','Mascotas':'🐾'};
 const RUBROS=Object.keys(ICON);
-// Promos bancarias reales de diciembre 2026 (w = tarjeta o billetera; null = cualquier medio). Se ocultan solas al vencer.
-let PROMOS=[
-  {s:'dia',w:'columbia',only:'c',pct:20,days:[1,5],cap:10000,capTxt:'$10.000 por compra',hasta:'2026-12-31'},
-  {s:'dia',w:'naranjax',pct:20,days:[2],cap:3000,capTxt:'$3.000 por semana',hasta:'2026-12-31',note:'Con Plan Turbo es 25% y con Plan Épico 30% (topes más altos).'},
-  {s:'dia',w:'bancodelsol',only:'d',pct:25,days:[2],cap:10000,capTxt:'$10.000 por mes',hasta:'2026-12-31'},
-  {s:'dia',w:'credicoop',pct:25,days:[3],cap:15000,capTxt:'$15.000 por semana',hasta:'2026-12-31',note:'Con tarjetas Cabal Credicoop desde la app o MODO.'},
-  {s:'dia',w:'mp',pct:10,days:[3],min:20000,capTxt:'sin tope',hasta:'2026-12-31',note:'Pagando con dinero en cuenta.'},
-  {s:'dia',w:'personal',pct:15,days:[4],min:20000,capTxt:'sin tope',hasta:'2026-12-31',note:'Con la Visa de Personal Pay (NFC o QR).'},
-  {s:'dia',w:'modo',pct:20,days:[5,6],cap:20000,min:35000,capTxt:'$20.000 por mes por banco',hasta:'2026-12-31',note:'Con débito o crédito de bancos adheridos.'},
-  {s:'dia',w:'nacion',pct:20,days:[5,6],cap:20000,min:35000,capTxt:'$20.000 por mes',hasta:'2026-12-31',note:'Pagando con MODO BNA+ y tarjeta Visa o Mastercard del Banco Nación.'},
-  {s:'carrefour',w:'carrefourbanco',pct:20,days:[2],capTxt:'sin tope',hasta:'2026-12-31',note:'Con la tarjeta de crédito Carrefour. Se aplica en la caja. No incluye carnicería, huevos ni electro.'},
-  {s:'carrefour',w:'patagonia',pct:15,days:[3],cap:10000,capTxt:'$10.000 por mes',hasta:'2026-12-31',note:'Débito o crédito. Con plan sueldo puede ser 20% o 30%.'},
-  {s:'carrefour',w:'mp',pct:15,days:[4],capTxt:'sin tope',hasta:'2026-12-31'},
-  {s:'carrefour',w:'carrefourbanco',pct:15,days:[5],capTxt:'sin tope',hasta:'2026-12-31',note:'Con la Cuenta Digital Carrefour.'},
-  {s:'carrefour',w:'carrefourbanco',pct:10,days:[0,6],capTxt:'sin tope',hasta:'2026-12-31',note:'Con la Cuenta Digital Carrefour.'},
-  {s:'carrefour',w:null,pct:10,days:[1,2,3],cap:10000,capTxt:'$10.000',jub:true,hasta:'2026-12-31',note:'Jubilados y mayores de 60 con credencial Mi Carrefour. No incluye carnicería, huevos ni electro.'},
-  {s:'vea',w:'supervielle',only:'d',pct:20,days:[2],cap:25000,capTxt:'$25.000',jub:true,hasta:'2026-12-31'},
-  {s:'changomas',w:'supervielle',only:'d',pct:20,days:[2],cap:25000,capTxt:'$25.000',jub:true,hasta:'2026-12-31'},
-  {s:'vea',w:null,pct:10,days:[1,2,3,4],capTxt:'sin tope',jub:true,hasta:'2026-12-31',note:'Para jubilados y pensionados de ANSES. 20% en perfumería y limpieza.'}
-];
+// Las promos salen solo de promos.json: cada una revisada en la página oficial del súper o del banco.
+let PROMOS=[];
 
 // Convierte data/promos.json (lo actualiza el robot y borra las vencidas) al formato de la app
 const DN={domingo:0,lunes:1,martes:2,'miércoles':3,miercoles:3,jueves:4,viernes:5,'sábado':6,sabado:6};
@@ -271,20 +254,20 @@ function cargarPromos(d){
     const days=(p.dias||[]).map(x=>DN[x.toLowerCase()]).filter(x=>x!=null);
     const cap=/sin tope/i.test(p.tope||'')?undefined:num(p.tope);
     const note=[p.medio&&p.medio!==p.entidad?'Con '+p.medio:'',p.solo_para?'Solo '+p.solo_para:'',p.condiciones||''].filter(Boolean).join('. ');
-    for(const s of p.supers||[])if(STORES.some(x=>x.id===s))out.push({s,w,only,pct:p.pct,days:days.length?days:[0,1,2,3,4,5,6],cap,capTxt:p.tope||'sin tope',min:num(p.minimo),jub:/jubilad/i.test(p.solo_para||''),hasta:p.hasta||'2099-12-31',note});
+    for(const s of p.supers||[])if(STORES.some(x=>x.id===s))out.push({s,w,only,pct:p.pct,days:days.length?days:[0,1,2,3,4,5,6],cap,capTxt:p.tope||'sin tope',min:num(p.minimo),jub:/jubilad/i.test(p.solo_para||''),hasta:p.hasta||'2099-12-31',desde:p.desde||'2000-01-01',fuente:/^https:\/\//.test(p.fuente||'')?p.fuente:'',verif:p.verificado||'',note});
   }
   if(out.length)PROMOS=out;
 }
 function renderHoy(){
-  const noche=new Date().getHours()>=18,d=noche?(today()+1)%7:today(),l=PROMOS.filter(p=>p.hasta>=iso()&&p.days.includes(d)&&(!p.jub||S.jub)).sort((a,b)=>(has(b)&&b.w?1:0)-(has(a)&&a.w?1:0)||b.pct-a.pct);
+  const noche=new Date().getHours()>=18,d=noche?(today()+1)%7:today(),l=PROMOS.filter(p=>vig(p,noche?1:0)&&p.days.includes(d)&&(!p.jub||S.jub)).sort((a,b)=>(has(b)&&b.w?1:0)-(has(a)&&a.w?1:0)||b.pct-a.pct);
   if(!l.length){$('hoy').innerHTML='';return}
   const p=l[0],mia=p.w&&has(p)&&S.pay.length,st=STORES.find(s=>s.id===p.s).name;
   const cuando=noche?'MAÑANA '+DAYS[d]:'HOY '+DAYS[d];
   const tit=mia?`${cuando}, con tu ${esc(pName(p))} tenés ${p.pct}% en ${esc(st)}. ¿${noche?'La armamos para mañana':'Armamos la lista para hoy'}?`:`${cuando}: ${p.pct}% en ${esc(st)} con ${esc(pName(p))}.`;
   const resto=l.slice(1);
-  $('hoy').innerHTML=`<div class="tit">🎁 ${tit}<small>${/^sin tope/i.test(p.capTxt)?'Sin tope':'Tope '+esc(p.capTxt)}${p.min?' · compra mínima '+ars.format(p.min):''}${S.pay.length?'':' · En el paso 2 marcás tus tarjetas y te avisamos cuáles te sirven.'}</small>${S.verHoy?resto.map(x=>`<small>• ${esc(STORES.find(s=>s.id===x.s).name)}: ${x.pct}% con ${esc(pName(x))}${x.w&&has(x)?' ✓ la tenés':''}</small>`).join(''):''}${noche&&S.day!==d?`<button data-manana="${d}">📅 Armarla para mañana</button> `:''}${resto.length?`<button id="verHoy">${S.verHoy?'Ver menos':'Ver los otros '+resto.length+' descuentos de '+(noche?'mañana':'hoy')}</button>`:''}</div>`;
+  $('hoy').innerHTML=`<div class="tit">🎁 ${tit}<small>${/^sin tope/i.test(p.capTxt)?'Sin tope':'Tope '+esc(p.capTxt)}${p.min?' · compra mínima '+ars.format(p.min):''}${S.pay.length?'':' · En el paso 2 marcás tus tarjetas y te avisamos cuáles te sirven.'}</small><small class="fuente">✔️ Revisado${p.verif?' el '+p.verif.split('-').reverse().slice(0,2).join('/'):''} en la página oficial${p.fuente?` · <a href="${esc(p.fuente)}" target="_blank" rel="noopener">Ver fuente</a>`:''}. Confirmá en caja antes de pagar: el banco puede cambiar la promo.</small>${S.verHoy?resto.map(x=>`<small>• ${esc(STORES.find(s=>s.id===x.s).name)}: ${x.pct}% con ${esc(pName(x))}${x.w&&has(x)?' ✓ la tenés':''}</small>`).join(''):''}${noche&&S.day!==d?`<button data-manana="${d}">📅 Armarla para mañana</button> `:''}${resto.length?`<button id="verHoy">${S.verHoy?'Ver menos':'Ver los otros '+resto.length+' descuentos de '+(noche?'mañana':'hoy')}</button>`:''}</div>`;
 }
-const promoDe=w=>{const l=PROMOS.filter(p=>p.w===w&&p.hasta>=iso());if(!l.length)return'';const b=l.reduce((a,p)=>p.pct>a.pct?p:a);return`🎁 ${b.pct}% en ${STORES.find(s=>s.id===b.s).name} ${diasTxt(b.days)}`};
+const promoDe=w=>{const l=PROMOS.filter(p=>p.w===w&&vig(p));if(!l.length)return'';const b=l.reduce((a,p)=>p.pct>a.pct?p:a);return`🎁 ${b.pct}% en ${STORES.find(s=>s.id===b.s).name} ${diasTxt(b.days)}`};
 
 // ---------- ESTADO ----------
 const KEY='mi-changuito-v4';
@@ -296,6 +279,8 @@ const ars=new Intl.NumberFormat('es-AR',{style:'currency',currency:'ARS',maximum
 const $$=v=>'<span class="money">'+ars.format(Math.round(v))+'</span>';
 const today=()=>new Date().getDay();
 const day=()=>S.day==null?today():S.day;
+const isoO=o=>{const d=new Date(Date.now()+o*864e5);return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const vig=(p,o=0)=>{const t=isoO(o);return p.desde<=t&&p.hasta>=t};
 const iso=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
 const ent=id=>ENT.find(e=>e[0]===id);
 const hasEnt=id=>S.pay.some(m=>m.split('-')[0]===id);
@@ -325,7 +310,7 @@ const base=r=>r.p??r.l;
 const cost=(r,q)=>{const b=base(r);if(r.m&&q>=r.m.n){const g=Math.floor(q/r.m.n);return g*r.m.n*r.m.u+(q-g*r.m.n)*b}return q*b};
 const from=r=>r.m?Math.min(base(r),r.m.u):base(r);
 const offTxt=r=>r.t||r.m?.t||'';
-const live=p=>p.hasta>=iso()&&p.days.includes(day())&&(!p.jub||S.jub);
+const live=p=>vig(p)&&p.days.includes(day())&&(!p.jub||S.jub);
 const promosHoy=sid=>PROMOS.filter(p=>p.s===sid&&live(p)&&has(p));
 const disc=(p,sub)=>Math.min(sub*p.pct/100,p.cap??Infinity);
 const bestPromo=(sid,sub)=>{let b=null,d=0;for(const p of promosHoy(sid)){if(p.min&&sub<p.min)continue;const x=disc(p,sub);if(x>d){d=x;b=p}}return{p:b,d}};
