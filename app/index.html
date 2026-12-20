@@ -25,6 +25,7 @@ button,select{font:inherit;color:inherit;cursor:pointer}
 </style>
 </head>
 <body>
+<div id="sumate"></div>
 
 <style>
 header{background:#101418;color:#fff;border-bottom:5px solid var(--y)}
@@ -95,7 +96,6 @@ header h1{font-size:26px;font-weight:800}
 <section id="s-compra" class="scr">
   <button class="big2 y" id="instalar" hidden>📲 Instalar Mi Changuito en el celular (gratis)</button>
   <div id="hoy"></div>
-  <div id="sumate"></div>
   <h2 class="q">¿Qué necesitás comprar?</h2>
   <div class="srch xl"><span aria-hidden="true">🔍</span><input id="q" type="search" placeholder="Escribí o tocá el 🎤" autocomplete="off" aria-label="Buscar producto"><button class="mic" id="mic" hidden aria-label="Buscar hablando">🎤</button></div>
   <div id="fav"></div>
@@ -264,8 +264,8 @@ function cargarPromos(d){
 const SB='https://xfmvyqvlqbsnwjikjodi.supabase.co',SBK='sb_publishable_MHx6-1Hvi6HRAUBuE-vZeA_opLuGEpr';
 function renderSumate(){const el=$('sumate');if(!el||el.dataset.r)return;el.dataset.r=1;
   if(S.user){el.innerHTML='';return}
-  if(S.sumNo&&Date.now()-S.sumNo<30*864e5){el.innerHTML='';return}
-  el.innerHTML=`<div class="near"><b>👋 ¿Te sumás a Mi Changuito?</b><small class="small">Elegí un nombre de usuario. Así sabemos en qué ciudades se usa la app y sumamos los súper de tu zona. Es gratis y no hace falta mail ni teléfono.</small><input id="sumNom" maxlength="20" placeholder="Ej: Marta62" autocomplete="off" style="width:100%;font-size:20px;padding:12px;border-radius:12px;border:2px solid #ccc;margin:8px 0;box-sizing:border-box"><button class="big2" id="sumOk">Sumarme</button> <button class="mini" id="sumNo">Ahora no</button><small class="small" id="sumMsg">Guardamos solo tu nombre de usuario y tu ciudad (zona aproximada, nunca tu dirección). Te vamos a pedir permiso para ver la ubicación; si no querés, podés escribir tu ciudad. <a href="privacidad.html">Privacidad</a></small></div>`}
+  document.body.style.overflow='hidden';
+  el.innerHTML=`<div style="position:fixed;inset:0;z-index:999;background:var(--bg,#fff);overflow:auto;padding:24px 16px"><div style="max-width:520px;margin:6vh auto 0"><h1 style="font-size:30px;margin:0 0 6px">🛒 Mi Changuito</h1><div class="near"><b>👋 ¡Bienvenido/a! Para entrar, elegí un nombre de usuario</b><small class="small">Es gratis y no hace falta mail ni teléfono. Usamos tu ciudad para sumar los súper de tu zona y comparar mejor los precios.</small><input id="sumNom" maxlength="20" placeholder="Ej: Marta62" autocomplete="off" style="width:100%;font-size:20px;padding:12px;border-radius:12px;border:2px solid #ccc;margin:8px 0;box-sizing:border-box"><button class="big2" id="sumOk">Entrar</button><small class="small" id="sumMsg">Guardamos solo tu nombre de usuario y tu ciudad (zona aproximada, nunca tu dirección). Te vamos a pedir permiso para ver la ubicación; si no querés, podés escribir tu ciudad. <a href="privacidad.html">Privacidad</a></small></div></div></div>`}
 async function sumarme(){const n=($('sumNom').value||'').trim(),m=$('sumMsg');
   if(!/^[A-Za-z0-9_.ÁÉÍÓÚÑáéíóúñ]{3,20}$/.test(n)){m.textContent='Usá de 3 a 20 letras o números, sin espacios.';return}
   $('sumOk').disabled=true;m.textContent='Un momento…';
@@ -278,13 +278,13 @@ async function sumarme(){const n=($('sumNom').value||'').trim(),m=$('sumMsg');
   }catch(e){}
   if(!ciudad){const c=$('sumCiu');
     if(!c){m.insertAdjacentHTML('beforebegin','<input id="sumCiu" maxlength="60" placeholder="Tu ciudad, ej: Río Tercero" style="width:100%;font-size:20px;padding:12px;border-radius:12px;border:2px solid #f0b400;margin:0 0 8px;box-sizing:border-box">');
-      m.textContent='No pudimos ver tu ubicación. Escribí tu ciudad y tocá "Sumarme" de nuevo.';$('sumOk').disabled=false;$('sumCiu').focus();return}
+      m.textContent='No pudimos ver tu ubicación. Escribí tu ciudad y tocá "Entrar" de nuevo.';$('sumOk').disabled=false;$('sumCiu').focus();return}
     const v=c.value.trim().replace(/\s+/g,' ');if(v.length<3){m.textContent='Escribí tu ciudad para poder sumarte.';$('sumOk').disabled=false;return}
     ciudad=v.slice(0,60)}
   try{const r=await fetch(SB+'/rest/v1/usuarios',{method:'POST',headers:{apikey:SBK,Authorization:'Bearer '+SBK,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({usuario:n,ciudad,provincia:prov,lat,lon})});
     if(r.status===409){m.textContent='Ese nombre ya lo eligió otra persona. Probá con otro.';$('sumOk').disabled=false;return}
     if(!r.ok)throw 0;
-    S.user=n;save();$('sumate').innerHTML=`<div class="near"><b>🎉 ¡Listo, ${esc(n)}! Ya sos parte de Mi Changuito.</b>${ciudad?`<small class="small">Te anotamos en ${esc(ciudad)}.</small>`:''}</div>`;
+    S.user=n;S.ciudad=ciudad;save();document.body.style.overflow='';$('sumate').innerHTML=`<div class="near"><b>🎉 ¡Hola, ${esc(n)}! Ya estás adentro.</b>${ciudad?`<small class="small">Te anotamos en ${esc(ciudad)}.</small>`:''}</div>`;setTimeout(()=>{const e=$('sumate');if(e)e.innerHTML=''},6000);
   }catch(e){m.textContent='No se pudo guardar ahora. Probá de nuevo en un rato.';$('sumOk').disabled=false}}
 function renderHoy(){
   const noche=new Date().getHours()>=18,d=noche?(today()+1)%7:today(),l=PROMOS.filter(p=>vig(p,noche?1:0)&&p.days.includes(d)&&(!p.jub||S.jub)).sort((a,b)=>(has(b)&&b.w?1:0)-(has(a)&&a.w?1:0)||b.pct-a.pct);
@@ -568,7 +568,6 @@ function go(step){S.step=step;save();render();scrollTo(0,0)}
 // ---------- EVENTOS ----------
 document.addEventListener('click',e=>{
   if(e.target.closest('#sumOk')){sumarme();return}
-  if(e.target.closest('#sumNo')){S.sumNo=Date.now();save();$('sumate').innerHTML='';return}
   const q=e.target.closest('[data-q]');if(q){const id=q.dataset.q,n=(S.cart[id]||0)+ +q.dataset.d;if(n>0)S.cart[id]=n;else delete S.cart[id];save();render();return}
   const c=e.target.closest('[data-card]');if(c){const en=ent(c.dataset.card);S.pay=hasEnt(en[0])?S.pay.filter(m=>m.split('-')[0]!==en[0]):[...S.pay,...methodsOf(en).map(x=>x[0])];save();renderPago();return}
   const m=e.target.closest('[data-pay]');if(m){const k=m.dataset.pay;S.pay=S.pay.includes(k)?S.pay.filter(x=>x!==k):[...S.pay,k];save();renderPago();return}
@@ -609,6 +608,7 @@ if(SR)$('mic').hidden=false;
 function escuchar(){try{const r=new SR();r.lang='es-AR';r.interimResults=false;$('mic').textContent='👂';r.onresult=ev=>{$('q').value=ev.results[0][0].transcript;renderCompra()};r.onend=()=>{$('mic').textContent='🎤'};r.start()}catch(err){$('mic').textContent='🎤'}}
 document.addEventListener('change',e=>{if(e.target.id==='day'){const v=+e.target.value;S.day=v===today()?null:v;S.opt=null;save();renderRes()}});
 document.addEventListener('toggle',e=>{if(e.target.id==='det'){S.open=e.target.open;save()}},true);
+renderSumate();
 $('next').addEventListener('click',()=>{if(S.step==='compra')go(S.asked?'res':'pago');else if(S.step==='pago'){S.asked=true;S.opt=null;go('res')}else go('compra')});
 $('back').addEventListener('click',()=>go(S.step==='res'?(S.asked?'pago':'compra'):'compra'));
 
