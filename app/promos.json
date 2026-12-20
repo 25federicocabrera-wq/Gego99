@@ -15,12 +15,54 @@
    ],
    "tope": "Sin tope",
    "minimo": null,
-   "desde": "2026-12-01",
+   "desde": "2026-10-01",
    "hasta": "2026-12-31",
    "zona": null,
    "solo_para": null,
-   "condiciones": "Descuento en el acto. Acumulable con otras promos (en Carrefour Maxi no es acumulable). No incluye carnicería, fiambrería, huevos, frutas, verduras, electro, bazar, juguetería, librería ni textil.",
-   "fuente": "https://www.carrefour.com.ar/descuentos-bancarios",
+   "condiciones": "Descuento en el acto, sin tope. Vale en Hiper, Market, Express y Maxi. Acumulable con otras promos. No incluye carnicería, fiambrería, frutas, verduras, electro, bazar, ferretería, juguetería, librería, textil, Ofertón por bulto, Pack Familiar ni Precio Súper Bajo.",
+   "fuente": "https://carrefourbanco.com.ar/promociones-carrefour/",
+   "verificado": "2026-12-20"
+  },
+  {
+   "supers": [
+    "carrefour"
+   ],
+   "entidad": "Carrefour Banco",
+   "medio": "Cuenta Digital Carrefour",
+   "pct": 15,
+   "dias": [
+    "viernes"
+   ],
+   "tope": "Sin tope",
+   "minimo": null,
+   "desde": "2026-10-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "Vale en Hiper, Market, Express y online. No vale en Carrefour Maxi.",
+   "fuente": "https://carrefourbanco.com.ar/promociones-carrefour/",
+   "verificado": "2026-12-20"
+  },
+  {
+   "supers": [
+    "carrefour"
+   ],
+   "entidad": "Carrefour Banco",
+   "medio": "Tarjeta de Crédito Carrefour",
+   "pct": 10,
+   "dias": [
+    "lunes",
+    "martes",
+    "miércoles"
+   ],
+   "tope": "$20.000 por mes",
+   "minimo": null,
+   "desde": "2026-01-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": "clientes mayores de 60 años con Tarjeta de Crédito Carrefour",
+   "condiciones": "No incluye electro ni algunas marcas de vino.",
+   "fuente": "https://carrefourbanco.com.ar/promociones-carrefour/",
    "verificado": "2026-12-20"
   },
   {
@@ -177,7 +219,7 @@
    ],
    "tope": "$20.000 por mes",
    "minimo": "$35.000",
-   "desde": "2026-12-01",
+   "desde": "2026-09-04",
    "hasta": "2026-12-31",
    "zona": null,
    "solo_para": null,
@@ -268,6 +310,27 @@
   },
   {
    "supers": [
+    "dia"
+   ],
+   "entidad": "Supervielle",
+   "medio": "Crédito o débito Supervielle con MODO",
+   "pct": 20,
+   "dias": [
+    "viernes",
+    "sábado"
+   ],
+   "tope": "$20.000 por compra",
+   "minimo": null,
+   "desde": "2026-12-01",
+   "hasta": "2026-12-31",
+   "zona": null,
+   "solo_para": null,
+   "condiciones": "Pagando con MODO.",
+   "fuente": "https://www.supervielle.com.ar/personas/beneficios/descuentos",
+   "verificado": "2026-12-20"
+  },
+  {
+   "supers": [
     "changomas"
    ],
    "entidad": "Banco Nación",
@@ -298,7 +361,7 @@
    ],
    "tope": "$25.000 por mes",
    "minimo": "$100.000",
-   "desde": "2026-12-01",
+   "desde": "2026-11-01",
    "hasta": "2026-12-31",
    "zona": null,
    "solo_para": null,
@@ -316,14 +379,14 @@
    "dias": [
     "viernes"
    ],
-   "tope": "$25.000 por compra",
+   "tope": "$25.000",
    "minimo": null,
    "desde": "2026-12-01",
    "hasta": "2026-12-31",
    "zona": null,
    "solo_para": null,
    "condiciones": "",
-   "fuente": "https://www.supervielle.com.ar/personas/beneficios",
+   "fuente": "https://www.supervielle.com.ar/personas/beneficios/descuentos",
    "verificado": "2026-12-20"
   },
   {
@@ -336,14 +399,14 @@
    "dias": [
     "martes"
    ],
-   "tope": "$25.000 por compra",
+   "tope": "$25.000",
    "minimo": null,
    "desde": "2026-12-01",
    "hasta": "2026-12-31",
    "zona": null,
    "solo_para": "jubilados que cobran en Supervielle",
    "condiciones": "",
-   "fuente": "https://www.supervielle.com.ar/personas/beneficios",
+   "fuente": "https://www.supervielle.com.ar/personas/beneficios/descuentos",
    "verificado": "2026-12-20"
   },
   {
