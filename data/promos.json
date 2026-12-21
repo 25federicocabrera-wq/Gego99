@@ -67,27 +67,6 @@
   },
   {
    "supers": [
-    "carrefour"
-   ],
-   "entidad": "Carrefour Banco",
-   "medio": "Tarjeta de Crédito Carrefour",
-   "pct": 15,
-   "dias": [
-    "lunes",
-    "martes"
-   ],
-   "tope": "Sin tope",
-   "minimo": null,
-   "desde": "2026-10-01",
-   "hasta": "2026-12-31",
-   "zona": null,
-   "solo_para": null,
-   "condiciones": "Solo en Carrefour Maxi. En un pago. No vale pagando con billeteras virtuales ni se suma a otras promos. No incluye electro, telefonía, carnicería, huevos ni algunas marcas de vino.",
-   "fuente": "https://carrefourbanco.com.ar/promociones-carrefour/",
-   "verificado": "2026-12-21"
-  },
-  {
-   "supers": [
     "dia"
    ],
    "entidad": "Banco Nación",
