@@ -1,4 +1,22 @@
 {
- "provincias": [],
- "cadenas": []
+ "provincias": [
+  "cordoba"
+ ],
+ "cadenas": [
+  "anonima",
+  "atomo",
+  "caracol",
+  "carrefour",
+  "changomas",
+  "cordiez",
+  "dia",
+  "dino",
+  "disco",
+  "jumbo",
+  "lacoope",
+  "libertad",
+  "luconi",
+  "makro",
+  "vea"
+ ]
 }

@@ -1,5 +1,5 @@
 {
- "total": 2,
+ "total": 3,
  "zonas": [
   {
    "ciudad": null,
@@ -13,6 +13,13 @@
    "provincia": null,
    "lat": null,
    "lon": null,
+   "usuarios": 1
+  },
+  {
+   "ciudad": "Río Tercero",
+   "provincia": "Córdoba",
+   "lat": -32.2,
+   "lon": -64.1,
    "usuarios": 1
   }
  ]
