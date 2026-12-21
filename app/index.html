@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="manifest" href="manifest.json">
-<meta name="theme-color" content="#111111">
+<meta name="theme-color" content="#ffffff">
 <link rel="icon" href="icono-192.png">
 <link rel="apple-touch-icon" href="icono-192.png">
 <title>Mi Changuito</title>
 <meta name="claude:search" content="App fácil para comparar precios de supermercado, pensada también para personas mayores. En tres pasos con letras grandes se arma el changuito tocando fotos de productos, se eligen las tarjetas y billeteras que uno tiene, y la app responde en una frase a qué súper ir, con qué pagar, cuánto se gasta y cuánto se ahorra, con el detalle completo debajo.">
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#f1f3f5);--sl:light-dark(#4a5361,#aeb6c2);--ln:light-dark(#dfe3e8,#2a3139);--pn:light-dark(#f3f4f6,#1a2027);--y:#ffd84a;--yi:#101418;--ok:light-dark(#0b7a3b,#5fd894);--okbg:light-dark(#e2f5e9,#12301f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.45 Manrope,system-ui,sans-serif;overflow-x:clip;padding-bottom:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.45 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:120px}
 h1,h2,h3,p{margin:0}
 button,select{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:4px solid var(--y);outline-offset:3px}
@@ -36,7 +36,8 @@ header h1{font-size:26px;font-weight:800}
 .steps span.on{background:var(--y);color:#101418}
 .steps span.done{background:#3a4450;color:#fff}
 </style>
-<header><div class="wrap"><h1>Mi Changuito</h1><div class="steps" id="steps" aria-label="Pasos"></div></div></header>
+<header><div class="wrap"><h1><img src="icono-192.png" alt="" width="34" height="34">Mi Changuito</h1><div class="steps" id="steps" aria-label="Pasos"></div></div></header>
+<div id="paso"></div>
 
 <style>
 .scr{display:none;padding-top:18px}.scr.on{display:block}
@@ -94,10 +95,10 @@ header h1{font-size:26px;font-weight:800}
 <main class="wrap">
 
 <section id="s-compra" class="scr">
-  <button class="big2 y" id="instalar" hidden>📲 Instalar Mi Changuito en el celular (gratis)</button>
+  <button class="big2 y" id="instalar" hidden>Instalar Mi Changuito en el celular (gratis)</button>
   <div id="hoy"></div>
   <h2 class="q">¿Qué necesitás comprar?</h2>
-  <div class="srch xl"><span aria-hidden="true">🔍</span><input id="q" type="search" placeholder="Escribí o tocá el 🎤" autocomplete="off" aria-label="Buscar producto"><button class="mic" id="mic" hidden aria-label="Buscar hablando">🎤</button></div>
+  <div class="srch xl"><span aria-hidden="true" class="si"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><input id="q" type="search" placeholder="Buscá un producto" autocomplete="off" aria-label="Buscar producto"><button class="mic" id="mic" hidden aria-label="Buscar hablando"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg></button></div>
   <div id="fav"></div>
   <div id="mine"></div>
   <div id="rubros"></div>
@@ -133,10 +134,10 @@ header h1{font-size:26px;font-weight:800}
 </style>
 <section id="s-pago" class="scr">
   <h2 class="q">¿Con qué pagás?</h2>
-  <div class="why"><b>¿Para qué te lo preguntamos?</b>Para buscarte los descuentos de cada súper con tus tarjetas. 🔒 No te vamos a pedir números, códigos ni contraseñas: solo tocás cuáles tenés.</div>
+  <div class="why"><b>¿Para qué te lo preguntamos?</b>Para buscarte los descuentos de cada súper con tus tarjetas. No te vamos a pedir números, códigos ni contraseñas: solo tocás cuáles tenés.</div>
   <h3 class="grp">¿Sos jubilado o jubilada?</h3>
   <button class="jub" id="jub"></button>
-  <div class="srch" style="margin-top:18px"><span aria-hidden="true">🔍</span><input id="qb" type="search" placeholder="Buscar tu banco o billetera" autocomplete="off" aria-label="Buscar banco o billetera"></div>
+  <div class="srch" style="margin-top:18px"><span aria-hidden="true" class="si"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span><input id="qb" type="search" placeholder="Buscar tu banco o billetera" autocomplete="off" aria-label="Buscar banco o billetera"></div>
   <div id="wallets"></div>
 </section>
 
@@ -211,6 +212,96 @@ details[open] summary::after{content:"－"}
 .bar .back{flex:0 0 auto;padding:0 18px}
 .bar .btn[disabled]{opacity:.4}
 </style>
+<style>
+/* ---------- Estilo claro y fácil de ver (dic 2026) ---------- */
+:root{--bg:light-dark(#ffffff,#0f1115);--ink:light-dark(#0b0f17,#f5f6f8);--sl:light-dark(#374151,#c2c8d0);--ln:light-dark(#c9ced6,#3a414c);--pn:light-dark(#f2f3f5,#171a20);--y:#ffd200;--yi:#0b0f17;--ok:light-dark(#03703f,#4ade80);--okbg:light-dark(#e6f6ed,#11261b);--card:light-dark(#ffffff,#1a1e26);--soft:light-dark(#fff6cc,#2a2410);--softln:light-dark(#ffd200,#8a7310);--sh:0 1px 3px rgba(16,24,40,.12)}
+body{background:var(--pn);-webkit-font-smoothing:antialiased}
+:focus-visible{outline:3px solid #2563eb;outline-offset:2px}
+header{background:var(--y);color:#0b0f17;border-bottom:0;position:sticky;top:0;z-index:50}
+header .wrap{padding-top:10px;padding-bottom:10px}
+header h1{display:flex;align-items:center;gap:10px;font-size:24px;font-weight:800;letter-spacing:-0.02em}
+header h1 img{border-radius:9px;box-shadow:0 0 0 2px #0b0f17}
+.steps{gap:5px}
+.steps span{width:32px;height:32px;font-size:16px;font-weight:800;background:#ffffff99;color:#0b0f17;border:0}
+.steps span.on{background:#0b0f17;color:#ffd200}
+.steps span.done{background:#0b0f17;color:#fff;opacity:.55}
+#paso{background:var(--card);border-bottom:1px solid var(--ln);font-size:17px;color:var(--ink)}
+#paso .wrap{position:relative;padding-top:10px;padding-bottom:14px}
+#paso b{font-weight:800}
+#paso i{position:absolute;left:18px;right:18px;bottom:6px;height:5px;border-radius:9px;background:var(--pn);overflow:hidden}
+#paso i::after{content:"";position:absolute;inset:0 auto 0 0;width:var(--p);background:#0b0f17;border-radius:9px}
+.q{font-size:30px;font-weight:800;letter-spacing:-0.025em}
+.grp{font-size:21px;font-weight:800}
+.help,.small,.note{color:var(--sl)}
+.srch{border:2px solid var(--ink);background:var(--card);border-radius:14px;color:var(--ink)}
+.srch input{color:var(--ink)}
+.srch input::placeholder{color:#6b7280}
+.si{display:grid;place-items:center}
+.mic{display:grid;place-items:center;color:var(--ink);border-radius:10px;background:var(--pn)}
+.mic.on{background:#fee4e2;color:#b42318}
+.big2{border:2px solid var(--ink);background:var(--card);border-radius:14px;font-weight:700}
+.big2.y{background:var(--y);border-color:var(--y);color:#0b0f17}
+#instalar{background:var(--card);color:var(--ink);border-color:var(--ln)}
+#sumOk{background:#0b0f17;color:#fff;border-color:#0b0f17}
+.prod{border:2px solid var(--ln);border-radius:16px;background:var(--card)}
+.prod.on{border:3px solid var(--ok);background:var(--card)}
+.prod b{font-weight:700}
+.prod .from{color:var(--sl)}
+.heart{display:grid;place-items:center;width:44px;height:44px;background:#fff;color:#374151;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.addb{border-radius:12px;font-weight:800;background:#0b0f17;color:#fff}
+.qty button{border:2px solid var(--ink);background:var(--card);border-radius:12px;font-weight:700;color:var(--ink)}
+.qty span{font-weight:800}
+.alt2 button{border:2px solid var(--ok);font-weight:700}
+.chip{border:2px solid var(--ln);background:var(--card);font-weight:700}
+.chip.on{background:#0b0f17;color:#fff;border-color:#0b0f17}
+.near,.why,.aviso{background:var(--card);border:2px solid var(--ln);border-radius:14px}
+.sec{background:var(--card);border:2px solid var(--ln);border-radius:14px;margin-bottom:8px;padding:12px!important;font-weight:700;font-size:19px!important;min-height:64px!important}
+.sec span:first-child{display:grid;place-items:center;width:48px!important;height:48px;border-radius:12px;background:var(--soft);font-size:26px!important}
+.sec .arr{color:var(--ink)}
+.secb{font-weight:700}
+.ofav{background:var(--soft);border:2px solid var(--softln);border-radius:14px}
+.ofav .r button{border:2px solid var(--ink);border-radius:10px;font-weight:700;background:var(--card);color:var(--ink)}
+.hoy,.tit{background:var(--soft);color:var(--ink);border:2px solid var(--softln);border-radius:16px}
+.tit::before{content:"Promo de hoy";display:block;width:max-content;background:#0b0f17;color:#ffd200;font-size:14px;font-weight:800;border-radius:6px;padding:3px 9px;margin-bottom:8px}
+.tit small{font-weight:600;color:var(--sl)}
+.tit .fuente{color:var(--sl);opacity:1}
+.tit button,.hoy button{border:2px solid currentColor;border-radius:10px;font-weight:700}
+.cc{border-radius:12px}
+.cc.on{outline:4px solid var(--ink);outline-offset:2px}
+.mini{border:2px solid var(--ln);background:var(--card);border-radius:12px;font-weight:700}
+.mini.on{background:#0b0f17;color:#fff;border-color:#0b0f17}
+.jub{border:2px solid var(--ln);background:var(--card);border-radius:14px;font-weight:700}
+.jub .box{border:3px solid var(--ink);border-radius:8px}
+.jub.on{border:3px solid var(--ok);background:var(--okbg)}
+.ans{background:var(--card);color:var(--ink);border:2px solid var(--ln);border-radius:18px}
+.ans .k{font-weight:700;color:var(--sl)}
+.wow{font-size:44px;font-weight:800;letter-spacing:-0.03em;color:var(--ok);margin-bottom:6px}
+.eq{font-weight:600;color:var(--sl)}
+.ans .big{font-weight:800;letter-spacing:-0.025em}
+.ans .pay{background:var(--pn);border:2px solid var(--ln)}
+.nums div{background:var(--pn);border:0}
+.nums .sv{background:var(--okbg)!important}
+.nums small{font-weight:700;color:var(--sl)}
+.nums strong{font-weight:800}
+.nums .sv strong{color:var(--ok)}
+.wa{border-radius:14px;font-weight:800;background:#1f9d55}
+.btn{border-radius:14px;font-weight:800}
+.ans .btn{background:#0b0f17;color:#fff}
+.btn.alt,.ans .btn.alt{background:var(--card);color:var(--ink);border:2px solid var(--ink)}
+.tip{background:var(--okbg);border:0;border-radius:14px;color:var(--ink)}
+.day select{border:2px solid var(--ln);border-radius:12px;font-weight:700;background:var(--card)}
+details{border:2px solid var(--ln);border-radius:16px;background:var(--card)}
+summary{font-weight:800}
+.badge{background:var(--y);color:#0b0f17;font-weight:800}
+.opt{border:2px solid var(--ln);border-radius:14px;background:var(--card)}
+.opt.on{border:3px solid var(--ink)}
+.bar{border-top:2px solid var(--ln)}
+.bar .btn{font-size:20px;min-height:64px}
+.bar .btn:not(.alt){background:#0b0f17;color:#fff}
+.bar .btn[disabled]{opacity:1;background:#d1d5db;color:#4b5563}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .bar .btn:not(.alt){background:#ffd200;color:#0b0f17}:root:not([data-theme=light]) #paso i::after{background:#ffd200}}
+:root[data-theme=dark] .bar .btn:not(.alt){background:#ffd200;color:#0b0f17}
+</style>
 <div class="bar"><div class="wrap"><button class="btn alt back" id="back">← Volver</button><button class="btn" id="next"></button></div></div>
 
 <script>
@@ -255,7 +346,7 @@ function cargarPromos(d){
     const days=(p.dias||[]).map(x=>DN[x.toLowerCase()]).filter(x=>x!=null);
     const cap=/sin tope/i.test(p.tope||'')?undefined:num(p.tope);
     const note=[p.medio&&p.medio!==p.entidad?'Con '+p.medio:'',p.solo_para?'Solo '+p.solo_para:'',p.condiciones||''].filter(Boolean).join('. ');
-    for(const s of p.supers||[])if(STORES.some(x=>x.id===s))out.push({s,w,only,pct:p.pct,days:days.length?days:[0,1,2,3,4,5,6],cap,capTxt:p.tope||'sin tope',min:num(p.minimo),jub:/jubilad/i.test(p.solo_para||''),hasta:p.hasta||'2099-12-31',desde:p.desde||'2000-01-01',fuente:/^https:\/\//.test(p.fuente||'')?p.fuente:'',verif:p.verificado||'',note});
+    for(const s of p.supers||[])if(STORES.some(x=>x.id===s))out.push({s,w,only,pct:p.pct,days:days.length?days:[0,1,2,3,4,5,6],cap,capTxt:p.tope||'sin tope',min:num(p.minimo),jub:/jubilad/i.test(p.solo_para||''),sp:/jubilad/i.test(p.solo_para||'')?'':(p.solo_para||''),hasta:p.hasta||'2099-12-31',desde:p.desde||'2000-01-01',fuente:/^https:\/\//.test(p.fuente||'')?p.fuente:'',verif:p.verificado||'',note});
   }
   if(out.length)PROMOS=out;
 }
@@ -265,7 +356,7 @@ const SB='https://xfmvyqvlqbsnwjikjodi.supabase.co',SBK='sb_publishable_MHx6-1Hv
 function renderSumate(){const el=$('sumate');if(!el||el.dataset.r)return;el.dataset.r=1;
   if(S.user){el.innerHTML='';return}
   document.body.style.overflow='hidden';
-  el.innerHTML=`<div style="position:fixed;inset:0;z-index:999;background:var(--bg,#fff);overflow:auto;padding:24px 16px"><div style="max-width:520px;margin:6vh auto 0"><h1 style="font-size:30px;margin:0 0 6px">🛒 Mi Changuito</h1><div class="near"><b>👋 ¡Bienvenido/a! Para entrar, elegí un nombre de usuario</b><small class="small">Es gratis y no hace falta mail ni teléfono. Usamos tu ciudad para sumar los súper de tu zona y comparar mejor los precios.</small><input id="sumNom" maxlength="20" placeholder="Ej: Marta62" autocomplete="off" style="width:100%;font-size:20px;padding:12px;border-radius:12px;border:2px solid #ccc;margin:8px 0;box-sizing:border-box"><button class="big2" id="sumOk">Entrar</button><small class="small" id="sumMsg">Guardamos solo tu nombre de usuario y tu ciudad (zona aproximada, nunca tu dirección). Te vamos a pedir permiso para ver la ubicación; si no querés, podés escribir tu ciudad. <a href="privacidad.html">Privacidad</a></small></div></div></div>`}
+  el.innerHTML=`<div style="position:fixed;inset:0;z-index:999;background:var(--bg,#fff);overflow:auto;padding:24px 16px"><div style="max-width:520px;margin:6vh auto 0"><h1 style="font-size:30px;margin:0 0 6px;display:flex;align-items:center;gap:12px"><img src="icono-192.png" alt="" width="44" height="44" style="border-radius:10px">Mi Changuito</h1><div class="near"><b>¡Bienvenido/a! Para entrar, elegí un nombre de usuario</b><small class="small">Es gratis y no hace falta mail ni teléfono. Usamos tu ciudad para sumar los súper de tu zona y comparar mejor los precios.</small><input id="sumNom" maxlength="20" placeholder="Ej: Marta62" autocomplete="off" style="width:100%;font-size:20px;padding:12px;border-radius:12px;border:2px solid #ccc;margin:8px 0;box-sizing:border-box"><button class="big2" id="sumOk">Entrar</button><small class="small" id="sumMsg">Guardamos solo tu nombre de usuario y tu ciudad (zona aproximada, nunca tu dirección). Te vamos a pedir permiso para ver la ubicación; si no querés, podés escribir tu ciudad. <a href="privacidad.html">Privacidad</a></small></div></div></div>`}
 async function sumarme(){const n=($('sumNom').value||'').trim(),m=$('sumMsg');
   if(!/^[A-Za-z0-9_.ÁÉÍÓÚÑáéíóúñ]{3,20}$/.test(n)){m.textContent='Usá de 3 a 20 letras o números, sin espacios.';return}
   $('sumOk').disabled=true;m.textContent='Un momento…';
@@ -284,7 +375,7 @@ async function sumarme(){const n=($('sumNom').value||'').trim(),m=$('sumMsg');
   try{const r=await fetch(SB+'/rest/v1/usuarios',{method:'POST',headers:{apikey:SBK,Authorization:'Bearer '+SBK,'Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({usuario:n,ciudad,provincia:prov,lat,lon})});
     if(r.status===409){m.textContent='Ese nombre ya lo eligió otra persona. Probá con otro.';$('sumOk').disabled=false;return}
     if(!r.ok)throw 0;
-    S.user=n;S.ciudad=ciudad;save();document.body.style.overflow='';$('sumate').innerHTML=`<div class="near"><b>🎉 ¡Hola, ${esc(n)}! Ya estás adentro.</b>${ciudad?`<small class="small">Te anotamos en ${esc(ciudad)}.</small>`:''}</div>`;setTimeout(()=>{const e=$('sumate');if(e)e.innerHTML=''},6000);
+    S.user=n;S.ciudad=ciudad;save();document.body.style.overflow='';$('sumate').innerHTML=`<div class="near"><b>¡Hola, ${esc(n)}! Ya estás adentro.</b>${ciudad?`<small class="small">Te anotamos en ${esc(ciudad)}.</small>`:''}</div>`;setTimeout(()=>{const e=$('sumate');if(e)e.innerHTML=''},6000);
   }catch(e){m.textContent='No se pudo guardar ahora. Probá de nuevo en un rato.';$('sumOk').disabled=false}}
 function renderHoy(){
   const noche=new Date().getHours()>=18,d=noche?(today()+1)%7:today(),l=PROMOS.filter(p=>vig(p,noche?1:0)&&p.days.includes(d)&&(!p.jub||S.jub)).sort((a,b)=>(has(b)&&b.w?1:0)-(has(a)&&a.w?1:0)||b.pct-a.pct);
@@ -292,10 +383,11 @@ function renderHoy(){
   const p=l[0],mia=p.w&&has(p)&&S.pay.length,st=STORES.find(s=>s.id===p.s).name;
   const cuando=noche?'MAÑANA '+DAYS[d]:'HOY '+DAYS[d];
   const tit=mia?`${cuando}, con tu ${esc(pName(p))} tenés ${p.pct}% en ${esc(st)}. ¿${noche?'La armamos para mañana':'Armamos la lista para hoy'}?`:`${cuando}: ${p.pct}% en ${esc(st)} con ${esc(pName(p))}.`;
+  const tit2=p.sp?tit+` <span style="display:block;margin-top:4px">Solo para ${esc(p.sp)}.</span>`:tit;
   const resto=l.slice(1);
-  $('hoy').innerHTML=`<div class="tit">🎁 ${tit}<small>${/^sin tope/i.test(p.capTxt)?'Sin tope':'Tope '+esc(p.capTxt)}${p.min?' · compra mínima '+ars.format(p.min):''}${S.pay.length?'':' · En el paso 2 marcás tus tarjetas y te avisamos cuáles te sirven.'}</small><small class="fuente">✔️ Revisado${p.verif?' el '+p.verif.split('-').reverse().slice(0,2).join('/'):''} en la página oficial${p.fuente?` · <a href="${esc(p.fuente)}" target="_blank" rel="noopener">Ver fuente</a>`:''}. Confirmá en caja antes de pagar: el banco puede cambiar la promo.</small>${S.verHoy?resto.map(x=>`<small>• ${esc(STORES.find(s=>s.id===x.s).name)}: ${x.pct}% con ${esc(pName(x))}${x.w&&has(x)?' ✓ la tenés':''}</small>`).join(''):''}${noche&&S.day!==d?`<button data-manana="${d}">📅 Armarla para mañana</button> `:''}${resto.length?`<button id="verHoy">${S.verHoy?'Ver menos':'Ver los otros '+resto.length+' descuentos de '+(noche?'mañana':'hoy')}</button>`:''}</div>`;
+  $('hoy').innerHTML=`<div class="tit">${tit2}<small>${/^sin tope/i.test(p.capTxt)?'Sin tope':'Tope '+esc(p.capTxt)}${p.min?' · compra mínima '+ars.format(p.min):''}${S.pay.length?'':' · En el paso 2 marcás tus tarjetas y te avisamos cuáles te sirven.'}</small><small class="fuente">Revisado${p.verif?' el '+p.verif.split('-').reverse().slice(0,2).join('/'):''} en la página oficial${p.fuente?` · <a href="${esc(p.fuente)}" target="_blank" rel="noopener">Ver fuente</a>`:''}. Confirmá en caja antes de pagar: el banco puede cambiar la promo.</small>${S.verHoy?resto.map(x=>`<small>• ${esc(STORES.find(s=>s.id===x.s).name)}: ${x.pct}% con ${esc(pName(x))}${x.w&&has(x)?' ✓ la tenés':''}</small>`).join(''):''}${noche&&S.day!==d?`<button data-manana="${d}">Armarla para mañana</button> `:''}${resto.length?`<button id="verHoy">${S.verHoy?'Ver menos':'Ver los otros '+resto.length+' descuentos de '+(noche?'mañana':'hoy')}</button>`:''}</div>`;
 }
-const promoDe=w=>{const l=PROMOS.filter(p=>p.w===w&&vig(p));if(!l.length)return'';const b=l.reduce((a,p)=>p.pct>a.pct?p:a);return`🎁 ${b.pct}% en ${STORES.find(s=>s.id===b.s).name} ${diasTxt(b.days)}`};
+const promoDe=w=>{const l=PROMOS.filter(p=>p.w===w&&vig(p));if(!l.length)return'';const b=l.reduce((a,p)=>p.pct>a.pct?p:a);return`${b.pct}% en ${STORES.find(s=>s.id===b.s).name} ${diasTxt(b.days)}`};
 
 // ---------- ESTADO ----------
 const KEY='mi-changuito-v4';
@@ -324,11 +416,11 @@ function ofertasFav(){const um=S.umbral||10,A=activos().l,out=[];
     if(best)out.push(best)}
   return out.sort((a,b)=>b.pct-a.pct)}
 function favHtml(){const n=(S.favs||[]).filter(e=>CAT.has(e)).length;if(!n)return'';const o=ofertasFav();
-  if(!o.length)return`<p class="small" style="margin:0 0 10px">❤️ Seguimos tus ${n} favoritos: cuando alguno tenga ${S.umbral||10}% o más de descuento, te avisamos acá.</p>`;
+  if(!o.length)return`<p class="small" style="margin:0 0 10px">Seguimos tus ${n} favoritos: cuando alguno tenga ${S.umbral||10}% o más de descuento, te avisamos acá.</p>`;
   const ver=S.verOf?o:o.slice(0,3);
-  return`<div class="ofav"><b class="t">🔥 ${o.length===1?'Uno de tus favoritos está':o.length+' de tus favoritos están'} en oferta</b>${ver.map(x=>`<div class="r"><span><b>${esc(x.p.n)}</b><br>${x.pct?x.pct+'% menos':esc(x.txt)} en ${esc(x.s.name)} · ${$$(x.precio)}</span>${S.cart[x.p.e]?'✓':`<button data-q="${esc(x.p.e)}" data-d="1">Agregar</button>`}</div>`).join('')}${o.length>3?`<button class="mini" id="verOf" style="margin-top:6px">${S.verOf?'Ver menos':'Ver las '+o.length+' ofertas'}</button>`:''}</div>`}
+  return`<div class="ofav"><b class="t">${o.length===1?'Uno de tus favoritos está':o.length+' de tus favoritos están'} en oferta</b>${ver.map(x=>`<div class="r"><span><b>${esc(x.p.n)}</b><br>${x.pct?x.pct+'% menos':esc(x.txt)} en ${esc(x.s.name)} · ${$$(x.precio)}</span>${S.cart[x.p.e]?'✓':`<button data-q="${esc(x.p.e)}" data-d="1">Agregar</button>`}</div>`).join('')}${o.length>3?`<button class="mini" id="verOf" style="margin-top:6px">${S.verOf?'Ver menos':'Ver las '+o.length+' ofertas'}</button>`:''}</div>`}
 function totalFav(){let t=0;for(const [e,q] of Object.entries(S.fav||{})){const p=CAT.get(e);if(p)t+=minP(p)*q}return Math.round(t)}
-function avisoFav(){if(!S.fav||!S.favBase||!LIST.length)return'';const t=totalFav(),d=t-S.favBase.t;if(Math.abs(d)<Math.max(500,S.favBase.t*.03))return'';return`<div class="aviso">${d>0?'📈':'📉'} Tu compra de siempre ${d>0?'subió':'bajó'} <b>${$$(Math.abs(d))}</b> desde el ${esc(S.favBase.f)}. Tocá "Mi compra de siempre" y te decimos dónde conviene hoy.</div>`}
+function avisoFav(){if(!S.fav||!S.favBase||!LIST.length)return'';const t=totalFav(),d=t-S.favBase.t;if(Math.abs(d)<Math.max(500,S.favBase.t*.03))return'';return`<div class="aviso">Tu compra de siempre ${d>0?'subió':'bajó'} <b>${$$(Math.abs(d))}</b> desde el ${esc(S.favBase.f)}. Tocá "Mi compra de siempre" y te decimos dónde conviene hoy.</div>`}
 const hoyTxt=()=>{const d=new Date();return d.getDate()+'/'+(d.getMonth()+1)};
 const sameFav=()=>S.fav&&JSON.stringify(S.fav)===JSON.stringify(S.cart);
 
@@ -373,9 +465,10 @@ const unit=p=>p.u==='kg'?'kg':'';
 function renderSteps(){
   const order=['compra','pago','res'],k=order.indexOf(S.step);
   $('steps').innerHTML=order.map((x,i)=>`<span class="${i===k?'on':i<k?'done':''}">${i+1}</span>`).join('');
+  const PN=['Elegí tus productos','Marcá cómo pagás','Dónde te conviene'];if($('paso'))$('paso').innerHTML=k<0?'':`<div class="wrap"><b>Paso ${k+1} de 3</b> · ${PN[k]}<i style="--p:${(k+1)/3*100}%"></i></div>`;
 }
 function card(p){const q=S.cart[p.e]||0,ps=STORES.filter(s=>p.p[s.id]),min=Math.min(...ps.map(s=>p.p[s.id][0])),fv=esFav(p);
-  return`<div class="prod${q?' on':''}"><button class="heart" data-heart="${esc(p.e)}" aria-label="${fv?'Quitar de favoritos':'Agregar a favoritos'}" aria-pressed="${fv}">${fv?'❤️':'🤍'}</button>${img(p)}<b>${esc(p.n)}</b><span class="from">${p.u==='kg'?'por kilo · ':''}desde ${$$(min)}${ps.length===1?' · solo en '+esc(ps[0].name):''}</span>${esPack(p)&&packN(p)?`<span class="trend dn">📦 Pack de ${packN(p)}: ${$$(min/packN(p))} cada uno</span>`:''}${p.h?`<span class="trend ${p.h>0?'up':'dn'}">${p.h>0?'↑ subió':'↓ bajó'} ${Math.abs(p.h)}% en el último mes</span>`:''}${q&&altDe(p)?`<span class="alt2">💡 <b>${esc(marca(altDe(p).p.b))}</b> del mismo tamaño sale ${$$(altDe(p).ahorro)} menos<button data-swap="${esc(p.e)}" data-to="${esc(altDe(p).p.e)}">Cambiar por esa</button></span>`:''}${q?`<div class="qty"><button data-q="${esc(p.e)}" data-d="-1" aria-label="Uno menos">−</button><span>${q}${unit(p)?' kg':''}</span><button data-q="${esc(p.e)}" data-d="1" aria-label="Uno más">+</button></div>`:`<button class="addb" data-q="${esc(p.e)}" data-d="1">Agregar</button>`}</div>`}
+  return`<div class="prod${q?' on':''}"><button class="heart" data-heart="${esc(p.e)}" aria-label="${fv?'Quitar de favoritos':'Agregar a favoritos'}" aria-pressed="${fv}">${fv?'<svg width="22" height="22" viewBox="0 0 24 24" fill="#d92d20" stroke="#d92d20" stroke-width="2"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>':'<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg>'}</button>${img(p)}<b>${esc(p.n)}</b><span class="from">${p.u==='kg'?'por kilo · ':''}desde ${$$(min)}${ps.length===1?' · solo en '+esc(ps[0].name):''}</span>${esPack(p)&&packN(p)?`<span class="trend dn">Pack de ${packN(p)}: ${$$(min/packN(p))} cada uno</span>`:''}${p.h?`<span class="trend ${p.h>0?'up':'dn'}">${p.h>0?'↑ subió':'↓ bajó'} ${Math.abs(p.h)}% en el último mes</span>`:''}${q&&altDe(p)?`<span class="alt2"><b>${esc(marca(altDe(p).p.b))}</b> del mismo tamaño sale ${$$(altDe(p).ahorro)} menos<button data-swap="${esc(p.e)}" data-to="${esc(altDe(p).p.e)}">Cambiar por esa</button></span>`:''}${q?`<div class="qty"><button data-q="${esc(p.e)}" data-d="-1" aria-label="Uno menos">−</button><span>${q}${unit(p)?' kg':''}</span><button data-q="${esc(p.e)}" data-d="1" aria-label="Uno más">+</button></div>`:`<button class="addb" data-q="${esc(p.e)}" data-d="1">Agregar</button>`}</div>`}
 const norm=t=>t.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 // tamaño del envase en gramos o mililitros, leído del nombre
 const sizeOf=n=>{const m=norm(n).replace(/(\d),(\d)/g,'$1.$2').match(/(\d+(?:\.\d+)?)\s*(kgs?|kilos?|grs?|gramos|g|ml|cc|lts?|litros?|l)\b/);if(!m)return null;let v=+m[1],u=m[2];if(/^k/.test(u)){v*=1000;u='g'}else if(/^g/.test(u))u='g';else if(u==='ml'||u==='cc')u='ml';else{v*=1000;u='ml'}return{v,u}};
@@ -414,7 +507,7 @@ const ARMADOS=[
  ['🧴','Limpieza del mes',['lavandina 1 l','jabon liquido 800','suavizante','limpiador antigrasa','esponja','papel higienico']],
  ['🧼','Higiene personal',['shampoo','jabon de tocador','pasta dental','desodorante aerosol','papel higienico']]];
 const elegir=t=>{const ws=norm(t).split(/\s+/);return LIST.filter(p=>nSt(p)>=2&&ws.every(w=>p.k.includes(w))).sort((a,b)=>nSt(b)-nSt(a)||minP(a)-minP(b))[0]};
-function armadosHtml(){return`<h3 class="grp">⚡ ¿Querés probar rápido? Tocá un changuito armado</h3><div class="arm">${ARMADOS.map(([i,t],k)=>`<button class="big2" data-arm="${k}">${i} ${t}</button>`).join('')}</div>`}
+function armadosHtml(){return`<h3 class="grp">¿Querés probar rápido? Tocá un changuito armado</h3><div class="arm">${ARMADOS.map(([i,t],k)=>`<button class="big2" data-arm="${k}">${i} ${t}</button>`).join('')}</div>`}
 const DPL=d=>d===6?'sábados':d===0?'domingos':DAYS[d];
 function diasTxt(ds){if(ds.length===7)return'todos los días';const t=ds.map(DPL);return'los '+(t.length>1?t.slice(0,-1).join(', ')+' y '+t.at(-1):t[0])}
 const FRES={'Carnicería':'🥩 Carnes','Verdulería':'🥬 Frutas y verduras','Lácteos':'🥛 Lácteos','Fiambrería':'🧀 Quesos y fiambres','Pescadería':'🐟 Pescadería'};
@@ -453,11 +546,11 @@ function renderCompra(){
   const q=norm(($('q').value||'').trim()),words=q.split(/\s+/).filter(Boolean);
   const nav=!words.length;
   let list=[],title='',menu='';
-  if(nav&&S.sec==='Mis favoritos'){menu=`<button class="secb" id="secBack">‹ Volver</button><h3 class="grp">❤️ Mis favoritos</h3><p class="help">Tocá el 🤍 en cualquier producto para seguirlo. Te avisamos cuando tenga un buen descuento.</p><p class="small">Avisame cuando bajen:</p><div class="subs">${[5,8,10,15,20].map(n=>`<button class="chip${(S.umbral||10)===n?' on':''}" data-umbral="${n}">${n}% o más</button>`).join('')}</div>`;list=LIST.filter(esFav);title=list.length?'Tus favoritos':''}
-  else if(nav&&!S.sec){menu=`<h3 class="grp" style="font-size:17px">📂 O buscá por categoría</h3>`+SECS.filter(x=>x[1]!=='Mis favoritos'&&(x[1]!=='Ofertazos de hoy'||LIST.some(x[2]))).map(([i,t,f])=>`<button class="sec" data-sec="${t}"><span>${i}</span><span>${t}</span><span class="arr">›</span></button>`).join('')}
+  if(nav&&S.sec==='Mis favoritos'){menu=`<button class="secb" id="secBack">‹ Volver</button><h3 class="grp">Mis favoritos</h3><p class="help">Tocá el corazón en cualquier producto para seguirlo. Te avisamos cuando tenga un buen descuento.</p><p class="small">Avisame cuando bajen:</p><div class="subs">${[5,8,10,15,20].map(n=>`<button class="chip${(S.umbral||10)===n?' on':''}" data-umbral="${n}">${n}% o más</button>`).join('')}</div>`;list=LIST.filter(esFav);title=list.length?'Tus favoritos':''}
+  else if(nav&&!S.sec){menu=`<h3 class="grp" style="font-size:17px">O buscá por categoría</h3>`+SECS.filter(x=>x[1]!=='Mis favoritos'&&(x[1]!=='Ofertazos de hoy'||LIST.some(x[2]))).map(([i,t,f])=>`<button class="sec" data-sec="${t}"><span>${i}</span><span>${t}</span><span class="arr">›</span></button>`).join('')}
   else if(nav){const [i,t,f]=SECS.find(x=>x[1]===S.sec);
     const chip=k=>`<button class="chip${S.sub===k?' on':''}" data-sub="${esc(k)}">${esc(subName(t,k))}</button>`,ss=subsDe(t);
-    const chips=t==='Ofertazos de hoy'?'':t==='Bebidas'?['Sin alcohol','Con alcohol'].map(g=>`<h4 class="subt">${g==='Con alcohol'?'🍷':'🥤'} ${g}</h4><div class="subs"><button class="chip${S.sub==='#'+g?' on':''}" data-sub="#${g}">Ver todo ${g.toLowerCase()}</button>${ss.filter(([k])=>k!=='Otros'&&grupoBeb(k)===g).map(([k])=>chip(k)).join('')}</div>`).join('')
+    const chips=t==='Ofertazos de hoy'?'':t==='Bebidas'?['Sin alcohol','Con alcohol'].map(g=>`<h4 class="subt">${g}</h4><div class="subs"><button class="chip${S.sub==='#'+g?' on':''}" data-sub="#${g}">Ver todo ${g.toLowerCase()}</button>${ss.filter(([k])=>k!=='Otros'&&grupoBeb(k)===g).map(([k])=>chip(k)).join('')}</div>`).join('')
       :`<div class="subs"><button class="chip${!S.sub?' on':''}" data-sub="">Ver todo</button>${ss.map(([k])=>chip(k)).join('')}</div>`;
     menu=`<button class="secb" id="secBack">‹ Todas las categorías</button><h3 class="grp">${i} ${t}</h3>${chips}`;
     const ok=p=>!S.sub||(S.sub[0]==='#'?subKey(t,p)!=='Otros'&&grupoBeb(subKey(t,p))===S.sub.slice(1):subKey(t,p)===S.sub);
@@ -469,10 +562,10 @@ function renderCompra(){
   const home=nav&&!S.sec,mine=LIST.filter(p=>S.cart[p.e]);
   const fn=S.fav?Object.keys(S.fav).filter(e=>CAT.has(e)).length:0;
   const nf=(S.favs||[]).filter(e=>CAT.has(e)).length;
-  $('fav').innerHTML=home?favHtml()+avisoFav()+(fn&&!sameFav()?`<button class="big2 y" id="useFav">🔁 Mi compra de siempre (${fn} productos)</button>`:'')+(!count()&&S.ult&&!fn?`<button class="big2 y" id="useUlt">🔁 Repetir mi compra del ${esc(S.ult.f)} (${Object.keys(S.ult.cart).filter(e=>CAT.has(e)).length} productos)</button>`:'')+(count()?(sameFav()?'':`<button class="big2" id="saveFav">⭐ Guardar como "mi compra de siempre"</button>`):`<button class="big2${fn?'':' y'}" data-arm="0">🛒 Compra de la semana</button>`):'';
-  if(home&&nf)$('rubros').innerHTML=`<button class="secb" data-sec="Mis favoritos">❤️ Mis favoritos (${nf}) ›</button>`+$('rubros').innerHTML;
-  if(home&&!count())$('rubros').innerHTML+=`<p class="small" style="margin-top:14px">⚡ Otros changuitos armados:</p><div class="arm">${ARMADOS.slice(1).map(([i,t],k)=>`<button class="big2" data-arm="${k+1}">${i} ${t}</button>`).join('')}</div>`;
-  $('mine').innerHTML=home&&mine.length?`<h3 class="grp">🛒 Tu changuito (${mine.length})</h3><div class="grid">${mine.map(card).join('')}</div>`:(home?'<p class="help">Escribí arriba lo que buscás (por ejemplo: <b>yerba</b>, <b>fideos</b>, <b>leche</b>) o elegí una categoría.</p>':'');
+  $('fav').innerHTML=home?favHtml()+avisoFav()+(fn&&!sameFav()?`<button class="big2 y" id="useFav">Mi compra de siempre (${fn} productos)</button>`:'')+(!count()&&S.ult&&!fn?`<button class="big2 y" id="useUlt">Repetir mi compra del ${esc(S.ult.f)} (${Object.keys(S.ult.cart).filter(e=>CAT.has(e)).length} productos)</button>`:'')+(count()?(sameFav()?'':`<button class="big2" id="saveFav">Guardar como "mi compra de siempre"</button>`):`<button class="big2${fn?'':' y'}" data-arm="0">Compra de la semana</button>`):'';
+  if(home&&nf)$('rubros').innerHTML=`<button class="secb" data-sec="Mis favoritos">Mis favoritos (${nf}) ›</button>`+$('rubros').innerHTML;
+  if(home&&!count())$('rubros').innerHTML+=`<p class="small" style="margin-top:14px">Otros changuitos armados:</p><div class="arm">${ARMADOS.slice(1).map(([i,t],k)=>`<button class="big2" data-arm="${k+1}">${i} ${t}</button>`).join('')}</div>`;
+  $('mine').innerHTML=home&&mine.length?`<h3 class="grp">Tu changuito (${mine.length})</h3><div class="grid">${mine.map(card).join('')}</div>`:(home?'<p class="help">Escribí arriba lo que buscás (por ejemplo: <b>yerba</b>, <b>fideos</b>, <b>leche</b>) o elegí una categoría.</p>':'');
 }
 function renderPago(){
   $('jub').className='jub'+(S.jub?' on':'');
@@ -499,24 +592,24 @@ function activos(){
   const si=S.si||[];for(const r of [8,15,25,50]){const l=B.filter(s=>(c[s.id]&&c[s.id].d<=r)||si.includes(s.id));if(l.length>=2||(l.length&&B.length<2))return{l,r,c}}
   return{l:B,r:0,c};
 }
-function supsHtml(){const A=activos().l;return`<div class="near" style="margin-top:0"><b>🏪 Súper que tenemos en cuenta</b><small class="small">Tocá para sacar o sumar uno.</small><div class="sups">${STORES.map(s=>{const on=A.includes(s);return`<button class="chip${on?' on':''}" data-nosup="${s.id}">${on?'✓':'✗'} ${esc(s.name)}</button>`}).join('')}</div></div>`}
+function supsHtml(){const A=activos().l;return`<div class="near" style="margin-top:0"><b>Súper que tenemos en cuenta</b><small class="small">Tocá para sacar o sumar uno.</small><div class="sups">${STORES.map(s=>{const on=A.includes(s);return`<button class="chip${on?' on':''}" data-nosup="${s.id}">${on?'✓':'✗'} ${esc(s.name)}</button>`}).join('')}</div></div>`}
 const mapa=s=>{const c=cercanas();return c&&c[s.id]?`https://www.google.com/maps/dir/?api=1&destination=${c[s.id].la},${c[s.id].lo}`:`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(s.q)}`};
 const kmTxt=d=>d<1?Math.round(d*1000)+' m':d.toFixed(1).replace('.',',')+' km';
 function pedirUbicacion(){
   if(!navigator.geolocation){alert('Tu celular no permite usar la ubicación acá.');return}
   $('ubi')&&($('ubi').textContent='Buscando dónde estás…');
   navigator.geolocation.getCurrentPosition(p=>{S.loc=[+p.coords.latitude.toFixed(3),+p.coords.longitude.toFixed(3)];S.opt=null;save();cargarSuc().then(renderRes)},
-    ()=>{$('ubi')&&($('ubi').textContent='📍 No pudimos ver tu ubicación. Tocá para probar de nuevo');},{enableHighAccuracy:false,timeout:15000,maximumAge:600000});
+    ()=>{$('ubi')&&($('ubi').textContent='No pudimos ver tu ubicación. Tocá para probar de nuevo');},{enableHighAccuracy:false,timeout:15000,maximumAge:600000});
 }
 const cargarSuc=()=>SUC?Promise.resolve():fetch('sucursales.json').then(r=>r.json()).then(d=>{SUC=d}).catch(()=>{SUC=[]});
 function nearHtml(a){
-  if(!S.loc)return`<div class="near"><b>📍 ¿Querés ver los súper que tenés cerca?</b><button class="big2" id="ubi">📍 Usar mi ubicación</button><small class="small">Tu ubicación queda solo en tu celular. No la guardamos ni la mandamos a nadie.</small></div>`;
+  if(!S.loc)return`<div class="near"><b>¿Querés ver los súper que tenés cerca?</b><button class="big2" id="ubi">Usar mi ubicación</button><small class="small">Tu ubicación queda solo en tu celular. No la guardamos ni la mandamos a nadie.</small></div>`;
   if(!SUC)return'';
   const c=a.c||{},l=STORES.filter(s=>c[s.id]).sort((x,y)=>c[x.id].d-c[y.id].d);
-  return`<div class="near"><b>📍 Cerca tuyo${a.r?` (hasta ${a.r} km)`:''}</b>${l.length?l.slice(0,5).map(s=>`<div class="row"><span>${esc(s.name)}${c[s.id].dir?` · <small>${esc(c[s.id].dir)}</small>`:''}</span><b>${kmTxt(c[s.id].d)}</b></div>`).join(''):'<p>No encontramos sucursales de estas cadenas cerca.</p>'}${a.r===0?'<p class="small">No hay al menos 2 súper con precios a menos de 50 km: comparamos todas las cadenas, que igual te pueden enviar a domicilio.</p>':a.r>8?`<p class="small">A menos de 8 km había pocos súper con precios, así que buscamos hasta ${a.r} km. Fijate si te conviene el viaje.</p>`:''}<button class="mini" id="olvUbi" style="margin-top:8px">Olvidar mi ubicación</button></div>`;
+  return`<div class="near"><b>Cerca tuyo${a.r?` (hasta ${a.r} km)`:''}</b>${l.length?l.slice(0,5).map(s=>`<div class="row"><span>${esc(s.name)}${c[s.id].dir?` · <small>${esc(c[s.id].dir)}</small>`:''}</span><b>${kmTxt(c[s.id].d)}</b></div>`).join(''):'<p>No encontramos sucursales de estas cadenas cerca.</p>'}${a.r===0?'<p class="small">No hay al menos 2 súper con precios a menos de 50 km: comparamos todas las cadenas, que igual te pueden enviar a domicilio.</p>':a.r>8?`<p class="small">A menos de 8 km había pocos súper con precios, así que buscamos hasta ${a.r} km. Fijate si te conviene el viaje.</p>`:''}<button class="mini" id="olvUbi" style="margin-top:8px">Olvidar mi ubicación</button></div>`;
 }
 const EQUIV=[['🧉','paquetes de yerba de 1 kg','yerba suave 1 kg'],['🥛','litros de leche','leche entera fresca'],['🍝','paquetes de fideos','fideos spaghetti 500'],['🌻','botellas de aceite','aceite girasol 900']];
-function equivale(ah){for(const [i,t,q] of EQUIV){const p=elegir(q);if(!p)continue;const n=Math.floor(ah/minP(p));if(n>=2&&n<=30)return`${i} Es como llevarte ${n} ${t} gratis`}return''}
+function equivale(ah){for(const [i,t,q] of EQUIV){const p=elegir(q);if(!p)continue;const n=Math.floor(ah/minP(p));if(n>=2&&n<=30)return`Es como llevarte ${n} ${t} gratis`}return''}
 function waTxt(o,where,promos,ah){
   const l=o.parts.map(x=>(o.parts.length>1?'En '+x.st.name+':\n':'')+x.its.map(i=>'• '+i.q+(unit(i.p)?' kg':'')+' × '+i.p.n).join('\n')).join('\n');
   const link=location.origin+location.pathname;
@@ -542,21 +635,21 @@ function renderRes(){
   if(isRec&&all[0]!==o&&all[0].total<o.total)tips.push(`Si además vas a ${esc(all[0].parts.filter(x=>!o.parts.some(y=>y.st===x.st)).map(x=>x.st.name).join(' y ')||'otro súper')}, ahorrás ${$$(o.total-all[0].total)} más. No te lo recomendamos porque es poca diferencia para ir a varios lugares.`);
   const conDia=d=>{const old=S.day;S.day=d;try{const a=allPlans();return a.length?recommend(a):null}finally{S.day=old}};
   let mejor=null;for(let d=0;d<7;d++){if(d===day())continue;const x=conDia(d);if(x&&(!mejor||x.total<mejor.x.total))mejor={d,x}}
-  if(mejor&&o.total-mejor.x.total>=Math.max(500,o.total*.05)){const pm=mejor.x.parts.filter(y=>y.promo);tips.unshift(`📅 Si vas <b>el ${DAYS[mejor.d]}</b>${pm.length?' y pagás con '+esc(pName(pm[0].promo)):''}, gastás ${$$(mejor.x.total)} en vez de ${$$(o.total)}. <a href="#" data-dia="${mejor.d}">Ver ese día</a>`)}
+  if(mejor&&o.total-mejor.x.total>=Math.max(500,o.total*.05)){const pm=mejor.x.parts.filter(y=>y.promo);tips.unshift(`Si vas <b>el ${DAYS[mejor.d]}</b>${pm.length?' y pagás con '+esc(pName(pm[0].promo)):''}, gastás ${$$(mejor.x.total)} en vez de ${$$(o.total)}. <a href="#" data-dia="${mejor.d}">Ver ese día</a>`)}
   const alts=Object.keys(S.cart).map(e=>CAT.get(e)).filter(p=>p&&altDe(p));
   if(alts.length){const ah=alts.reduce((a,p)=>a+altDe(p).ahorro*S.cart[p.e],0);tips.push(`Si cambiás ${alts.length===1?'1 producto':alts.length+' productos'} por otra marca del mismo tamaño, ahorrás hasta <b>${$$(ah)}</b> más. <a href="#" id="verAlt">Ver cuáles</a>`)}
   lastSay=`${ah>=100?'¡Te ahorrás '+Math.round(ah)+' pesos! ':''}Te conviene ir a ${where}. ${promos.length?promos.map(x=>'Pagá con '+pName(x.promo)+(o.parts.length>1?' en '+x.st.name:'')+', te descuentan el '+x.promo.pct+' por ciento.').join(' '):'Hoy no hay descuento con tus tarjetas.'} Vas a gastar ${Math.round(o.total)} pesos y ahorrás ${Math.round(worst-o.total)} pesos.`;
-  const head=`<div class="ans">${ah>=100?`<p class="wow">🎉 ¡Te ahorrás ${$$(ah)}!</p>${eqv?`<p class="eq">${eqv}</p>`:''}`:`<p class="wow">👍 Ya elegiste lo más barato</p>`}<p class="k">${isRec?'Andá a':'Opción elegida'}</p><p class="big">${esc(where)}</p>${payHtml}<div class="nums"><div><small>Vas a gastar</small><strong>${$$(o.total)}</strong></div><div class="sv"><small>Ahorrás</small><strong>${$$(ah)}</strong></div></div><a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(waTxt(o,where,promos,ah))}">📲 MANDAR POR WHATSAPP</a><div class="acts">${o.parts.length===1?`<a class="btn" href="${mapa(o.parts[0].st)}" target="_blank" rel="noopener">📍 Cómo llegar</a>`:`<a class="btn" href="#det" id="seeDet">🛒 Qué llevar de cada uno</a>`}<button class="btn alt" id="say">🔊 Que me lo cuente</button></div></div>`;
-  const tipHtml=tips.map(t=>`<div class="tip"><span>💡</span><span>${t}</span></div>`).join('');
+  const head=`<div class="ans">${ah>=100?`<p class="k">En esta compra te ahorrás</p><p class="wow">${$$(ah)}</p>${eqv?`<p class="eq">${eqv}</p>`:''}`:`<p class="wow">Ya elegiste lo más barato</p>`}<p class="k">${isRec?'Andá a':'Opción elegida'}</p><p class="big">${esc(where)}</p>${payHtml}<div class="nums"><div><small>Vas a gastar</small><strong>${$$(o.total)}</strong></div><div class="sv"><small>Ahorrás</small><strong>${$$(ah)}</strong></div></div><a class="wa" target="_blank" rel="noopener" href="https://wa.me/?text=${encodeURIComponent(waTxt(o,where,promos,ah))}">Mandar por WhatsApp</a><div class="acts">${o.parts.length===1?`<a class="btn" href="${mapa(o.parts[0].st)}" target="_blank" rel="noopener">Cómo llegar</a>`:`<a class="btn" href="#det" id="seeDet">Qué llevar de cada uno</a>`}<button class="btn alt" id="say">Que me lo cuente</button></div></div>`;
+  const tipHtml=tips.map(t=>`<div class="tip"><span>${t}</span></div>`).join('');
   const dayHtml=`<div class="day"><label for="day">¿Qué día vas a ir?</label><select id="day">${DAYS.map((d,i)=>`<option value="${i}"${i===day()?' selected':''}>${i===today()?'Hoy ('+d+')':d[0].toUpperCase()+d.slice(1)}</option>`).join('')}</select></div>`;
-  const stores=o.parts.map(x=>`<h4>${o.parts.length>1?'En '+esc(x.st.name)+' comprá:':'Lo que comprás en '+esc(x.st.name)+':'}</h4>${x.its.map(i=>`<div class="it">${img(i.p)}<span>${i.q}${unit(i.p)?' kg':''} × ${esc(i.p.n)}${i.c<i.l?`<br><span class="badge">${esc(offTxt(i.r))}</span>`:''}</span>${$$(i.c)}</div>`).join('')}<a class="btn alt" style="margin-top:10px" href="${mapa(x.st)}" target="_blank" rel="noopener">📍 Cómo llegar a ${esc(x.st.name)}</a>`).join('');
+  const stores=o.parts.map(x=>`<h4>${o.parts.length>1?'En '+esc(x.st.name)+' comprá:':'Lo que comprás en '+esc(x.st.name)+':'}</h4>${x.its.map(i=>`<div class="it">${img(i.p)}<span>${i.q}${unit(i.p)?' kg':''} × ${esc(i.p.n)}${i.c<i.l?`<br><span class="badge">${esc(offTxt(i.r))}</span>`:''}</span>${$$(i.c)}</div>`).join('')}<a class="btn alt" style="margin-top:10px" href="${mapa(x.st)}" target="_blank" rel="noopener">Cómo llegar a ${esc(x.st.name)}</a>`).join('');
   const sum=f=>o.parts.reduce((a,x)=>a+f(x),0),ofe=sum(x=>x.lista-x.sub),tj=sum(x=>x.disc);
   const cuentas=`<h4>Cómo sacamos la cuenta</h4><div class="row"><span>Precio normal de todo</span>${$$(worst)}</div>${worst-sum(x=>x.lista)>0?`<div class="row g"><span>Por elegir el súper más barato</span><span>−${$$(worst-sum(x=>x.lista))}</span></div>`:''}${ofe?`<div class="row g"><span>Ofertas del súper</span><span>−${$$(ofe)}</span></div>`:''}${tj?`<div class="row g"><span>Descuento con tu tarjeta</span><span>−${$$(tj)}</span></div>`:''}<div class="row t"><span>Pagás</span>${$$(o.total)}</div>`;
   const opts=`<h4>Otras formas de comprar</h4>${all.slice(0,5).map(x=>`<button class="opt${x===o?' on':''}" data-opt="${esc(x.key)}"><span>${x.parts.length===1?'Todo en '+esc(x.parts[0].st.name):'Repartido: '+x.parts.map(y=>esc(y.st.name)).join(' + ')}${x===rec0?' ✓':''}</span><b>${$$(x.total)}</b><small>${x===all[0]?'La más barata':'+'+ars.format(Math.round(x.total-all[0].total))+' que la más barata'}${x.parts.some(y=>y.promo)?' · con descuento de tarjeta':''}</small></button>`).join('')}`;
   const ps=STORES.map(s=>({s,l:PROMOS.filter(p=>p.s===s.id&&live(p))})).filter(x=>x.l.length);
   const promList=`<h4>Descuentos del ${DAYS[day()]} en estos súper</h4>${ps.length?ps.map(x=>x.l.map(p=>`<div class="promo"><b>${esc(x.s.name)}: ${p.pct}% con ${esc(pName(p))}</b>${has(p)?' <span class="badge">La tenés</span>':''}<small>${/^sin tope/i.test(p.capTxt)?'Sin tope':'Tope '+esc(p.capTxt)}${p.min?' · compra mínima '+ars.format(p.min):''}${p.jub?' · solo jubilados':''}${p.note?' · '+esc(p.note):''}</small></div>`).join('')).join(''):'<p class="small">Ese día no hay descuentos cargados en estos súper.</p>'}<p class="small" style="margin-top:10px">Precios de las tiendas online de cada cadena (${esc(Object.entries(UPD).map(([k,v])=>(STORES.find(s=>s.id===k)||{name:k}).name+' '+v).join(', '))}); en el local pueden variar. Descuentos de los calendarios de diciembre 2026: confirmá en la caja.</p>`;
   const A=activos(),lej=A.c?STORES.filter(s=>!A.l.includes(s)&&!(S.no||[]).includes(s.id)):[];
-  const lejHtml=lej.length&&A.r?`<div class="tip"><span>🚗</span><span>No tuvimos en cuenta ${lej.map(s=>esc(s.name)+(A.c[s.id]?' ('+kmTxt(A.c[s.id].d)+')':' (sin sucursal cerca)')).join(', ')} porque te queda lejos. Si igual vas, cambialo abajo en "Ver el detalle".</span></div>`:'';
+  const lejHtml=lej.length&&A.r?`<div class="tip"><span>No tuvimos en cuenta ${lej.map(s=>esc(s.name)+(A.c[s.id]?' ('+kmTxt(A.c[s.id].d)+')':' (sin sucursal cerca)')).join(', ')} porque te queda lejos. Si igual vas, cambialo abajo en "Ver el detalle".</span></div>`:'';
   $('res').innerHTML=head+tipHtml+lejHtml+nearHtml(A)+dayHtml+`<details id="det"${S.open?' open':''}><summary>Ver por qué te conviene</summary><div class="det">${supsHtml()}${stores}${cuentas}${opts}${promList}</div></details>`;
 }
 const LABEL={compra:n=>n?`Listo (${n}) → Seguir`:'Elegí al menos un producto',pago:()=>'Ver dónde me conviene →',res:()=>'Cambiar mi changuito'};
@@ -609,7 +702,7 @@ $('instalar').addEventListener('click',async()=>{if(!instalarEv)return;instalarE
 $('qb').addEventListener('input',()=>renderPago());
 const SR=window.SpeechRecognition||window.webkitSpeechRecognition;
 if(SR)$('mic').hidden=false;
-function escuchar(){try{const r=new SR();r.lang='es-AR';r.interimResults=false;$('mic').textContent='👂';r.onresult=ev=>{$('q').value=ev.results[0][0].transcript;renderCompra()};r.onend=()=>{$('mic').textContent='🎤'};r.start()}catch(err){$('mic').textContent='🎤'}}
+function escuchar(){try{const r=new SR();r.lang='es-AR';r.interimResults=false;$('mic').classList.add('on');r.onresult=ev=>{$('q').value=ev.results[0][0].transcript;renderCompra()};r.onend=()=>{$('mic').classList.remove('on')};r.start()}catch(err){$('mic').classList.remove('on')}}
 document.addEventListener('change',e=>{if(e.target.id==='day'){const v=+e.target.value;S.day=v===today()?null:v;S.opt=null;save();renderRes()}});
 document.addEventListener('toggle',e=>{if(e.target.id==='det'){S.open=e.target.open;save()}},true);
 renderSumate();
