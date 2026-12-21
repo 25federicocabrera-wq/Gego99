@@ -1,5 +1,5 @@
 {
- "actualizado": "20/12/2026",
+ "actualizado": "21/12/2026",
  "nota": "Solo promos confirmadas en la página oficial del súper o del banco. Cada una se borra sola cuando pasa su fecha. Confirmá en caja antes de pagar.",
  "promos": [
   {
@@ -21,7 +21,7 @@
    "solo_para": null,
    "condiciones": "Descuento en el acto, sin tope. Vale en Hiper, Market, Express y Maxi. Acumulable con otras promos. No incluye carnicería, fiambrería, frutas, verduras, electro, bazar, ferretería, juguetería, librería, textil, Ofertón por bulto, Pack Familiar ni Precio Súper Bajo.",
    "fuente": "https://carrefourbanco.com.ar/promociones-carrefour/",
-   "verificado": "2026-12-20"
+   "verificado": "2026-12-21"
   },
   {
    "supers": [
@@ -39,9 +39,9 @@
    "hasta": "2026-12-31",
    "zona": null,
    "solo_para": null,
-   "condiciones": "Vale en Hiper, Market, Express y online. No vale en Carrefour Maxi.",
+   "condiciones": "Sin tope. Vale en Hiper, Market, Express y online. No vale en Carrefour Maxi. No incluye carnicería, fiambrería, frutas, verduras, electro, bazar, juguetería, textil, Ofertón por bulto, Pack Familiar ni Precio Súper Bajo.",
    "fuente": "https://carrefourbanco.com.ar/promociones-carrefour/",
-   "verificado": "2026-12-20"
+   "verificado": "2026-12-21"
   },
   {
    "supers": [
@@ -63,148 +63,28 @@
    "solo_para": "clientes mayores de 60 años con Tarjeta de Crédito Carrefour",
    "condiciones": "No incluye electro ni algunas marcas de vino.",
    "fuente": "https://carrefourbanco.com.ar/promociones-carrefour/",
-   "verificado": "2026-12-20"
+   "verificado": "2026-12-21"
   },
   {
    "supers": [
-    "dia"
+    "carrefour"
    ],
-   "entidad": "Naranja X",
-   "medio": "Tarjeta Naranja X o Débito Visa Naranja X",
-   "pct": 30,
-   "dias": [
-    "martes"
-   ],
-   "tope": "$12.000 por semana",
-   "minimo": null,
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "zona": null,
-   "solo_para": null,
-   "condiciones": "30% con plan Épico (tope $12.000 por semana); 25% con plan Turbo (tope $9.500); 20% con plan Inicial (tope $3.000).",
-   "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-   "verificado": "2026-12-20"
-  },
-  {
-   "supers": [
-    "dia"
-   ],
-   "entidad": "Banco del Sol",
-   "medio": "Tarjeta de débito",
-   "pct": 25,
-   "dias": [
-    "martes"
-   ],
-   "tope": "$10.000 por mes",
-   "minimo": null,
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "zona": null,
-   "solo_para": null,
-   "condiciones": "",
-   "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-   "verificado": "2026-12-20"
-  },
-  {
-   "supers": [
-    "dia"
-   ],
-   "entidad": "Credicoop",
-   "medio": "Cabal Credicoop (app Banca Credicoop o MODO)",
-   "pct": 25,
-   "dias": [
-    "miércoles"
-   ],
-   "tope": "$15.000 por semana",
-   "minimo": null,
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "zona": null,
-   "solo_para": null,
-   "condiciones": "",
-   "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-   "verificado": "2026-12-20"
-  },
-  {
-   "supers": [
-    "dia"
-   ],
-   "entidad": "Mercado Pago",
-   "medio": "Dinero en cuenta",
+   "entidad": "Carrefour Banco",
+   "medio": "Tarjeta de Crédito Carrefour",
    "pct": 15,
    "dias": [
-    "miércoles"
+    "lunes",
+    "martes"
    ],
    "tope": "Sin tope",
-   "minimo": "$35.000",
-   "desde": "2026-12-23",
-   "hasta": "2026-12-23",
-   "zona": null,
-   "solo_para": null,
-   "condiciones": "Solo el miércoles 23 de diciembre.",
-   "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-   "verificado": "2026-12-20"
-  },
-  {
-   "supers": [
-    "dia"
-   ],
-   "entidad": "Mercado Pago",
-   "medio": "Dinero en cuenta",
-   "pct": 10,
-   "dias": [
-    "miércoles"
-   ],
-   "tope": "Sin tope",
-   "minimo": "$20.000",
-   "desde": "2026-12-30",
-   "hasta": "2026-12-30",
-   "zona": null,
-   "solo_para": null,
-   "condiciones": "Solo el miércoles 30 de diciembre.",
-   "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-   "verificado": "2026-12-20"
-  },
-  {
-   "supers": [
-    "dia"
-   ],
-   "entidad": "Personal Pay",
-   "medio": "Visa Personal Pay (NFC o QR)",
-   "pct": 15,
-   "dias": [
-    "jueves"
-   ],
-   "tope": "Sin tope",
-   "minimo": "$20.000",
-   "desde": "2026-12-01",
+   "minimo": null,
+   "desde": "2026-10-01",
    "hasta": "2026-12-31",
    "zona": null,
    "solo_para": null,
-   "condiciones": "",
-   "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-   "verificado": "2026-12-20"
-  },
-  {
-   "supers": [
-    "dia"
-   ],
-   "entidad": "MODO",
-   "medio": "Débito o crédito de bancos adheridos a MODO",
-   "pct": 20,
-   "dias": [
-    "viernes",
-    "sábado"
-   ],
-   "tope": "$20.000 por mes por banco",
-   "minimo": "$35.000",
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "zona": null,
-   "solo_para": null,
-   "condiciones": "",
-   "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-   "verificado": "2026-12-20"
+   "condiciones": "Solo en Carrefour Maxi. En un pago. No vale pagando con billeteras virtuales ni se suma a otras promos. No incluye electro, telefonía, carnicería, huevos ni algunas marcas de vino.",
+   "fuente": "https://carrefourbanco.com.ar/promociones-carrefour/",
+   "verificado": "2026-12-21"
   },
   {
    "supers": [
@@ -218,95 +98,14 @@
     "sábado"
    ],
    "tope": "$20.000 por mes",
-   "minimo": "$35.000",
+   "minimo": null,
    "desde": "2026-09-04",
    "hasta": "2026-12-31",
    "zona": null,
    "solo_para": null,
-   "condiciones": "Solo con tarjetas de crédito del Banco Nación pagando con MODO BNA+.",
+   "condiciones": "Es reintegro: te lo devuelven en la cuenta. Solo con tarjetas de crédito del Banco Nación pagando con MODO BNA+. Revisá en la fuente si pide compra mínima.",
    "fuente": "https://www.bna.com.ar/Personas/DescuentosYPromociones/4496/dia/",
-   "verificado": "2026-12-20"
-  },
-  {
-   "supers": [
-    "dia"
-   ],
-   "entidad": "Banco Columbia",
-   "medio": "Tarjeta de crédito",
-   "pct": 20,
-   "dias": [
-    "lunes",
-    "viernes"
-   ],
-   "tope": "$10.000 por compra",
-   "minimo": null,
-   "desde": "2026-12-01",
-   "hasta": "2027-03-31",
-   "zona": null,
-   "solo_para": "jubilados y beneficiarios con tarjeta Columbia",
-   "condiciones": "",
-   "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-   "verificado": "2026-12-20"
-  },
-  {
-   "supers": [
-    "dia"
-   ],
-   "entidad": "Cuenta DNI",
-   "medio": "Dinero en cuenta (app Cuenta DNI)",
-   "pct": 10,
-   "dias": [
-    "lunes"
-   ],
-   "tope": "Sin tope",
-   "minimo": null,
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "zona": null,
-   "solo_para": null,
-   "condiciones": "Solo en tiendas. Jubilados suman 5% extra (tope $5.000 por semana).",
-   "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-   "verificado": "2026-12-20"
-  },
-  {
-   "supers": [
-    "dia"
-   ],
-   "entidad": "Cuenta DNI",
-   "medio": "Visa crédito por NFC desde la app",
-   "pct": 20,
-   "dias": [
-    "lunes"
-   ],
-   "tope": "Sin tope",
-   "minimo": null,
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "zona": null,
-   "solo_para": null,
-   "condiciones": "Solo en tiendas, opción \"Pagar con NFC\".",
-   "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-   "verificado": "2026-12-20"
-  },
-  {
-   "supers": [
-    "dia"
-   ],
-   "entidad": "ANSES",
-   "medio": "Tarjeta de débito",
-   "pct": 10,
-   "dias": [
-    "lunes"
-   ],
-   "tope": "$2.000 por compra",
-   "minimo": null,
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "zona": null,
-   "solo_para": "jubilados y beneficiarios de ANSES",
-   "condiciones": "Solo en tiendas.",
-   "fuente": "https://diaonline.supermercadosdia.com.ar/medios-de-pago-y-promociones",
-   "verificado": "2026-12-20"
+   "verificado": "2026-12-21"
   },
   {
    "supers": [
@@ -326,28 +125,8 @@
    "zona": null,
    "solo_para": null,
    "condiciones": "Pagando con MODO.",
-   "fuente": "https://www.supervielle.com.ar/personas/beneficios/descuentos",
-   "verificado": "2026-12-20"
-  },
-  {
-   "supers": [
-    "changomas"
-   ],
-   "entidad": "Banco Nación",
-   "medio": "MODO BNA+ (crédito Visa/Mastercard o débito Mastercard BNA)",
-   "pct": 20,
-   "dias": [
-    "lunes"
-   ],
-   "tope": "$25.000 por mes por tarjeta",
-   "minimo": null,
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "zona": null,
-   "solo_para": null,
-   "condiciones": "Pagando con QR de MODO BNA+. No vale con saldo en cuenta.",
-   "fuente": "https://semananacion.com.ar/semananacion/changomas",
-   "verificado": "2026-12-20"
+   "fuente": "https://www.supervielle.com.ar/personas/beneficios/descuentos/supermercados",
+   "verificado": "2026-12-21"
   },
   {
    "supers": [
@@ -365,9 +144,9 @@
    "hasta": "2026-12-31",
    "zona": null,
    "solo_para": null,
-   "condiciones": "Pagando con QR de MODO BNA+. No vale con saldo en cuenta.",
-   "fuente": "https://semananacion.com.ar/semananacion/vea",
-   "verificado": "2026-12-20"
+   "condiciones": "Pagando con QR de MODO BNA+. Vale en tienda y online. No vale con saldo en cuenta.",
+   "fuente": "https://semananacion.com.ar/vea",
+   "verificado": "2026-12-21"
   },
   {
    "supers": [
@@ -386,8 +165,8 @@
    "zona": null,
    "solo_para": null,
    "condiciones": "",
-   "fuente": "https://www.supervielle.com.ar/personas/beneficios/descuentos",
-   "verificado": "2026-12-20"
+   "fuente": "https://www.supervielle.com.ar/personas/beneficios/descuentos/supermercados",
+   "verificado": "2026-12-21"
   },
   {
    "supers": [
@@ -406,33 +185,8 @@
    "zona": null,
    "solo_para": "jubilados que cobran en Supervielle",
    "condiciones": "",
-   "fuente": "https://www.supervielle.com.ar/personas/beneficios/descuentos",
-   "verificado": "2026-12-20"
-  },
-  {
-   "supers": [
-    "carrefour",
-    "changomas"
-   ],
-   "entidad": "Banco Nación",
-   "medio": "MODO BNA+ (crédito o débito BNA)",
-   "pct": 5,
-   "dias": [
-    "lunes",
-    "martes",
-    "miércoles",
-    "jueves",
-    "viernes"
-   ],
-   "tope": "$5.000 por semana",
-   "minimo": null,
-   "desde": "2026-12-01",
-   "hasta": "2026-12-31",
-   "zona": null,
-   "solo_para": "jubilados que cobran en Banco Nación",
-   "condiciones": "Tope $5.000 por semana y $20.000 por mes. Se suma a la promo del día.",
-   "fuente": "https://semananacion.com.ar/semananacion/supermercados",
-   "verificado": "2026-12-20"
+   "fuente": "https://www.supervielle.com.ar/personas/beneficios/descuentos/supermercados",
+   "verificado": "2026-12-21"
   }
  ]
 }
