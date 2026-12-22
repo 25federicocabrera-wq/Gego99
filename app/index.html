@@ -353,8 +353,9 @@ function cargarPromos(d){
 
 // Sumarse: nombre de usuario + ciudad aproximada (opcional, solo si la persona acepta)
 const SB='https://xfmvyqvlqbsnwjikjodi.supabase.co',SBK='sb_publishable_MHx6-1Hvi6HRAUBuE-vZeA_opLuGEpr';
-function renderSumate(){const el=$('sumate');if(!el||el.dataset.r)return;el.dataset.r=1;
-  if(S.user){el.innerHTML='';return}
+function renderSumate(){const el=$('sumate');if(!el)return;
+  if(S.user){if(el.innerHTML.includes('Para entrar')){el.innerHTML='';document.body.style.overflow=''}return}
+  if(el.dataset.r)return;el.dataset.r=1;
   document.body.style.overflow='hidden';
   el.innerHTML=`<div style="position:fixed;inset:0;z-index:999;background:var(--bg,#fff);overflow:auto;padding:24px 16px"><div style="max-width:520px;margin:6vh auto 0"><h1 style="font-size:30px;margin:0 0 6px;display:flex;align-items:center;gap:12px"><img src="icono-192.png" alt="" width="44" height="44" style="border-radius:10px">Mi Changuito</h1><div class="near"><b>¡Bienvenido/a! Para entrar, elegí un nombre de usuario</b><small class="small">Es gratis y no hace falta mail ni teléfono. Usamos tu ciudad para sumar los súper de tu zona y comparar mejor los precios.</small><input id="sumNom" maxlength="20" placeholder="Ej: Marta62" autocomplete="off" style="width:100%;font-size:20px;padding:12px;border-radius:12px;border:2px solid #ccc;margin:8px 0;box-sizing:border-box"><button class="big2" id="sumOk">Entrar</button><small class="small" id="sumMsg">Guardamos solo tu nombre de usuario y tu ciudad (zona aproximada, nunca tu dirección). Te vamos a pedir permiso para ver la ubicación; si no querés, podés escribir tu ciudad. <a href="privacidad.html">Privacidad</a></small></div></div></div>`}
 async function sumarme(){const n=($('sumNom').value||'').trim(),m=$('sumMsg');
@@ -763,7 +764,6 @@ if(SR)$('mic').hidden=false;
 function escuchar(){try{const r=new SR();r.lang='es-AR';r.interimResults=false;$('mic').classList.add('on');r.onresult=ev=>{$('q').value=ev.results[0][0].transcript;renderCompra()};r.onend=()=>{$('mic').classList.remove('on')};r.start()}catch(err){$('mic').classList.remove('on')}}
 document.addEventListener('change',e=>{if(e.target.id==='day'){const v=+e.target.value;S.day=v===today()?null:v;S.opt=null;save();renderRes()}});
 document.addEventListener('toggle',e=>{if(e.target.id==='det'){S.open=e.target.open;save()}},true);
-renderSumate();
 $('next').addEventListener('click',()=>{if(S.step==='compra')go(S.asked?'res':'pago');else if(S.step==='pago'){S.asked=true;S.opt=null;go('res')}else go('compra')});
 $('back').addEventListener('click',()=>go(S.step==='res'?(S.asked?'pago':'compra'):'compra'));
 
