@@ -532,12 +532,16 @@ function medArmar(){MD.plata=($('medPlata').value||'').replace(/\D/g,'');
     if(MD.dieta.includes('g')&&fl.includes('g')){q=MALT.g[q0];if(!q)continue}
     if(MD.dieta.includes('l')&&fl.includes('l'))q=MALT.l[q0]||q0;
     const k=t==='p'?per*pr:t==='d'?per*de:t==='a'?MD.ad:hogar;const cant=n*k*sem;if(cant<=0)continue;
-    const p=elegir(q);if(!p)continue;its.push({p,cant,opt:fl.includes('o')})}
-  let qty=it=>Math.max(1,Math.round(it.cant)),tot=()=>its.reduce((a,it)=>a+minP(it.p)*qty(it),0),msg='',T=tot(),B=+MD.plata||0;
-  if(B&&T>B){its=its.filter(i=>!i.opt);T=tot();if(T>B){const f=B/T;its.forEach(i=>i.cant*=f);its=its.filter(i=>Math.round(i.cant)>=1);T=tot()}
-    msg=T<=B?`Con $${fmtN(B)} no alcanzaba para todo: sacamos lo menos necesario y ajustamos cantidades. Quedó en unos $${fmtN(T)}.`:`Con $${fmtN(B)} no llega para ${MD.dias} días: el mínimo es unos $${fmtN(T)}. Probá con menos días.`}
+    const p=elegir(q);if(!p)continue;its.push({p,cant,cant0:Math.max(1,cant),opt:fl.includes('o')})}
+  its.forEach(it=>it.q=Math.max(1,Math.round(it.cant)));
+  const tot=L=>L.reduce((a,it)=>a+minP(it.p)*it.q,0),B=+MD.plata||0;let msg='',T;
+  if(B){const opc=its.filter(i=>i.opt);its=its.filter(i=>!i.opt);T=tot(its);
+    while(T>B){const c=its.filter(i=>i.q>1).sort((a,b)=>b.q/b.cant0-a.q/a.cant0||b.q-a.q)[0]||its.filter(i=>i.q>1).sort((a,b)=>b.q-a.q)[0];if(!c)break;c.q--;T=tot(its)}
+    let sacados=opc.length;for(const o of opc)if(T+minP(o.p)*o.q<=B){its.push(o);T+=minP(o.p)*o.q;sacados--}
+    msg=T>B?`Con $${fmtN(B)} no llega para ${MD.dias} días: lo mínimo es unos $${fmtN(T)}. Probá con menos días.`:its.some(i=>i.q<Math.round(i.cant))||sacados?`Para que entre en $${fmtN(B)} bajamos algunas cantidades${sacados?' y dejamos afuera lo menos necesario':''}.`:''}
+  else T=tot(its);
   if(!its.length){$('medMsg').textContent='Todavía no tenemos esos productos en los súper de tu zona.';return}
-  S.cart={};for(const it of its)S.cart[it.p.e]=(S.cart[it.p.e]||0)+qty(it);save();medCerrar();render();
+  S.cart={};for(const it of its)S.cart[it.p.e]=(S.cart[it.p.e]||0)+it.q;save();medCerrar();render();
   const quien=`${MD.ad} adulto${MD.ad>1?'s':''}${MD.ni?` y ${MD.ni} chico${MD.ni>1?'s':''}`:''}`;
   const el=$('sumate');if(el){el.innerHTML=`<div class="near" style="margin:10px"><b>🧮 Tu compra para ${quien}, ${MD.dias} días: ${its.length} productos, unos $${fmtN(T)}.</b><small class="small">${msg||'Es una base: sumá o sacá lo que quieras.'} Tocá "Siguiente" para ver en qué súper te conviene.</small></div>`;setTimeout(()=>{if(el.innerHTML.includes('🧮'))el.innerHTML=''},15000)}}
 const ARMADOS=[
