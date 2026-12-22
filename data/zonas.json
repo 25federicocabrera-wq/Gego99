@@ -1,15 +1,15 @@
 {
- "total": 3,
+ "total": 4,
  "zonas": [
   {
-   "ciudad": null,
+   "ciudad": "Prueba",
    "provincia": null,
    "lat": null,
    "lon": null,
-   "usuarios": 1
+   "usuarios": 2
   },
   {
-   "ciudad": "Prueba",
+   "ciudad": null,
    "provincia": null,
    "lat": null,
    "lon": null,
