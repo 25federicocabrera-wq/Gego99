@@ -511,6 +511,9 @@ const MED=[['fideos spaghetti 500',1.5,'p','g'],['arroz grano largo fino 1 kg',.
  ['leche entera fresca',3,'d','l'],['pan blanco lactal',1,'d','g'],['galletitas saladas',1,'d','go'],['mermelada',.3,'d','o'],['azucar molida 1 kg',.2,'d',''],
  ['yerba con palo 1 kg',.15,'a',''],['cafe molido 250',.3,'a','o'],
  ['papel higienico',.35,'c',''],['detergente lavavajillas',.25,'c',''],['lavandina 1 l',.3,'c',''],['jabon de tocador',.4,'c','']];
+// para completar cuando sobra plata (en orden de prioridad)
+const MEXT=[['milanesas de soja',1,'g'],['salchichas',1,'v'],['medallones de pollo',1,'v'],['nuggets',1,'vg'],['queso cremoso',.5,'l'],['queso rallado',1,'l'],['manteca',1,'l'],
+ ['tapas para empanadas',1,'g'],['tapas de tarta',1,'g'],['choclo',1,''],['fideos tirabuzon',1,'g'],['galletitas dulces',1,'g'],['cacao',1,'n'],['jugo en polvo',3,''],['pan rallado',1,'g'],['papas prefritas',1,'']];
 const MALT={g:{'fideos spaghetti 500':'fideos sin tacc','harina 000 1 kg':'','pan blanco lactal':'pan blanco sin tacc','galletitas saladas':'galletitas sin tacc'},l:{'leche entera fresca':'bebida de almendras'}};
 let MD={ad:2,ni:0,dias:7,com:4,dieta:[],plata:'',no:[]};
 const MLAB={fideos:'Fideos',arroz:'Arroz',pure:'Puré de tomate',aceite:'Aceite',harina:'Harina',lentejas:'Lentejas',polenta:'Polenta',atun:'Atún',arvejas:'Arvejas',huevos:'Huevos',leche:'Leche',pan:'Pan lactal',galletitas:'Galletitas',mermelada:'Mermelada',azucar:'Azúcar',yerba:'Yerba',cafe:'Café',papel:'Papel higiénico',detergente:'Detergente',lavandina:'Lavandina',jabon:'Jabón'};
@@ -521,7 +524,9 @@ const deSiempre=k=>{const hb=habituales().find(x=>norm(x.p.n).split(/\s+/).inclu
 function medHtml(){const ch=(k,v,t)=>`<button class="chip${MD[k]===v?' on':''}" data-md="${k}" data-v="${v}">${t}</button>`,dt=(v,t)=>`<button class="chip${MD.dieta.includes(v)?' on':''}" data-mdd="${v}">${t}</button>`,
   cnt=(k,t)=>`<div style="display:flex;align-items:center;justify-content:space-between;margin:8px 0"><b style="font-size:20px">${t}</b><span><button class="mini" data-mdc="${k}" data-d="-1">−</button> <b style="font-size:24px;display:inline-block;min-width:36px;text-align:center">${MD[k]}</b> <button class="mini" data-mdc="${k}" data-d="1">+</button></span></div>`;
   return`<div style="position:fixed;inset:0;z-index:998;background:var(--bg,#fff);overflow:auto;padding:18px 16px 40px"><div style="max-width:560px;margin:0 auto">
-  <button class="secb" id="medClose">‹ Volver</button><h2 style="margin:6px 0">🧮 Armá tu compra a medida</h2><p class="help">Contanos cómo es tu casa y te armamos el changuito con los precios de hoy.</p>
+  <button class="secb" id="medClose">‹ Volver</button><h2 style="margin:6px 0">🧮 Tu compra a medida</h2><p class="help">Contanos cómo es tu casa y te armamos el changuito con los precios de hoy.</p>
+  <div class="near" style="border:2px solid #f0b400"><b>✍️ Decímelo en una frase</b><small class="small">Ej: "Tengo 120.000 para la semana, somos 3 adultos y 2 chicos"</small><div style="display:flex;gap:6px;margin-top:8px"><input id="medFrase" placeholder="Escribí o tocá el micrófono" style="flex:1;font-size:18px;padding:12px;border-radius:12px;border:2px solid #ccc;min-width:0"><button class="mini" id="medMic" aria-label="Decirlo hablando">🎤</button></div><button class="big2 y" id="medFraseGo" style="width:100%;margin-top:8px">Armar con esto</button></div>
+  <p class="small" style="text-align:center;margin:6px 0">o elegí abajo:</p>
   <div class="near"><b>¿Quiénes comen?</b>${cnt('ad','Adultos')}${cnt('ni','Chicos')}</div>
   <div class="near"><b>¿Para cuántos días?</b><div class="subs">${ch('dias',3,'3 días')}${ch('dias',7,'1 semana')}${ch('dias',14,'2 semanas')}${ch('dias',21,'3 semanas')}${ch('dias',30,'1 mes')}</div></div>
   <div class="near"><b>¿Qué comidas hacen en casa?</b><div class="subs">${ch('com',2,'Almuerzo y cena')}${ch('com',3,'+ desayuno')}${ch('com',4,'+ desayuno y merienda')}${ch('com',1,'Solo cena')}</div></div>
@@ -529,6 +534,14 @@ function medHtml(){const ch=(k,v,t)=>`<button class="chip${MD[k]===v?' on':''}" 
   <div class="near"><b>¿Qué te hace falta?</b><small class="small">Tocá para sacar lo que ya tenés en casa.</small><div class="subs">${MED.map(m=>mKey(m[0])).filter((k,i,a)=>a.indexOf(k)===i).map(k=>`<button class="chip${MD.no.includes(k)?'':' on'}" data-mdn="${k}">${MLAB[k]||k}</button>`).join('')}</div>${habituales().length?`<small class="small" style="margin-top:8px">Lo que comprás siempre (lo sumamos con tus marcas):</small><div class="subs">${habituales().map(x=>`<button class="chip${MD.no.includes(x.p.e)?'':' on'}" data-mdn="${x.p.e}">${esc(x.p.n.slice(0,28))}</button>`).join('')}</div>`:''}</div>
   <div class="near"><b>¿Cuánta plata tenés para esta compra?</b><small class="small">Opcional. Si no alcanza, ajustamos las cantidades.</small><input id="medPlata" inputmode="numeric" placeholder="Ej: 100000" value="${esc(String(MD.plata))}" style="width:100%;font-size:22px;padding:12px;border-radius:12px;border:2px solid #ccc;margin-top:8px;box-sizing:border-box"></div>
   <button class="big2 y" id="medGo" style="width:100%;margin-top:10px">Armar mi compra</button><p class="small" id="medMsg"></p></div></div>`}
+const NUMS={un:1,una:1,uno:1,dos:2,tres:3,cuatro:4,cinco:5,seis:6,siete:7,ocho:8,nueve:9,diez:10};
+function medFrase(t){t=norm(t);const n=x=>NUMS[x]||+x;
+  let plata=0;for(const m of t.matchAll(/(\d[\d.,]*)\s*(mil|k|lucas?)?/g)){let v=+m[1].replace(/[.,](?=\d{3}\b)/g,'').replace(',','.');if(m[2])v*=1000;if(v>plata)plata=v}
+  const ad=t.match(/(\d+|un|una|uno|dos|tres|cuatro|cinco|seis|siete|ocho)\s+(adultos?|grandes|mayores)/),ni=t.match(/(\d+|un|una|uno|dos|tres|cuatro|cinco|seis|siete|ocho)\s+(chic[oa]s?|nin[oa]s?|nen[ea]s?|hij[oa]s?|pibes?)/),so=t.match(/somos\s+(\d+|dos|tres|cuatro|cinco|seis|siete|ocho)/);
+  if(ad)MD.ad=Math.max(1,n(ad[1]));if(ni)MD.ni=n(ni[1]);if(!ad&&!ni&&so)MD.ad=Math.max(1,n(so[1]));
+  if(/mes/.test(t))MD.dias=30;else if(/quincena/.test(t))MD.dias=15;else{const se=t.match(/(\d+|una|dos|tres)\s+semanas?/),di=t.match(/(\d+)\s+dias/);if(se)MD.dias=7*n(se[1]);else if(/semana/.test(t))MD.dias=7;else if(di)MD.dias=+di[1]}
+  if(/vegetarian/.test(t)&&!MD.dieta.includes('v'))MD.dieta.push('v');if(/celiac|sin tacc/.test(t)&&!MD.dieta.includes('g'))MD.dieta.push('g');
+  if(plata>=1000)MD.plata=String(Math.round(plata));return plata>=1000}
 function medAbrir(){let el=$('medida');if(!el){el=document.createElement('div');el.id='medida';document.body.appendChild(el)}el.innerHTML=medHtml();document.body.style.overflow='hidden'}
 function medCerrar(){const el=$('medida');if(el)el.innerHTML='';document.body.style.overflow=''}
 function medArmar(){MD.plata=($('medPlata').value||'').replace(/\D/g,'');
@@ -545,9 +558,16 @@ function medArmar(){MD.plata=($('medPlata').value||'').replace(/\D/g,'');
   its.forEach(it=>it.q=Math.max(1,Math.round(it.cant)));
   const tot=L=>L.reduce((a,it)=>a+minP(it.p)*it.q,0),B=+MD.plata||0;let msg='',T;
   if(B){const opc=its.filter(i=>i.opt);its=its.filter(i=>!i.opt);T=tot(its);
-    while(T>B){const c=its.filter(i=>i.q>1).sort((a,b)=>b.q/b.cant0-a.q/a.cant0||b.q-a.q)[0]||its.filter(i=>i.q>1).sort((a,b)=>b.q-a.q)[0];if(!c)break;c.q--;T=tot(its)}
+    while(T>B){const c=its.filter(i=>i.q>1).sort((a,b)=>b.q/b.cant0-a.q/a.cant0||b.q-a.q)[0];if(!c)break;c.q--;T=tot(its)}
     let sacados=opc.length;for(const o of opc)if(T+minP(o.p)*o.q<=B){its.push(o);T+=minP(o.p)*o.q;sacados--}
-    msg=T>B?`Con $${fmtN(B)} no llega para ${MD.dias} días: lo mínimo es unos $${fmtN(T)}. Probá con menos días.`:its.some(i=>i.q<Math.round(i.cant))||sacados?`Para que entre en $${fmtN(B)} bajamos algunas cantidades${sacados?' y dejamos afuera lo menos necesario':''}.`:''}
+    let sumados=0;
+    if(T<=B){ // sobra plata: sumamos variedad y después más cantidad, hasta usar casi todo
+      for(const [q,n,fl] of MEXT){if(B-T<500)break;if(MD.dieta.includes('v')&&fl.includes('v'))continue;if(MD.dieta.includes('g')&&fl.includes('g'))continue;if(MD.dieta.includes('l')&&fl.includes('l'))continue;if(fl.includes('n')&&!MD.ni)continue;
+        const p=elegir(q);if(!p||its.some(i=>i.p.e===p.e))continue;const qq=Math.max(1,Math.round(n*per*sem/2));const c=minP(p)*qq;if(T+c<=B){its.push({p,cant:qq,cant0:qq,q:qq,opt:true});T+=c;sumados++}}
+      let otra=true;while(otra&&T<B*0.97){otra=false;for(const it of [...its].sort((a,b)=>a.q/a.cant0-b.q/b.cant0)){const c=minP(it.p);if(it.q<it.cant0*2.5+1&&T+c<=B){it.q++;T+=c;otra=true}}}}
+    msg=T>B?`Con $${fmtN(B)} no llega para ${MD.dias} días: lo mínimo es unos $${fmtN(T)}. Probá con menos días.`
+      :sumados||T>=B*0.9?`Usamos tu plata lo mejor posible: te quedan unos $${fmtN(B-T)} de margen.`
+      :`Para que entre en $${fmtN(B)} bajamos algunas cantidades${sacados?' y dejamos afuera lo menos necesario':''}.`}
   else T=tot(its);
   if(!its.length){$('medMsg').textContent='Todavía no tenemos esos productos en los súper de tu zona.';return}
   S.cart={};for(const it of its)S.cart[it.p.e]=(S.cart[it.p.e]||0)+it.q;save();medCerrar();render();
@@ -614,7 +634,7 @@ function renderCompra(){
   const home=nav&&!S.sec,mine=LIST.filter(p=>S.cart[p.e]);
   const fn=S.fav?Object.keys(S.fav).filter(e=>CAT.has(e)).length:0;
   const nf=(S.favs||[]).filter(e=>CAT.has(e)).length;
-  $('fav').innerHTML=home?favHtml()+avisoFav()+(fn&&!sameFav()?`<button class="big2 y" id="useFav">Mi compra de siempre (${fn} productos)</button>`:'')+(!count()&&S.ult&&!fn?`<button class="big2 y" id="useUlt">Repetir mi compra del ${esc(S.ult.f)} (${Object.keys(S.ult.cart).filter(e=>CAT.has(e)).length} productos)</button>`:'')+(count()?`<button class="big2" id="medOpen">🧮 Armá tu compra a medida</button>`+(sameFav()?'':`<button class="big2" id="saveFav">Guardar como "mi compra de siempre"</button>`):`<button class="big2 y" id="medOpen">🧮 Armá tu compra a medida</button><button class="big2" data-arm="0">Compra de la semana</button>`):'';
+  $('fav').innerHTML=home?favHtml()+avisoFav()+(fn&&!sameFav()?`<button class="big2 y" id="useFav">Mi compra de siempre (${fn} productos)</button>`:'')+(!count()&&S.ult&&!fn?`<button class="big2 y" id="useUlt">Repetir mi compra del ${esc(S.ult.f)} (${Object.keys(S.ult.cart).filter(e=>CAT.has(e)).length} productos)</button>`:'')+(count()?`<button class="big2" id="medOpen">🧮 Armá tu compra a medida</button>`+(sameFav()?'':`<button class="big2" id="saveFav">Guardar como "mi compra de siempre"</button>`):`<button class="big2 y" id="medOpen">🧮 Decime cuánto tenés y te armo la compra</button><button class="big2" data-arm="0">Compra de la semana</button>`):'';
   if(home&&nf)$('rubros').innerHTML=`<button class="secb" data-sec="Mis favoritos">Mis favoritos (${nf}) ›</button>`+$('rubros').innerHTML;
   if(home&&!count())$('rubros').innerHTML+=`<p class="small" style="margin-top:14px">Otros changuitos armados:</p><div class="arm">${ARMADOS.slice(1).map(([i,t],k)=>`<button class="big2" data-arm="${k+1}">${i} ${t}</button>`).join('')}</div>`;
   $('mine').innerHTML=home&&mine.length?`<h3 class="grp">Tu changuito (${mine.length})</h3><div class="grid">${mine.map(card).join('')}</div>`:(home?'<p class="help">Escribí arriba lo que buscás (por ejemplo: <b>yerba</b>, <b>fideos</b>, <b>leche</b>) o elegí una categoría.</p>':'');
@@ -719,6 +739,8 @@ document.addEventListener('click',e=>{
   if(e.target.closest('#medOpen')){medAbrir();return}
   if(e.target.closest('#medClose')){medCerrar();return}
   if(e.target.closest('#medGo')){medArmar();return}
+  if(e.target.closest('#medFraseGo')){const t=($('medFrase')||{}).value||'';if(!medFrase(t)){$('medMsg').textContent='Decime cuánta plata tenés, por ejemplo: "tengo 120.000 para la semana, somos 2 adultos".';return}medAbrir();$('medPlata').value=MD.plata;medArmar();return}
+  if(e.target.closest('#medMic')){const R=window.SpeechRecognition||window.webkitSpeechRecognition;if(!R){$('medMsg').textContent='Tu celular no deja usar el micrófono acá: escribilo.';return}const r=new R();r.lang='es-AR';r.onresult=ev=>{const t=ev.results[0][0].transcript;$('medFrase').value=t;if(medFrase(t)){medAbrir();$('medPlata').value=MD.plata;medArmar()}};r.start();return}
   {const b=e.target.closest('[data-md]');if(b){MD.plata=($('medPlata')||{}).value||MD.plata;MD[b.dataset.md]=+b.dataset.v;medAbrir();return}}
   {const b=e.target.closest('[data-mdn]');if(b){MD.plata=($('medPlata')||{}).value||MD.plata;const v=b.dataset.mdn;MD.no=MD.no.includes(v)?MD.no.filter(x=>x!==v):[...MD.no,v];medAbrir();return}}
   {const b=e.target.closest('[data-mdd]');if(b){MD.plata=($('medPlata')||{}).value||MD.plata;const v=b.dataset.mdd;MD.dieta=MD.dieta.includes(v)?MD.dieta.filter(x=>x!==v):[...MD.dieta,v];medAbrir();return}}
