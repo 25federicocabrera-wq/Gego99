@@ -1,40 +1,40 @@
 {
- "actualizado": "21/12/2026 11:42",
+ "actualizado": "22/12/2026 11:38",
  "supers": {
   "vea": {
    "super": "Vea",
-   "productos": 6308,
-   "actualizado": "21/12/2026 09:12",
+   "productos": 6088,
+   "actualizado": "22/12/2026 09:08",
    "estado": "ok"
   },
   "dia": {
    "super": "Día",
-   "productos": 4700,
-   "actualizado": "21/12/2026 09:12",
+   "productos": 4693,
+   "actualizado": "22/12/2026 09:08",
    "estado": "ok"
   },
   "changomas": {
    "super": "ChangoMás",
-   "productos": 9975,
-   "actualizado": "21/12/2026 09:12",
+   "productos": 9853,
+   "actualizado": "22/12/2026 09:08",
    "estado": "ok"
   },
   "jumbo": {
    "super": "Jumbo",
-   "productos": 9914,
-   "actualizado": "21/12/2026 09:12",
+   "productos": 9582,
+   "actualizado": "22/12/2026 09:08",
    "estado": "ok"
   },
   "disco": {
    "super": "Disco",
-   "productos": 8371,
-   "actualizado": "21/12/2026 09:12",
+   "productos": 8135,
+   "actualizado": "22/12/2026 09:08",
    "estado": "ok"
   },
   "carrefour": {
    "super": "Carrefour",
-   "productos": 14548,
-   "actualizado": "21/12/2026 09:12",
+   "productos": 14380,
+   "actualizado": "22/12/2026 09:08",
    "estado": "ok"
   },
   "libertad": {
@@ -45,14 +45,14 @@
   },
   "cordiez": {
    "super": "Cordiez",
-   "productos": 5041,
-   "actualizado": "21/12/2026 09:12",
+   "productos": 5046,
+   "actualizado": "22/12/2026 09:08",
    "estado": "ok"
   },
   "toledo": {
    "super": "Toledo",
-   "productos": 4376,
-   "actualizado": "21/12/2026 09:12",
+   "productos": 4381,
+   "actualizado": "22/12/2026 09:08",
    "estado": "ok"
   },
   "atomo": {
@@ -69,14 +69,14 @@
   },
   "josimar": {
    "super": "Josimar",
-   "productos": 5345,
-   "actualizado": "21/12/2026 09:12",
+   "productos": 5304,
+   "actualizado": "22/12/2026 09:08",
    "estado": "ok"
   },
   "elnene": {
    "super": "El Nene",
-   "productos": 4615,
-   "actualizado": "21/12/2026 09:12",
+   "productos": 4589,
+   "actualizado": "22/12/2026 09:08",
    "estado": "ok"
   },
   "lacoope": {
