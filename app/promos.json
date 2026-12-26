@@ -1,5 +1,5 @@
 {
- "actualizado": "25/12/2026",
+ "actualizado": "26/12/2026",
  "nota": "Solo promos confirmadas en la página oficial del súper o del banco. Cada una se borra sola cuando pasa su fecha. Confirmá en caja antes de pagar.",
  "promos": [
   {
@@ -21,7 +21,7 @@
    "solo_para": null,
    "condiciones": "Descuento en el acto, sin tope. Vale en Hiper, Market, Express, Maxi y online. Acumulable con otras promos. No incluye carnicería, fiambrería, frutas, verduras, electro, bazar, ferretería, juguetería, librería, textil, Ofertón por bulto, Pack Familiar ni Precio Súper Bajo.",
    "fuente": "https://carrefourbanco.com.ar/promociones-carrefour/",
-   "verificado": "2026-12-25"
+   "verificado": "2026-12-26"
   },
   {
    "supers": [
@@ -41,7 +41,7 @@
    "solo_para": null,
    "condiciones": "Sin tope. Vale en Hiper, Market, Express y online. No vale en Carrefour Maxi. No incluye carnicería, fiambrería, frutas, verduras, electro, bazar, juguetería, textil, Ofertón por bulto, Pack Familiar ni Precio Súper Bajo.",
    "fuente": "https://carrefourbanco.com.ar/promociones-carrefour/",
-   "verificado": "2026-12-25"
+   "verificado": "2026-12-26"
   },
   {
    "supers": [
@@ -63,7 +63,7 @@
    "solo_para": "clientes mayores de 60 años con Tarjeta de Crédito Carrefour",
    "condiciones": "No incluye electro ni algunas marcas de vino.",
    "fuente": "https://carrefourbanco.com.ar/promociones-carrefour/",
-   "verificado": "2026-12-25"
+   "verificado": "2026-12-26"
   },
   {
    "supers": [
@@ -84,7 +84,7 @@
    "solo_para": null,
    "condiciones": "Solo en Carrefour Maxi (no vale en Hiper, Market, Express ni online). En 1 pago, sin billeteras virtuales. No incluye electro, tecnología, algunos vinos, leches infantiles, carnicería ni huevos. No acumulable.",
    "fuente": "https://carrefourbanco.com.ar/promociones-carrefour/",
-   "verificado": "2026-12-25"
+   "verificado": "2026-12-26"
   },
   {
    "supers": [
@@ -105,7 +105,7 @@
    "solo_para": null,
    "condiciones": "Es reintegro: te lo devuelven en la cuenta (hasta $20.000 por mes por cliente). Solo con tarjetas de crédito Visa o Mastercard del Banco Nación pagando con MODO BNA+.",
    "fuente": "https://www.bna.com.ar/Personas/DescuentosYPromociones/4496",
-   "verificado": "2026-12-25"
+   "verificado": "2026-12-26"
   },
   {
    "supers": [
@@ -126,7 +126,7 @@
    "solo_para": null,
    "condiciones": "Pagando con MODO.",
    "fuente": "https://www.supervielle.com.ar/personas/beneficios/descuentos/supermercados",
-   "verificado": "2026-12-25"
+   "verificado": "2026-12-26"
   },
   {
    "supers": [
@@ -146,7 +146,7 @@
    "solo_para": null,
    "condiciones": "Pagando con QR de MODO BNA+. Vale en tienda y online. No vale con saldo en cuenta.",
    "fuente": "https://semananacion.com.ar/vea",
-   "verificado": "2026-12-25"
+   "verificado": "2026-12-26"
   },
   {
    "supers": [
@@ -166,7 +166,7 @@
    "solo_para": null,
    "condiciones": "Pagando con MODO.",
    "fuente": "https://www.supervielle.com.ar/personas/beneficios/descuentos/supermercados",
-   "verificado": "2026-12-25"
+   "verificado": "2026-12-26"
   },
   {
    "supers": [
@@ -186,7 +186,7 @@
    "solo_para": "jubilados que cobran en Supervielle",
    "condiciones": "Con tarjeta de débito Supervielle.",
    "fuente": "https://www.supervielle.com.ar/personas/beneficios/descuentos/supermercados",
-   "verificado": "2026-12-25"
+   "verificado": "2026-12-26"
   },
   {
    "supers": [
@@ -206,7 +206,7 @@
    "solo_para": null,
    "condiciones": "En 1 pago, solo con crédito. Es reintegro en el resumen. Clientes Patagonia Singular: 30% con tope $20.000 por mes. No vale con billeteras virtuales, salvo MODO, Google Pay y Apple Pay.",
    "fuente": "https://ahorrosybeneficios.bancopatagonia.com.ar/ahorrosybeneficios/changomas3.html",
-   "verificado": "2026-12-25"
+   "verificado": "2026-12-26"
   },
   {
    "supers": [
@@ -226,7 +226,7 @@
    "solo_para": null,
    "condiciones": "Patagonia Plus: 20% (tope $15.000 por mes). Patagonia Singular: 30% (tope $20.000 por mes). Vale en Hiper, Market, Express, Maxi y online (entrega en miércoles). No incluye electro, celulares, carnicería, fiambres, algunos vinos, Precios Cuidados, leche infantil ni productos marca Carrefour de almacén, lácteos, bebidas, perfumería y limpieza. No acumulable.",
    "fuente": "https://ahorrosybeneficios.bancopatagonia.com.ar/ahorrosybeneficios/carrefour3.html",
-   "verificado": "2026-12-25"
+   "verificado": "2026-12-26"
   },
   {
    "supers": [
@@ -246,7 +246,7 @@
    "solo_para": "clientes que cobran el sueldo en Banco Patagonia",
    "condiciones": "En 1 pago. Patagonia Plus: 25% (tope $20.000 por mes). Patagonia Singular: 35% (tope $25.000 por mes). Reemplaza a la promo común, no se suman. Vale en Hiper, Market, Express, Maxi y online (entrega en miércoles). No incluye electro, celulares, carnicería, fiambres, algunos vinos, Precios Cuidados, leche infantil ni productos marca Carrefour de almacén, lácteos, bebidas, perfumería y limpieza. No acumulable.",
    "fuente": "https://ahorrosybeneficios.bancopatagonia.com.ar/ahorrosybeneficios/carrefour4.html",
-   "verificado": "2026-12-25"
+   "verificado": "2026-12-26"
   }
  ]
 }
