@@ -1,7 +1,7 @@
 {
  "super": "Toledo",
  "fuente": "https://www.toledodigital.com.ar",
- "actualizado": "25/12/2026 09:02",
+ "actualizado": "26/12/2026 08:58",
  "productos": {
   "7790670053385": {
    "nombre": "PAPA FRITAS",
@@ -843,18 +843,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/tomate-triturado-don-francisco-950g-31786/p"
   },
-  "7798308964188": {
-   "nombre": "Tomate Condimentado Chili Casa de la Torre 350g",
-   "marca": "CASA D LA TORRE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Conservas de Tomate/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/158566/32473.jpg?v=638796759732900000",
-   "precio": 5080.0,
-   "unidad": "unidad",
-   "precio_lista": 5080.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/tomate-condimentado-chili-casa-de-la-torre-350g-32473/p"
-  },
   "7792350068221": {
    "nombre": "Tomate Perita Entero Inalpa x 400 grs.",
    "marca": "INALPA",
@@ -890,6 +878,18 @@
    "precio_lista": 3570.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/tomate-con-albahaca-y-ajo-casa-de-la-torre-500g-29146/p"
+  },
+  "7798308964188": {
+   "nombre": "Tomate Condimentado Chili Casa de la Torre 350g",
+   "marca": "CASA D LA TORRE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Conservas de Tomate/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/158566/32473.jpg?v=638796759732900000",
+   "precio": 5080.0,
+   "unidad": "unidad",
+   "precio_lista": 5080.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/tomate-condimentado-chili-casa-de-la-torre-350g-32473/p"
   },
   "7798308964195": {
    "nombre": "Tomate Bolognesa Casa de la Torre 350g",
@@ -1311,30 +1311,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/alfajor-tita-36g-56860/p"
   },
-  "77915481": {
-   "nombre": "Alfajor Triple Pepito Terrabusi",
-   "marca": "PEPITOS",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/176413/27068.jpg?v=638796897582330000",
-   "precio": 2199.0,
-   "unidad": "unidad",
-   "precio_lista": 2199.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/alfajor-triple-pepito-terrabusi-27068/p"
-  },
-  "77956699": {
-   "nombre": "Alfajor Triple Shot 60g",
-   "marca": "SHOT",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/176382/27063.jpg?v=638796897343500000",
-   "precio": 2299.0,
-   "unidad": "unidad",
-   "precio_lista": 2299.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/alfajor-triple-shot-60g-27063/p"
-  },
   "7790070103192": {
    "nombre": "ALFAJOR SUPER DDL EST",
    "marca": "CHOCOARROZ",
@@ -1358,6 +1334,30 @@
    "precio_lista": 2000.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/alfajor-milka-mousse-42g-52628/p"
+  },
+  "77915481": {
+   "nombre": "Alfajor Triple Pepito Terrabusi",
+   "marca": "PEPITOS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/176413/27068.jpg?v=638796897582330000",
+   "precio": 2199.0,
+   "unidad": "unidad",
+   "precio_lista": 2199.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/alfajor-triple-pepito-terrabusi-27068/p"
+  },
+  "77956699": {
+   "nombre": "Alfajor Triple Shot 60g",
+   "marca": "SHOT",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/176382/27063.jpg?v=638796897343500000",
+   "precio": 2299.0,
+   "unidad": "unidad",
+   "precio_lista": 2299.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/alfajor-triple-shot-60g-27063/p"
   },
   "77903785": {
    "nombre": "Alfajor Milka Triple Mousse 55g",
@@ -1467,6 +1467,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/alfajor-milka-triple-mousse-blanco-55g-14815/p"
   },
+  "7790040143654": {
+   "nombre": "Alfajor Cofler Block Relleno Mouse y Maní 40g",
+   "marca": "COFLER BLOCK",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/160120/28789.jpg?v=638796770837200000",
+   "precio": 1200.0,
+   "unidad": "unidad",
+   "precio_lista": 1200.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/alfajor-cofler-block-relleno-mouse-y-mani-40g-28789/p"
+  },
   "77903792": {
    "nombre": "Alfajor Terrabusi Triple Con Dulce De Leche 70g",
    "marca": "Terrabusi",
@@ -1490,18 +1502,6 @@
    "precio_lista": 700.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/-alfajor-triple-dulce-de-leche-bañado-blanco-60gr-24849/p"
-  },
-  "7790040143654": {
-   "nombre": "Alfajor Cofler Block Relleno Mouse y Maní 40g",
-   "marca": "COFLER BLOCK",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Alfajores/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/160120/28789.jpg?v=638796770837200000",
-   "precio": 1200.0,
-   "unidad": "unidad",
-   "precio_lista": 1200.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/alfajor-cofler-block-relleno-mouse-y-mani-40g-28789/p"
   },
   "7790670053132": {
    "nombre": "RELL TARTA ACELGA",
@@ -1623,18 +1623,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/medallones-de-espinaca-vegetalex-x-4u-28255/p"
   },
-  "7790670052579": {
-   "nombre": "Espinaca Green Life 1.1 Kg",
-   "marca": "Green Life",
-   "rubro": "Congelados",
-   "categoria": "/Congelados/Vegetales congelados/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181561/27996.jpg?v=638796939483970000",
-   "precio": 9999.0,
-   "unidad": "unidad",
-   "precio_lista": 9999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/espinaca-green-life-1-1-kg-27996/p"
-  },
   "7790070036278": {
    "nombre": "Espinaca Granja del Sol 500g",
    "marca": "GRANJA DEL SOL",
@@ -1647,17 +1635,17 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/espinaca-granja-del-sol-500g-25519/p"
   },
-  "7790070336675": {
-   "nombre": "Fideos Rina Matarazzo Spaguetti Espinaca 500Gr.",
-   "marca": "RINA MATARAZZO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/157605/15338.png?v=638796752687430000",
-   "precio": 3569.0,
+  "7790670052579": {
+   "nombre": "Espinaca Green Life 1.1 Kg",
+   "marca": "Green Life",
+   "rubro": "Congelados",
+   "categoria": "/Congelados/Vegetales congelados/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181561/27996.jpg?v=638796939483970000",
+   "precio": 9999.0,
    "unidad": "unidad",
-   "precio_lista": 3569.0,
+   "precio_lista": 9999.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/fideos-rina-matarazzo-spaguetti-espinaca-500gr--15338/p"
+   "link": "https://www.toledodigital.com.ar/espinaca-green-life-1-1-kg-27996/p"
   },
   "7790070317469": {
    "nombre": "Lucchettinis Lucchetti Espinaca y Queso 500g",
@@ -1670,6 +1658,18 @@
    "precio_lista": 5399.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/lucchettinis-lucchetti-espinaca-y-queso-500g-74045/p"
+  },
+  "7790070336675": {
+   "nombre": "Fideos Rina Matarazzo Spaguetti Espinaca 500Gr.",
+   "marca": "RINA MATARAZZO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/157605/15338.png?v=638796752687430000",
+   "precio": 3569.0,
+   "unidad": "unidad",
+   "precio_lista": 3569.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/fideos-rina-matarazzo-spaguetti-espinaca-500gr--15338/p"
   },
   "7790174001356": {
    "nombre": "Milanesas de Soja Vegetalex Espinaca x 4u",
@@ -3057,18 +3057,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/helado-pote-com-com-limon-500g-13149/p"
   },
-  "7791813444411": {
-   "nombre": "Gaseosa 7Up Lima-Limón 1.5L",
-   "marca": "7 UP",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Gaseosas/Botella 1.5 lts/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/168238/17046.jpg?v=638796831494830000",
-   "precio": 3999.0,
-   "unidad": "unidad",
-   "precio_lista": 3999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/gaseosa-7up-lima-limon-1-5l-17046/p"
-  },
   "7798348239093": {
    "nombre": "SAHU PERF PREM ENER LIMON",
    "marca": "TAO",
@@ -3083,6 +3071,18 @@
    ],
    "link": "https://www.toledodigital.com.ar/sahu-perf-prem-ener-limon-34380/p"
   },
+  "7791813444411": {
+   "nombre": "Gaseosa 7Up Lima-Limón 1.5L",
+   "marca": "7 UP",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Gaseosas/Botella 1.5 lts/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/168238/17046.jpg?v=638796831494830000",
+   "precio": 3999.0,
+   "unidad": "unidad",
+   "precio_lista": 3999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/gaseosa-7up-lima-limon-1-5l-17046/p"
+  },
   "7791813444381": {
    "nombre": "Gaseosa 7Up Lima-Limón 500ml",
    "marca": "7 UP",
@@ -3095,18 +3095,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/gaseosa-7up-lima-limon-500ml-14006/p"
   },
-  "7792758000236": {
-   "nombre": "Gaseosa Secco Lima Limón 3 Litros",
-   "marca": "SECCO",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Gaseosas/Botella 3 lts/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/186972/34226.jpg?v=639009924554830000",
-   "precio": 2460.0,
-   "unidad": "unidad",
-   "precio_lista": 2460.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/gaseosa-secco-lima-limon-3-litros-34226/p"
-  },
   "7792758001509": {
    "nombre": "Gaseosa Secco Lima Limón 1.5 Litros",
    "marca": "SECCO",
@@ -3118,6 +3106,18 @@
    "precio_lista": 1490.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/gaseosa-secco-lima-limon-1-5-litros-34229/p"
+  },
+  "7792758000236": {
+   "nombre": "Gaseosa Secco Lima Limón 3 Litros",
+   "marca": "SECCO",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Gaseosas/Botella 3 lts/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/186972/34226.jpg?v=639009924554830000",
+   "precio": 2460.0,
+   "unidad": "unidad",
+   "precio_lista": 2460.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/gaseosa-secco-lima-limon-3-litros-34226/p"
   },
   "7791813777021": {
    "nombre": "Gaseosa 7Up Lima Limón Lata 354ml",
@@ -3383,6 +3383,42 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/detergent-ultra-limon-35111/p"
   },
+  "7791905004585": {
+   "nombre": "DEO AERO AMBIENTE LIMON",
+   "marca": "HARPER'S",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Desodorantes de Ambientes/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187596/34057.jpg?v=639035801586300000",
+   "precio": 3359.0,
+   "unidad": "unidad",
+   "precio_lista": 3359.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/deo-aero-ambiente-limon-34057/p"
+  },
+  "7791290794078": {
+   "nombre": "Detergente Bioactive Limón Botella",
+   "marca": "Cif",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Cocina/Detergentes/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/180162/19184.jpg?v=638796925689170000",
+   "precio": 5800.0,
+   "unidad": "unidad",
+   "precio_lista": 5800.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/detergente-bioactive-limon-botella-19184/p"
+  },
+  "7790070411952": {
+   "nombre": "Oblea de Arroz sabor Limon",
+   "marca": "GALLO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Golosinas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/168250/93640.jpg?v=638796831581270000",
+   "precio": 1699.0,
+   "unidad": "unidad",
+   "precio_lista": 1699.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/oblea-de-arroz-sabor-limon-93640/p"
+  },
   "7790990003787": {
    "nombre": "DETERGENTE ULTRA LIMON DP",
    "marca": "MAGISTRAL",
@@ -3430,42 +3466,6 @@
    "precio_lista": 490.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/pastillas-drf-limon-23g-29457/p"
-  },
-  "7791905004585": {
-   "nombre": "DEO AERO AMBIENTE LIMON",
-   "marca": "HARPER'S",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Desodorantes de Ambientes/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187596/34057.jpg?v=639035801586300000",
-   "precio": 3359.0,
-   "unidad": "unidad",
-   "precio_lista": 3359.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/deo-aero-ambiente-limon-34057/p"
-  },
-  "7791290794078": {
-   "nombre": "Detergente Bioactive Limón Botella",
-   "marca": "Cif",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Cocina/Detergentes/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/180162/19184.jpg?v=638796925689170000",
-   "precio": 5800.0,
-   "unidad": "unidad",
-   "precio_lista": 5800.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/detergente-bioactive-limon-botella-19184/p"
-  },
-  "7790070411952": {
-   "nombre": "Oblea de Arroz sabor Limon",
-   "marca": "GALLO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Golosinas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/168250/93640.jpg?v=638796831581270000",
-   "precio": 1699.0,
-   "unidad": "unidad",
-   "precio_lista": 1699.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/oblea-de-arroz-sabor-limon-93640/p"
   },
   "7791113004308": {
    "nombre": "Bizcochuelo Emeth de Limón 450g",
@@ -3539,42 +3539,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/bizcochuelo-exquisita-limon-fortificado-540g-91146/p"
   },
-  "7790950134100": {
-   "nombre": "Dr Lemon con Limón 1L",
-   "marca": "DR LEMON",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aperitivos/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/175346/3411.jpg?v=639058117356300000",
-   "precio": 4530.0,
-   "unidad": "unidad",
-   "precio_lista": 4530.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/dr-lemon-con-limon-1l-3411/p"
-  },
-  "7790040137820": {
-   "nombre": "Galletitas Maná Livianas Limón 145g",
-   "marca": "MANA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/168837/21661.jpg?v=638796835691200000",
-   "precio": 1320.0,
-   "unidad": "unidad",
-   "precio_lista": 1320.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/galletitas-mana-livianas-limon-145g-21661/p"
-  },
-  "7790950202816": {
-   "nombre": "Dr Lemon Sabor Limón 473ml",
-   "marca": "DR LEMON",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aperitivos/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/159857/89704.jpg?v=638796768925200000",
-   "precio": 2490.0,
-   "unidad": "unidad",
-   "precio_lista": 2490.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/dr-lemon-sabor-limon-473ml-89704/p"
-  },
   "7790710334597": {
    "nombre": "Yerba Mate CBSé Sabor a Limón 500g",
    "marca": "CBSE",
@@ -3635,18 +3599,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/gaseosa-7up-lima-limon-sin-azucar-2-25l-9714/p"
   },
-  "7791813403029": {
-   "nombre": "Agua Saborizada H2oh! Sabor Limón Sin Gas 1.5L",
-   "marca": "H2OH!",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Aguas/Saborizadas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/160527/28839.jpg?v=638796773812000000",
-   "precio": 2990.0,
-   "unidad": "unidad",
-   "precio_lista": 2990.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/agua-saborizada-h2oh--sabor-limon-sin-gas-1-5l-28839/p"
-  },
   "7791813405023": {
    "nombre": "Agua Saborizada H2oh! Sabor Limón Sin Gas 2L",
    "marca": "H2OH!",
@@ -3658,6 +3610,18 @@
    "precio_lista": 3140.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/agua-saborizada-h2oh--sabor-limon-sin-gas-2l-32572/p"
+  },
+  "7791813403029": {
+   "nombre": "Agua Saborizada H2oh! Sabor Limón Sin Gas 1.5L",
+   "marca": "H2OH!",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aguas/Saborizadas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/160527/28839.jpg?v=638796773812000000",
+   "precio": 2990.0,
+   "unidad": "unidad",
+   "precio_lista": 2990.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/agua-saborizada-h2oh--sabor-limon-sin-gas-1-5l-28839/p"
   },
   "7791293048048": {
    "nombre": "Jabón de tocador Lux de glicerina limón y flores x3 90 g.",
@@ -4187,6 +4151,30 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/shampoo-frutilla-glamorosa-74385/p"
   },
+  "7791337010833": {
+   "nombre": "YOGUR GRIEGO BEB FRUTILLA",
+   "marca": "GRIEGO",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190261/img-35660.png?v=639238873383370000",
+   "precio": 7799.0,
+   "unidad": "unidad",
+   "precio_lista": 7799.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/yogur-griego-beb-frutilla-35660/p"
+  },
+  "7791113001178": {
+   "nombre": "Gelatina De Frutilla Emeth 70g",
+   "marca": "EMETH",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Repostería/Gelatinas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/170917/81315.jpg?v=638796851108970000",
+   "precio": 1199.0,
+   "unidad": "unidad",
+   "precio_lista": 1199.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/gelatina-de-frutilla-emeth-70g-81315/p"
+  },
   "7791337010826": {
    "nombre": "YOGUR GRIEGO BOT FRUTILLA",
    "marca": "GRIEGO",
@@ -4234,30 +4222,6 @@
    "precio_lista": 1665.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/gelatina-royal-frutilla-25g-89484/p"
-  },
-  "7791337010833": {
-   "nombre": "YOGUR GRIEGO BEB FRUTILLA",
-   "marca": "GRIEGO",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190261/img-35660.png?v=639238873383370000",
-   "precio": 7799.0,
-   "unidad": "unidad",
-   "precio_lista": 7799.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/yogur-griego-beb-frutilla-35660/p"
-  },
-  "7791113001178": {
-   "nombre": "Gelatina De Frutilla Emeth 70g",
-   "marca": "EMETH",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Repostería/Gelatinas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/170917/81315.jpg?v=638796851108970000",
-   "precio": 1199.0,
-   "unidad": "unidad",
-   "precio_lista": 1199.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/gelatina-de-frutilla-emeth-70g-81315/p"
   },
   "77969118": {
    "nombre": "Chicles Beldent Frutilla x 6u",
@@ -4319,30 +4283,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/gelatina-exquisita-light-frutilla-25g-28200/p"
   },
-  "7791337010512": {
-   "nombre": "YOG BEB CLAS ENT FRUTILLA",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190074/img-32929.jpg?v=639234405168430000",
-   "precio": 6499.0,
-   "unidad": "unidad",
-   "precio_lista": 6499.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/yog-beb-clas-ent-frutilla-32929/p"
-  },
-  "7791337008663": {
-   "nombre": "Alimento Danonino Lácteo Frutilla 80g",
-   "marca": "Danonino",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190121/img-17906.jpg?v=639234566826300000",
-   "precio": 1500.0,
-   "unidad": "unidad",
-   "precio_lista": 1500.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/alimento-danonino-lacteo-frutilla-80g-17906/p"
-  },
   "7798186034737": {
    "nombre": "Caramelos Bull Dog Acidos de Frutilla",
    "marca": "BULL DOG",
@@ -4378,6 +4318,30 @@
    "precio_lista": 4860.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/galletitas-merengadas-rellenas-de-frutilla-264g-26657/p"
+  },
+  "7791337010512": {
+   "nombre": "YOG BEB CLAS ENT FRUTILLA",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190074/img-32929.jpg?v=639234405168430000",
+   "precio": 6499.0,
+   "unidad": "unidad",
+   "precio_lista": 6499.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/yog-beb-clas-ent-frutilla-32929/p"
+  },
+  "7791337008663": {
+   "nombre": "Alimento Danonino Lácteo Frutilla 80g",
+   "marca": "Danonino",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190121/img-17906.jpg?v=639234566826300000",
+   "precio": 1500.0,
+   "unidad": "unidad",
+   "precio_lista": 1500.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/alimento-danonino-lacteo-frutilla-80g-17906/p"
   },
   "7791120101663": {
    "nombre": "Almohaditas Molinos Ala Frutilla 90g",
@@ -5015,18 +4979,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/frutillas-green-life-400g-27997/p"
   },
-  "7791337009820": {
-   "nombre": "Yogur Bebible Ser PRO+ Con Proteínas Sabor Frutillas y Arándanos 190g",
-   "marca": "SER",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190165/img-33640.jpg?v=639235223399400000",
-   "precio": 4299.0,
-   "unidad": "unidad",
-   "precio_lista": 4299.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/yogur-bebible-ser-pro--con-proteinas-sabor-frutillas-y-arandanos-190g-33640/p"
-  },
   "7791337009974": {
    "nombre": "Yogur Yogurísimo Griego Frutillas a la Crema 125g",
    "marca": "YOGURISIMO",
@@ -5038,6 +4990,18 @@
    "precio_lista": 3999.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/yogur-yogurisimo-griego-frutillas-a-la-crema-125g-24626/p"
+  },
+  "7791337009820": {
+   "nombre": "Yogur Bebible Ser PRO+ Con Proteínas Sabor Frutillas y Arándanos 190g",
+   "marca": "SER",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190165/img-33640.jpg?v=639235223399400000",
+   "precio": 4299.0,
+   "unidad": "unidad",
+   "precio_lista": 4299.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/yogur-bebible-ser-pro--con-proteinas-sabor-frutillas-y-arandanos-190g-33640/p"
   },
   "7622201745936": {
    "nombre": "Jugo en Polvo Tang Sabor Durazno",
@@ -5351,18 +5315,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/mermelada-de-ciruela-19596/p"
   },
-  "7793360131547": {
-   "nombre": "Mermelada BC Ciruela 390g",
-   "marca": "BC",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Mermeladas, Dulces y Miel/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/173252/17877.jpg?v=638796868288030000",
-   "precio": 4340.0,
-   "unidad": "unidad",
-   "precio_lista": 4340.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/mermelada-bc-ciruela-390g-17877/p"
-  },
   "7791113000294": {
    "nombre": "Mermelada Emeth Ciruela 420g",
    "marca": "EMETH",
@@ -5386,6 +5338,18 @@
    "precio_lista": 2950.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/mermelada-emeth-ciruela-454g-52399/p"
+  },
+  "7793360131547": {
+   "nombre": "Mermelada BC Ciruela 390g",
+   "marca": "BC",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Mermeladas, Dulces y Miel/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/173252/17877.jpg?v=638796868288030000",
+   "precio": 4340.0,
+   "unidad": "unidad",
+   "precio_lista": 4340.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/mermelada-bc-ciruela-390g-17877/p"
   },
   "7790580132248": {
    "nombre": "Mermelada Arcor Light Ciruela 390g",
@@ -5953,18 +5917,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/nuggets-de-pollo-granja-del-sol-400g-24571/p"
   },
-  "7791416066096": {
-   "nombre": "Alimento Para Gatos Sabor Pollo Y Leche",
-   "marca": "RAZA",
-   "rubro": "Mascotas",
-   "categoria": "/Mascotas/Alimento para gatos/Secos/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/162592/20554.jpg?v=638796788963370000",
-   "precio": 6479.0,
-   "unidad": "unidad",
-   "precio_lista": 6479.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/-alimento-para-gatos-sabor-pollo-y-leche-20554/p"
-  },
   "7790070036148": {
    "nombre": "Supremitas de Pollo Granja del Sol Crocantes 480g",
    "marca": "GRANJA DEL SOL",
@@ -5976,6 +5928,18 @@
    "precio_lista": 12499.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/supremitas-de-pollo-granja-del-sol-crocantes-480g-24567/p"
+  },
+  "7791416066096": {
+   "nombre": "Alimento Para Gatos Sabor Pollo Y Leche",
+   "marca": "RAZA",
+   "rubro": "Mascotas",
+   "categoria": "/Mascotas/Alimento para gatos/Secos/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/162592/20554.jpg?v=638796788963370000",
+   "precio": 6479.0,
+   "unidad": "unidad",
+   "precio_lista": 6479.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/-alimento-para-gatos-sabor-pollo-y-leche-20554/p"
   },
   "7790070035714": {
    "nombre": "Patitas De Pollo Con Cheddar Granja del Sol 400g",
@@ -6673,18 +6637,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/combo-primavera-mortadela---americano---primavera-flor-de-linares-500g-15396/p"
   },
-  "7794820015247": {
-   "nombre": "Queso Rallado Milkaut 120g",
-   "marca": "MILKAUT",
-   "rubro": "Fiambrería",
-   "categoria": "/Fiambrería/Quesos Rallados- en Hebras/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166667/93155.jpg?v=638796820173630000",
-   "precio": 5999.0,
-   "unidad": "unidad",
-   "precio_lista": 5999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-rallado-milkaut-120g-93155/p"
-  },
   "7790787251803": {
    "nombre": "Queso Rallado Ilolay 40g",
    "marca": "ILOLAY",
@@ -6696,6 +6648,18 @@
    "precio_lista": 2399.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/queso-rallado-ilolay-40g-6510/p"
+  },
+  "7794820015247": {
+   "nombre": "Queso Rallado Milkaut 120g",
+   "marca": "MILKAUT",
+   "rubro": "Fiambrería",
+   "categoria": "/Fiambrería/Quesos Rallados- en Hebras/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166667/93155.jpg?v=638796820173630000",
+   "precio": 5999.0,
+   "unidad": "unidad",
+   "precio_lista": 5999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/queso-rallado-milkaut-120g-93155/p"
   },
   "7794820000304": {
    "nombre": "Queso Rallado Milkaut 40g",
@@ -7033,66 +6997,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/pan-integral-bauducco-390g-30193/p"
   },
-  "7791620187808": {
-   "nombre": "Margarina Dánica Clásica Pan 200g",
-   "marca": "DANICA",
-   "rubro": "Panadería",
-   "categoria": "/Frescos/Mantecas y Margarinas/Margarina/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/162336/91103.jpg?v=638796787037600000",
-   "precio": 2825.0,
-   "unidad": "unidad",
-   "precio_lista": 2825.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/margarina-danica-clasica-pan-200g-91103/p"
-  },
-  "7798133020035": {
-   "nombre": "Pan Lacteado Grande Facilitas 540Gr.",
-   "marca": "FACILITAS",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190358/img-35600.png?v=639287872340830000",
-   "precio": 3290.0,
-   "unidad": "unidad",
-   "precio_lista": 3290.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/pan-lacteado-grande-facilitas-540gr--35600/p"
-  },
-  "7790070433169": {
-   "nombre": "Pan Rallado Preferido Fortificado 500g",
-   "marca": "PREFERIDO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Pan rallado y rebozadores/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179822/27628.jpg?v=638796923248300000",
-   "precio": 1995.0,
-   "unidad": "unidad",
-   "precio_lista": 1995.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/pan-rallado-preferido-fortificado-500g-27628/p"
-  },
-  "763571820131": {
-   "nombre": "Pan Integral The Fermento 500g",
-   "marca": "THE FERMENTO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165100/29523.jpg?v=638796808490900000",
-   "precio": 3999.0,
-   "unidad": "unidad",
-   "precio_lista": 3999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/pan-integral-the-fermento-500g-29523/p"
-  },
-  "7794840011946": {
-   "nombre": "Pan Lactal Igea Diet 390g",
-   "marca": "IGEA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/158469/67221.jpg?v=638796759069870000",
-   "precio": 3799.0,
-   "unidad": "unidad",
-   "precio_lista": 3799.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/pan-lactal-igea-diet-390g-67221/p"
-  },
   "7790813150131": {
    "nombre": "Levadura Mi Pan Instantánea 10g",
    "marca": "MI PAN",
@@ -7152,6 +7056,66 @@
    "precio_lista": 4999.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/pan-artesano-igea-bio-390g-38361/p"
+  },
+  "7791620187808": {
+   "nombre": "Margarina Dánica Clásica Pan 200g",
+   "marca": "DANICA",
+   "rubro": "Panadería",
+   "categoria": "/Frescos/Mantecas y Margarinas/Margarina/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/162336/91103.jpg?v=638796787037600000",
+   "precio": 2825.0,
+   "unidad": "unidad",
+   "precio_lista": 2825.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/margarina-danica-clasica-pan-200g-91103/p"
+  },
+  "7798133020035": {
+   "nombre": "Pan Lacteado Grande Facilitas 540Gr.",
+   "marca": "FACILITAS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190358/img-35600.png?v=639287872340830000",
+   "precio": 3290.0,
+   "unidad": "unidad",
+   "precio_lista": 3290.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/pan-lacteado-grande-facilitas-540gr--35600/p"
+  },
+  "7790070433169": {
+   "nombre": "Pan Rallado Preferido Fortificado 500g",
+   "marca": "PREFERIDO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Pan rallado y rebozadores/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179822/27628.jpg?v=638796923248300000",
+   "precio": 1995.0,
+   "unidad": "unidad",
+   "precio_lista": 1995.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/pan-rallado-preferido-fortificado-500g-27628/p"
+  },
+  "763571820131": {
+   "nombre": "Pan Integral The Fermento 500g",
+   "marca": "THE FERMENTO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165100/29523.jpg?v=638796808490900000",
+   "precio": 3999.0,
+   "unidad": "unidad",
+   "precio_lista": 3999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/pan-integral-the-fermento-500g-29523/p"
+  },
+  "7794840011946": {
+   "nombre": "Pan Lactal Igea Diet 390g",
+   "marca": "IGEA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/158469/67221.jpg?v=638796759069870000",
+   "precio": 3799.0,
+   "unidad": "unidad",
+   "precio_lista": 3799.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/pan-lactal-igea-diet-390g-67221/p"
   },
   "7791422000503": {
    "nombre": "Pan Rallado Primer Precio 400g",
@@ -7272,42 +7236,6 @@
    "precio_lista": 3799.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/pan-de-campo-the-fermento-400g-29522/p"
-  },
-  "763571820148": {
-   "nombre": "Pan Mini Baguette The Fermento x 4u",
-   "marca": "THE FERMENTO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165043/29516.jpg?v=638796808031830000",
-   "precio": 3599.0,
-   "unidad": "unidad",
-   "precio_lista": 3599.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/pan-mini-baguette-the-fermento-x-4u-29516/p"
-  },
-  "763571820063": {
-   "nombre": "Pan Arabe The Fermento x 4u",
-   "marca": "THE FERMENTO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/164979/29509.jpg?v=638796807516000000",
-   "precio": 3599.0,
-   "unidad": "unidad",
-   "precio_lista": 3599.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/pan-arabe-the-fermento-x-4u-29509/p"
-  },
-  "7794840010659": {
-   "nombre": "Pan de Mesa Igea Salado tipo Francés 390g",
-   "marca": "IGEA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/161859/6232.jpg?v=638796783609800000",
-   "precio": 2999.0,
-   "unidad": "unidad",
-   "precio_lista": 2999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/pan-de-mesa-igea-salado-tipo-frances-390g-6232/p"
   },
   "7792180004741": {
    "nombre": "Pan Rallado Plus Mama Cocina 500gr",
@@ -7621,6 +7549,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionar-pantene-equilibrio-200ml-26808/p"
   },
+  "7794840010659": {
+   "nombre": "Pan de Mesa Igea Salado tipo Francés 390g",
+   "marca": "IGEA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/161859/6232.jpg?v=638796783609800000",
+   "precio": 2999.0,
+   "unidad": "unidad",
+   "precio_lista": 2999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/pan-de-mesa-igea-salado-tipo-frances-390g-6232/p"
+  },
   "7794529042254": {
    "nombre": "Grisines Tosti Clásicos 100g",
    "marca": "TOSTI",
@@ -7693,18 +7633,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/tostadas-sin-sal-29482/p"
   },
-  "7791568000504": {
-   "nombre": "Tostadas Dulces Firenze 180g",
-   "marca": "FIRENZE",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Tostadas, Tostadas de Arroz y Talitas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/159389/28670.jpg?v=638796765558970000",
-   "precio": 1849.0,
-   "unidad": "unidad",
-   "precio_lista": 1849.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/tostadas-dulces-firenze-180g-28670/p"
-  },
   "7794529041653": {
    "nombre": "Tostadas Tosti Clásica 140g",
    "marca": "TOSTI",
@@ -7716,6 +7644,18 @@
    "precio_lista": 2450.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/tostadas-tosti-clasica-140g-22976/p"
+  },
+  "7791568000504": {
+   "nombre": "Tostadas Dulces Firenze 180g",
+   "marca": "FIRENZE",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Tostadas, Tostadas de Arroz y Talitas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/159389/28670.jpg?v=638796765558970000",
+   "precio": 1849.0,
+   "unidad": "unidad",
+   "precio_lista": 1849.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/tostadas-dulces-firenze-180g-28670/p"
   },
   "7790040124509": {
    "nombre": "Tostadas Criollitas Clásicas 195g",
@@ -7741,18 +7681,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/tostadas-tosti-light-140g-22978/p"
   },
-  "7791568006377": {
-   "nombre": "TOSTADAS C/SEMI Y CEREAL",
-   "marca": "PRIMER PRECIO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/155760/29483.jpg?v=638672976030900000",
-   "precio": 1700.0,
-   "unidad": "unidad",
-   "precio_lista": 1700.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/tostadas-c-semi-y-cereal-29483/p"
-  },
   "7798126073970": {
    "nombre": "Tostadas Clásicas Gaona Alamesa 200g",
    "marca": "GAONA ALAMESA",
@@ -7776,6 +7704,18 @@
    "precio_lista": 2200.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/tostadas-firenze-sin-sal-180g-28669/p"
+  },
+  "7791568006377": {
+   "nombre": "TOSTADAS C/SEMI Y CEREAL",
+   "marca": "PRIMER PRECIO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/155760/29483.jpg?v=638672976030900000",
+   "precio": 1700.0,
+   "unidad": "unidad",
+   "precio_lista": 1700.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/tostadas-c-semi-y-cereal-29483/p"
   },
   "7798126074007": {
    "nombre": "Tostadas Light Gaona Alamesa 200g",
@@ -8173,18 +8113,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/nuggets-100--vegetal-vegetalex-x-2u-28245/p"
   },
-  "7791337007956": {
-   "nombre": "Leche Silk de Almendras Chocolate 1L",
-   "marca": "SILK",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Leche/Leches Vegetales/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190178/img-1650.jpg?v=639235415480870000",
-   "precio": 6299.0,
-   "unidad": "unidad",
-   "precio_lista": 6299.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/leche-silk-de-almendras-chocolate-1l-1650/p"
-  },
   "8445290900654": {
    "nombre": "Leche Nestle Condensada Azucarada 395g",
    "marca": "NESTLE",
@@ -8208,6 +8136,18 @@
    "precio_lista": 1645.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/postre-royal-dulce-de-leche-75g-16107/p"
+  },
+  "7791337007956": {
+   "nombre": "Leche Silk de Almendras Chocolate 1L",
+   "marca": "SILK",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Leche/Leches Vegetales/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190178/img-1650.jpg?v=639235415480870000",
+   "precio": 6299.0,
+   "unidad": "unidad",
+   "precio_lista": 6299.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/leche-silk-de-almendras-chocolate-1l-1650/p"
   },
   "7791337007949": {
    "nombre": "Leche Silk de Almendras Vainilla 1L",
@@ -8293,18 +8233,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/leche-de-almendras-silk-sin-azucar-1l-1200/p"
   },
-  "7790070413130": {
-   "nombre": "Flan Exquisita Sabor Dulce De Leche En Sobre 40g",
-   "marca": "EXQUISITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Repostería/Flanes y postres/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/163985/16297.jpg?v=638796799770900000",
-   "precio": 1259.0,
-   "unidad": "unidad",
-   "precio_lista": 1259.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/flan-exquisita-sabor-dulce-de-leche-en-sobre-40g-16297/p"
-  },
   "7791416072530": {
    "nombre": "Alimento Para Gato Cachorro Carne Y Leche",
    "marca": "RAZA",
@@ -8316,6 +8244,18 @@
    "precio_lista": 4315.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/-alimento-para-gato-cachorro-carne-y-leche-20555/p"
+  },
+  "7790070413130": {
+   "nombre": "Flan Exquisita Sabor Dulce De Leche En Sobre 40g",
+   "marca": "EXQUISITA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Repostería/Flanes y postres/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/163985/16297.jpg?v=638796799770900000",
+   "precio": 1259.0,
+   "unidad": "unidad",
+   "precio_lista": 1259.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/flan-exquisita-sabor-dulce-de-leche-en-sobre-40g-16297/p"
   },
   "7798131010076": {
    "nombre": "Copa Caribe Dulce de Leche y Americana La Montevideana 120g",
@@ -8364,30 +8304,6 @@
    "precio_lista": 2799.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/dulce-de-leche-17073/p"
-  },
-  "7790787053230": {
-   "nombre": "LECHE LV PROTEINA",
-   "marca": "ILOLAY",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Leche/Larga Vida/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190367/img-35713.png?v=639287979981800000",
-   "precio": 3299.0,
-   "unidad": "unidad",
-   "precio_lista": 3299.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/leche-lv-proteina-35713/p"
-  },
-  "7798126074670": {
-   "nombre": "GALLETITAS DULCE DE LECHE",
-   "marca": "CRUNCHIPS",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190365/img-35303.png?v=639287979587370000",
-   "precio": 1499.0,
-   "unidad": "unidad",
-   "precio_lista": 1499.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/galletitas-dulce-de-leche-35303/p"
   },
   "7790080032000": {
    "nombre": "LECHE ENTERA SACHET",
@@ -8448,6 +8364,30 @@
    "precio_lista": 3730.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/leche-infantil-brick-25931/p"
+  },
+  "7790787053230": {
+   "nombre": "LECHE LV PROTEINA",
+   "marca": "ILOLAY",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Leche/Larga Vida/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190367/img-35713.png?v=639287979981800000",
+   "precio": 3299.0,
+   "unidad": "unidad",
+   "precio_lista": 3299.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/leche-lv-proteina-35713/p"
+  },
+  "7798126074670": {
+   "nombre": "GALLETITAS DULCE DE LECHE",
+   "marca": "CRUNCHIPS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190365/img-35303.png?v=639287979587370000",
+   "precio": 1499.0,
+   "unidad": "unidad",
+   "precio_lista": 1499.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/galletitas-dulce-de-leche-35303/p"
   },
   "7790080032017": {
    "nombre": "LECHE DESCREMADA SACHET",
@@ -8557,42 +8497,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/leche-entera-lv-6469/p"
   },
-  "7790787002535": {
-   "nombre": "LECHE PARC DESC LV",
-   "marca": "ILOLAY",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Leche/Larga Vida/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/184290/6470.jpg?v=638868902515570000",
-   "precio": 2699.0,
-   "unidad": "unidad",
-   "precio_lista": 2699.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/leche-parc-desc-lv-6470/p"
-  },
-  "7798060850095": {
-   "nombre": "Crema de Leche Tonadita 200ml",
-   "marca": "Tonadita",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Cremas de leche/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179758/4462.jpg?v=638796922753470000",
-   "precio": 2590.0,
-   "unidad": "unidad",
-   "precio_lista": 2590.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/crema-de-leche-tonadita-200ml-4462/p"
-  },
-  "7795323775492": {
-   "nombre": "LECHE INFANTIL 1 BRICK",
-   "marca": "LS BABY",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Leche/Infantiles/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/170046/25941.jpg?v=638796844606130000",
-   "precio": 2555.0,
-   "unidad": "unidad",
-   "precio_lista": 2555.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/leche-infantil-1-brick-25941/p"
-  },
   "7791337007253": {
    "nombre": "Leche Chocolatada Cindor 1L",
    "marca": "CINDOR",
@@ -8616,6 +8520,18 @@
    "precio_lista": 2850.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/leche-infantil-1-brick-25924/p"
+  },
+  "7795323775492": {
+   "nombre": "LECHE INFANTIL 1 BRICK",
+   "marca": "LS BABY",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Leche/Infantiles/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/170046/25941.jpg?v=638796844606130000",
+   "precio": 2555.0,
+   "unidad": "unidad",
+   "precio_lista": 2555.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/leche-infantil-1-brick-25941/p"
   },
   "7798060850101": {
    "nombre": "Crema de Leche Tonadita 350ml",
@@ -9709,54 +9625,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/yogur-ser-multifruta-descremado-botella-190g-25224/p"
   },
-  "7791337010420": {
-   "nombre": "Yogur La Serenísima Firme Vainilla 120g",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190145/img-25062.jpg?v=639235172725000000",
-   "precio": 1649.0,
-   "unidad": "unidad",
-   "precio_lista": 1649.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/yogur-la-serenisima-firme-vainilla-120g-25062/p"
-  },
-  "7794820903223": {
-   "nombre": "Yogur Milkaut Cremoso Entero Vainilla 120g",
-   "marca": "MILKAUT",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/156058/26305.jpg?v=638773994596600000",
-   "precio": 1299.0,
-   "unidad": "unidad",
-   "precio_lista": 1299.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/yogur-milkaut-cremoso-entero-vainilla-120g-26305/p"
-  },
-  "7791337008212": {
-   "nombre": "Yogur Cremoso Gran Compra Vainilla 120g",
-   "marca": "GRAN COMPRA",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190127/img-13388.jpg?v=639235159436400000",
-   "precio": 1199.0,
-   "unidad": "unidad",
-   "precio_lista": 1199.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/yogur-cremoso-gran-compra-vainilla-120g-13388/p"
-  },
-  "7791337007178": {
-   "nombre": "Yogur Gran Compra Firme Vainilla 120g",
-   "marca": "GRAN COMPRA",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190129/img-25410.jpg?v=639235160546570000",
-   "precio": 1199.0,
-   "unidad": "unidad",
-   "precio_lista": 1199.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/yogur-gran-compra-firme-vainilla-120g-25410/p"
-  },
   "7791337010789": {
    "nombre": "YOGUR FIRME ENT VAIN X 4",
    "marca": "LANA ACTIVA",
@@ -9780,54 +9648,6 @@
    "precio_lista": 2799.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/yogur-milkaut-c-cereales-vainilla-155g-26387/p"
-  },
-  "7794820903056": {
-   "nombre": "Yogur Milkaut Bebible 0% Lactosa Vainilla 900g",
-   "marca": "MILKAUT",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/177851/27290.jpg?v=638796908066930000",
-   "precio": 3799.0,
-   "unidad": "unidad",
-   "precio_lista": 3799.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/yogur-milkaut-bebible-0--lactosa-vainilla-900g-27290/p"
-  },
-  "7791337010369": {
-   "nombre": "Yogur La Serenísima Entero Vainilla Sachet 900g",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190075/img-13015.jpg?v=639234405471600000",
-   "precio": 4999.0,
-   "unidad": "unidad",
-   "precio_lista": 4999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/yogur-la-serenisima-entero-vainilla-sachet-900g-13015/p"
-  },
-  "7791337007666": {
-   "nombre": "Yogur Ser Batido Descremado Con Cereales 166g",
-   "marca": "SER",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190155/img-25221.jpg?v=639235217499030000",
-   "precio": 5089.0,
-   "unidad": "unidad",
-   "precio_lista": 5089.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/yogur-ser-batido-descremado-con-cereales-166g-25221/p"
-  },
-  "7791337010451": {
-   "nombre": "Yogur La Serenísima Clásico Con Rocklets 164g",
-   "marca": "LA SERENISIMA",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190087/img-25064.jpg?v=639234410991500000",
-   "precio": 4199.0,
-   "unidad": "unidad",
-   "precio_lista": 4199.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/yogur-la-serenisima-clasico-con-rocklets-164g-25064/p"
   },
   "7791337008243": {
    "nombre": "Yogur Yogurísimo Fortificado Entero Sachet Vainilla 1Kg",
@@ -9985,6 +9805,54 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/yogur-milkaut-entero-bebible-vainilla-sachet-900g-25969/p"
   },
+  "7794820903056": {
+   "nombre": "Yogur Milkaut Bebible 0% Lactosa Vainilla 900g",
+   "marca": "MILKAUT",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/177851/27290.jpg?v=638796908066930000",
+   "precio": 3799.0,
+   "unidad": "unidad",
+   "precio_lista": 3799.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/yogur-milkaut-bebible-0--lactosa-vainilla-900g-27290/p"
+  },
+  "7791337010369": {
+   "nombre": "Yogur La Serenísima Entero Vainilla Sachet 900g",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190075/img-13015.jpg?v=639234405471600000",
+   "precio": 4999.0,
+   "unidad": "unidad",
+   "precio_lista": 4999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/yogur-la-serenisima-entero-vainilla-sachet-900g-13015/p"
+  },
+  "7791337007666": {
+   "nombre": "Yogur Ser Batido Descremado Con Cereales 166g",
+   "marca": "SER",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190155/img-25221.jpg?v=639235217499030000",
+   "precio": 5089.0,
+   "unidad": "unidad",
+   "precio_lista": 5089.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/yogur-ser-batido-descremado-con-cereales-166g-25221/p"
+  },
+  "7791337010451": {
+   "nombre": "Yogur La Serenísima Clásico Con Rocklets 164g",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190087/img-25064.jpg?v=639234410991500000",
+   "precio": 4199.0,
+   "unidad": "unidad",
+   "precio_lista": 4199.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/yogur-la-serenisima-clasico-con-rocklets-164g-25064/p"
+  },
   "7791337010017": {
    "nombre": "Yogur Yogurísimo Natural Sin Endulzar Big Pot 300g",
    "marca": "YOGURISIMO",
@@ -10056,6 +9924,18 @@
    "precio_lista": 1649.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/yogur-la-serenisima-batido-descremado-vainilla-clasico-120g-25411/p"
+  },
+  "7794820903612": {
+   "nombre": "Yogur entero natural cremoso Milkaut en pote 300g",
+   "marca": "MILKAUT",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/188447/35056.png?v=639098748620670000",
+   "precio": 3379.0,
+   "unidad": "unidad",
+   "precio_lista": 3379.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/yogur-entero-natural-cremoso-milkaut-en-pote-300g-35056/p"
   },
   "7798334440090": {
    "nombre": "Manteca Teodoro 100g",
@@ -10225,6 +10105,30 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/prot-labial-manteca-cacao-30313/p"
   },
+  "7791337061491": {
+   "nombre": "Queso Crema Casancrem Entero 500g",
+   "marca": "CASANCREM",
+   "rubro": "Fiambrería",
+   "categoria": "/Frescos/Quesos untables/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190112/img-85895.jpg?v=639234561803170000",
+   "precio": 10819.0,
+   "unidad": "unidad",
+   "precio_lista": 10819.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/queso-crema-casancrem-entero-500g-85895/p"
+  },
+  "7791337061385": {
+   "nombre": "Queso Crema Casancrem Light 290g",
+   "marca": "CASANCREM",
+   "rubro": "Fiambrería",
+   "categoria": "/Frescos/Quesos untables/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190108/img-85894.jpg?v=639234543904900000",
+   "precio": 6955.0,
+   "unidad": "unidad",
+   "precio_lista": 6955.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/queso-crema-casancrem-light-290g-85894/p"
+  },
   "7798060853072": {
    "nombre": "Queso Crema Tonadita Cremette 480Gr.",
    "marca": "CREMETTE TONADI",
@@ -10261,29 +10165,17 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/queso-crema-casancrem-entero-290g-85893/p"
   },
-  "7791337061491": {
-   "nombre": "Queso Crema Casancrem Entero 500g",
-   "marca": "CASANCREM",
+  "7798060853096": {
+   "nombre": "Queso Crema Tonadita Cremette Light 480Gr.",
+   "marca": "CREMETTE TONADI",
    "rubro": "Fiambrería",
    "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190112/img-85895.jpg?v=639234561803170000",
-   "precio": 10819.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/185301/30260_2.jpg?v=638937377338970000",
+   "precio": 4390.0,
    "unidad": "unidad",
-   "precio_lista": 10819.0,
+   "precio_lista": 4390.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-crema-casancrem-entero-500g-85895/p"
-  },
-  "7791337061385": {
-   "nombre": "Queso Crema Casancrem Light 290g",
-   "marca": "CASANCREM",
-   "rubro": "Fiambrería",
-   "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190108/img-85894.jpg?v=639234543904900000",
-   "precio": 6955.0,
-   "unidad": "unidad",
-   "precio_lista": 6955.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-crema-casancrem-light-290g-85894/p"
+   "link": "https://www.toledodigital.com.ar/queso-crema-tonadita-cremette-light-480gr--30260/p"
   },
   "7791337009851": {
    "nombre": "Queso Crema Light La Serenísima 460g",
@@ -10296,18 +10188,6 @@
    "precio_lista": 7230.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/queso-crema-light-la-serenisima-460g-33340/p"
-  },
-  "7798060853096": {
-   "nombre": "Queso Crema Tonadita Cremette Light 480Gr.",
-   "marca": "CREMETTE TONADI",
-   "rubro": "Fiambrería",
-   "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/185301/30260_2.jpg?v=638937377338970000",
-   "precio": 4390.0,
-   "unidad": "unidad",
-   "precio_lista": 4390.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-crema-tonadita-cremette-light-480gr--30260/p"
   },
   "7791337061439": {
    "nombre": "Queso Crema La Serenísima Descremado Clásico 290g",
@@ -10453,18 +10333,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/queso-untable-finlandia-290g-14620/p"
   },
-  "7794820014967": {
-   "nombre": "Queso Untable Milkaut Tradicional 190g",
-   "marca": "MILKAUT",
-   "rubro": "Fiambrería",
-   "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166610/93145.png?v=638796819747870000",
-   "precio": 3299.0,
-   "unidad": "unidad",
-   "precio_lista": 3299.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-untable-milkaut-tradicional-190g-93145/p"
-  },
   "7791564012495": {
    "nombre": "Queso Adler Fundido Azul 100g",
    "marca": "ADLER",
@@ -10501,53 +10369,17 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/queso-untable-tonadita-cheddar-180g-25257/p"
   },
-  "7790742373205": {
-   "nombre": "Queso Untable Finlandia Clásico 290g",
-   "marca": "FINLANDIA LS",
+  "7794820014967": {
+   "nombre": "Queso Untable Milkaut Tradicional 190g",
+   "marca": "MILKAUT",
    "rubro": "Fiambrería",
    "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179745/14617.jpg?v=638796922631000000",
-   "precio": 6199.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166610/93145.png?v=638796819747870000",
+   "precio": 3299.0,
    "unidad": "unidad",
-   "precio_lista": 6199.0,
+   "precio_lista": 3299.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-untable-finlandia-clasico-290g-14617/p"
-  },
-  "7798060853034": {
-   "nombre": "Queso Untable Tonadita Gruyere 180g",
-   "marca": "Tonadita",
-   "rubro": "Fiambrería",
-   "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165546/25258.jpg?v=638796811951070000",
-   "precio": 2699.0,
-   "unidad": "unidad",
-   "precio_lista": 2699.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-untable-tonadita-gruyere-180g-25258/p"
-  },
-  "7798060853003": {
-   "nombre": "Queso Untable Tonadita Clásico 180g",
-   "marca": "Tonadita",
-   "rubro": "Fiambrería",
-   "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165516/25255.png?v=638796811733370000",
-   "precio": 2699.0,
-   "unidad": "unidad",
-   "precio_lista": 2699.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-untable-tonadita-clasico-180g-25255/p"
-  },
-  "7790742321701": {
-   "nombre": "Queso Untable Finlandia Clásico 180g",
-   "marca": "FINLANDIA LS",
-   "rubro": "Fiambrería",
-   "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/156757/14618.jpg?v=638794059687830000",
-   "precio": 4199.0,
-   "unidad": "unidad",
-   "precio_lista": 4199.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-untable-finlandia-clasico-180g-14618/p"
+   "link": "https://www.toledodigital.com.ar/queso-untable-milkaut-tradicional-190g-93145/p"
   },
   "7790742321800": {
    "nombre": "Queso Untable Finlandia Light 180g",
@@ -10597,29 +10429,53 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/queso-untable-milkaut-azul-190g-93142/p"
   },
-  "7791564136702": {
-   "nombre": "Salsa de Queso Adler Sabor Cheddar 250g",
-   "marca": "ADLER",
+  "7790742373205": {
+   "nombre": "Queso Untable Finlandia Clásico 290g",
+   "marca": "FINLANDIA LS",
    "rubro": "Fiambrería",
    "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181659/19547.jpg?v=638796941328200000",
-   "precio": 5399.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179745/14617.jpg?v=638796922631000000",
+   "precio": 6199.0,
    "unidad": "unidad",
-   "precio_lista": 5399.0,
+   "precio_lista": 6199.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/salsa-de-queso-adler-sabor-cheddar-250g-19547/p"
+   "link": "https://www.toledodigital.com.ar/queso-untable-finlandia-clasico-290g-14617/p"
   },
-  "7794820015018": {
-   "nombre": "Queso Untable Tradicional Light Milkaut 190gr",
-   "marca": "MILKAUT",
+  "7798060853034": {
+   "nombre": "Queso Untable Tonadita Gruyere 180g",
+   "marca": "Tonadita",
    "rubro": "Fiambrería",
    "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166627/93146.png?v=638796819857830000",
-   "precio": 3299.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165546/25258.jpg?v=638796811951070000",
+   "precio": 2699.0,
    "unidad": "unidad",
-   "precio_lista": 3299.0,
+   "precio_lista": 2699.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-untable-tradicional-light-milkaut-190gr-93146/p"
+   "link": "https://www.toledodigital.com.ar/queso-untable-tonadita-gruyere-180g-25258/p"
+  },
+  "7798060853003": {
+   "nombre": "Queso Untable Tonadita Clásico 180g",
+   "marca": "Tonadita",
+   "rubro": "Fiambrería",
+   "categoria": "/Frescos/Quesos untables/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165516/25255.png?v=638796811733370000",
+   "precio": 2699.0,
+   "unidad": "unidad",
+   "precio_lista": 2699.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/queso-untable-tonadita-clasico-180g-25255/p"
+  },
+  "7790742321701": {
+   "nombre": "Queso Untable Finlandia Clásico 180g",
+   "marca": "FINLANDIA LS",
+   "rubro": "Fiambrería",
+   "categoria": "/Frescos/Quesos untables/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/156757/14618.jpg?v=638794059687830000",
+   "precio": 4199.0,
+   "unidad": "unidad",
+   "precio_lista": 4199.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/queso-untable-finlandia-clasico-180g-14618/p"
   },
   "7794990879656": {
    "nombre": "Queso Untable La Paulina Tradicional 290g",
@@ -10645,6 +10501,54 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/queso-untable-clasico-la-paulina-190gr-29591/p"
   },
+  "7791564136702": {
+   "nombre": "Salsa de Queso Adler Sabor Cheddar 250g",
+   "marca": "ADLER",
+   "rubro": "Fiambrería",
+   "categoria": "/Frescos/Quesos untables/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181659/19547.jpg?v=638796941328200000",
+   "precio": 5399.0,
+   "unidad": "unidad",
+   "precio_lista": 5399.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/salsa-de-queso-adler-sabor-cheddar-250g-19547/p"
+  },
+  "7794820015018": {
+   "nombre": "Queso Untable Tradicional Light Milkaut 190gr",
+   "marca": "MILKAUT",
+   "rubro": "Fiambrería",
+   "categoria": "/Frescos/Quesos untables/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166627/93146.png?v=638796819857830000",
+   "precio": 3299.0,
+   "unidad": "unidad",
+   "precio_lista": 3299.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/queso-untable-tradicional-light-milkaut-190gr-93146/p"
+  },
+  "7791337009844": {
+   "nombre": "Queso La Serenísima Original 460g Libre De Gluten",
+   "marca": "LA SERENISIMA",
+   "rubro": "Fiambrería",
+   "categoria": "/Frescos/Quesos untables/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190133/img-33339.png?v=639235162837230000",
+   "precio": 7230.0,
+   "unidad": "unidad",
+   "precio_lista": 7230.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/queso-la-serenisima-original-460g-libre-de-gluten-33339/p"
+  },
+  "7794990878871": {
+   "nombre": "Queso Untable La Paulina Fontina x 190g",
+   "marca": "La Paulina",
+   "rubro": "Fiambrería",
+   "categoria": "/Frescos/Quesos untables/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165218/29587.jpg?v=638796809539500000",
+   "precio": 2899.0,
+   "unidad": "unidad",
+   "precio_lista": 2899.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/queso-untable-la-paulina-fontina-x-190g-29587/p"
+  },
   "7794990879526": {
    "nombre": "Queso Untable La Paulina Cheddar  x 190g",
    "marca": "La Paulina",
@@ -10656,18 +10560,6 @@
    "precio_lista": 2799.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/queso-untable-la-paulina-cheddar--x-190g-36662/p"
-  },
-  "7794990878925": {
-   "nombre": "Queso Untable La Paulina Jamón  x 190g",
-   "marca": "La Paulina",
-   "rubro": "Fiambrería",
-   "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165235/29590.png?v=638796809681100000",
-   "precio": 2899.0,
-   "unidad": "unidad",
-   "precio_lista": 2899.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-untable-la-paulina-jamon--x-190g-29590/p"
   },
   "7790742373908": {
    "nombre": "Queso Untable La Serenísima Cremón Original 280g",
@@ -10753,18 +10645,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/queso-mozzarella-doña-aurora-250g-5304/p"
   },
-  "7798060854116": {
-   "nombre": "Queso Cheddar Tonadita 8 Fetas 120g",
-   "marca": "Tonadita",
-   "rubro": "Fiambrería",
-   "categoria": "/Fiambrería/Quesos Blandos/Barra/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/184049/33491.jpg?v=638858570114770000",
-   "precio": 2990.0,
-   "unidad": "unidad",
-   "precio_lista": 2990.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-cheddar-tonadita-8-fetas-120g-33491/p"
-  },
   "76625233048": {
    "nombre": "Snack De Arroz Risky-Dit Queso 50g",
    "marca": "RISKY-DIT",
@@ -10776,6 +10656,18 @@
    "precio_lista": 1155.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/snack-de-arroz-risky-dit-queso-50g-26646/p"
+  },
+  "7798060854116": {
+   "nombre": "Queso Cheddar Tonadita 8 Fetas 120g",
+   "marca": "Tonadita",
+   "rubro": "Fiambrería",
+   "categoria": "/Fiambrería/Quesos Blandos/Barra/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/184049/33491.jpg?v=638858570114770000",
+   "precio": 2990.0,
+   "unidad": "unidad",
+   "precio_lista": 2990.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/queso-cheddar-tonadita-8-fetas-120g-33491/p"
   },
   "7791564000294": {
    "nombre": "Queso Azul Trozado Santa Rosa 140g",
@@ -10872,6 +10764,18 @@
    "precio_lista": 2625.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/madalenas-pamela-bañadas-rellenas-de-dulce-de-leche-y-granas-210g-19711/p"
+  },
+  "7798060850095": {
+   "nombre": "Crema de Leche Tonadita 200ml",
+   "marca": "Tonadita",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Cremas de leche/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179758/4462.jpg?v=638796922753470000",
+   "precio": 2590.0,
+   "unidad": "unidad",
+   "precio_lista": 2590.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/crema-de-leche-tonadita-200ml-4462/p"
   },
   "7798338291070": {
    "nombre": "Crema de Leche Las Tres Niñas P/Cocinar 20% 200ml",
@@ -12229,54 +12133,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/cafe-bonafide-torrado-intenso-en-saquitos-x-18u-26280/p"
   },
-  "7790550019074": {
-   "nombre": "Café en Cápsulas Cabrales La Planta de Café Tostado Molido Suave x 8u",
-   "marca": "LA PLANTA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Café/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/175546/31178.jpg?v=638796885345670000",
-   "precio": 6500.0,
-   "unidad": "unidad",
-   "precio_lista": 6500.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cafe-en-capsulas-cabrales-la-planta-de-cafe-tostado-molido-suave-x-8u-31178/p"
-  },
-  "7790550018978": {
-   "nombre": "Café Cabrales En Cápsulas Colombia Nespresso x 10Un",
-   "marca": "CABRALES",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Café/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/170300/30257.jpg?v=638796846569070000",
-   "precio": 13389.0,
-   "unidad": "unidad",
-   "precio_lista": 13389.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cafe-cabrales-en-capsulas-colombia-nespresso-x-10un-30257/p"
-  },
-  "7790550022210": {
-   "nombre": "Café Super Cabrales Molido Tostado 125g",
-   "marca": "SUPER CABRALES",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Café/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/167256/21335.jpg?v=638796824619830000",
-   "precio": 7289.0,
-   "unidad": "unidad",
-   "precio_lista": 7289.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cafe-super-cabrales-molido-tostado-125g-21335/p"
-  },
-  "7790070933645": {
-   "nombre": "Café Arlistan Instantáneo Suave y Espumoso 100g",
-   "marca": "ARLISTAN",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Café/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165771/35508.jpg?v=638796813571100000",
-   "precio": 6999.0,
-   "unidad": "unidad",
-   "precio_lista": 6999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cafe-arlistan-instantaneo-suave-y-espumoso-100g-35508/p"
-  },
   "7790070933638": {
    "nombre": "Café Arlistan Instantáneo Suave y Espumoso 170g",
    "marca": "ARLISTAN",
@@ -12348,6 +12204,54 @@
    "precio_lista": 7920.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/cafe-suave-instantan-s-az-32981/p"
+  },
+  "7790550019074": {
+   "nombre": "Café en Cápsulas Cabrales La Planta de Café Tostado Molido Suave x 8u",
+   "marca": "LA PLANTA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Café/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/175546/31178.jpg?v=638796885345670000",
+   "precio": 6500.0,
+   "unidad": "unidad",
+   "precio_lista": 6500.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cafe-en-capsulas-cabrales-la-planta-de-cafe-tostado-molido-suave-x-8u-31178/p"
+  },
+  "7790550018978": {
+   "nombre": "Café Cabrales En Cápsulas Colombia Nespresso x 10Un",
+   "marca": "CABRALES",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Café/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/170300/30257.jpg?v=638796846569070000",
+   "precio": 13389.0,
+   "unidad": "unidad",
+   "precio_lista": 13389.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cafe-cabrales-en-capsulas-colombia-nespresso-x-10un-30257/p"
+  },
+  "7790550022210": {
+   "nombre": "Café Super Cabrales Molido Tostado 125g",
+   "marca": "SUPER CABRALES",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Café/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/167256/21335.jpg?v=638796824619830000",
+   "precio": 7289.0,
+   "unidad": "unidad",
+   "precio_lista": 7289.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cafe-super-cabrales-molido-tostado-125g-21335/p"
+  },
+  "7790070933645": {
+   "nombre": "Café Arlistan Instantáneo Suave y Espumoso 100g",
+   "marca": "ARLISTAN",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Café/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165771/35508.jpg?v=638796813571100000",
+   "precio": 6999.0,
+   "unidad": "unidad",
+   "precio_lista": 6999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cafe-arlistan-instantaneo-suave-y-espumoso-100g-35508/p"
   },
   "7794321501218": {
    "nombre": "Cabo Metálico Café Task",
@@ -12805,30 +12709,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/mate-cocido-yervita-en-saquitos-x-25u-10672/p"
   },
-  "7790387800104": {
-   "nombre": "Mate Cocido Unión Diamantado S/Ensobrar x 100u",
-   "marca": "UNION",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Mate cocido/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179351/14498.jpg?v=638796919404800000",
-   "precio": 5800.0,
-   "unidad": "unidad",
-   "precio_lista": 5800.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/mate-cocido-union-diamantado-s-ensobrar-x-100u-14498/p"
-  },
-  "7790387800067": {
-   "nombre": "Mate Cocido Taragui Diamantado Sin Ensobrar x 50Un",
-   "marca": "TARAGUI",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Mate cocido/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179317/14494.jpg?v=638796919147700000",
-   "precio": 2990.0,
-   "unidad": "unidad",
-   "precio_lista": 2990.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/mate-cocido-taragui-diamantado-sin-ensobrar-x-50un-14494/p"
-  },
   "7790387800098": {
    "nombre": "Mate Cocido Unión Diamantado Sin Ensobrar x 50Un",
    "marca": "UNION",
@@ -12876,6 +12756,30 @@
    "precio_lista": 1249.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/mate-cocido-nobleza-gaucha-en-saquitos-x-25u-15421/p"
+  },
+  "7790387800104": {
+   "nombre": "Mate Cocido Unión Diamantado S/Ensobrar x 100u",
+   "marca": "UNION",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Mate cocido/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179351/14498.jpg?v=638796919404800000",
+   "precio": 5800.0,
+   "unidad": "unidad",
+   "precio_lista": 5800.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/mate-cocido-union-diamantado-s-ensobrar-x-100u-14498/p"
+  },
+  "7790387800067": {
+   "nombre": "Mate Cocido Taragui Diamantado Sin Ensobrar x 50Un",
+   "marca": "TARAGUI",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Mate cocido/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179317/14494.jpg?v=638796919147700000",
+   "precio": 2990.0,
+   "unidad": "unidad",
+   "precio_lista": 2990.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/mate-cocido-taragui-diamantado-sin-ensobrar-x-50un-14494/p"
   },
   "7790387800074": {
    "nombre": "Mate Cocido Taragui Diamantado Sin Ensobrar x 100 Un",
@@ -12997,18 +12901,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/azucar-negra-dos-anclas-de-fantasia-250g-19741/p"
   },
-  "7792129003286": {
-   "nombre": "Azúcar Light Equalsweet con Stevia 500g",
-   "marca": "EQUALSWEET",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Azúcar y Edulcorantes/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/163702/91783.jpg?v=638796797419030000",
-   "precio": 8295.0,
-   "unidad": "unidad",
-   "precio_lista": 8295.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/azucar-light-equalsweet-con-stevia-500g-91783/p"
-  },
   "7796373002125": {
    "nombre": "Azúcar negra La Parmesana 250 g",
    "marca": "LA PARMESANA",
@@ -13020,6 +12912,18 @@
    "precio_lista": 3035.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/azucar-negra-la-parmesana-250-g-36903/p"
+  },
+  "7792129003286": {
+   "nombre": "Azúcar Light Equalsweet con Stevia 500g",
+   "marca": "EQUALSWEET",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Azúcar y Edulcorantes/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/163702/91783.jpg?v=638796797419030000",
+   "precio": 8295.0,
+   "unidad": "unidad",
+   "precio_lista": 8295.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/azucar-light-equalsweet-con-stevia-500g-91783/p"
   },
   "7798142880095": {
    "nombre": "Galletas De Arroz Cariló Light Sin Azúcar 150g",
@@ -13129,18 +13033,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/edulcorante-sucaryl-liquido-360ml-1702/p"
   },
-  "7790490998019": {
-   "nombre": "Edulcorante Líquido Hileret Mate 400ml",
-   "marca": "HILERET",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Azúcar y Edulcorantes/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/159774/15679.jpg?v=638796768355400000",
-   "precio": 4829.0,
-   "unidad": "unidad",
-   "precio_lista": 4829.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/edulcorante-liquido-hileret-mate-400ml-15679/p"
-  },
   "7790490998293": {
    "nombre": "Edulcorante Líquido Hileret Zucra 400ml",
    "marca": "HILERET ZUCRA",
@@ -13164,6 +13056,18 @@
    "precio_lista": 1999.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/edulcorante-de-mesa-si-diet-250cc-29890/p"
+  },
+  "7790490998019": {
+   "nombre": "Edulcorante Líquido Hileret Mate 400ml",
+   "marca": "HILERET",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Azúcar y Edulcorantes/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/159774/15679.jpg?v=638796768355400000",
+   "precio": 4829.0,
+   "unidad": "unidad",
+   "precio_lista": 4829.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/edulcorante-liquido-hileret-mate-400ml-15679/p"
   },
   "7790550005695": {
    "nombre": "Edulcorante Clásico Liv Líquido 500ml",
@@ -13249,6 +13153,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/edulcorante-liquido-hileret-mate-200ml-15678/p"
   },
+  "7792180141859": {
+   "nombre": "Edulcorante Liquido Cañuelas Clasico x200Ml.",
+   "marca": "CAÑUELAS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Azúcar y Edulcorantes/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/185797/24730.jpg?v=638968297550930000",
+   "precio": 1889.0,
+   "unidad": "unidad",
+   "precio_lista": 1889.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/-edulcorante-liquido-cañuelas-clasico-x200ml--24730/p"
+  },
   "7798224213506": {
    "nombre": "La Parmesana Edulcorante Clasico x200Ml.",
    "marca": "LA PARMESANA",
@@ -13296,18 +13212,6 @@
    "precio_lista": 3015.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/edulcorante-tuy-clasico-liquido-x-200cc-32781/p"
-  },
-  "7792180141859": {
-   "nombre": "Edulcorante Liquido Cañuelas Clasico x200Ml.",
-   "marca": "CAÑUELAS",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Azúcar y Edulcorantes/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/185797/24730.jpg?v=638968297550930000",
-   "precio": 1889.0,
-   "unidad": "unidad",
-   "precio_lista": 1889.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/-edulcorante-liquido-cañuelas-clasico-x200ml--24730/p"
   },
   "7792129001015": {
    "nombre": "Edulcorante Equalsweet Caja Tabletas X 100",
@@ -14113,6 +14017,54 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/fideos-matarazzo-municiones-500g-91137/p"
   },
+  "7790230033031": {
+   "nombre": "Fideos Matarazzo Moños 500g",
+   "marca": "MATARAZZO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/188682/4028.jpg?v=639099283005570000",
+   "precio": 3045.0,
+   "unidad": "unidad",
+   "precio_lista": 3045.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/fideos-matarazzo-moños-500g-4028/p"
+  },
+  "7790070318398": {
+   "nombre": "Fideos Lucchetti Dedalitos 500g",
+   "marca": "Lucchetti",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187174/88113_3.jpg?v=639015975027770000",
+   "precio": 1599.0,
+   "unidad": "unidad",
+   "precio_lista": 1599.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/fideos-lucchetti-dedalitos-500g-88113/p"
+  },
+  "7790070320285": {
+   "nombre": "Fideos Favorita Spaguetti 500g",
+   "marca": "FAVORITA PLUS",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/184277/81337_2.jpg?v=638868827271870000",
+   "precio": 1049.0,
+   "unidad": "unidad",
+   "precio_lista": 1049.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/fideos-favorita-spaguetti-500g-81337/p"
+  },
+  "7790070320025": {
+   "nombre": "Fideos Matarazzo Dedalitos 500g",
+   "marca": "MATARAZZO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190211/91139.webp?v=639238673574530000",
+   "precio": 1995.0,
+   "unidad": "unidad",
+   "precio_lista": 1995.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/fideos-matarazzo-dedalitos-500g-91139/p"
+  },
   "7790070318350": {
    "nombre": "Fideos Lucchetti Moños 500g",
    "marca": "Lucchetti",
@@ -14172,54 +14124,6 @@
    "precio_lista": 1069.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/fideos-favorita-tirabuzon-500g-81343/p"
-  },
-  "7790230033031": {
-   "nombre": "Fideos Matarazzo Moños 500g",
-   "marca": "MATARAZZO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/188682/4028.jpg?v=639099283005570000",
-   "precio": 3045.0,
-   "unidad": "unidad",
-   "precio_lista": 3045.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/fideos-matarazzo-moños-500g-4028/p"
-  },
-  "7790070318398": {
-   "nombre": "Fideos Lucchetti Dedalitos 500g",
-   "marca": "Lucchetti",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187174/88113_3.jpg?v=639015975027770000",
-   "precio": 1599.0,
-   "unidad": "unidad",
-   "precio_lista": 1599.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/fideos-lucchetti-dedalitos-500g-88113/p"
-  },
-  "7790070320285": {
-   "nombre": "Fideos Favorita Spaguetti 500g",
-   "marca": "FAVORITA PLUS",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/184277/81337_2.jpg?v=638868827271870000",
-   "precio": 1049.0,
-   "unidad": "unidad",
-   "precio_lista": 1049.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/fideos-favorita-spaguetti-500g-81337/p"
-  },
-  "7790070320025": {
-   "nombre": "Fideos Matarazzo Dedalitos 500g",
-   "marca": "MATARAZZO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190211/91139.webp?v=639238673574530000",
-   "precio": 1995.0,
-   "unidad": "unidad",
-   "precio_lista": 1995.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/fideos-matarazzo-dedalitos-500g-91139/p"
   },
   "7790070318855": {
    "nombre": "Fideos Lucchetti Munición 500g",
@@ -14329,6 +14233,30 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/fideos-don-vicente-rigatti-500g-17618/p"
   },
+  "7790070318374": {
+   "nombre": "Fideos Lucchetti Ave Maria 500g",
+   "marca": "Lucchetti",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/183556/88111.jpg?v=638840599297500000",
+   "precio": 1599.0,
+   "unidad": "unidad",
+   "precio_lista": 1599.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/fideos-lucchetti-ave-maria-500g-88111/p"
+  },
+  "7790070335975": {
+   "nombre": "Fideos Matarazzo Spaghetti Integrales 500g",
+   "marca": "MATARAZZO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/175191/26677.jpg?v=638796882632500000",
+   "precio": 2309.0,
+   "unidad": "unidad",
+   "precio_lista": 2309.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/fideos-matarazzo-spaghetti-integrales-500g-26677/p"
+  },
   "7790070336552": {
    "nombre": "Fideos Don Vicente Caseritos 500g",
    "marca": "DON VICENTE",
@@ -14400,30 +14328,6 @@
    "precio_lista": 1799.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/fideos-lucchetti-tirabuzon-n°34-500g-26563/p"
-  },
-  "7790070318374": {
-   "nombre": "Fideos Lucchetti Ave Maria 500g",
-   "marca": "Lucchetti",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/183556/88111.jpg?v=638840599297500000",
-   "precio": 1599.0,
-   "unidad": "unidad",
-   "precio_lista": 1599.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/fideos-lucchetti-ave-maria-500g-88111/p"
-  },
-  "7790070335975": {
-   "nombre": "Fideos Matarazzo Spaghetti Integrales 500g",
-   "marca": "MATARAZZO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/175191/26677.jpg?v=638796882632500000",
-   "precio": 2309.0,
-   "unidad": "unidad",
-   "precio_lista": 2309.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/fideos-matarazzo-spaghetti-integrales-500g-26677/p"
   },
   "7790070336316": {
    "nombre": "Fideos Matarazzo Tallarín N°5 500g",
@@ -14509,54 +14413,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/fideos-lucchetti-spaghetti-n°-7-500g-27269/p"
   },
-  "7790070336200": {
-   "nombre": "Fideos Matarazzo Penne Rigate N°48 500g",
-   "marca": "MATARAZZO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190217/26529.webp?v=639238675225170000",
-   "precio": 2200.0,
-   "unidad": "unidad",
-   "precio_lista": 2200.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/fideos-matarazzo-penne-rigate-n°48-500g-26529/p"
-  },
-  "8076809529433": {
-   "nombre": "Fideos Barilla Penne Rigate Integral 500g",
-   "marca": "BARILLA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/185518/86063.jpg?v=638959762774100000",
-   "precio": 7999.0,
-   "unidad": "unidad",
-   "precio_lista": 7999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/fideos-barilla-penne-rigate-integral-500g-86063/p"
-  },
-  "7790070336002": {
-   "nombre": "Fideos Matarazzo Spaghetti Libre de Gluten 500g",
-   "marca": "MATARAZZO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/175343/26755.jpg?v=638796883729130000",
-   "precio": 4305.0,
-   "unidad": "unidad",
-   "precio_lista": 4305.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/fideos-matarazzo-spaghetti-libre-de-gluten-500g-26755/p"
-  },
-  "7790070336149": {
-   "nombre": "Fideos Lucchetti Mostachol N° 51 500g",
-   "marca": "Lucchetti",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190216/26531.webp?v=639238674977530000",
-   "precio": 1850.0,
-   "unidad": "unidad",
-   "precio_lista": 1850.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/fideos-lucchetti-mostachol-n°-51-500g-26531/p"
-  },
   "8076800195033": {
    "nombre": "Fideos Barilla Spaghettini Nº 3 500g",
    "marca": "BARILLA",
@@ -14617,6 +14473,54 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/fideos-matarazzo-mostachol-proteina-plus-400g-32880/p"
   },
+  "7790070336200": {
+   "nombre": "Fideos Matarazzo Penne Rigate N°48 500g",
+   "marca": "MATARAZZO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190217/26529.webp?v=639238675225170000",
+   "precio": 2200.0,
+   "unidad": "unidad",
+   "precio_lista": 2200.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/fideos-matarazzo-penne-rigate-n°48-500g-26529/p"
+  },
+  "8076809529433": {
+   "nombre": "Fideos Barilla Penne Rigate Integral 500g",
+   "marca": "BARILLA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/185518/86063.jpg?v=638959762774100000",
+   "precio": 7999.0,
+   "unidad": "unidad",
+   "precio_lista": 7999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/fideos-barilla-penne-rigate-integral-500g-86063/p"
+  },
+  "7790070336002": {
+   "nombre": "Fideos Matarazzo Spaghetti Libre de Gluten 500g",
+   "marca": "MATARAZZO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/175343/26755.jpg?v=638796883729130000",
+   "precio": 4305.0,
+   "unidad": "unidad",
+   "precio_lista": 4305.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/fideos-matarazzo-spaghetti-libre-de-gluten-500g-26755/p"
+  },
+  "7790070336149": {
+   "nombre": "Fideos Lucchetti Mostachol N° 51 500g",
+   "marca": "Lucchetti",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190216/26531.webp?v=639238674977530000",
+   "precio": 1850.0,
+   "unidad": "unidad",
+   "precio_lista": 1850.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/fideos-lucchetti-mostachol-n°-51-500g-26531/p"
+  },
   "7798031470581": {
    "nombre": "Fideos Apto Celíacos Risoni Wakas Clásico 300g",
    "marca": "WAKAS",
@@ -14665,18 +14569,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/fideos-lucchetti-tirabuzon-3-vegetales-n°34-500g-26530/p"
   },
-  "7790070337009": {
-   "nombre": "Fideos Lucchetti Tallarín Al Huevo Nº 7 500g",
-   "marca": "Lucchetti",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Pastas Secas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/161268/28954.jpg?v=638796779133870000",
-   "precio": 2099.0,
-   "unidad": "unidad",
-   "precio_lista": 2099.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/fideos-lucchetti-tallarin-al-huevo-nº-7-500g-28954/p"
-  },
   "7790070337085": {
    "nombre": "Fideos Lucchetti Tirabuzón Al Huevo Nº 34 500g",
    "marca": "Lucchetti",
@@ -14688,6 +14580,18 @@
    "precio_lista": 2099.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/fideos-lucchetti-tirabuzon-al-huevo-nº-34-500g-28951/p"
+  },
+  "7790070337009": {
+   "nombre": "Fideos Lucchetti Tallarín Al Huevo Nº 7 500g",
+   "marca": "Lucchetti",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Pastas Secas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/161268/28954.jpg?v=638796779133870000",
+   "precio": 2099.0,
+   "unidad": "unidad",
+   "precio_lista": 2099.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/fideos-lucchetti-tallarin-al-huevo-nº-7-500g-28954/p"
   },
   "7791885413988": {
    "nombre": "Harina De Avena Cumana Libre De Gluten Sin Tacc 400g",
@@ -14917,18 +14821,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/harina-con-levadura-especial-para-pizza-pureza-1kg-83120/p"
   },
-  "7790070562128": {
-   "nombre": "Premezcla Lucchetti Pizza 850g",
-   "marca": "Lucchetti",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Harinas/Premezclas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/168671/12720.jpg?v=638796834569270000",
-   "precio": 3499.0,
-   "unidad": "unidad",
-   "precio_lista": 3499.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/premezcla-lucchetti-pizza-850g-12720/p"
-  },
   "7792180142207": {
    "nombre": "PREMEZCLA MASA MADRE PIZZ",
    "marca": "PUREZA",
@@ -14940,6 +14832,18 @@
    "precio_lista": 2999.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/premezcla-masa-madre-pizz-33886/p"
+  },
+  "7790070562128": {
+   "nombre": "Premezcla Lucchetti Pizza 850g",
+   "marca": "Lucchetti",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Harinas/Premezclas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/168671/12720.jpg?v=638796834569270000",
+   "precio": 3499.0,
+   "unidad": "unidad",
+   "precio_lista": 3499.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/premezcla-lucchetti-pizza-850g-12720/p"
   },
   "7790070562067": {
    "nombre": "Premezcla Lucchetti Torta Frita 500g",
@@ -15291,20 +15195,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/lomo-de-atun-la-campagnola-en-aceite-170g-19962/p"
   },
-  "7798332210190": {
-   "nombre": "Aceite Aromatizante Coco Y Vainilla Para Hornillos Organic Spa 12ml",
-   "marca": "ORGANIC",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Cocina/Velas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179785/32008.jpg?v=638796922985670000",
-   "precio": 3742.5,
-   "unidad": "unidad",
-   "precio_lista": 4990.0,
-   "ofertas": [
-    "Oferta Porcentual 25%"
-   ],
-   "link": "https://www.toledodigital.com.ar/aceite-aromatizante-coco-y-vainilla-para-hornillos-organic-spa-12ml-32008/p"
-  },
   "7798332210176": {
    "nombre": "Aceite Aromatizante Verbena y Fresias Para Hornillos Organic Spa 12ml",
    "marca": "ORGANIC",
@@ -15318,6 +15208,20 @@
     "Oferta Porcentual 25%"
    ],
    "link": "https://www.toledodigital.com.ar/aceite-aromatizante-verbena-y-fresias-para-hornillos-organic-spa-12ml-32010/p"
+  },
+  "7798332210190": {
+   "nombre": "Aceite Aromatizante Coco Y Vainilla Para Hornillos Organic Spa 12ml",
+   "marca": "ORGANIC",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Cocina/Velas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179785/32008.jpg?v=638796922985670000",
+   "precio": 3742.5,
+   "unidad": "unidad",
+   "precio_lista": 4990.0,
+   "ofertas": [
+    "Oferta Porcentual 25%"
+   ],
+   "link": "https://www.toledodigital.com.ar/aceite-aromatizante-coco-y-vainilla-para-hornillos-organic-spa-12ml-32008/p"
   },
   "7791885000393": {
    "nombre": "Atún Cumaná Desmenuzado en Aceite y Agua 170g",
@@ -16254,6 +16158,18 @@
    "precio_lista": 1760.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/galletitas-rellenas-melba-terrabusi-120g-8732/p"
+  },
+  "7790040137820": {
+   "nombre": "Galletitas Maná Livianas Limón 145g",
+   "marca": "MANA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/168837/21661.jpg?v=638796835691200000",
+   "precio": 1320.0,
+   "unidad": "unidad",
+   "precio_lista": 1320.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/galletitas-mana-livianas-limon-145g-21661/p"
   },
   "7790040143524": {
    "nombre": "Galletitas Rumba De Chocolate 3X108g",
@@ -17227,18 +17143,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/aceitunas-verdes-31751/p"
   },
-  "7798073725403": {
-   "nombre": "ACEITUNAS VERDES RELLENAS",
-   "marca": "DURANG",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Aceitunas y encurtidos/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/178348/31758.jpg?v=638796911813130000",
-   "precio": 2599.0,
-   "unidad": "unidad",
-   "precio_lista": 2599.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/aceitunas-verdes-rellenas-31758/p"
-  },
   "7798073725670": {
    "nombre": "ACEITUNAS VERDES DESCAROZ",
    "marca": "DURANG",
@@ -17250,6 +17154,18 @@
    "precio_lista": 3149.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/aceitunas-verdes-descaroz-31755/p"
+  },
+  "7798073725403": {
+   "nombre": "ACEITUNAS VERDES RELLENAS",
+   "marca": "DURANG",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Aceitunas y encurtidos/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/178348/31758.jpg?v=638796911813130000",
+   "precio": 2599.0,
+   "unidad": "unidad",
+   "precio_lista": 2599.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/aceitunas-verdes-rellenas-31758/p"
   },
   "7798073725908": {
    "nombre": "ACEITUNAS NEGRAS RODAJAS",
@@ -17286,6 +17202,18 @@
    "precio_lista": 1679.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/aceitunas-castell-verdes-100g-17044/p"
+  },
+  "7791675304007": {
+   "nombre": "Aceitunas Castell Verdes Rellenas 180g",
+   "marca": "CASTELL",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Aceitunas y encurtidos/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165921/74737.jpg?v=638796814609470000",
+   "precio": 4619.0,
+   "unidad": "unidad",
+   "precio_lista": 4619.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/aceitunas-castell-verdes-rellenas-180g-74737/p"
   },
   "7798073725762": {
    "nombre": "Aceitunas Durang Verdes Rodajas 80g",
@@ -17335,17 +17263,29 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/aceitunas-marvavic-griegas-negras-330cc-10636/p"
   },
-  "7791675304007": {
-   "nombre": "Aceitunas Castell Verdes Rellenas 180g",
+  "7791675902616": {
+   "nombre": "Aceitunas Castell Verdes Descarozadas 80g",
    "marca": "CASTELL",
    "rubro": "Almacén",
    "categoria": "/Almacén/Conservas/Aceitunas y encurtidos/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165921/74737.jpg?v=638796814609470000",
-   "precio": 4619.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/182759/3619.jpg?v=638824194934170000",
+   "precio": 1899.0,
    "unidad": "unidad",
-   "precio_lista": 4619.0,
+   "precio_lista": 1899.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/aceitunas-castell-verdes-rellenas-180g-74737/p"
+   "link": "https://www.toledodigital.com.ar/aceitunas-castell-verdes-descarozadas-80g-3619/p"
+  },
+  "7794840030688": {
+   "nombre": "Aceitunas Verdes Toledo Descarozadas 160g",
+   "marca": "TOLEDO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Aceitunas y encurtidos/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/162127/33005.jpg?v=638796785547600000",
+   "precio": 3900.0,
+   "unidad": "unidad",
+   "precio_lista": 3900.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/aceitunas-verdes-toledo-descarozadas-160g-33005/p"
   },
   "7798080521715": {
    "nombre": "Aceitunas La Toscana Negras 300g",
@@ -17383,42 +17323,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/aceitunas-marvavic-verdes--0--330cc-10635/p"
   },
-  "7791675902616": {
-   "nombre": "Aceitunas Castell Verdes Descarozadas 80g",
-   "marca": "CASTELL",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Aceitunas y encurtidos/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/182759/3619.jpg?v=638824194934170000",
-   "precio": 1899.0,
-   "unidad": "unidad",
-   "precio_lista": 1899.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/aceitunas-castell-verdes-descarozadas-80g-3619/p"
-  },
-  "7794840030688": {
-   "nombre": "Aceitunas Verdes Toledo Descarozadas 160g",
-   "marca": "TOLEDO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Aceitunas y encurtidos/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/162127/33005.jpg?v=638796785547600000",
-   "precio": 3900.0,
-   "unidad": "unidad",
-   "precio_lista": 3900.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/aceitunas-verdes-toledo-descarozadas-160g-33005/p"
-  },
-  "7793551001840": {
-   "nombre": "Aceitunas Marvavic Verdes en Salmuera 300cc",
-   "marca": "MARVAVIC",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Aceitunas y encurtidos/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/159947/10957.jpg?v=638796769609470000",
-   "precio": 2699.0,
-   "unidad": "unidad",
-   "precio_lista": 2699.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/aceitunas-marvavic-verdes-en-salmuera-300cc-10957/p"
-  },
   "7793551001857": {
    "nombre": "Aceitunas Marvavic Verdes En Rodajas 300cc",
    "marca": "MARVAVIC",
@@ -17442,6 +17346,18 @@
    "precio_lista": 8295.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/aceitunas-toledo-rellenas-con-almendra-200g-32998/p"
+  },
+  "7793551001840": {
+   "nombre": "Aceitunas Marvavic Verdes en Salmuera 300cc",
+   "marca": "MARVAVIC",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Aceitunas y encurtidos/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/159947/10957.jpg?v=638796769609470000",
+   "precio": 2699.0,
+   "unidad": "unidad",
+   "precio_lista": 2699.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/aceitunas-marvavic-verdes-en-salmuera-300cc-10957/p"
   },
   "7798080521708": {
    "nombre": "Aceitunas La Toscana Verdes Rellenas 300g",
@@ -17491,18 +17407,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/aceitunas-marvavic-verdes-en-rodajas-200cc-10640/p"
   },
-  "7794840030756": {
-   "nombre": "Aceitunas Verdes Toledo Gordal con Pepinillos 160g",
-   "marca": "TOLEDO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Conservas/Aceitunas y encurtidos/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/162162/33008.jpg?v=638796785794470000",
-   "precio": 5355.0,
-   "unidad": "unidad",
-   "precio_lista": 5355.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/aceitunas-verdes-toledo-gordal-con-pepinillos-160g-33008/p"
-  },
   "7798308960029": {
    "nombre": "Pastas para Aceitunas Casa de la Torre 300g",
    "marca": "CASA D LA TORRE",
@@ -17514,6 +17418,18 @@
    "precio_lista": 5249.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/pastas-para-aceitunas-casa-de-la-torre-300g-29150/p"
+  },
+  "7794840030756": {
+   "nombre": "Aceitunas Verdes Toledo Gordal con Pepinillos 160g",
+   "marca": "TOLEDO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Conservas/Aceitunas y encurtidos/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/162162/33008.jpg?v=638796785794470000",
+   "precio": 5355.0,
+   "unidad": "unidad",
+   "precio_lista": 5355.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/aceitunas-verdes-toledo-gordal-con-pepinillos-160g-33008/p"
   },
   "7793551001963": {
    "nombre": "Aceitunas Marvavic En Trozos Con Pimientos 200cc",
@@ -17911,18 +17827,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/galletas-camet-sin-sal-marineras-330g-24933/p"
   },
-  "7790072001014": {
-   "nombre": "Sal Fina Celusal en Paquete 500g",
-   "marca": "CELUSAL",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aderezos y condimentos/Sal/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/167689/1808.jpg?v=638796827675930000",
-   "precio": 1799.0,
-   "unidad": "unidad",
-   "precio_lista": 1799.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/sal-fina-celusal-en-paquete-500g-1808/p"
-  },
   "7798422480083": {
    "nombre": "Sal Primer Precio Entrefina Parrillera 500g",
    "marca": "PRIMER PRECIO",
@@ -17934,6 +17838,18 @@
    "precio_lista": 955.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/sal-primer-precio-entrefina-parrillera-500g-82276/p"
+  },
+  "7790072001014": {
+   "nombre": "Sal Fina Celusal en Paquete 500g",
+   "marca": "CELUSAL",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aderezos y condimentos/Sal/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/167689/1808.jpg?v=638796827675930000",
+   "precio": 1799.0,
+   "unidad": "unidad",
+   "precio_lista": 1799.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/sal-fina-celusal-en-paquete-500g-1808/p"
   },
   "7794529041677": {
    "nombre": "Tostada Tosti Fina Sin Sal 140g",
@@ -18006,6 +17922,30 @@
    "precio_lista": 4999.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/lpc-cappuccino-salted-car-33976/p"
+  },
+  "7790139003296": {
+   "nombre": "Vinagre de Vino Casalta 500ml",
+   "marca": "CASALTA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Vinagres y Aceto/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/188684/59077.png?v=639099285172530000",
+   "precio": 1985.0,
+   "unidad": "unidad",
+   "precio_lista": 1985.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/vinagre-de-vino-casalta-500ml-59077/p"
+  },
+  "7792378000821": {
+   "nombre": "Vinagre De Alcohol Comensal 500ml",
+   "marca": "COMENSAL",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Aceites y Vinagres/Vinagres y Aceto/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/185820/11857_2.jpg?v=638971756497700000",
+   "precio": 1299.0,
+   "unidad": "unidad",
+   "precio_lista": 1299.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/vinagre-de-alcohol-comensal-500ml-11857/p"
   },
   "7798126073055": {
    "nombre": "Bizcochitos Gaona Salados 180g",
@@ -19183,30 +19123,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/vinagre-de-vino--alcazar-1lt-1506/p"
   },
-  "7790139003296": {
-   "nombre": "Vinagre de Vino Casalta 500ml",
-   "marca": "CASALTA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Vinagres y Aceto/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/188684/59077.png?v=639099285172530000",
-   "precio": 1985.0,
-   "unidad": "unidad",
-   "precio_lista": 1985.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/vinagre-de-vino-casalta-500ml-59077/p"
-  },
-  "7792378000821": {
-   "nombre": "Vinagre De Alcohol Comensal 500ml",
-   "marca": "COMENSAL",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Aceites y Vinagres/Vinagres y Aceto/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/185820/11857_2.jpg?v=638971756497700000",
-   "precio": 1299.0,
-   "unidad": "unidad",
-   "precio_lista": 1299.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/vinagre-de-alcohol-comensal-500ml-11857/p"
-  },
   "7792900093024": {
    "nombre": "Vinagre de Alcohol Dos Anclas 500ml",
    "marca": "DOS ANCLAS",
@@ -19339,18 +19255,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/coloracion-chocolate-6-7-34916/p"
   },
-  "7622201706029": {
-   "nombre": "Mousse De Chocolate Royal 65g",
-   "marca": "ROYAL",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Repostería/Flanes y postres/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181450/88250.jpg?v=638796938120170000",
-   "precio": 3400.0,
-   "unidad": "unidad",
-   "precio_lista": 3400.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/mousse-de-chocolate-royal-65g-88250/p"
-  },
   "7790070432346": {
    "nombre": "Mousse Exquisita Chocolate 95g",
    "marca": "EXQUISITA",
@@ -19362,6 +19266,18 @@
    "precio_lista": 2835.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/mousse-exquisita-chocolate-95g-18573/p"
+  },
+  "7622201706029": {
+   "nombre": "Mousse De Chocolate Royal 65g",
+   "marca": "ROYAL",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Repostería/Flanes y postres/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181450/88250.jpg?v=638796938120170000",
+   "precio": 3400.0,
+   "unidad": "unidad",
+   "precio_lista": 3400.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/mousse-de-chocolate-royal-65g-88250/p"
   },
   "7790070432940": {
    "nombre": "Bizcochuelo Exquisita Chocolate Sin Tacc 450g",
@@ -19471,30 +19387,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/mini-galle-rell-chocolate-9861/p"
   },
-  "7622201818579": {
-   "nombre": "Chocolate Cadbury Tres Sueños",
-   "marca": "CADBURY",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181806/15129.jpg?v=638796947299770000",
-   "precio": 2790.0,
-   "unidad": "unidad",
-   "precio_lista": 2790.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/chocolate-cadbury-tres-sueños-15129/p"
-  },
-  "77949691": {
-   "nombre": "Barritas de Chocolate Kinder 50g",
-   "marca": "KINDER",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/159945/15704.jpg?v=638796769572300000",
-   "precio": 3900.0,
-   "unidad": "unidad",
-   "precio_lista": 3900.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/barritas-de-chocolate-kinder-50g-15704/p"
-  },
   "7791324157046": {
    "nombre": "MINI GALLE RELL CHOCOLATE",
    "marca": "PITUSAS",
@@ -19531,17 +19423,29 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/brownies-exquisita-chocolate-425g-28197/p"
   },
-  "7790407031273": {
-   "nombre": "Chocolate Aguila para Taza 150g",
-   "marca": "AGUILA",
+  "7622201818579": {
+   "nombre": "Chocolate Cadbury Tres Sueños",
+   "marca": "CADBURY",
    "rubro": "Almacén",
-   "categoria": "/Almacén/Repostería/Chocolates cobertura- taza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165467/34920.jpg?v=638796811361700000",
-   "precio": 7800.0,
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181806/15129.jpg?v=638796947299770000",
+   "precio": 2790.0,
    "unidad": "unidad",
-   "precio_lista": 7800.0,
+   "precio_lista": 2790.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/chocolate-aguila-para-taza-150g-34920/p"
+   "link": "https://www.toledodigital.com.ar/chocolate-cadbury-tres-sueños-15129/p"
+  },
+  "77949691": {
+   "nombre": "Barritas de Chocolate Kinder 50g",
+   "marca": "KINDER",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/159945/15704.jpg?v=638796769572300000",
+   "precio": 3900.0,
+   "unidad": "unidad",
+   "precio_lista": 3900.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/barritas-de-chocolate-kinder-50g-15704/p"
   },
   "77953124": {
    "nombre": "Chocolate Cofler Block con Maní 38g",
@@ -19555,6 +19459,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/chocolate-cofler-block-con-mani-38g-21243/p"
   },
+  "7790407031273": {
+   "nombre": "Chocolate Aguila para Taza 150g",
+   "marca": "AGUILA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Repostería/Chocolates cobertura- taza/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165467/34920.jpg?v=638796811361700000",
+   "precio": 7800.0,
+   "unidad": "unidad",
+   "precio_lista": 7800.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/chocolate-aguila-para-taza-150g-34920/p"
+  },
   "7798094223605": {
    "nombre": "Cubanito Relleno Con Mousse De Chocolate",
    "marca": "SMACK",
@@ -19566,6 +19482,30 @@
    "precio_lista": 590.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/cubanito-relleno-con-mousse-de-chocolate-24839/p"
+  },
+  "7891962058399": {
+   "nombre": "Obleas Bauducco Rellenas de Chocolate 78g",
+   "marca": "BAUDUCCO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179994/23703.png?v=638796924474600000",
+   "precio": 1600.0,
+   "unidad": "unidad",
+   "precio_lista": 1600.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/obleas-bauducco-rellenas-de-chocolate-78g-23703/p"
+  },
+  "7791113004605": {
+   "nombre": "Bizcochuelo Emeth Chocolate Fortificado 450g",
+   "marca": "EMETH",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Repostería/Bizcochuelos y brownies/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169976/80996.jpg?v=638796844053230000",
+   "precio": 2999.0,
+   "unidad": "unidad",
+   "precio_lista": 2999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/bizcochuelo-emeth-chocolate-fortificado-450g-80996/p"
   },
   "7798094220444": {
    "nombre": "Oblea Rellena Chocolate Y Mani",
@@ -19627,6 +19567,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/bizcochuelo-favorita-chocolate-c--hierro-450g-16299/p"
   },
+  "77958921": {
+   "nombre": "Bombón Bon O Bon de Chocolate con Leche 15g",
+   "marca": "BON O BON",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166956/21241.png?v=638796822435970000",
+   "precio": 900.0,
+   "unidad": "unidad",
+   "precio_lista": 900.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/bombon-bon-o-bon-de-chocolate-con-leche-15g-21241/p"
+  },
   "77977991": {
    "nombre": "Tableta Arcor Chocolate con Leche Milk 12g",
    "marca": "ARCOR",
@@ -19650,18 +19602,6 @@
    "precio_lista": 2599.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/bizcochuelo-emeth-vainilla-c-chips-de-chocolate-450g-81001/p"
-  },
-  "77958921": {
-   "nombre": "Bombón Bon O Bon de Chocolate con Leche 15g",
-   "marca": "BON O BON",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Golosinas y Chocolates/Chocolates/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166956/21241.png?v=638796822435970000",
-   "precio": 900.0,
-   "unidad": "unidad",
-   "precio_lista": 900.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/bombon-bon-o-bon-de-chocolate-con-leche-15g-21241/p"
   },
   "8410740906647": {
    "nombre": "Tableta De Chocolate C. / Leche x 100 grs.",
@@ -20071,30 +20011,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/bizcochuelo-exquisita-vainilla-fortificado-540g-27690/p"
   },
-  "7791113004605": {
-   "nombre": "Bizcochuelo Emeth Chocolate Fortificado 450g",
-   "marca": "EMETH",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Repostería/Bizcochuelos y brownies/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169976/80996.jpg?v=638796844053230000",
-   "precio": 2999.0,
-   "unidad": "unidad",
-   "precio_lista": 2999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/bizcochuelo-emeth-chocolate-fortificado-450g-80996/p"
-  },
-  "7790070100733": {
-   "nombre": "GELATINA FRAMBUESA",
-   "marca": "EXQUISITA",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Repostería/Gelatinas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190206/35347.webp?v=639238672356630000",
-   "precio": 1099.0,
-   "unidad": "unidad",
-   "precio_lista": 1099.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/gelatina-frambuesa-35347/p"
-  },
   "7790070100726": {
    "nombre": "GELATINA CEREZA",
    "marca": "EXQUISITA",
@@ -20130,6 +20046,18 @@
    "precio_lista": 1330.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/gelatina-galactico-34833/p"
+  },
+  "7790070100733": {
+   "nombre": "GELATINA FRAMBUESA",
+   "marca": "EXQUISITA",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Repostería/Gelatinas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190206/35347.webp?v=639238672356630000",
+   "precio": 1099.0,
+   "unidad": "unidad",
+   "precio_lista": 1099.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/gelatina-frambuesa-35347/p"
   },
   "7791113001147": {
    "nombre": "Gelatina De Cereza Emeth 70g",
@@ -20899,78 +20827,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/cerveza-quilmes-clasica-710ml-31965/p"
   },
-  "7792798014705": {
-   "nombre": "Cerveza Corona Rubia 473ml",
-   "marca": "CORONA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169900/30203.jpg?v=638796843505630000",
-   "precio": 4800.0,
-   "unidad": "unidad",
-   "precio_lista": 4800.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-corona-rubia-473ml-30203/p"
-  },
-  "7792798001316": {
-   "nombre": "Cerveza Quilmes Stout 473ml",
-   "marca": "QUILMES STOUT",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165992/1469.jpg?v=638796815135630000",
-   "precio": 2600.0,
-   "unidad": "unidad",
-   "precio_lista": 2600.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-quilmes-stout-473ml-1469/p"
-  },
-  "7792798012923": {
-   "nombre": "Cerveza Quilmes Clásica 473ml",
-   "marca": "QUILMES CLASICA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/156709/20670.jpg?v=638794052134270000",
-   "precio": 2799.0,
-   "unidad": "unidad",
-   "precio_lista": 2799.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-quilmes-clasica-473ml-20670/p"
-  },
-  "7792798013388": {
-   "nombre": "Cerveza Quilmes Ipa 473ml",
-   "marca": "Quilmes",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/184710/26158.jpg?v=638893191402330000",
-   "precio": 2600.0,
-   "unidad": "unidad",
-   "precio_lista": 2600.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-quilmes-ipa-473ml-26158/p"
-  },
-  "7793147570606": {
-   "nombre": "Cerveza Schneider Rubia 710ml",
-   "marca": "SCHNEIDER",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/159575/5530.jpg?v=638796766873270000",
-   "precio": 3595.0,
-   "unidad": "unidad",
-   "precio_lista": 3595.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-schneider-rubia-710ml-5530/p"
-  },
-  "7798091030299": {
-   "nombre": "Cerveza Antares Honey 473ml",
-   "marca": "ANTARES",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/158834/19919.jpg?v=638796761644770000",
-   "precio": 4250.0,
-   "unidad": "unidad",
-   "precio_lista": 4250.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-antares-honey-473ml-19919/p"
-  },
   "7792798013951": {
    "nombre": "Cerveza Quilmes 1890 473ml",
    "marca": "QUILMES 1890",
@@ -21067,6 +20923,78 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/cerveza-budweiser-rubia-473ml-89710/p"
   },
+  "7792798012923": {
+   "nombre": "Cerveza Quilmes Clásica 473ml",
+   "marca": "QUILMES CLASICA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/156709/20670.jpg?v=638794052134270000",
+   "precio": 2799.0,
+   "unidad": "unidad",
+   "precio_lista": 2799.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cerveza-quilmes-clasica-473ml-20670/p"
+  },
+  "7792798013388": {
+   "nombre": "Cerveza Quilmes Ipa 473ml",
+   "marca": "Quilmes",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/184710/26158.jpg?v=638893191402330000",
+   "precio": 2600.0,
+   "unidad": "unidad",
+   "precio_lista": 2600.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cerveza-quilmes-ipa-473ml-26158/p"
+  },
+  "7793147570606": {
+   "nombre": "Cerveza Schneider Rubia 710ml",
+   "marca": "SCHNEIDER",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/159575/5530.jpg?v=638796766873270000",
+   "precio": 3595.0,
+   "unidad": "unidad",
+   "precio_lista": 3595.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cerveza-schneider-rubia-710ml-5530/p"
+  },
+  "7798091030299": {
+   "nombre": "Cerveza Antares Honey 473ml",
+   "marca": "ANTARES",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/158834/19919.jpg?v=638796761644770000",
+   "precio": 4250.0,
+   "unidad": "unidad",
+   "precio_lista": 4250.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cerveza-antares-honey-473ml-19919/p"
+  },
+  "7792798014705": {
+   "nombre": "Cerveza Corona Rubia 473ml",
+   "marca": "CORONA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169900/30203.jpg?v=638796843505630000",
+   "precio": 4800.0,
+   "unidad": "unidad",
+   "precio_lista": 4800.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cerveza-corona-rubia-473ml-30203/p"
+  },
+  "7792798001316": {
+   "nombre": "Cerveza Quilmes Stout 473ml",
+   "marca": "QUILMES STOUT",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165992/1469.jpg?v=638796815135630000",
+   "precio": 2600.0,
+   "unidad": "unidad",
+   "precio_lista": 2600.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cerveza-quilmes-stout-473ml-1469/p"
+  },
   "7793147573546": {
    "nombre": "Cerveza Amstel Lager Lata 473ml",
    "marca": "AMSTEL",
@@ -21091,41 +21019,53 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/cerveza-andes-origen-rubia-473ml-2748/p"
   },
-  "7792798014019": {
-   "nombre": "Cerveza Michelob Superior Light 473ml",
-   "marca": "MICHELOB",
+  "7792798013975": {
+   "nombre": "Cerveza Stella Artois Rubia 710ml",
+   "marca": "STELLA ARTOIS",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179586/27577.jpg?v=638796921174630000",
-   "precio": 3200.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/176143/27034.jpg?v=638796895584400000",
+   "precio": 6100.0,
    "unidad": "unidad",
-   "precio_lista": 3200.0,
+   "precio_lista": 6100.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-michelob-superior-light-473ml-27577/p"
+   "link": "https://www.toledodigital.com.ar/cerveza-stella-artois-rubia-710ml-27034/p"
   },
-  "7793147573386": {
-   "nombre": "Cerveza Miller Genuine Draft 473ml",
-   "marca": "MILLER",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/176109/27024.jpg?v=638796895332730000",
-   "precio": 3400.0,
-   "unidad": "unidad",
-   "precio_lista": 3400.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-miller-genuine-draft-473ml-27024/p"
-  },
-  "7792798992317": {
-   "nombre": "Cerveza Andes Origen Roja 473ml",
+  "7792798014156": {
+   "nombre": "Cerveza Andes Origen Rubia 710ml",
    "marca": "ANDES ORIGEN",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/155592/3526.jpg?v=638671212131170000",
-   "precio": 3400.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/176126/27028.jpg?v=638796895461200000",
+   "precio": 4999.0,
    "unidad": "unidad",
-   "precio_lista": 3400.0,
+   "precio_lista": 4999.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-andes-origen-roja-473ml-3526/p"
+   "link": "https://www.toledodigital.com.ar/cerveza-andes-origen-rubia-710ml-27028/p"
+  },
+  "7792798001965": {
+   "nombre": "Cerveza Patagonia Amber Lager 473ml",
+   "marca": "PATAGONIA",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/172528/2858.jpg?v=638796862847000000",
+   "precio": 5000.0,
+   "unidad": "unidad",
+   "precio_lista": 5000.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cerveza-patagonia-amber-lager-473ml-2858/p"
+  },
+  "7792798010639": {
+   "nombre": "Cerveza Stella Artois Noire 473ml",
+   "marca": "STELLA ART NOIR",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/162734/11536.jpg?v=638796790028270000",
+   "precio": 4000.0,
+   "unidad": "unidad",
+   "precio_lista": 4000.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cerveza-stella-artois-noire-473ml-11536/p"
   },
   "7792798005871": {
    "nombre": "Cerveza Brahma Chopp 354ml lata",
@@ -21187,53 +21127,41 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/cerveza-antares-playa-grande-473ml-25052/p"
   },
-  "7792798013975": {
-   "nombre": "Cerveza Stella Artois Rubia 710ml",
-   "marca": "STELLA ARTOIS",
+  "7792798014019": {
+   "nombre": "Cerveza Michelob Superior Light 473ml",
+   "marca": "MICHELOB",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/176143/27034.jpg?v=638796895584400000",
-   "precio": 6100.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179586/27577.jpg?v=638796921174630000",
+   "precio": 3200.0,
    "unidad": "unidad",
-   "precio_lista": 6100.0,
+   "precio_lista": 3200.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-stella-artois-rubia-710ml-27034/p"
+   "link": "https://www.toledodigital.com.ar/cerveza-michelob-superior-light-473ml-27577/p"
   },
-  "7792798014156": {
-   "nombre": "Cerveza Andes Origen Rubia 710ml",
+  "7793147573386": {
+   "nombre": "Cerveza Miller Genuine Draft 473ml",
+   "marca": "MILLER",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/176109/27024.jpg?v=638796895332730000",
+   "precio": 3400.0,
+   "unidad": "unidad",
+   "precio_lista": 3400.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cerveza-miller-genuine-draft-473ml-27024/p"
+  },
+  "7792798992317": {
+   "nombre": "Cerveza Andes Origen Roja 473ml",
    "marca": "ANDES ORIGEN",
    "rubro": "Bebidas",
    "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/176126/27028.jpg?v=638796895461200000",
-   "precio": 4999.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/155592/3526.jpg?v=638671212131170000",
+   "precio": 3400.0,
    "unidad": "unidad",
-   "precio_lista": 4999.0,
+   "precio_lista": 3400.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-andes-origen-rubia-710ml-27028/p"
-  },
-  "7792798001965": {
-   "nombre": "Cerveza Patagonia Amber Lager 473ml",
-   "marca": "PATAGONIA",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/172528/2858.jpg?v=638796862847000000",
-   "precio": 5000.0,
-   "unidad": "unidad",
-   "precio_lista": 5000.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-patagonia-amber-lager-473ml-2858/p"
-  },
-  "7792798010639": {
-   "nombre": "Cerveza Stella Artois Noire 473ml",
-   "marca": "STELLA ART NOIR",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Latas de Cerveza/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/162734/11536.jpg?v=638796790028270000",
-   "precio": 4000.0,
-   "unidad": "unidad",
-   "precio_lista": 4000.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-stella-artois-noire-473ml-11536/p"
+   "link": "https://www.toledodigital.com.ar/cerveza-andes-origen-roja-473ml-3526/p"
   },
   "7792798003938": {
    "nombre": "Cerveza Patagonia Vera IPA 473ml Lata",
@@ -21355,30 +21283,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/cerveza-corona-rubia-710ml-44634/p"
   },
-  "7792798007400": {
-   "nombre": "Cerveza Quilmes Stout 1L Retornable",
-   "marca": "QUILMES STOUT",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Litro/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/173669/30837.jpg?v=638796871333900000",
-   "precio": 4600.0,
-   "unidad": "unidad",
-   "precio_lista": 4600.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-quilmes-stout-1l-retornable-30837/p"
-  },
-  "7792798013678": {
-   "nombre": "Cerveza Quilmes Ipa (Retornable) 1L",
-   "marca": "Quilmes",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Litro/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/171647/26160.jpg?v=638796856521870000",
-   "precio": 4800.0,
-   "unidad": "unidad",
-   "precio_lista": 4800.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-quilmes-ipa--retornable--1l-26160/p"
-  },
   "7792798010882": {
    "nombre": "Cerveza Patagonia Vera IPA 730ml",
    "marca": "PATAGONIA",
@@ -21439,6 +21343,30 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/cerveza-quilmes-1890-1l-retornable-74631/p"
   },
+  "7792798007400": {
+   "nombre": "Cerveza Quilmes Stout 1L Retornable",
+   "marca": "QUILMES STOUT",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Litro/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/173669/30837.jpg?v=638796871333900000",
+   "precio": 4600.0,
+   "unidad": "unidad",
+   "precio_lista": 4600.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cerveza-quilmes-stout-1l-retornable-30837/p"
+  },
+  "7792798013678": {
+   "nombre": "Cerveza Quilmes Ipa (Retornable) 1L",
+   "marca": "Quilmes",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Litro/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/171647/26160.jpg?v=638796856521870000",
+   "precio": 4800.0,
+   "unidad": "unidad",
+   "precio_lista": 4800.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cerveza-quilmes-ipa--retornable--1l-26160/p"
+  },
   "7792798010578": {
    "nombre": "Cerveza Stella Artois Rubia 330ml",
    "marca": "STELLA ARTOIS",
@@ -21462,18 +21390,6 @@
    "precio_lista": 7500.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/cerveza-patagonia-amber-lager-730ml-64383/p"
-  },
-  "7792798002757": {
-   "nombre": "Cerveza Andes Origen IPA 1L Retornable",
-   "marca": "ANDES ORIGEN",
-   "rubro": "Bebidas",
-   "categoria": "/Bebidas/Cervezas/Litro/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/171025/8062.jpg?v=638796851857930000",
-   "precio": 5999.0,
-   "unidad": "unidad",
-   "precio_lista": 5999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/cerveza-andes-origen-ipa-1l-retornable-8062/p"
   },
   "7792798015023": {
    "nombre": "Cerveza Patagonia Lager Del Sur 730ml",
@@ -21510,6 +21426,18 @@
    "precio_lista": 5999.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/cerveza-andes-origen-roja-1l-retornable-5137/p"
+  },
+  "7792798002757": {
+   "nombre": "Cerveza Andes Origen IPA 1L Retornable",
+   "marca": "ANDES ORIGEN",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Cervezas/Litro/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/171025/8062.jpg?v=638796851857930000",
+   "precio": 5999.0,
+   "unidad": "unidad",
+   "precio_lista": 5999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/cerveza-andes-origen-ipa-1l-retornable-8062/p"
   },
   "7792798010561": {
    "nombre": "Cerveza Stella Artois Pura Malta 975ml Retornable",
@@ -23503,6 +23431,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/-suavizante-clasico-23798/p"
   },
+  "7500435252942": {
+   "nombre": "SUAVIZANTE BRISA VERANO",
+   "marca": "DOWNY",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Ropa/Suavizantes/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187664/20439_3.jpg?v=639039270862900000",
+   "precio": 6399.0,
+   "unidad": "unidad",
+   "precio_lista": 6399.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/suavizante-brisa-verano-20439/p"
+  },
   "7500435252935": {
    "nombre": "SUAVIZANTE BRISA SUAVE",
    "marca": "DOWNY",
@@ -23526,18 +23466,6 @@
    "precio_lista": 10990.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/agua-micelar-suavizante-21748/p"
-  },
-  "7500435252942": {
-   "nombre": "SUAVIZANTE BRISA VERANO",
-   "marca": "DOWNY",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Ropa/Suavizantes/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187664/20439_3.jpg?v=639039270862900000",
-   "precio": 6399.0,
-   "unidad": "unidad",
-   "precio_lista": 6399.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/suavizante-brisa-verano-20439/p"
   },
   "7791905000426": {
    "nombre": "SUAVIZANTE  PARA ROPA DP",
@@ -23599,18 +23527,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/-suavizante-para-ropa-puro-cuidado-doy-pack-23799/p"
   },
-  "7791290793583": {
-   "nombre": "Suavizante Para Ropa Cuidado Esencial Doy Pack",
-   "marca": "COMFORT",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Ropa/Suavizantes/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/183221/23796.jpg?v=638824221751900000",
-   "precio": 7000.0,
-   "unidad": "unidad",
-   "precio_lista": 7000.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/-suavizante-para-ropa-cuidado-esencial-doy-pack-23796/p"
-  },
   "7791290793576": {
    "nombre": "Suavizante Concentrado Comfort Intense Original Doy Pack",
    "marca": "COMFORT",
@@ -23622,6 +23538,18 @@
    "precio_lista": 14400.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/suavizante-concentrado-comfort-intense-original-doy-pack-17412/p"
+  },
+  "7791290793583": {
+   "nombre": "Suavizante Para Ropa Cuidado Esencial Doy Pack",
+   "marca": "COMFORT",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Ropa/Suavizantes/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/183221/23796.jpg?v=638824221751900000",
+   "precio": 7000.0,
+   "unidad": "unidad",
+   "precio_lista": 7000.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/-suavizante-para-ropa-cuidado-esencial-doy-pack-23796/p"
   },
   "7791290793736": {
    "nombre": "Suavizante Vivere Explosion Floral Flores Silvestres Doy Pack",
@@ -23658,30 +23586,6 @@
    "precio_lista": 1155.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/limpiador-baño-35333/p"
-  },
-  "7791905023883": {
-   "nombre": "LIMPIADOR LIQUIDO BEBE",
-   "marca": "ODEX",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Desinfectantes, Limpiadores y Multiuso/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/189416/img-35487.png?v=639172180224870000",
-   "precio": 2799.0,
-   "unidad": "unidad",
-   "precio_lista": 2799.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/limpiador-liquido-bebe-35487/p"
-  },
-  "7791130683722": {
-   "nombre": "Limpiador Liquido Jazmín",
-   "marca": "PROCENEX",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Desinfectantes, Limpiadores y Multiuso/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/170615/44981.jpg?v=638796848888300000",
-   "precio": 2415.0,
-   "unidad": "unidad",
-   "precio_lista": 2415.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/limpiador-liquido-jazmin-44981/p"
   },
   "7791130963664": {
    "nombre": "LIMPIADOR VIDRIOS CONCENT",
@@ -23742,6 +23646,30 @@
    "precio_lista": 2950.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/limpiador-cremoso-original-24533/p"
+  },
+  "7791905023883": {
+   "nombre": "LIMPIADOR LIQUIDO BEBE",
+   "marca": "ODEX",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Desinfectantes, Limpiadores y Multiuso/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/189416/img-35487.png?v=639172180224870000",
+   "precio": 2799.0,
+   "unidad": "unidad",
+   "precio_lista": 2799.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/limpiador-liquido-bebe-35487/p"
+  },
+  "7791130683722": {
+   "nombre": "Limpiador Liquido Jazmín",
+   "marca": "PROCENEX",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Desinfectantes, Limpiadores y Multiuso/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/170615/44981.jpg?v=638796848888300000",
+   "precio": 2415.0,
+   "unidad": "unidad",
+   "precio_lista": 2415.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/limpiador-liquido-jazmin-44981/p"
   },
   "7791905023890": {
    "nombre": "LIMPIADOR LIQUIDO BOSQUE",
@@ -23935,30 +23863,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/limpiador-liquido-original-botella-15406/p"
   },
-  "7793253003456": {
-   "nombre": "Limpiador Liquido Desinfectante Suave Bebe",
-   "marca": "POETT",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Desinfectantes, Limpiadores y Multiuso/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/176869/14089.jpg?v=638796900971530000",
-   "precio": 2899.0,
-   "unidad": "unidad",
-   "precio_lista": 2899.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/limpiador-liquido-desinfectante-suave-bebe-14089/p"
-  },
-  "7793253005313": {
-   "nombre": "Limpiador Liquido Cocina Doy Pack",
-   "marca": "AYUDIN",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Desinfectantes, Limpiadores y Multiuso/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/168699/17190.jpg?v=638796834754230000",
-   "precio": 3100.0,
-   "unidad": "unidad",
-   "precio_lista": 3100.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/-limpiador-liquido-cocina-doy-pack-17190/p"
-  },
   "7793253003647": {
    "nombre": "Limpiador Liquido Alegra tu dia",
    "marca": "POETT",
@@ -23994,6 +23898,30 @@
    "precio_lista": 2700.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/limpiador-liquido-baño-expert-repuesto-28588/p"
+  },
+  "7793253003456": {
+   "nombre": "Limpiador Liquido Desinfectante Suave Bebe",
+   "marca": "POETT",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Desinfectantes, Limpiadores y Multiuso/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/176869/14089.jpg?v=638796900971530000",
+   "precio": 2899.0,
+   "unidad": "unidad",
+   "precio_lista": 2899.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/limpiador-liquido-desinfectante-suave-bebe-14089/p"
+  },
+  "7793253005313": {
+   "nombre": "Limpiador Liquido Cocina Doy Pack",
+   "marca": "AYUDIN",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Desinfectantes, Limpiadores y Multiuso/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/168699/17190.jpg?v=638796834754230000",
+   "precio": 3100.0,
+   "unidad": "unidad",
+   "precio_lista": 3100.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/-limpiador-liquido-cocina-doy-pack-17190/p"
   },
   "7790520996435": {
    "nombre": "Limpiador Líquido I Love You",
@@ -24043,18 +23971,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/-limpiador-desinfectante-multisuperficies-doy-pack-20203/p"
   },
-  "7791130962575": {
-   "nombre": "Limpiador de Vidrios Procenex DoyPack 820ml",
-   "marca": "PROCENEX",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Desinfectantes, Limpiadores y Multiuso/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/167213/1731.jpg?v=638796824341800000",
-   "precio": 3465.0,
-   "unidad": "unidad",
-   "precio_lista": 3465.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/limpiador-de-vidrios-procenex-doypack-820ml-1731/p"
-  },
   "7790520993045": {
    "nombre": "Limpiador Pisos Plastificados Y Flotantes Almendras",
    "marca": "Blem",
@@ -24066,6 +23982,18 @@
    "precio_lista": 7275.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/limpiador-pisos-plastificados-y-flotantes-almendras-13597/p"
+  },
+  "7791130962575": {
+   "nombre": "Limpiador de Vidrios Procenex DoyPack 820ml",
+   "marca": "PROCENEX",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Desinfectantes, Limpiadores y Multiuso/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/167213/1731.jpg?v=638796824341800000",
+   "precio": 3465.0,
+   "unidad": "unidad",
+   "precio_lista": 3465.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/limpiador-de-vidrios-procenex-doypack-820ml-1731/p"
   },
   "7791130683531": {
    "nombre": "Limpiador Líquido Procenex Flores de Jardín 900ml",
@@ -24631,6 +24559,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/bolsas-de-residuos-mascotas-asurin-88-x-38cm-x-10un-fuertes-59665/p"
   },
+  "7794321073319": {
+   "nombre": "ESPONJA PLATEADA",
+   "marca": "TASK",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/168770/7479.jpg?v=638796835241470000",
+   "precio": 1500.0,
+   "unidad": "unidad",
+   "precio_lista": 1500.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/esponja-plateada-7479/p"
+  },
   "7703147350955": {
    "nombre": "ESPONJA LISA",
    "marca": "TASK",
@@ -24655,17 +24595,29 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/esponja-ergonomica-34345/p"
   },
-  "7794321073319": {
-   "nombre": "ESPONJA PLATEADA",
+  "7792459161021": {
+   "nombre": "ESPONJA MAX MULTIUSO",
+   "marca": "GO¡",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181039/4812.jpg?v=638796933944770000",
+   "precio": 950.0,
+   "unidad": "unidad",
+   "precio_lista": 950.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/esponja-max-multiuso-4812/p"
+  },
+  "7794321075139": {
+   "nombre": "Esponja De Acero Galvanizado",
    "marca": "TASK",
    "rubro": "Limpieza",
    "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/168770/7479.jpg?v=638796835241470000",
-   "precio": 1500.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/178617/default.png?v=638796913782170000",
+   "precio": 3119.0,
    "unidad": "unidad",
-   "precio_lista": 1500.0,
+   "precio_lista": 3119.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/esponja-plateada-7479/p"
+   "link": "https://www.toledodigital.com.ar/esponja-de-acero-galvanizado-86504/p"
   },
   "7703147000713": {
    "nombre": "ESPONJA ANATOM X3",
@@ -24703,29 +24655,53 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/esponja-no-raya-23238/p"
   },
-  "7792459161021": {
-   "nombre": "ESPONJA MAX MULTIUSO",
-   "marca": "GO¡",
+  "7806810025713": {
+   "nombre": "ESPONJA DUAL SCRUB POWERX",
+   "marca": "VIRUTEX",
    "rubro": "Limpieza",
    "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181039/4812.jpg?v=638796933944770000",
-   "precio": 950.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/189245/img-35225.png?v=639165207085530000",
+   "precio": 5249.0,
    "unidad": "unidad",
-   "precio_lista": 950.0,
+   "precio_lista": 5249.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/esponja-max-multiuso-4812/p"
+   "link": "https://www.toledodigital.com.ar/esponja-dual-scrub-powerx-35225/p"
   },
-  "7794321075139": {
-   "nombre": "Esponja De Acero Galvanizado",
-   "marca": "TASK",
+  "7794440000210": {
+   "nombre": "Esponja Multiondas Virulana 1un",
+   "marca": "VIRULANA",
    "rubro": "Limpieza",
    "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/178617/default.png?v=638796913782170000",
-   "precio": 3119.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/162184/91066.jpg?v=638796785959470000",
+   "precio": 1270.0,
    "unidad": "unidad",
-   "precio_lista": 3119.0,
+   "precio_lista": 1270.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/esponja-de-acero-galvanizado-86504/p"
+   "link": "https://www.toledodigital.com.ar/esponja-multiondas-virulana-1un-91066/p"
+  },
+  "7793253002633": {
+   "nombre": "Esponja Cuadric- Ayudín 1un",
+   "marca": "AYUDIN",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165501/1366.jpg?v=638796811648100000",
+   "precio": 1879.0,
+   "unidad": "unidad",
+   "precio_lista": 1879.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/esponja-cuadric--ayudin-1un-1366/p"
+  },
+  "7794440003303": {
+   "nombre": "Esponja Cuadraditos Virulana 1un",
+   "marca": "VIRULANA",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165500/12177.jpg?v=638796811631230000",
+   "precio": 839.0,
+   "unidad": "unidad",
+   "precio_lista": 839.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/esponja-cuadraditos-virulana-1un-12177/p"
   },
   "7792459161045": {
    "nombre": "Esponja Ultra Ideal Cocina",
@@ -24762,54 +24738,6 @@
    "precio_lista": 1739.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/esponja-oro-virulana-1un-12422/p"
-  },
-  "7793253002633": {
-   "nombre": "Esponja Cuadric- Ayudín 1un",
-   "marca": "AYUDIN",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165501/1366.jpg?v=638796811648100000",
-   "precio": 1879.0,
-   "unidad": "unidad",
-   "precio_lista": 1879.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/esponja-cuadric--ayudin-1un-1366/p"
-  },
-  "7794440003303": {
-   "nombre": "Esponja Cuadraditos Virulana 1un",
-   "marca": "VIRULANA",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165500/12177.jpg?v=638796811631230000",
-   "precio": 839.0,
-   "unidad": "unidad",
-   "precio_lista": 839.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/esponja-cuadraditos-virulana-1un-12177/p"
-  },
-  "7806810025713": {
-   "nombre": "ESPONJA DUAL SCRUB POWERX",
-   "marca": "VIRUTEX",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/189245/img-35225.png?v=639165207085530000",
-   "precio": 5249.0,
-   "unidad": "unidad",
-   "precio_lista": 5249.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/esponja-dual-scrub-powerx-35225/p"
-  },
-  "7794440000210": {
-   "nombre": "Esponja Multiondas Virulana 1un",
-   "marca": "VIRULANA",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/162184/91066.jpg?v=638796785959470000",
-   "precio": 1270.0,
-   "unidad": "unidad",
-   "precio_lista": 1270.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/esponja-multiondas-virulana-1un-91066/p"
   },
   "7792459161014": {
    "nombre": "ESPONJA BIO IDEAL BAÑOS",
@@ -24871,18 +24799,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/esponja-siempre-limpia-virulana-1un-12175/p"
   },
-  "7794321074507": {
-   "nombre": "Esponja Azul para Baño Task 1un",
-   "marca": "TASK",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169666/12896.jpg?v=638796841879830000",
-   "precio": 3119.0,
-   "unidad": "unidad",
-   "precio_lista": 3119.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/esponja-azul-para-baño-task-1un-12896/p"
-  },
   "7794440003440": {
    "nombre": "Esponja Multiuso Cuida Uñas Virulana 1un",
    "marca": "VIRULANA",
@@ -24895,6 +24811,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/esponja-multiuso-cuida-uñas-virulana-1un-12178/p"
   },
+  "7794321074507": {
+   "nombre": "Esponja Azul para Baño Task 1un",
+   "marca": "TASK",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Accesorios de Limpieza/Esponjas/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169666/12896.jpg?v=638796841879830000",
+   "precio": 3119.0,
+   "unidad": "unidad",
+   "precio_lista": 3119.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/esponja-azul-para-baño-task-1un-12896/p"
+  },
   "7794440000104": {
    "nombre": "Esponja Virulana Fuerte Ultra Abrasiva x 1un",
    "marca": "VIRULANA",
@@ -24906,6 +24834,42 @@
    "precio_lista": 1155.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/esponja-virulana-fuerte-ultra-abrasiva-x-1un-23330/p"
+  },
+  "7791274201714": {
+   "nombre": "ESPONJA ESPUMA",
+   "marca": "ALGABO",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado Personal/Accesorios perfumería/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187916/34818.jpg?v=639047882013330000",
+   "precio": 3999.0,
+   "unidad": "unidad",
+   "precio_lista": 3999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/esponja-espuma-34818/p"
+  },
+  "7791274201684": {
+   "nombre": "ESPONJA GUANTE",
+   "marca": "ALGABO",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado Personal/Accesorios perfumería/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187915/34815.jpg?v=639047879848300000",
+   "precio": 3999.0,
+   "unidad": "unidad",
+   "precio_lista": 3999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/esponja-guante-34815/p"
+  },
+  "7791274201721": {
+   "nombre": "ESPONJA EXFOLIANT",
+   "marca": "ALGABO",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado Personal/Accesorios perfumería/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187923/34819.jpg?v=639047938253200000",
+   "precio": 5799.0,
+   "unidad": "unidad",
+   "precio_lista": 5799.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/esponja-exfoliant-34819/p"
   },
   "7791274201691": {
    "nombre": "ESPONJA VEGETAL",
@@ -24967,42 +24931,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/paño-esponja-23637/p"
   },
-  "7791274201714": {
-   "nombre": "ESPONJA ESPUMA",
-   "marca": "ALGABO",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado Personal/Accesorios perfumería/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187916/34818.jpg?v=639047882013330000",
-   "precio": 3999.0,
-   "unidad": "unidad",
-   "precio_lista": 3999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/esponja-espuma-34818/p"
-  },
-  "7791274201684": {
-   "nombre": "ESPONJA GUANTE",
-   "marca": "ALGABO",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado Personal/Accesorios perfumería/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187915/34815.jpg?v=639047879848300000",
-   "precio": 3999.0,
-   "unidad": "unidad",
-   "precio_lista": 3999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/esponja-guante-34815/p"
-  },
-  "7791274201721": {
-   "nombre": "ESPONJA EXFOLIANT",
-   "marca": "ALGABO",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado Personal/Accesorios perfumería/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187923/34819.jpg?v=639047938253200000",
-   "precio": 5799.0,
-   "unidad": "unidad",
-   "precio_lista": 5799.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/esponja-exfoliant-34819/p"
-  },
   "7794922514198": {
    "nombre": "ESPONJA OVALADA BAMBOO",
    "marca": "JESSAMY",
@@ -25063,6 +24991,30 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/trapo--de-piso-gris-24899/p"
   },
+  "7791053001184": {
+   "nombre": "Trapo De Piso Gris Especial",
+   "marca": "COSTERO",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Accesorios de Limpieza/Rejillas, paños y trapos/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/186190/47028_2.jpg?v=638985517693670000",
+   "precio": 1500.0,
+   "unidad": "unidad",
+   "precio_lista": 1500.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/trapo-de-piso-gris-especial-47028/p"
+  },
+  "7790927812949": {
+   "nombre": "Trapo De Piso Blanco Reforzado",
+   "marca": "MEDIA NARANJA",
+   "rubro": "Limpieza",
+   "categoria": "/Limpieza/Accesorios de Limpieza/Rejillas, paños y trapos/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/156978/15252.jpg?v=638796747998470000",
+   "precio": 3779.0,
+   "unidad": "unidad",
+   "precio_lista": 3779.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/trapo-de-piso-blanco-reforzado-15252/p"
+  },
   "7790927812673": {
    "nombre": "TRAPO DE PISO GRIS CLASIC",
    "marca": "LA PONDEROSA",
@@ -25110,30 +25062,6 @@
    "precio_lista": 3149.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/trapo-de-piso-gris-reforzado-15251/p"
-  },
-  "7791053001184": {
-   "nombre": "Trapo De Piso Gris Especial",
-   "marca": "COSTERO",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Accesorios de Limpieza/Rejillas, paños y trapos/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/186190/47028_2.jpg?v=638985517693670000",
-   "precio": 1500.0,
-   "unidad": "unidad",
-   "precio_lista": 1500.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/trapo-de-piso-gris-especial-47028/p"
-  },
-  "7790927812949": {
-   "nombre": "Trapo De Piso Blanco Reforzado",
-   "marca": "MEDIA NARANJA",
-   "rubro": "Limpieza",
-   "categoria": "/Limpieza/Accesorios de Limpieza/Rejillas, paños y trapos/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/156978/15252.jpg?v=638796747998470000",
-   "precio": 3779.0,
-   "unidad": "unidad",
-   "precio_lista": 3779.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/trapo-de-piso-blanco-reforzado-15252/p"
   },
   "7798136921803": {
    "nombre": "TRAPO PISO GRIS COMPACTO",
@@ -26383,18 +26311,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionador-rep-plex-86084/p"
   },
-  "7509552920864": {
-   "nombre": "Acondicionador Liso Coco",
-   "marca": "FRUCTIS",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/184894/3878_2.jpg?v=638908573784000000",
-   "precio": 6000.0,
-   "unidad": "unidad",
-   "precio_lista": 6000.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-liso-coco-3878/p"
-  },
   "7509552890464": {
    "nombre": "ACONDICIONADOR HYDRA LISS",
    "marca": "FRUCTIS",
@@ -26407,53 +26323,17 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionador-hydra-liss-27596/p"
   },
-  "7791293047737": {
-   "nombre": "Acondicionador Jengibre Y Ricino",
-   "marca": "Sedal",
+  "7509552920864": {
+   "nombre": "Acondicionador Liso Coco",
+   "marca": "FRUCTIS",
    "rubro": "Perfumería",
    "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181599/24112.jpg?v=638796940115070000",
-   "precio": 3875.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/184894/3878_2.jpg?v=638908573784000000",
+   "precio": 6000.0,
    "unidad": "unidad",
-   "precio_lista": 3875.0,
+   "precio_lista": 6000.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/-acondicionador-jengibre-y-ricino-24112/p"
-  },
-  "7791293046433": {
-   "nombre": "Acondicionador Hialurónico Y Vitamina A",
-   "marca": "Sedal",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181592/24110.jpg?v=638796939989100000",
-   "precio": 5329.0,
-   "unidad": "unidad",
-   "precio_lista": 5329.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/-acondicionador-hialuronico-y-vitamina-a-24110/p"
-  },
-  "7792321011515": {
-   "nombre": "Acondicionador 317 Brillo 390ml",
-   "marca": "317",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187156/31846_3.jpg?v=639015939225130000",
-   "precio": 3099.0,
-   "unidad": "unidad",
-   "precio_lista": 3099.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-317-brillo-390ml-31846/p"
-  },
-  "7792321011546": {
-   "nombre": "Acondicionador 317 Hidratación 390ml",
-   "marca": "317",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187155/31845_2.jpg?v=639015939144370000",
-   "precio": 3099.0,
-   "unidad": "unidad",
-   "precio_lista": 3099.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-317-hidratacion-390ml-31845/p"
+   "link": "https://www.toledodigital.com.ar/acondicionador-liso-coco-3878/p"
   },
   "7791293050379": {
    "nombre": "Acondicionador Dove Brillo 400ml",
@@ -26491,6 +26371,30 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionador-sedal-ceramidas-190ml-24103/p"
   },
+  "7791293047737": {
+   "nombre": "Acondicionador Jengibre Y Ricino",
+   "marca": "Sedal",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181599/24112.jpg?v=638796940115070000",
+   "precio": 3875.0,
+   "unidad": "unidad",
+   "precio_lista": 3875.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/-acondicionador-jengibre-y-ricino-24112/p"
+  },
+  "7791293046433": {
+   "nombre": "Acondicionador Hialurónico Y Vitamina A",
+   "marca": "Sedal",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181592/24110.jpg?v=638796939989100000",
+   "precio": 5329.0,
+   "unidad": "unidad",
+   "precio_lista": 5329.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/-acondicionador-hialuronico-y-vitamina-a-24110/p"
+  },
   "7791293045931": {
    "nombre": "Acondicionador Sedal Ceramidas 340ml",
    "marca": "Sedal",
@@ -26514,6 +26418,126 @@
    "precio_lista": 3099.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionador-317-diario-390cc-31847/p"
+  },
+  "7792321011515": {
+   "nombre": "Acondicionador 317 Brillo 390ml",
+   "marca": "317",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187156/31846_3.jpg?v=639015939225130000",
+   "precio": 3099.0,
+   "unidad": "unidad",
+   "precio_lista": 3099.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-317-brillo-390ml-31846/p"
+  },
+  "7792321011546": {
+   "nombre": "Acondicionador 317 Hidratación 390ml",
+   "marca": "317",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/187155/31845_2.jpg?v=639015939144370000",
+   "precio": 3099.0,
+   "unidad": "unidad",
+   "precio_lista": 3099.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-317-hidratacion-390ml-31845/p"
+  },
+  "7790033338180": {
+   "nombre": "Acondicionador Elvive Glycolic Cristal 200Ml.",
+   "marca": "ELVIVE",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/188922/35114.png?v=639110973690070000",
+   "precio": 7999.0,
+   "unidad": "unidad",
+   "precio_lista": 7999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-elvive-glycolic-cristal-200ml--35114/p"
+  },
+  "7791293045962": {
+   "nombre": "Acondicionador Sedal Restauración Instantánea 340ml",
+   "marca": "Sedal",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181609/24115.jpg?v=638796940289330000",
+   "precio": 5329.0,
+   "unidad": "unidad",
+   "precio_lista": 5329.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-sedal-restauracion-instantanea-340ml-24115/p"
+  },
+  "7791293045955": {
+   "nombre": "Acondicionador Sedal Liso Perfecto 340ml",
+   "marca": "Sedal",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181606/24114.jpg?v=638796940237770000",
+   "precio": 5329.0,
+   "unidad": "unidad",
+   "precio_lista": 5329.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-sedal-liso-perfecto-340ml-24114/p"
+  },
+  "7509552903423": {
+   "nombre": "Acondicionador Elvive Color Vive 200ml",
+   "marca": "ELVIVE",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/175870/13853.jpg?v=638796887823700000",
+   "precio": 7999.0,
+   "unidad": "unidad",
+   "precio_lista": 7999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-elvive-color-vive-200ml-13853/p"
+  },
+  "7791293050003": {
+   "nombre": "Acondicionador Tresemme Cauterización Reparadora 250ml",
+   "marca": "TRESEMME",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/173792/22704.jpg?v=638796872221200000",
+   "precio": 5699.0,
+   "unidad": "unidad",
+   "precio_lista": 5699.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-tresemme-cauterizacion-reparadora-250ml-22704/p"
+  },
+  "7509552930337": {
+   "nombre": "Acondicionador Elvive Glycolic Gloss 200Ml.",
+   "marca": "ELVIVE",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/182418/30397.jpg?v=638824169360770000",
+   "precio": 7999.0,
+   "unidad": "unidad",
+   "precio_lista": 7999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-elvive-glycolic-gloss-200ml--30397/p"
+  },
+  "7798140256731": {
+   "nombre": "Acondicionador Tio Nacho Engrosador 415ml",
+   "marca": "TIO NACHO",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169171/21712.jpg?v=638796838166100000",
+   "precio": 10990.0,
+   "unidad": "unidad",
+   "precio_lista": 10990.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-tio-nacho-engrosador-415ml-21712/p"
+  },
+  "7798140256670": {
+   "nombre": "Acondicionador Tío Nacho Aclarante 200ml",
+   "marca": "TIO NACHO",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169134/21708.jpg?v=638796837872330000",
+   "precio": 5990.0,
+   "unidad": "unidad",
+   "precio_lista": 5990.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-tio-nacho-aclarante-200ml-21708/p"
   },
   "7791293045894": {
    "nombre": "Acondicionador Sedal Rizos Definidos 190ml",
@@ -26779,77 +26803,53 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionador-bagovit-brillo-sublime-350ml-22480/p"
   },
-  "7790033338180": {
-   "nombre": "Acondicionador Elvive Glycolic Cristal 200Ml.",
-   "marca": "ELVIVE",
+  "7798433790041": {
+   "nombre": "Acondicionador Agree Noche Shock Keratina 400ml",
+   "marca": "AGREE",
    "rubro": "Perfumería",
    "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/188922/35114.png?v=639110973690070000",
-   "precio": 7999.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/184891/33698.jpg?v=638908573758070000",
+   "precio": 4499.0,
    "unidad": "unidad",
-   "precio_lista": 7999.0,
+   "precio_lista": 4499.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-elvive-glycolic-cristal-200ml--35114/p"
+   "link": "https://www.toledodigital.com.ar/acondicionador-agree-noche-shock-keratina-400ml-33698/p"
   },
-  "7791293045962": {
-   "nombre": "Acondicionador Sedal Restauración Instantánea 340ml",
-   "marca": "Sedal",
+  "7500435235372": {
+   "nombre": "Acondicionador Pantene Fuerza Y Reconstrucción 200ml",
+   "marca": "PANTENE",
    "rubro": "Perfumería",
    "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181609/24115.jpg?v=638796940289330000",
-   "precio": 5329.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181266/24009.jpg?v=638796936250870000",
+   "precio": 6299.0,
    "unidad": "unidad",
-   "precio_lista": 5329.0,
+   "precio_lista": 6299.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-sedal-restauracion-instantanea-340ml-24115/p"
+   "link": "https://www.toledodigital.com.ar/acondicionador-pantene-fuerza-y-reconstruccion-200ml-24009/p"
   },
-  "7791293045955": {
-   "nombre": "Acondicionador Sedal Liso Perfecto 340ml",
-   "marca": "Sedal",
+  "7791274200694": {
+   "nombre": "Acondicionador Algabo Baby Cabellos Claros 444ml",
+   "marca": "ALGABO BABY",
    "rubro": "Perfumería",
    "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181606/24114.jpg?v=638796940237770000",
-   "precio": 5329.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/171928/30521.jpg?v=638796858585230000",
+   "precio": 4760.0,
    "unidad": "unidad",
-   "precio_lista": 5329.0,
+   "precio_lista": 4760.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-sedal-liso-perfecto-340ml-24114/p"
+   "link": "https://www.toledodigital.com.ar/acondicionador-algabo-baby-cabellos-claros-444ml-30521/p"
   },
-  "7509552903423": {
-   "nombre": "Acondicionador Elvive Color Vive 200ml",
-   "marca": "ELVIVE",
+  "7509552922226": {
+   "nombre": "Acondicionador recarga nutritiva Fructis 200 ml.",
+   "marca": "FRUCTIS",
    "rubro": "Perfumería",
    "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/175870/13853.jpg?v=638796887823700000",
-   "precio": 7999.0,
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166550/16707.jpg?v=638796819297800000",
+   "precio": 6000.0,
    "unidad": "unidad",
-   "precio_lista": 7999.0,
+   "precio_lista": 6000.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-elvive-color-vive-200ml-13853/p"
-  },
-  "7791293050003": {
-   "nombre": "Acondicionador Tresemme Cauterización Reparadora 250ml",
-   "marca": "TRESEMME",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/173792/22704.jpg?v=638796872221200000",
-   "precio": 5699.0,
-   "unidad": "unidad",
-   "precio_lista": 5699.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-tresemme-cauterizacion-reparadora-250ml-22704/p"
-  },
-  "7509552930337": {
-   "nombre": "Acondicionador Elvive Glycolic Gloss 200Ml.",
-   "marca": "ELVIVE",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/182418/30397.jpg?v=638824169360770000",
-   "precio": 7999.0,
-   "unidad": "unidad",
-   "precio_lista": 7999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-elvive-glycolic-gloss-200ml--30397/p"
+   "link": "https://www.toledodigital.com.ar/acondicionador-recarga-nutritiva-fructis-200-ml--16707/p"
   },
   "7791293047508": {
    "nombre": "Acondicionador Dove Reconstrucción Completa Superior 400ml",
@@ -26934,54 +26934,6 @@
    "precio_lista": 4199.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionador-para-pisos-lavanda-suiza-400cc-49862/p"
-  },
-  "7798433790041": {
-   "nombre": "Acondicionador Agree Noche Shock Keratina 400ml",
-   "marca": "AGREE",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/184891/33698.jpg?v=638908573758070000",
-   "precio": 4499.0,
-   "unidad": "unidad",
-   "precio_lista": 4499.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-agree-noche-shock-keratina-400ml-33698/p"
-  },
-  "7500435235372": {
-   "nombre": "Acondicionador Pantene Fuerza Y Reconstrucción 200ml",
-   "marca": "PANTENE",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/181266/24009.jpg?v=638796936250870000",
-   "precio": 6299.0,
-   "unidad": "unidad",
-   "precio_lista": 6299.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-pantene-fuerza-y-reconstruccion-200ml-24009/p"
-  },
-  "7791274200694": {
-   "nombre": "Acondicionador Algabo Baby Cabellos Claros 444ml",
-   "marca": "ALGABO BABY",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/171928/30521.jpg?v=638796858585230000",
-   "precio": 4760.0,
-   "unidad": "unidad",
-   "precio_lista": 4760.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-algabo-baby-cabellos-claros-444ml-30521/p"
-  },
-  "7509552922226": {
-   "nombre": "Acondicionador recarga nutritiva Fructis 200 ml.",
-   "marca": "FRUCTIS",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166550/16707.jpg?v=638796819297800000",
-   "precio": 6000.0,
-   "unidad": "unidad",
-   "precio_lista": 6000.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-recarga-nutritiva-fructis-200-ml--16707/p"
   },
   "7798140256779": {
    "nombre": "Acondicionador Tío Nacho Herbolaria Milenaria 415ml",
@@ -27151,6 +27103,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionador-tio-nacho-anti-canas-415ml-29237/p"
   },
+  "7500435147507": {
+   "nombre": "Acondicionador Head & Shoulders Protección Caída 300ml",
+   "marca": "HEAD & SHOULDER",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/182126/93095.jpg?v=638799735685300000",
+   "precio": 9810.0,
+   "unidad": "unidad",
+   "precio_lista": 9810.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-head---shoulders-proteccion-caida-300ml-93095/p"
+  },
   "7791293046464": {
    "nombre": "Acondicionador Sedal Colageno Y Vitamina C 340ml",
    "marca": "Sedal",
@@ -27198,18 +27162,6 @@
    "precio_lista": 4189.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionador-sedal-carbon-activado-y-peonias-340ml-24248/p"
-  },
-  "7500435147507": {
-   "nombre": "Acondicionador Head & Shoulders Protección Caída 300ml",
-   "marca": "HEAD & SHOULDER",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/182126/93095.jpg?v=638799735685300000",
-   "precio": 9810.0,
-   "unidad": "unidad",
-   "precio_lista": 9810.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-head---shoulders-proteccion-caida-300ml-93095/p"
   },
   "650240077517": {
    "nombre": "Acondicionador Tio Nacho Keratina Vegetal x415Ml.",
@@ -27271,18 +27223,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionador-pantene-3-minute-miracle-restauracion-170ml-95370/p"
   },
-  "7500435159234": {
-   "nombre": "Acondicionador Head & Shoulders Fuerza desde la Raíz 300ml",
-   "marca": "HEAD & SHOULDER",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/157785/15361.jpg?v=638796754023100000",
-   "precio": 9810.0,
-   "unidad": "unidad",
-   "precio_lista": 9810.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-head---shoulders-fuerza-desde-la-raiz-300ml-15361/p"
-  },
   "7798433790034": {
    "nombre": "Acondicionador Agree Día Protección UV Sin TACC 400ml",
    "marca": "AGREE",
@@ -27294,6 +27234,18 @@
    "precio_lista": 4499.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionador-agree-dia-proteccion-uv-sin-tacc-400ml-33691/p"
+  },
+  "7500435159234": {
+   "nombre": "Acondicionador Head & Shoulders Fuerza desde la Raíz 300ml",
+   "marca": "HEAD & SHOULDER",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/157785/15361.jpg?v=638796754023100000",
+   "precio": 9810.0,
+   "unidad": "unidad",
+   "precio_lista": 9810.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-head---shoulders-fuerza-desde-la-raiz-300ml-15361/p"
   },
   "7500435230117": {
    "nombre": "Acondicionador Pantene Pro-V Miracles Hidrata y Fortalece x400Ml.",
@@ -27307,18 +27259,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionador-pantene-pro-v-miracles-hidrata-y-fortalece-x400ml--25563/p"
   },
-  "7790010003278": {
-   "nombre": "Acondicionador Johnson´s Baby Original 400ml",
-   "marca": "Johnson's Baby",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Mundo Bebé/Perfumería Niños/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166622/37408.jpg?v=638796819837200000",
-   "precio": 8820.0,
-   "unidad": "unidad",
-   "precio_lista": 8820.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-johnson-s-baby-original-400ml-37408/p"
-  },
   "7790010003254": {
    "nombre": "Acondicionador Johnson´s Baby Manzanilla 400ml",
    "marca": "Johnson's Baby",
@@ -27330,6 +27270,18 @@
    "precio_lista": 8820.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/acondicionador-johnson-s-baby-manzanilla-400ml-23146/p"
+  },
+  "7790010003278": {
+   "nombre": "Acondicionador Johnson´s Baby Original 400ml",
+   "marca": "Johnson's Baby",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Mundo Bebé/Perfumería Niños/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/166622/37408.jpg?v=638796819837200000",
+   "precio": 8820.0,
+   "unidad": "unidad",
+   "precio_lista": 8820.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/acondicionador-johnson-s-baby-original-400ml-37408/p"
   },
   "7790010003261": {
    "nombre": "Acondicionador Johnson´s Baby Original 200ml",
@@ -27403,18 +27355,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/pasta-dental-triple-benef-25570/p"
   },
-  "7509546686516": {
-   "nombre": "PASTA DENTAL TRIPLE BENEF",
-   "marca": "Colgate",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado Oral/Pasta Dental/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/167530/25571.jpg?v=638796826552000000",
-   "precio": 6299.0,
-   "unidad": "unidad",
-   "precio_lista": 6299.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/pasta-dental-triple-benef-25571/p"
-  },
   "7509546686523": {
    "nombre": "PASTA DENTAL TRIPLE BENEF",
    "marca": "Colgate",
@@ -27426,6 +27366,18 @@
    "precio_lista": 4999.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/pasta-dental-triple-benef-25569/p"
+  },
+  "7509546686516": {
+   "nombre": "PASTA DENTAL TRIPLE BENEF",
+   "marca": "Colgate",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado Oral/Pasta Dental/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/167530/25571.jpg?v=638796826552000000",
+   "precio": 6299.0,
+   "unidad": "unidad",
+   "precio_lista": 6299.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/pasta-dental-triple-benef-25571/p"
   },
   "7500435150248": {
    "nombre": "Pasta Dental Extra Blanco 70g",
@@ -27559,18 +27511,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/desodorante-rojo-aerosol-35174/p"
   },
-  "7791600596576": {
-   "nombre": "DESODORANTE ABSOLUTE AER",
-   "marca": "KEVIN",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado Personal/Desodorantes/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/189233/img-35176.png?v=639162821347270000",
-   "precio": 7200.0,
-   "unidad": "unidad",
-   "precio_lista": 7200.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/desodorante-absolute-aer-35176/p"
-  },
   "7791600018450": {
    "nombre": "DESODORANTE BLACK AEROSOL",
    "marca": "KEVIN",
@@ -27594,6 +27534,18 @@
    "precio_lista": 3499.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/crema-desodorante-odorono-36302/p"
+  },
+  "7791600596576": {
+   "nombre": "DESODORANTE ABSOLUTE AER",
+   "marca": "KEVIN",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado Personal/Desodorantes/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/189233/img-35176.png?v=639162821347270000",
+   "precio": 7200.0,
+   "unidad": "unidad",
+   "precio_lista": 7200.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/desodorante-absolute-aer-35176/p"
   },
   "7791293043807": {
    "nombre": "Desodorante Musk Axe",
@@ -28891,18 +28843,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/protector-solar--fps-30-34357/p"
   },
-  "7793008017967": {
-   "nombre": "Protector Solar FPS 40 120ml",
-   "marca": "VILLENUEVE",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado de la Piel/Solares/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/178211/31734.jpg?v=638796910800500000",
-   "precio": 11999.0,
-   "unidad": "unidad",
-   "precio_lista": 11999.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/protector-solar-fps-40-120ml-31734/p"
-  },
   "7793742004698": {
    "nombre": "Protector Solar FPS 30 130ml",
    "marca": "DERMAGLOS",
@@ -28914,6 +28854,18 @@
    "precio_lista": 18990.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/protector-solar-fps-30-130ml-27388/p"
+  },
+  "7793008017967": {
+   "nombre": "Protector Solar FPS 40 120ml",
+   "marca": "VILLENUEVE",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Cuidado de la Piel/Solares/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/178211/31734.jpg?v=638796910800500000",
+   "precio": 11999.0,
+   "unidad": "unidad",
+   "precio_lista": 11999.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/protector-solar-fps-40-120ml-31734/p"
   },
   "7793008017998": {
    "nombre": "Protector Solar Baby FPS 60 120ml",
@@ -29095,30 +29047,6 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/algodon-clasico-estrella-75g-43604/p"
   },
-  "7790940000026": {
-   "nombre": "ALGODON",
-   "marca": "DONCELLA",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Farmacia/Algodón/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169629/43754.jpg?v=638796841616800000",
-   "precio": 2299.0,
-   "unidad": "unidad",
-   "precio_lista": 2299.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/algodon-43754/p"
-  },
-  "7790940003034": {
-   "nombre": "ALGODON",
-   "marca": "DONCELLA",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Farmacia/Algodón/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169620/default.png?v=638796841548500000",
-   "precio": 1199.0,
-   "unidad": "unidad",
-   "precio_lista": 1199.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/algodon-43753/p"
-  },
   "7790940000040": {
    "nombre": "ALGODON HIDROFILO SUPER",
    "marca": "DONCELLA",
@@ -29142,6 +29070,30 @@
    "precio_lista": 2699.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/algodon-clasico-estrella-140g-43606/p"
+  },
+  "7790940000026": {
+   "nombre": "ALGODON",
+   "marca": "DONCELLA",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Farmacia/Algodón/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169629/43754.jpg?v=638796841616800000",
+   "precio": 2299.0,
+   "unidad": "unidad",
+   "precio_lista": 2299.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/algodon-43754/p"
+  },
+  "7790940003034": {
+   "nombre": "ALGODON",
+   "marca": "DONCELLA",
+   "rubro": "Perfumería",
+   "categoria": "/Perfumeria/Farmacia/Algodón/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169620/default.png?v=638796841548500000",
+   "precio": 1199.0,
+   "unidad": "unidad",
+   "precio_lista": 1199.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/algodon-43753/p"
   },
   "7790064001718": {
    "nombre": "Algodon Familiar Estrella Súper 200gr",
@@ -29682,6 +29634,30 @@
    "precio_lista": 3999.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/flautita-quick-x-4-unid--34462/p"
+  },
+  "763571820148": {
+   "nombre": "Pan Mini Baguette The Fermento x 4u",
+   "marca": "THE FERMENTO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165043/29516.jpg?v=638796808031830000",
+   "precio": 3599.0,
+   "unidad": "unidad",
+   "precio_lista": 3599.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/pan-mini-baguette-the-fermento-x-4u-29516/p"
+  },
+  "763571820063": {
+   "nombre": "Pan Arabe The Fermento x 4u",
+   "marca": "THE FERMENTO",
+   "rubro": "Almacén",
+   "categoria": "/Almacén/Panificados/Panes Lacteados y de Mesa/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/164979/29509.jpg?v=638796807516000000",
+   "precio": 3599.0,
+   "unidad": "unidad",
+   "precio_lista": 3599.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/pan-arabe-the-fermento-x-4u-29509/p"
   },
   "7790310988282": {
    "nombre": "NACHOS PIZZA",
@@ -31254,18 +31230,6 @@
    "precio_lista": 1490.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/galletitas-primer-precio-crackers-clasicas-tripack-300g-33569/p"
-  },
-  "7891962058399": {
-   "nombre": "Obleas Bauducco Rellenas de Chocolate 78g",
-   "marca": "BAUDUCCO",
-   "rubro": "Almacén",
-   "categoria": "/Almacén/Desayuno y Merienda/Galletitas Dulces/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/179994/23703.png?v=638796924474600000",
-   "precio": 1600.0,
-   "unidad": "unidad",
-   "precio_lista": 1600.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/obleas-bauducco-rellenas-de-chocolate-78g-23703/p"
   },
   "7790077000739": {
    "nombre": "Magdalenas Pozo Marmolada 200g",
@@ -37399,6 +37363,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/copos-de-maiz-granix-400g-10661/p"
   },
+  "7791337008212": {
+   "nombre": "Yogur Cremoso Gran Compra Vainilla 120g",
+   "marca": "GRAN COMPRA",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190127/img-13388.jpg?v=639235159436400000",
+   "precio": 1199.0,
+   "unidad": "unidad",
+   "precio_lista": 1199.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/yogur-cremoso-gran-compra-vainilla-120g-13388/p"
+  },
   "7791337009691": {
    "nombre": "Yogur Gran Compra Entero Bebible Vainilla en Sachet 900g",
    "marca": "GRAN COMPRA",
@@ -37410,6 +37386,18 @@
    "precio_lista": 3399.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/yogur-gran-compra-entero-bebible-vainilla-en-sachet-900g-10328/p"
+  },
+  "7791337007178": {
+   "nombre": "Yogur Gran Compra Firme Vainilla 120g",
+   "marca": "GRAN COMPRA",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190129/img-25410.jpg?v=639235160546570000",
+   "precio": 1199.0,
+   "unidad": "unidad",
+   "precio_lista": 1199.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/yogur-gran-compra-firme-vainilla-120g-25410/p"
   },
   "7791337010772": {
    "nombre": "SER PROTEIN VAIN CARAM",
@@ -37434,18 +37422,6 @@
    "precio_lista": 4199.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/yogur-batido-ser-pro--con-proteinas-sabor-natural-175g-33638/p"
-  },
-  "7794820903612": {
-   "nombre": "Yogur entero natural cremoso Milkaut en pote 300g",
-   "marca": "MILKAUT",
-   "rubro": "Lácteos",
-   "categoria": "/Frescos/Yogures/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/188447/35056.png?v=639098748620670000",
-   "precio": 3379.0,
-   "unidad": "unidad",
-   "precio_lista": 3379.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/yogur-entero-natural-cremoso-milkaut-en-pote-300g-35056/p"
   },
   "7798136870743": {
    "nombre": "PROBIO",
@@ -37543,6 +37519,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/la-serenisima-clasico-batido-entero-vainilla-4x120gr--13390/p"
   },
+  "7791337010420": {
+   "nombre": "Yogur La Serenísima Firme Vainilla 120g",
+   "marca": "LA SERENISIMA",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190145/img-25062.jpg?v=639235172725000000",
+   "precio": 1649.0,
+   "unidad": "unidad",
+   "precio_lista": 1649.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/yogur-la-serenisima-firme-vainilla-120g-25062/p"
+  },
   "7791337009653": {
    "nombre": "YOG BEB CLAS ENT VAINILLA",
    "marca": "LA SERENISIMA",
@@ -37566,6 +37554,18 @@
    "precio_lista": 1500.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/alimento-danonino-lacteo-vainilla-80g-17903/p"
+  },
+  "7794820903223": {
+   "nombre": "Yogur Milkaut Cremoso Entero Vainilla 120g",
+   "marca": "MILKAUT",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Yogures/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/156058/26305.jpg?v=638773994596600000",
+   "precio": 1299.0,
+   "unidad": "unidad",
+   "precio_lista": 1299.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/yogur-milkaut-cremoso-entero-vainilla-120g-26305/p"
   },
   "7790742872180": {
    "nombre": "BEB LACTEA AVELLANA UAT",
@@ -37902,30 +37902,6 @@
    "precio_lista": 9999.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/balsamo-capilatis-con-acido-hialuronico-350ml-43345/p"
-  },
-  "7798140256731": {
-   "nombre": "Acondicionador Tio Nacho Engrosador 415ml",
-   "marca": "TIO NACHO",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169171/21712.jpg?v=638796838166100000",
-   "precio": 10990.0,
-   "unidad": "unidad",
-   "precio_lista": 10990.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-tio-nacho-engrosador-415ml-21712/p"
-  },
-  "7798140256670": {
-   "nombre": "Acondicionador Tío Nacho Aclarante 200ml",
-   "marca": "TIO NACHO",
-   "rubro": "Perfumería",
-   "categoria": "/Perfumeria/Cuidado del Cabello/Acondicionador/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/169134/21708.jpg?v=638796837872330000",
-   "precio": 5990.0,
-   "unidad": "unidad",
-   "precio_lista": 5990.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/acondicionador-tio-nacho-aclarante-200ml-21708/p"
   },
   "7891150104839": {
    "nombre": "SH UV REPAIR DOVE",
@@ -42623,6 +42599,18 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/gin-gordon-s-london-dry-473ml-23206/p"
   },
+  "7790950134100": {
+   "nombre": "Dr Lemon con Limón 1L",
+   "marca": "DR LEMON",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aperitivos/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/175346/3411.jpg?v=639058117356300000",
+   "precio": 4530.0,
+   "unidad": "unidad",
+   "precio_lista": 4530.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/dr-lemon-con-limon-1l-3411/p"
+  },
   "7791250801563": {
    "nombre": "Vodka Smirnoff Grapefruit & Lime 473ml",
    "marca": "SMIRNOFF",
@@ -42790,6 +42778,18 @@
    "precio_lista": 22649.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/vermut-rosado-33138/p"
+  },
+  "7790950202816": {
+   "nombre": "Dr Lemon Sabor Limón 473ml",
+   "marca": "DR LEMON",
+   "rubro": "Bebidas",
+   "categoria": "/Bebidas/Aperitivos/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/159857/89704.jpg?v=638796768925200000",
+   "precio": 2490.0,
+   "unidad": "unidad",
+   "precio_lista": 2490.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/dr-lemon-sabor-limon-473ml-89704/p"
   },
   "724751009883": {
    "nombre": "Gin Tonic Heredero Sugar Free 354ml",
@@ -45527,29 +45527,17 @@
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/choritos-al-natural-190g-robinson-crusoe-35008/p"
   },
-  "7791337009844": {
-   "nombre": "Queso La Serenísima Original 460g Libre De Gluten",
-   "marca": "LA SERENISIMA",
-   "rubro": "Fiambrería",
-   "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/190133/img-33339.png?v=639235162837230000",
-   "precio": 7230.0,
-   "unidad": "unidad",
-   "precio_lista": 7230.0,
-   "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-la-serenisima-original-460g-libre-de-gluten-33339/p"
-  },
-  "7794990878871": {
-   "nombre": "Queso Untable La Paulina Fontina x 190g",
+  "7794990878925": {
+   "nombre": "Queso Untable La Paulina Jamón  x 190g",
    "marca": "La Paulina",
    "rubro": "Fiambrería",
    "categoria": "/Frescos/Quesos untables/",
-   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165218/29587.jpg?v=638796809539500000",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/165235/29590.png?v=638796809681100000",
    "precio": 2899.0,
    "unidad": "unidad",
    "precio_lista": 2899.0,
    "ofertas": [],
-   "link": "https://www.toledodigital.com.ar/queso-untable-la-paulina-fontina-x-190g-29587/p"
+   "link": "https://www.toledodigital.com.ar/queso-untable-la-paulina-jamon--x-190g-29590/p"
   },
   "7790250040781": {
    "nombre": "PAÑAL ULTRASOFT XG",
@@ -45826,6 +45814,18 @@
    "precio_lista": 2899.0,
    "ofertas": [],
    "link": "https://www.toledodigital.com.ar/pañuelos-pocket-triple-hoja-6-x-10-20481/p"
+  },
+  "7790787002535": {
+   "nombre": "LECHE PARC DESC LV",
+   "marca": "ILOLAY",
+   "rubro": "Lácteos",
+   "categoria": "/Frescos/Leche/Larga Vida/",
+   "foto": "https://toledodigitalar.vteximg.com.br/arquivos/ids/184290/6470.jpg?v=638868902515570000",
+   "precio": 2699.0,
+   "unidad": "unidad",
+   "precio_lista": 2699.0,
+   "ofertas": [],
+   "link": "https://www.toledodigital.com.ar/leche-parc-desc-lv-6470/p"
   },
   "7798338290479": {
    "nombre": "Leche Entera Apóstoles Larga Vida Uat 1L",
